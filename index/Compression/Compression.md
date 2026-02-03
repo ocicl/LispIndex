@@ -1,6 +1,6 @@
 # Compression: Compression
 
-6 libraries
+8 libraries
 
 ---
 
@@ -98,6 +98,41 @@
 - **Memory Efficient**: Stream-based processing without loading entire files
 
 **Best For:** Applications needing transparent gzip compression/decompression for network protocols, file I/O, or data storage.
+
+---
+
+
+## cl-lzlib
+
+**System Name:** `cl-lzlib`
+
+**Purpose:** Common Lisp bindings to the lzlib compression library.
+
+**Why Use It:**
+- **LZMA Compression**: Access to lzip/lzma compression algorithm
+- **CFFI Bindings**: Native library integration for performance
+- **Lossless**: High compression ratios with perfect reconstruction
+- **Industry Standard**: Lzip is widely used for data archival
+
+**Best For:** Applications requiring high compression ratios for data archival, file compression, or data storage optimization.
+
+---
+
+
+## cl-zstd
+
+**System Name:** `cl-zstd`
+
+**Purpose:** Common Lisp bindings to the Zstandard compression library.
+
+**Why Use It:**
+- **Fast Compression**: Zstandard offers excellent speed/ratio tradeoff
+- **Real-time**: Suitable for real-time compression scenarios
+- **CFFI Bindings**: Native library integration for performance
+- **Tunable**: Compression levels from fast to high-ratio
+- **Modern Algorithm**: Developed by Facebook, widely adopted
+
+**Best For:** Applications needing fast compression/decompression for network protocols, databases, or real-time data processing.
 
 ---
 

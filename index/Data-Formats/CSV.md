@@ -1,6 +1,6 @@
 # Data-Formats: CSV
 
-7 libraries
+8 libraries
 
 ---
 
@@ -20,6 +20,26 @@
 - **BSD License**: Permissive license
 
 **Best For:** Any application needing robust CSV processing.
+
+---
+
+
+## fast-csv
+
+**System Name:** `fast-csv`
+
+**Purpose:** Fast, RFC 4180 compliant CSV parser/writer for Common Lisp.
+
+**Why Use It:**
+- **RFC 4180 Compliant**: Strict adherence to CSV standard
+- **High Performance**: Optimized for speed
+- **Read and Write**: Both parsing and generation
+- **Standards Compliant**: Follows official CSV specification
+- **Efficient**: Fast processing of large CSV files
+
+**Best For:** Applications requiring high-performance, standards-compliant CSV processing.
+
+**Note:** Focuses on performance while maintaining strict RFC 4180 compliance.
 
 ---
 

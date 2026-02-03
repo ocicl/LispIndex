@@ -1,6 +1,6 @@
 # Data-Structures: Arrays
 
-9 libraries
+10 libraries
 
 ---
 
@@ -74,6 +74,27 @@
 **Best For:** Numerical computing, array manipulation, data analysis, matrix operations.
 
 **Note:** Abandoned. Superseded by https://github.com/Lisp-Stat/select
+
+---
+
+
+## select
+
+**System Name:** `select`
+
+**Purpose:** Array slices for Common Lisp.
+
+**Why Use It:**
+- **Array Slicing**: Modern array slicing DSL (successor to cl-slice)
+- **Lisp-Stat Ecosystem**: Part of the Lisp-Stat statistical computing framework
+- **Pythonic Syntax**: Python-like array indexing and slicing
+- **Multi-dimensional**: Support for multi-dimensional arrays
+- **Efficient**: Optimized array access patterns
+- **Active Development**: Maintained as part of Lisp-Stat
+
+**Best For:** Statistical computing, data analysis, numerical programming requiring efficient array slicing.
+
+**Note:** This is the actively maintained successor to cl-slice.
 
 ---
 

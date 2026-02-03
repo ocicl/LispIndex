@@ -1,6 +1,6 @@
 # Meta-Programming: Reader-Macros
 
-22 libraries
+23 libraries
 
 ---
 
@@ -135,6 +135,26 @@
 **Best For:** Concise code, Unicode-enabled editors, functional programming aesthetics.
 
 **Note:** MIT license. Requires named-readtables.
+
+---
+
+
+## line-readtable
+
+**System Name:** `line-readtable`
+
+**Purpose:** Readtable library suited for line editing of Lisp code.
+
+**Why Use It:**
+- **Line-Oriented**: Optimized for line-by-line code editing
+- **REPL Enhancement**: Improved REPL interaction
+- **Swank/Slynk Integration**: Special support for SLIME/SLY editors
+- **Editor-Friendly**: Designed for interactive development
+- **Named Readtable**: Clean integration via named-readtables
+
+**Best For:** Interactive development, REPL usage, line-oriented code editing.
+
+**Note:** Includes separate systems for Swank and Slynk integration.
 
 ---
 

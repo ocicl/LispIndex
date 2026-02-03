@@ -1,6 +1,6 @@
 # Web: CSS
 
-5 libraries
+6 libraries
 
 ---
 
@@ -95,6 +95,26 @@
 **Best For:** CSS generation, web development, responsive layouts.
 
 **Note:** Licensed under MIT. Author: Fernando Borretti. Version 0.1.
+
+---
+
+
+## tailwind-merge
+
+**System Name:** `tailwind-merge`
+
+**Purpose:** Utility library to merge Tailwind CSS classes without style conflicts.
+
+**Why Use It:**
+- **Tailwind CSS**: Specifically designed for Tailwind CSS class management
+- **Conflict Resolution**: Intelligently merges classes avoiding style conflicts
+- **Utility-First**: Works with utility-first CSS approach
+- **Class Deduplication**: Removes duplicate and conflicting classes
+- **40ants Ecosystem**: Part of the 40ants toolkit
+
+**Best For:** Web applications using Tailwind CSS, dynamic class generation, component libraries.
+
+**Note:** Essential for programmatically combining Tailwind classes without conflicts.
 
 ---
 

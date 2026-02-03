@@ -1,6 +1,6 @@
 # Languages: Logic-Programming
 
-2 libraries
+3 libraries
 
 ---
 
@@ -38,6 +38,27 @@
 **Best For:** Logic programming, constraint satisfaction, relational queries.
 
 **Note:** BSD licensed. Earlier miniKanren implementation for Common Lisp.
+
+---
+
+
+## screamer
+
+**System Name:** `screamer`
+
+**Purpose:** Screamer is an extension of Common Lisp that adds support for nondeterministic programming.
+
+**Why Use It:**
+- **Nondeterministic Programming**: Choose values and backtrack automatically
+- **Constraint Programming**: Solve constraint satisfaction problems
+- **Search and Backtracking**: Built-in search with automatic backtracking
+- **Logic Variables**: Unification and logic programming features
+- **Integration**: Seamlessly integrates with Common Lisp
+- **Powerful Abstractions**: Express search problems declaratively
+
+**Best For:** Constraint satisfaction, combinatorial search, puzzle solving, AI applications requiring backtracking search.
+
+**Note:** Classic Common Lisp nondeterministic programming extension, useful for problems with multiple possible solutions.
 
 ---
 

@@ -1,6 +1,6 @@
 # Networking: TLS
 
-2 libraries
+3 libraries
 
 ---
 
@@ -42,6 +42,26 @@
 **Best For:** HTTPS clients, secure networking, TLS/SSL applications.
 
 **Note:** MIT-style license. Requires OpenSSL or LibreSSL installed.
+
+---
+
+
+## cl-plus-ssl-osx-fix
+
+**System Name:** `cl-plus-ssl-osx-fix`
+
+**Purpose:** Fix for CL+SSL library paths on OSX with both X86-64 and Arm64 Homebrew.
+
+**Why Use It:**
+- **macOS Compatibility**: Solves SSL library path issues on macOS
+- **Universal Binary**: Works with both Intel and Apple Silicon Macs
+- **Homebrew Support**: Handles both x86_64 and ARM64 Homebrew installations
+- **CL+SSL Patch**: Fixes library loading issues for CL+SSL
+- **Platform-Specific**: Addresses macOS-specific SSL library location problems
+
+**Best For:** macOS users having SSL library loading issues, especially on Apple Silicon Macs with Homebrew.
+
+**Note:** Part of 40ants ecosystem. Addresses platform-specific path issues.
 
 ---
 

@@ -1,8 +1,28 @@
 # Meta-Programming: Iteration
 
-11 libraries
+12 libraries
 
 ---
+
+## charje.loop
+
+**System Name:** `charje.loop`
+
+**Purpose:** Ergonomic, extensible, efficient loop library for Common Lisp.
+
+**Why Use It:**
+- **Ergonomic Syntax**: Clean and intuitive iteration syntax
+- **Extensible**: Easy to add custom iteration patterns
+- **Efficient**: Compiles to performant code
+- **Modern Design**: Contemporary approach to iteration
+- **Alternative to LOOP**: Modern replacement for CL:LOOP
+
+**Best For:** Projects wanting a modern, ergonomic iteration facility with good extensibility.
+
+**Note:** Hosted on SourceHut, actively maintained.
+
+---
+
 
 ## iterate
 

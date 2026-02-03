@@ -1,6 +1,6 @@
 # Data-Structures: Trees
 
-17 libraries
+18 libraries
 
 ---
 
@@ -19,6 +19,23 @@
 **Best For:** Applications requiring efficient sorted data structures with guaranteed performance.
 
 **Note:** Not heavily tested in production yet.
+
+---
+
+
+## bst
+
+**System Name:** `bst`
+
+**Purpose:** Binary search tree library for Common Lisp.
+
+**Why Use It:**
+- **Binary Search Trees**: Classic binary search tree data structure
+- **Sorted Data**: Efficient ordered data management
+- **Search Operations**: Fast key-based lookups
+- **Pure Lisp**: Simple implementation without dependencies
+
+**Best For:** Applications needing basic binary search tree functionality for sorted data.
 
 ---
 

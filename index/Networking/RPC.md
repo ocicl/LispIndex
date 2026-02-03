@@ -1,8 +1,45 @@
 # Networking: RPC
 
-7 libraries
+9 libraries
 
 ---
+
+## bitcoin-core-rpc
+
+**System Name:** `bitcoin-core-rpc`
+
+**Purpose:** Bitcoin Core RPC client for Common Lisp.
+
+**Why Use It:**
+- **Bitcoin Integration**: Direct RPC communication with Bitcoin Core
+- **Full RPC API**: Access to Bitcoin Core RPC methods
+- **Cryptocurrency**: Build Bitcoin-related applications
+- **Blockchain Access**: Query blockchain data and node status
+- **Transaction Management**: Create and broadcast transactions
+- **Wallet Operations**: Manage wallets via RPC
+
+**Best For:** Bitcoin applications, cryptocurrency trading bots, blockchain analysis tools.
+
+---
+
+
+## cl-mcp-server
+
+**System Name:** `cl-mcp-server`
+
+**Purpose:** MCP server providing REPL access with 23 tools for coding agents.
+
+**Why Use It:**
+- **Model Context Protocol**: Implement MCP server for AI agents
+- **REPL Access**: Expose Common Lisp REPL to AI coding assistants
+- **23 Tools**: Comprehensive toolset for code manipulation and execution
+- **Agent Integration**: Enable AI agents to interact with Lisp environments
+- **Development Tools**: Support for modern AI-assisted development workflows
+
+**Best For:** AI-assisted development, integrating Common Lisp with AI coding agents, IDE extensions.
+
+---
+
 
 ## cl-messagepack-rpc
 

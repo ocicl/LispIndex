@@ -1,6 +1,6 @@
 # Development: Tools
 
-2 libraries
+3 libraries
 
 ---
 
@@ -38,6 +38,26 @@
 - **Desktop Apps**: Foundation for building desktop applications with Common Lisp and Electron
 
 **Best For:** Developers building desktop applications using Common Lisp with Electron as the GUI framework (used by Ceramic).
+
+---
+
+
+## quicklisp-https
+
+**System Name:** `quicklisp-https`
+
+**Purpose:** Patch for Quicklisp client to enable HTTPS access using Dexador.
+
+**Why Use It:**
+- **HTTPS Support**: Adds HTTPS capability to Quicklisp
+- **Secure Downloads**: Download packages over encrypted connections
+- **Dexador Backend**: Uses modern Dexador HTTP client
+- **Security Enhancement**: Protect against man-in-the-middle attacks
+- **Drop-in Replacement**: Works as a Quicklisp client enhancement
+
+**Best For:** Users wanting secure HTTPS downloads for Quicklisp packages.
+
+**Note:** Enhances Quicklisp with modern HTTPS support via Dexador.
 
 ---
 

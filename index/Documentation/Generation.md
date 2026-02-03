@@ -1,8 +1,29 @@
 # Documentation: Generation
 
-23 libraries
+24 libraries
 
 ---
+
+## 40ants-plantuml
+
+**System Name:** `40ants-plantuml`
+
+**Purpose:** Wrapper around PlantUML Java program for rendering UML diagrams.
+
+**Why Use It:**
+- **UML Diagrams**: Generate UML diagrams from text descriptions
+- **PlantUML Integration**: Convenient Common Lisp wrapper for PlantUML
+- **Text-to-Diagram**: Create diagrams from simple text syntax
+- **Multiple Formats**: Export to PNG, SVG, and other formats
+- **40ants Ecosystem**: Part of the 40ants toolkit
+- **Documentation**: Embed UML diagrams in documentation
+
+**Best For:** Projects needing UML diagrams in documentation, system architecture diagrams, design documentation.
+
+**Note:** Requires PlantUML Java program to be installed.
+
+---
+
 
 ## adp
 

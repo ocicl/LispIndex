@@ -1,6 +1,6 @@
 # Geospatial: Coordinates
 
-4 libraries
+5 libraries
 
 ---
 
@@ -20,6 +20,26 @@
 **Best For:** Amateur radio applications, geographic grid referencing, location encoding.
 
 **Note:** Used in ham radio to specify locations compactly.
+
+---
+
+
+## mgrs
+
+**System Name:** `mgrs`
+
+**Purpose:** Military Grid Reference System implementation.
+
+**Why Use It:**
+- **Military Grid**: Convert coordinates to/from MGRS format
+- **NATO Standard**: Standardized military coordinate system
+- **UTM-based**: Built on Universal Transverse Mercator system
+- **Precision**: Support for various precision levels
+- **Defense Applications**: Used by NATO militaries worldwide
+
+**Best For:** Military applications, defense systems, geographic referencing requiring MGRS compatibility.
+
+**Note:** Based on UTM coordinate system with military grid zones.
 
 ---
 

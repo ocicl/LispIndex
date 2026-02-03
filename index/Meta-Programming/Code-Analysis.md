@@ -1,8 +1,28 @@
 # Meta-Programming: Code-Analysis
 
-10 libraries
+11 libraries
 
 ---
+
+## clast
+
+**System Name:** `clast`
+
+**Purpose:** Full-featured AST library for Common Lisp with environment support.
+
+**Why Use It:**
+- **Complete AST**: Full abstract syntax tree representation
+- **Environment Support**: Track lexical environments during code analysis
+- **Code Analysis**: Deep introspection of Lisp code structure
+- **Meta-Programming**: Build sophisticated code transformation tools
+- **Environment Tracking**: Understands variable bindings and scopes
+
+**Best For:** Advanced code analysis tools, sophisticated macros, refactoring utilities, code transformation systems.
+
+**Note:** Provides comprehensive AST with full environment information.
+
+---
+
 
 ## astonish
 

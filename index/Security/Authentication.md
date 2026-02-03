@@ -1,8 +1,28 @@
 # Security: Authentication
 
-1 libraries
+2 libraries
 
 ---
+
+## anansi
+
+**System Name:** `anansi`
+
+**Purpose:** Rate-limiting for concurrent function calls and login verification.
+
+**Why Use It:**
+- **Rate Limiting**: Prevent abuse through call rate limiting
+- **Login Protection**: Verify login attempts with rate limits
+- **Concurrent Safety**: Thread-safe rate limiting for concurrent calls
+- **Security**: Protection against brute-force attacks
+- **Flexible**: Configurable rate limits
+
+**Best For:** Web applications, authentication systems, API endpoints requiring rate limiting and brute-force protection.
+
+**Note:** Helps prevent denial-of-service and brute-force attacks.
+
+---
+
 
 ## cl-gss
 
