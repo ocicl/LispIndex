@@ -1,6 +1,6 @@
 # Web: HTML
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,26 @@
 **Best For:** Web development, template generation, HTML-heavy applications.
 
 **Note:** Alternative to CL-WHO. Similar to JSX/XHP. Focuses on developer productivity.
+
+---
+
+## cl-sanitize-html
+
+**System Name:** `sanitize-html`
+
+**Purpose:** OWASP-style HTML sanitization for safely rendering untrusted HTML content.
+
+**Why Use It:**
+- **Whitelist-Based**: Only explicitly allowed tags and attributes pass through
+- **XSS Prevention**: Blocks script tags, event handlers, javascript: URLs, and other attack vectors
+- **Multiple Policies**: Default, Strict, and Email policies included
+- **CSS Sanitization**: Optional CSS property filtering for email content
+- **Safe Defaults**: Auto-adds `rel="noopener noreferrer"` to links
+- **Custom Policies**: Create your own with `make-policy`
+
+**Best For:** Web applications rendering user-generated HTML, email viewers, CMS/wiki/notes apps.
+
+**Note:** Built on Plump. See also: Security/Sanitization.
 
 ---
 

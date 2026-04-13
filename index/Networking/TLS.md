@@ -1,6 +1,6 @@
 # Networking: TLS
 
-3 libraries
+4 libraries
 
 ---
 
@@ -65,4 +65,27 @@
 
 ---
 
+## pure-tls
+
+**System Name:** `pure-tls`
+
+**Purpose:** Pure Common Lisp implementation of TLS 1.3 (RFC 8446). No foreign libraries or OpenSSL dependency.
+
+**Why Use It:**
+- **Pure Common Lisp**: No FFI, no OpenSSL, no external C libraries
+- **TLS 1.3 Only**: Modern protocol with simplified handshake
+- **Post-Quantum Ready**: X25519MLKEM768 hybrid key exchange (FIPS 203)
+- **Encrypted Client Hello (ECH)**: Encrypts SNI to protect privacy (RFC 9639)
+- **Automatic Certificates**: Built-in ACME client for Let's Encrypt
+- **cl+ssl Compatible**: Drop-in replacement API available
+- **Gray Streams**: Seamless integration with existing I/O code
+- **Native Trust Store**: Uses Windows CryptoAPI and macOS Security.framework
+- **CRL Support**: Certificate revocation checking with caching
+- **Cancellation**: Integrated with cl-cancel for cooperative timeouts
+
+**Best For:** HTTPS clients/servers, secure networking without OpenSSL, self-contained deployments, post-quantum TLS.
+
+**Note:** MIT license. Supports ChaCha20-Poly1305, AES-256-GCM, AES-128-GCM. Key exchange: X25519MLKEM768, X25519, secp256r1, secp384r1. Signatures: Ed25519, Ed448, RSA-PSS, ECDSA.
+
+---
 

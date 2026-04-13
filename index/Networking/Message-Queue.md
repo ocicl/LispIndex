@@ -1,6 +1,6 @@
 # Networking: Message-Queue
 
-5 libraries
+6 libraries
 
 ---
 
@@ -100,4 +100,24 @@
 
 ---
 
+## cl-nats
+
+**System Name:** `cl-nats`
+
+**Purpose:** Full-featured NATS messaging client for Common Lisp.
+
+**Why Use It:**
+- **Pub/Sub**: Publish messages and subscribe with callbacks
+- **Request-Reply**: Synchronous request with timeout
+- **Headers**: NATS headers support (HPUB/HMSG)
+- **TLS 1.3**: Via pure-tls — no OpenSSL required
+- **Auto-Reconnect**: Exponential backoff, server rotation, subscription replay
+- **Cluster Discovery**: Automatic discovery of cluster nodes via `connect_urls`
+- **Cancellation**: Integrated with cl-cancel for timeouts and clean shutdown
+
+**Best For:** Microservices, event-driven architectures, pub/sub messaging, distributed systems using NATS.
+
+**Note:** MIT license. Dependencies: usocket, flexi-streams, bordeaux-threads, pure-tls, cl-cancel, jzon, cl-ppcre.
+
+---
 

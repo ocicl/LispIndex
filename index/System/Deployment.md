@@ -1,6 +1,6 @@
 # System: Deployment
 
-4 libraries
+5 libraries
 
 ---
 
@@ -57,6 +57,28 @@
 **Best For:** Application deployment, command-line tools, standalone programs.
 
 **Note:** Licensed under Simplified BSD. Author: Mark Cox. Multi-implementation support.
+
+---
+
+## cl-selfupdate
+
+**System Name:** `cl-selfupdate`
+
+**Purpose:** Self-update functionality for Common Lisp dumped image executables via GitHub and GitLab Releases.
+
+**Why Use It:**
+- **Multi-Provider**: GitHub and GitLab Releases support, including self-hosted instances
+- **Semantic Versioning**: Automatic version comparison via cl-semver
+- **Platform Detection**: Finds correct asset for OS/architecture (Linux, macOS, Windows; amd64, arm64, etc.)
+- **Archive Extraction**: Handles .tar.gz, .zip, .gz automatically
+- **Atomic Replacement**: Safe executable replacement with backup
+- **SHA256 Validation**: Checksum verification of downloads
+- **Pluggable HTTP**: Choose dexador or drakma backend
+- **No OpenSSL**: Uses pure-tls for HTTPS
+
+**Best For:** CLI tools and standalone executables that need self-update capability.
+
+**Note:** MIT license. Inspired by go-github-selfupdate. CLOS-based provider abstraction for easy extension.
 
 ---
 

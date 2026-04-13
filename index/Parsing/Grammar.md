@@ -1,6 +1,6 @@
 # Parsing: Grammar
 
-8 libraries
+9 libraries
 
 ---
 
@@ -157,4 +157,23 @@
 
 ---
 
+## cl-iparse
+
+**System Name:** `iparse`
+
+**Purpose:** GLL (Generalized LL) parser library — a Common Lisp port of Clojure's instaparse.
+
+**Why Use It:**
+- **Any Context-Free Grammar**: Handles left-recursive and ambiguous grammars
+- **EBNF, ABNF, and S-Expression DSL**: Three ways to define grammars
+- **PEG Extensions**: Lookahead (`&`) and negative lookahead (`!`)
+- **Idiomatic CL**: Conditions, restarts, streams, generic functions
+- **Tree Transformation**: Transform parse trees via hash-table functions or generic functions
+- **Parse from Streams**: Parse strings, streams, or files
+
+**Best For:** Language tools, DSL implementation, protocol parsing, any grammar-based parsing task.
+
+**Note:** EPL 1.0 license. Port of instaparse by Mark Engelberg. Dependencies: cl-ppcre, alexandria, fset, closer-mop.
+
+---
 

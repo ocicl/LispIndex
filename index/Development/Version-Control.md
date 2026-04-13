@@ -1,6 +1,6 @@
 # Development: Version-Control
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,4 +21,21 @@
 
 ---
 
+## cl-version-string
+
+**System Name:** `version-string`
+
+**Purpose:** Generate version strings from ASDF version + git state (tags, commits, dirty status).
+
+**Why Use It:**
+- **Git-Aware Versioning**: Combines ASDF `:version` with `git describe` output
+- **Automatic Format**: `v1.2.3` on tag, `v1.2.3-5-g1a2b3c4` after commits, `+dirty` for uncommitted changes
+- **Graceful Fallback**: Falls back to ASDF version when git is unavailable
+- **Simple API**: Single macro `define-version-parameter` to define a version constant
+
+**Best For:** CLI tools, applications, and libraries that need runtime version strings reflecting build state.
+
+**Note:** MIT license. Zero runtime overhead — version computed at load time.
+
+---
 

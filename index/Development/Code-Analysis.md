@@ -1,6 +1,6 @@
 # Development: Code-Analysis
 
-2 libraries
+3 libraries
 
 ---
 
@@ -42,4 +42,23 @@
 
 ---
 
+## rewrite-cl
+
+**System Name:** `rewrite-cl`
+
+**Purpose:** Read, modify, and write Common Lisp source code while preserving whitespace, comments, and formatting.
+
+**Why Use It:**
+- **Format-Preserving**: AST retains all whitespace, comments, and original style
+- **Zipper-Based Editing**: Functional navigation and editing via zippers
+- **Full Roundtrip**: Parse source → modify AST → emit identical formatting for untouched code
+- **Tree Traversal**: prewalk, postwalk, find, collect, transform operations
+- **Multiple Parse Modes**: Parse strings, files, single forms or all forms
+- **Node Construction**: Create nodes from Lisp values or explicit constructors
+
+**Best For:** Code refactoring tools, automated code modifications, linters, formatters, source-to-source transformations.
+
+**Note:** MIT license. Inspired by Clojure's rewrite-clj. Dependencies: cl-ppcre, alexandria.
+
+---
 
