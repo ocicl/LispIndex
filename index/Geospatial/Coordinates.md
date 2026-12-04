@@ -171,6 +171,13 @@
 
 **Purpose:** Lisp library for converting between latitude/longitude and UTM.
 
+**Why Use It:**
+- **Lat/Lon to UTM**: `lat-lon-to-utm` converts latitude and longitude to UTM coordinates
+- **UTM to Lat/Lon**: `utm-to-lat-lon` converts back, with negative zones for the southern hemisphere
+- **Ellipsoid Choice**: Accepts an `:ellipsoid` such as "WGS72"; `ellipsoid-names` lists the options
+
+**Best For:** Best for converting between geographic coordinates and UTM.
+
 **Upstream:** [Project source](https://github.com/jl2/utm)
 
 **ocicl recipes:** [utm](https://github.com/ocicl/utm/blob/master/README.org)

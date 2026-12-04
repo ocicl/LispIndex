@@ -83,6 +83,13 @@
 
 **Purpose:** A tiny library for working with lenses on Common Lisp.
 
+**Why Use It:**
+- **Lens Operations**: `view` reads and `set` updates a value through a lens
+- **List Lenses**: Includes lenses like `picolens:caar` for nested conses
+- **Tiny Library**: Described as a tiny library for working with lenses
+
+**Best For:** Best for functional-style access and updates of nested data with lenses.
+
 **Upstream:** [Project source](https://github.com/shamazmazum/picolens)
 
 **ocicl recipes:** [picolens](https://github.com/ocicl/picolens/blob/master/README.org)

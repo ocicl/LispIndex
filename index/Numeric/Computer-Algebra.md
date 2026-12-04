@@ -109,6 +109,15 @@
 
 **Purpose:** A simple symbolic math package for Common Lisp.
 
+**Why Use It:**
+- **Symbolic Simplification**: `simplify` takes an algebraic expression and returns a simplified version
+- **Arrays As Vectors**: 1D arrays are treated as vectors and square 2D arrays as matrices
+- **Large Expressions**: Author uses it on expressions with thousands of terms in CFD code generation
+
+**Best For:** Simplifying algebraic expressions symbolically in Lisp.
+
+**Note:** The README warns it is in beta and results should be tested for validity.
+
 **Upstream:** [Project source](https://github.com/hemml/symath)
 
 **ocicl recipes:** [symath](https://github.com/ocicl/symath/blob/master/README.org)

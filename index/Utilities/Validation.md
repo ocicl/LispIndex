@@ -77,6 +77,15 @@
 
 **Purpose:** A contract programming library for Common Lisp in the style of Eiffel's Design by Contract.
 
+**Why Use It:**
+- **Design By Contract**: Contract programming for Common Lisp in the style of Eiffel
+- **CLOS Contracts**: Pre- and postconditions and invariants are specified by qualified methods of type `contract`
+- **Standard Combinations**: The usual before, after and around method combinations are available for contract methods
+
+**Best For:** CLOS-based code that wants Eiffel-style preconditions, postconditions and invariants.
+
+**Note:** Does not work on ECL or Corman per its implementation support list; LispWorks currently fails tests.
+
 **Upstream:** [Project source](https://github.com/sellout/quid-pro-quo)
 
 **ocicl recipes:** [quid-pro-quo](https://github.com/ocicl/quid-pro-quo/blob/main/README.org)
@@ -107,6 +116,15 @@
 
 **Purpose:** Validates parameter values.
 
+**Why Use It:**
+- **Value Checking**: Library for checking values
+- **Two Macros**: Provides `sanitize` and `validate` macros
+- **Conversions**: Since v0.3.0, value conversions are supported after validation, such as string input to an integer
+
+**Best For:** Validating and converting request-style parameters.
+
+**Note:** Formerly called Sanitized-Params; its APIs were revised in v0.3.0.
+
 **Upstream:** [Project source](https://github.com/fukamachi/safety-params)
 
 **ocicl recipes:** [safety-params](https://github.com/ocicl/safety-params/blob/master/README.org)
@@ -121,6 +139,17 @@
 **System Name:** `validate-list`
 
 **Purpose:** Check if a list fulfills a specified template.
+
+**Why Use It:**
+- **Template Validation**: Validates the contents of a list against a template of keyword descriptions
+- **Untrusted Data**: Aimed at checking parsed JSON from untrusted sources
+- **Compile Templates**: `compile-template` turns constant templates into compiled functions
+- **Failure Details**: `failed-to-validate` condition reports where validation failed
+- **Test Integration**: `(asdf:test-system :validate-list)` runs the tests
+
+**Best For:** Best for checking the shape of lists parsed from external input.
+
+**Note:** The README says template structure is not checked before validation, for speed.
 
 **Upstream:** [Project source](https://github.com/K1D77A/validate-list)
 

@@ -59,6 +59,14 @@
 
 **Purpose:** HTML field rendering and input validation utilities written in Common Lisp.
 
+**Why Use It:**
+- **Field Specifiers**: `fieldspec`s define name, label and control properties for a field
+- **Control Types**: Supports `:text`, `:password`, `:select`, `:radio` and `:checkbox`
+- **Form Rendering**: Renders HTML form controls through CL-WHO
+- **Input Validation**: Validates POST and GET parameter values against fieldspecs
+
+**Best For:** Best for CL-WHO based web apps that want form rendering and validation driven by one field definition.
+
 **Upstream:** [Project source](https://github.com/michaeljforster/whofields)
 
 **ocicl recipes:** [whofields](https://github.com/ocicl/whofields/blob/master/README.org)

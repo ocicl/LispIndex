@@ -79,6 +79,13 @@
 
 **Purpose:** ES6 macros for Parenscript.
 
+**Why Use It:**
+- **ES6 Macros**: Set of ES6-style macros for Parenscript, such as `defconstant6` and the `=>` arrow function
+- **Transcription Aid**: Eases translating ES6 examples into Parenscript, and documents existing Parenscript features that cover the same ground
+- **ES5 Output**: Like Parenscript, outputs ES5 compatible code
+
+**Best For:** Best for Parenscript users porting modern ES6 JavaScript examples.
+
 **Upstream:** [Project source](https://github.com/BnMcGn/paren6)
 
 **ocicl recipes:** [paren6](https://github.com/ocicl/paren6/blob/master/README.org)
@@ -144,6 +151,15 @@
 
 **Purpose:** Macros for JavaScript. Kinda.
 
+**Why Use It:**
+- **JavaScript Macros**: Lets you define macros that transform JavaScript code
+- **S-expression AST**: Parses JavaScript into an s-expression AST with `parse-js`, transforms it, and regenerates code with `cl-uglify-js`
+- **Macro Syntax**: Macros are named with an `@` prefix, such as `@defclass`, with `@` allowed in identifiers
+
+**Best For:** Experimenting with Lisp-style macros for JavaScript source.
+
+**Note:** The author calls it a proof of concept not used on large projects.
+
 **Upstream:** [Project source](https://github.com/mbrezu/Cheat-JS)
 
 **ocicl recipes:** [Cheat-JS](https://github.com/ocicl/Cheat-JS/blob/main/README.org)
@@ -158,6 +174,15 @@
 **System Name:** `paren-jquery`
 
 **Purpose:** Parenscript macros for jQuery.
+
+**Why Use It:**
+- **jQuery Macros**: Parenscript macros that compile Lisp forms to jQuery calls, e.g. `($ ".avatar" (show))`
+- **Shorthand Forms**: Shortcuts like `$show`, `$data` and `$-get-json` map to single jQuery methods
+- **Chaining**: `$->` chains calls on `jQuery`, such as `getJSON` followed by `done`
+
+**Best For:** Best for Parenscript projects that use jQuery.
+
+**Note:** BETA quality; the API is likely to change.
 
 **Upstream:** [Project source](https://github.com/Junker/paren-jquery/archive/refs/tags/0.2.3.tar.gz)
 
@@ -189,6 +214,12 @@
 
 **Purpose:** An utility to define JavaScript dependencies for Reblocks widgets using Parenscript.
 
+**Why Use It:**
+- **JavaScript Dependencies**: Defines JavaScript dependencies for Weblocks widgets
+- **Parenscript Source**: Dependencies are written in Parenscript rather than raw JavaScript
+
+**Best For:** Reblocks widgets that need client-side JavaScript written in Parenscript.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-parenscript)
 
 **ocicl recipes:** [reblocks-parenscript](https://github.com/ocicl/reblocks-parenscript/blob/master/README.org)
@@ -203,6 +234,17 @@
 **System Name:** `smackjack`
 
 **Purpose:** An AJAX library using Parenscript for client code and Hunchentoot for HTTP.
+
+**Why Use It:**
+- **Browser to Lisp**: Lets browser code call Lisp functions via Ajax and get a return value
+- **Parenscript Client**: Uses Parenscript to generate the client-side JavaScript
+- **GET and POST**: Supports Ajax via POST as well as GET
+- **Response Formats**: Responses can be text, XML or JSON
+- **JS Namespaces**: Optional JavaScript namespaces encapsulate the generated functions
+
+**Best For:** Hunchentoot applications that want Ajax calls into Lisp, including ht-simple-ajax users.
+
+**Note:** Currently runs only under Hunchentoot.
 
 **Upstream:** [Project source](https://github.com/aarvid/SmackJack)
 
@@ -219,6 +261,13 @@
 
 **Purpose:** An ES6-compatible class definition for ParenScript.
 
+**Why Use It:**
+- **ES6 Classes**: Provides macros for ES6-compatible class definitions in ParenScript
+- **Class Macros**: `defwclass` and `defwmethod` define classes and methods
+- **React Example**: README shows a React component defined this way and served with Hunchentoot
+
+**Best For:** Best for ParenScript users who want ES6 class syntax, for example to write React components.
+
 **Upstream:** [Project source](https://github.com/handicraftsman/water)
 
 **ocicl recipes:** [water](https://github.com/ocicl/water/blob/master/README.org)
@@ -234,6 +283,12 @@
 
 **Purpose:** Weblocks JavaScript-backend, connecting it to PrototypeJs library.
 
+**Why Use It:**
+- **Prototype Backend**: Prototype JavaScript backend for Weblocks
+- **Enable Per App**: Select it with `:js-backend :prototype` when defining an application
+
+**Best For:** Best for Weblocks applications that use the Prototype JavaScript backend.
+
 **Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-prototype-js)
 
 **ocicl recipes:** [weblocks-prototype-js](https://github.com/ocicl/weblocks-prototype-js/blob/master/README.org)
@@ -246,6 +301,16 @@
 **System Name:** `wuwei`
 
 **Purpose:** WuWei -- effortless Ajax web UIs from Common Lisp.
+
+**Why Use It:**
+- **Ajax Toolkit**: Light-weight toolkit for building Ajax web pages and sites
+- **Continuation UIs**: Continuation-based Ajax user interfaces
+- **Server-Side DOM**: Add or remove elements, visual fades and drag and drop from the server
+- **Accounts**: Login and session management plus an OAuth2 client
+
+**Best For:** Best for maintaining existing WuWei applications.
+
+**Note:** Entirely obsolete per the README, which recommends Way instead.
 
 **Upstream:** [Project source](https://github.com/mtravers/wuwei)
 

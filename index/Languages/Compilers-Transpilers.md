@@ -103,6 +103,14 @@
 
 **Purpose:** The optimizing Quil compiler.
 
+**Why Use It:**
+- **Quil Compiler**: Optimizing compiler for the quantum instruction language Quil
+- **Two Projects**: `cl-quil` parses, compiles and optimizes Quil code; `quilc` provides the external interface
+- **Flexible Interface**: Use the `quilc` binary directly or communicate with an RPCQ server
+- **Custom Gates**: Quil's `DEFGATE` defines new non-standard gates
+
+**Best For:** Compiling and optimizing quantum programs written in Quil.
+
 **Upstream:** [Project source](https://github.com/quil-lang/quilc)
 
 **ocicl recipes:** [quilc](https://github.com/ocicl/quilc/blob/master/README.org)
@@ -115,6 +123,15 @@
 **System Names:** `vacietis`, `vacietis.vcc`
 
 **Purpose:** C to Common Lisp compiler.
+
+**Why Use It:**
+- **C Compiler**: Loads C code into a Common Lisp runtime as though it were Lisp code
+- **Same Conventions**: Compiled C uses the regular CL calling convention and numerical representations
+- **Array Memory**: C memory is backed by regular Common Lisp arrays
+- **Portable libc**: Ships a libc implemented in portable Common Lisp
+- **Reader Based**: C is read through a readtable, `vacietis:c-readtable`
+
+**Best For:** Running C source inside a Common Lisp image.
 
 **Upstream:** [Project source](https://github.com/vsedach/Vacietis)
 
@@ -130,6 +147,15 @@
 **System Name:** `valtan`
 
 **Purpose:** Common Lisp to JavaScript compiler.
+
+**Why Use It:**
+- **Lisp to JavaScript**: Compiles Common Lisp to JavaScript
+- **Source Maps**: Generates source-maps to aid debugging
+- **JS Integration**: Integrates with other JavaScript libraries
+- **Macros**: Can use Common Lisp macros, including to generate React components
+- **Build Output**: Supports obfuscation and minification after building with webpack
+
+**Best For:** Best for writing browser or React front ends in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/cxxxr/valtan)
 

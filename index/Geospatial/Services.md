@@ -61,6 +61,16 @@
 
 **Purpose:** Common Lisp geocoding library.
 
+**Why Use It:**
+- **Forward Geocoding**: `place-to-location` turns an address or place name into latitude and longitude
+- **Reverse Geocoding**: `location-to-place` turns coordinates back into a place name
+- **Distance Calculation**: `distance-between` computes the distance between two locations
+- **Low-Level API**: `make-location` builds locations from explicit latitude and longitude
+
+**Best For:** Programs that need to convert between addresses and coordinates.
+
+**Note:** Set `cl-geocode:*default-key*` before use, as shown in the README examples.
+
 **Upstream:** [Project source](https://github.com/e40/cl-geocode)
 
 **ocicl recipes:** [cl-geocode](https://github.com/ocicl/cl-geocode/blob/master/README.org)
@@ -73,6 +83,15 @@
 **System Name:** `cl-geoip`
 
 **Purpose:** Wrapper around libGeoIP.
+
+**Why Use It:**
+- **Country Lookup**: `get-country-code` returns the country code for an IP string, or NIL if not found
+- **IPv4 and IPv6**: Opens separate IPv4 and IPv6 databases with `open-databases`
+- **libGeoIP Wrapper**: Simple CFFI wrapper around basic libGeoIP functionality
+
+**Best For:** Looking up the country of an IP address using local GeoIP databases.
+
+**Note:** Tested only under SBCL on Linux x64; implements only the functionality the author needed.
 
 **Upstream:** [Project source](https://github.com/dasuxullebt/cl-geoip)
 
@@ -87,6 +106,13 @@
 
 **Purpose:** Common Lisp API for USGS Earthquake info retrieval.
 
+**Why Use It:**
+- **USGS Data**: Retrieves recent earthquake data from USGS CSV feeds
+- **Location Filtering**: Filters earthquakes by coordinates near a given place
+- **City Names**: Uses cl-geocode to convert coordinates into city names
+
+**Best For:** Looking up recent earthquakes near a place.
+
 **Upstream:** [Project source](https://github.com/e40/cl-quakeinfo)
 
 **ocicl recipes:** [cl-quakeinfo](https://github.com/ocicl/cl-quakeinfo/blob/master/README.org)
@@ -99,6 +125,16 @@
 **System Name:** `what3words`
 
 **Purpose:** What3words is a common lisp wrapper for the what3words.com api.
+
+**Why Use It:**
+- **what3words API**: Common Lisp implementation of the what3words v2 API
+- **Position to Words**: `position-to-three-words` converts coordinates to a three-word address
+- **Words to Position**: `three-words-to-position` converts back
+- **Languages**: `get-languages` lists supported languages
+
+**Best For:** Best for geocoding with what3words addresses from Lisp.
+
+**Note:** Needs a what3words API key.
 
 **Upstream:** [Project source](https://github.com/MartinEnders/what3words)
 

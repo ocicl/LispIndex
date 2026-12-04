@@ -154,6 +154,13 @@
 
 **Purpose:** Additional library for cl-collider.
 
+**Why Use It:**
+- **cl-collider Add-On**: Additional library collection for cl-collider
+- **Server-Side Sequencing**: Includes a server-side sequencing tool and alias ugens
+- **Extempore pc Library**: Implements the `pc` library from Andrew Sorensen's Extempore
+
+**Best For:** cl-collider users doing live-coded music with SuperCollider.
+
 **Upstream:** [Project source](https://github.com/byulparan/sc-extensions)
 
 **ocicl recipes:** [sc-extensions](https://github.com/ocicl/sc-extensions/blob/master/README.org)

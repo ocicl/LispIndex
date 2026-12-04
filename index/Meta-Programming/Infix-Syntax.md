@@ -157,6 +157,13 @@
 
 **Purpose:** An infix notation macro generator for Common Lisp.
 
+**Why Use It:**
+- **Infix To Prefix**: Generates macros that convert infix notation to prefix notation
+- **Operator Types**: Supports `:infixl`, `:infixr`, `:infix` and `:prefix-n` operator types with precedence
+- **Easy DSLs**: Aims to make building DSLs on Common Lisp easy via `define-poler`
+
+**Best For:** Best for defining custom infix-notation macros or DSLs.
+
 **Upstream:** [Project source](https://github.com/carrotflakes/poler)
 
 **ocicl recipes:** [poler](https://github.com/ocicl/poler/blob/master/README.org)
@@ -172,6 +179,14 @@
 
 **Purpose:** Infix notation to S-expression (Polish notation) translator for Common Lisp.
 
+**Why Use It:**
+- **Infix Reader Macro**: Formulae inside `#i{ ... }` are interpreted as infix notation after `activate-infix-syntax`
+- **Function Form**: The `polish` macro does the same translation without the reader macro
+- **Function Calls**: Supports calls like `#i{atan(1.0d0, 1.0d0)}` and complex literals such as `#c(1 2)`
+- **Flexible Spacing**: Spaces can be inserted anywhere, though some are needed after literals like `#b101`
+
+**Best For:** Best for writing math expressions in infix notation inside Common Lisp code.
+
 **Upstream:** [Project source](https://github.com/mrcdr/polisher)
 
 **ocicl recipes:** [polisher](https://github.com/ocicl/polisher/blob/master/README.org)
@@ -186,6 +201,14 @@
 **System Name:** `ugly-tiny-infix-macro`
 
 **Purpose:** A tiny and simple macro to allow writing of binary operations in infix notation.
+
+**Why Use It:**
+- **Infix Syntax**: `($ 1 + 2)` expands to `(+ 1 2)`
+- **Operator Precedence**: Operators are grouped by precedence, with defaults taken from the C++ standard
+- **Lisp Operands**: A parenthesized operand is treated as an ordinary Lisp form
+- **Customizable**: The operator list and priorities can be changed
+
+**Best For:** Best for writing arithmetic and logical expressions in infix notation inside Lisp code.
 
 **Upstream:** [Project source](https://github.com/peey/ugly-tiny-infix-macro)
 

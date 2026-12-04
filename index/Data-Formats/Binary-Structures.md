@@ -1,6 +1,6 @@
 # Data-Formats: Binary-Structures
 
-16 libraries
+17 libraries
 
 ---
 
@@ -298,6 +298,17 @@
 
 **Purpose:** Binstruct is a feature-rich declarative binary parsing/emitting library for Common Lisp.
 
+**Why Use It:**
+- **Declarative Structures**: Defines binary structures for both encoding and decoding
+- **Rich Field Types**: Arbitrary-width integers, IEEE 754 floats, bitfields, magic validation, strings and arrays
+- **Pointers and Unions**: Resolves global and local pointers lazily and selects types at runtime for tagged unions
+- **Compiled Accessors**: Monomorphized readers and writers without runtime generic dispatch
+- **I/O Backends**: Works with octet vectors and streams
+
+**Best For:** Parsing and emitting binary file or wire formats from declarative structure definitions.
+
+**Note:** Not on Quicklisp; parsonic and buffered-streams must be cloned into local-projects.
+
 **Upstream:** [Project source](https://github.com/bohonghuang/binstruct)
 
 **ocicl recipes:** [binstruct](https://github.com/ocicl/binstruct/blob/main/README.org)
@@ -307,11 +318,42 @@
 ---
 
 
+## packet
+
+**System Name:** `packet`
+
+**Purpose:** Library for defining C-style structures and packing/unpacking them into Common Lisp arrays.
+
+**Why Use It:**
+- **C-Style Structures**: `defpacket` defines C-style structures that expand to a CLOS class plus pack/unpack code
+- **Pack And Unpack**: `pack` fills a buffer from an object and `unpack` extracts an object from a buffer
+- **Primitive Types**: Provides 8, 16, 32 and 64 bit integers, 32/64-bit floats, characters and arrays such as strings
+- **Bitwise Flags**: Includes utilities such as `defflags` for bitwise flags
+
+**Best For:** Best for encoding and decoding UDP packets or other binary data such as mmap'ed files.
+
+**Upstream:** [Project source](https://github.com/fjames86/packet)
+
+**ocicl recipes:** [packet](https://github.com/ocicl/packet/blob/master/README.org)
+
+**ocicl registry names:** `packet`
+
+---
+
+
 ## simpbin
 
 **System Name:** `simpbin`
 
 **Purpose:** A common lisp library to store data in a simple binary format.
+
+**Why Use It:**
+- **Binary Storage**: Stores data in a simple binary format on streams
+- **Typed Read/Write**: Read and write functions for integers (32-bit or varint), octets, strings and bit-vectors
+- **Optional Header**: Optional 8 byte header made of a `BINS` signature and four reserved bytes
+- **No Limits**: No size limits, no index, unstructured
+
+**Best For:** Storing many strings or values in a simple length-prefixed flat file.
 
 **Upstream:** [Project source](https://github.com/fstamour/simpbin)
 
@@ -327,6 +369,13 @@
 **System Name:** `utilities.binary-dump`
 
 **Purpose:** Functions for printing binary data (subset of the od(1) UNIX tool).
+
+**Why Use It:**
+- **od-Style Dumps**: Formats binary data in some of the ways supported by the od(1) UNIX program
+- **Base Selection**: `binary-dump` takes a `:base` argument such as 16 for hexadecimal
+- **Octet Vectors**: Dumps octet vectors, as shown with nibbles in the tutorial
+
+**Best For:** Best for printing hex or octal dumps of binary data from Lisp.
 
 **Upstream:** [Project source](https://github.com/scymtym/utilities.binary-dump)
 

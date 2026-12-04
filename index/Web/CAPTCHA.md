@@ -55,6 +55,14 @@
 
 **Purpose:** Google reCAPTCHA integration for Common Lisp.
 
+**Why Use It:**
+- **reCAPTCHA Integration**: Connects Lisp web code to the reCAPTCHA service
+- **Page Challenges**: `challenge-js` and `challenge-ns` insert the challenge into a page
+- **Verification**: `verify-captcha` checks the user's response
+- **Dependencies**: Requires cl-ppcre, flexi-streams, jsown and drakma
+
+**Best For:** Adding reCAPTCHA verification to a Lisp web site.
+
 **Upstream:** [Project source](https://github.com/madnificent/cl-recaptcha)
 
 **ocicl recipes:** [cl-recaptcha](https://github.com/ocicl/cl-recaptcha/blob/master/README.org)

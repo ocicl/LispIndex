@@ -290,6 +290,15 @@
 
 **Purpose:** Wrappers for the renderdoc in application api.
 
+**Why Use It:**
+- **In-App API**: Wraps the RenderDoc in-application API
+- **Programmatic Control**: Control RenderDoc from inside Lisp code
+- **Setup Guidance**: README gives high-level steps, such as launching with `renderdoccmd capture -w sbcl`
+
+**Best For:** Controlling RenderDoc captures from Lisp graphics programs.
+
+**Note:** README says it is neither necessary nor sufficient for getting started with RenderDoc.
+
 **Upstream:** [Project source](https://github.com/djeis97/cl-renderdoc)
 
 **ocicl recipes:** [cl-renderdoc](https://github.com/ocicl/cl-renderdoc/blob/master/README.org)
@@ -302,6 +311,14 @@
 **System Name:** `frame-chronicle`
 
 **Purpose:** A small library to help debug game code by recording data on specific frame numbers for later querying.
+
+**Why Use It:**
+- **Frame Recording**: `record` calls inserted in game code store values per frame under a key
+- **Selective Sampling**: Choose frames by list, `:sample-always`, `:sample-every-nth-frame` or a custom function
+- **Later Querying**: `query` retrieves the recorded values later, typically from the REPL
+- **Thread Safe**: Locks are used to make operations thread-safe
+
+**Best For:** Recording and inspecting per-frame values when debugging game loops.
 
 **Upstream:** [Project source](https://github.com/Jach/frame-chronicle)
 

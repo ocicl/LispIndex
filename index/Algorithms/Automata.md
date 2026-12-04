@@ -107,6 +107,16 @@
 
 **Purpose:** Implementation of Petri nets in Common Lisp.
 
+**Why Use It:**
+- **Petri Nets**: Common Lisp implementation of Petri nets, with "bags" in place of places
+- **Funcallable Nets**: Each net is a funcallable object, with `:compress` and `:ignore-errors` keyword arguments
+- **Immutable Structure**: Nets are immutable after creation; only the referenced bag objects are mutable
+- **Bag Interface**: Bags are queried with `bag-contents`, `bag-insert`, `bag-remove` and `bag-count`
+
+**Best For:** Best for modelling concurrent processes or workflows as Petri nets in Common Lisp.
+
+**Note:** README is beta quality and builds on `phoe-toolbox/bag`.
+
 **Upstream:** [Project source](https://github.com/phoe/petri)
 
 **ocicl recipes:** [petri](https://github.com/ocicl/petri/blob/master/README.org)

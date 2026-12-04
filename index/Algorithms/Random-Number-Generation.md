@@ -165,6 +165,14 @@
 
 **Purpose:** Pseudo-random binary sequence generators (LFSR-2 and LFSR-4) in Common Lisp.
 
+**Why Use It:**
+- **PRBS Generators**: Higher-order functions generating pseudo-random binary sequences (LFSR-2 and LFSR-4) of degree 3 through 786, 1024, 2048 and 4096
+- **Output Formats**: Generator closures produce bitvectors, byte arrays, lists of bit-vectors or lists of unsigned integers
+- **Seedable**: Generators can be seeded with an integer; the default seed is 2
+- **Error Analysis**: Includes functions for detecting and tracking errors in PRBS data and finding the degree of unknown PRBS data
+
+**Best For:** Best for generating and checking PRBS test sequences.
+
 **Upstream:** [Project source](https://github.com/jlowder/prbs)
 
 **ocicl recipes:** [prbs](https://github.com/ocicl/prbs/blob/master/README.org)
@@ -194,6 +202,13 @@
 **System Name:** `random-sample`
 
 **Purpose:** Take a random sample from a sequence.
+
+**Why Use It:**
+- **Sequence Sampling**: `random-sample` takes a random sample of a sequence, e.g. `(random-sample (iota 100) 5)`
+- **Without Replacement**: Sampling without replacement uses basically Vitter's Algorithm D
+- **Index Access**: `map-random-below` calls a function on each sampled index when you only need indices
+
+**Best For:** Reliably drawing random samples from sequences.
 
 **Upstream:** [Project source](https://github.com/ruricolist/random-sample)
 

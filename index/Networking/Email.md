@@ -108,6 +108,13 @@
 
 **Purpose:** Send emails with SendGrid's API.
 
+**Why Use It:**
+- **Send Email**: `sendgrid:send-mail` sends email through the SendGrid API
+- **API Key Options**: Read the key from an environment variable or pass it as the `api-key` parameter
+- **Default Variable**: Environment variable defaults to `SENDGRID_API_KEY` and its name is configurable
+
+**Best For:** Sending transactional email through SendGrid from Lisp.
+
 **Upstream:** [Project source](https://github.com/vindarel/cl-sendgrid)
 
 **ocicl recipes:** [cl-sendgrid](https://github.com/ocicl/cl-sendgrid/blob/master/README.org)
@@ -122,6 +129,15 @@
 **System Name:** `copimap`
 
 **Purpose:** IMAP client library for Common Lisp.
+
+**Why Use It:**
+- **IMAP Client**: An IMAP client library driven by commands like `(imap-command imap '(:fetch 1 (uid flags)))`
+- **Maildir Sync**: Has OfflineIMAP-like features to synchronize email into a Maildir, including Gmail
+- **Password Scripts**: `:password` can be a command whose output supplies the password
+
+**Best For:** Syncing IMAP mail into a Maildir for tools like Emacs mu4e or notmuch, used from the REPL.
+
+**Note:** Incomplete and has no CLI, though the author reports it has been stable in personal use.
 
 **Upstream:** [Project source](https://github.com/mishoo/copimap.lisp)
 
@@ -138,6 +154,16 @@
 
 **Purpose:** Email address parsing and validation for Common Lisp.
 
+**Why Use It:**
+- **RFC 5322 Parser**: A fully RFC 5322 compliant parser for email addresses
+- **Formatting Helpers**: A few helpers format addresses compliantly
+- **Unicode Option**: `*allow-unicode*` accepts characters above code 127
+- **Obsolete Syntax**: `*allow-obsolete-syntax*` enables some obs- productions, off by default
+
+**Best For:** Validating and parsing email addresses strictly per RFC 5322.
+
+**Note:** Tested on SBCL, Clozure CL, LispWorks and ABCL.
+
 **Upstream:** [Project source](https://github.com/deterministic-arts/DartsCLEmailAddress)
 
 **ocicl recipes:** [dartsclemailaddress](https://github.com/ocicl/dartsclemailaddress/blob/master/README.org)
@@ -151,6 +177,13 @@
 
 **Purpose:** POP, IMAP and SMTP client support for Common Lisp.
 
+**Why Use It:**
+- **Mail Client**: A client library for sending and receiving email
+- **Server-Side Mail**: IMAP allows working with mail on the server and creating archive folders, unlike POP
+- **Franz Origin**: Written by John Foderaro of Franz Inc
+
+**Best For:** Programs that need to read and send email from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/franzinc/imap)
 
 **ocicl recipes:** [imap](https://github.com/ocicl/imap/blob/master/README.org)
@@ -163,6 +196,16 @@
 **System Names:** `smtp`, `smtp/core`, `smtp/pure-tls`, `smtp/dkim`, `smtp/delivery`
 
 **Purpose:** SMTP client and MIME message builder with TLS, authentication, connection pooling, and DKIM signing.
+
+**Why Use It:**
+- **TLS Required**: Requires TLS via STARTTLS on 587 or implicit TLS on 465, verifying certificate and host name
+- **Two TLS Backends**: OpenSSL through cl+ssl, or pure-tls with no foreign libraries
+- **Injection Protection**: Validates addresses, headers and commands, and dot-stuffs lines to prevent SMTP smuggling
+- **Authentication**: Supports SASL PLAIN, LOGIN, XOAUTH2 and OAUTHBEARER
+- **MIME Builder**: Builds text, HTML, attachment and inline-image messages with correct encodings
+- **DKIM Signing**: Optional `smtp/dkim` system signs with rsa-sha256 or ed25519-sha256
+
+**Best For:** Sending email from Common Lisp over SMTP with encrypted connections and OAuth 2.0 or password authentication.
 
 **Upstream:** [Project source](https://github.com/lispnik/smtp)
 

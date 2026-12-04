@@ -125,6 +125,16 @@
 
 **Purpose:** The long-form ASDF alias for LIL, a library of abstract interfaces and concrete data structures.
 
+**Why Use It:**
+- **Interface-Passing Style**: Abstract interfaces and concrete data structures in Common Lisp
+- **Two Polymorphisms**: Combines CLOS ad-hoc polymorphism with parametric polymorphism like ML functors
+- **Pure And Stateful**: Offers persistent immutable and mutable variants of data structures, with transforms between them
+- **Object-Oriented Variants**: Also supports traditional object-oriented style in `POSH` and `CLASSY` packages
+
+**Best For:** Programmers wanting generic data structure interfaces with both pure and stateful variants.
+
+**Note:** No manual or tutorial; start with the tests, docstrings and the ILC 2012 article.
+
 **Upstream:** [Project source](https://github.com/fare/lisp-interface-library)
 
 **ocicl recipes:** [lisp-interface-library](https://github.com/ocicl/lisp-interface-library/blob/master/README.org)

@@ -32,6 +32,14 @@
 
 **Purpose:** Tools for the representation of graphs and flowcharts.
 
+**Why Use It:**
+- **Ports On Nodes**: Nodes have distinct ports through which connections form, so it records how nodes are connected, not just which
+- **Static And Dynamic Nodes**: `static-node` ports are fixed at class definition and `dynamic-node` ports are determined per instance at runtime
+- **Data Flow Graphs**: Suited to data flow problems such as an audio pipeline of segments exchanging sample buffers
+- **Visualisation**: Allows generic visualisation of graphs in this format
+
+**Best For:** Modelling flowchart or data-flow graphs where connections attach to specific ports.
+
 **Upstream:** [Project source](https://codeberg.org/shinmera/flow)
 
 **ocicl recipes:** [flow](https://github.com/ocicl/flow/blob/master/README.org)

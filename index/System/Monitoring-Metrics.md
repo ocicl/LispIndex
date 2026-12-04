@@ -135,6 +135,15 @@
 
 **Purpose:** Condition-based observability for Common Lisp. Libraries signal structured events. Applications decide what to do with them.
 
+**Why Use It:**
+- **Condition-based Events**: `emit` is a thin wrapper around `cl:signal` that carries structured events
+- **Library Side**: Libraries depend only on `opsis/conditions`, which has zero external dependencies
+- **Application Sinks**: Applications choose sinks with `with-observability` to format, filter and route events
+- **Correlation IDs**: `with-correlation` gives all events in a scope the same ID
+- **Rich Payloads**: Event data is a plist of arbitrary Lisp objects, not pre-formatted strings
+
+**Best For:** Library authors who want to signal observability events and leave output decisions to the application.
+
 **Upstream:** [Project source](https://github.com/quasi/opsis)
 
 **ocicl recipes:** [Opsis](https://github.com/ocicl/Opsis/blob/main/README.org)
@@ -150,6 +159,12 @@
 
 **Purpose:** Prometheus metrics integration for the Reblocks web framework.
 
+**Why Use It:**
+- **Prometheus Metrics**: Gathers application metrics in Prometheus format
+- **Metrics Route**: The `reblocks-prometheus:metrics` macro defines a route you add to the app's route list
+
+**Best For:** Reblocks applications that need to expose metrics to Prometheus.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-prometheus)
 
 **ocicl recipes:** [reblocks-prometheus](https://github.com/ocicl/reblocks-prometheus/blob/master/README.org)
@@ -164,6 +179,13 @@
 **System Name:** `ryeboy`
 
 **Purpose:** A Common Lisp Riemann client - https://github.com/aphyr/riemann.
+
+**Why Use It:**
+- **Riemann Client**: Common Lisp client to Riemann
+- **Sending Events**: `send-event` and `send-events` send events with tags, attrs, service and state
+- **Querying**: `query` runs Riemann queries on a connection
+
+**Best For:** Sending events to and querying a Riemann monitoring server from Lisp.
 
 **Upstream:** [Project source](https://github.com/AeroNotix/ryeboy)
 

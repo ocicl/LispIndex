@@ -101,6 +101,16 @@
 
 **Purpose:** Builds Homebrew formulas for Common Lisp applications.
 
+**Why Use It:**
+- **Homebrew Formulas**: Generates Homebrew formulas for Common Lisp applications
+- **Complete Formulas**: Can generate a complete formula, not just a dependency list
+- **Any ASDF System**: Works for any ASDF system whose dependencies are on Quicklisp
+- **CI Friendly**: Has a command line interface for generating formulas automatically in CI
+
+**Best For:** Distributing Common Lisp command line applications to macOS users via Homebrew.
+
+**Note:** Uses SBCL and targets command line apps; GUI apps are untested.
+
 **Upstream:** [Project source](https://github.com/40ants/cl-brewer)
 
 **ocicl recipes:** [cl-brewer](https://github.com/ocicl/cl-brewer/blob/master/README.org)
@@ -143,6 +153,13 @@
 
 **Purpose:** A library for managing server processes.
 
+**Why Use It:**
+- **Unified Interface**: Manages port-based servers such as Swank and Hunchentoot through one interface
+- **Multiple Instances**: Manage multiple instances of port-based servers
+- **Quick Launch**: Provided shell script launches the manager
+
+**Best For:** Embedding a Swank console and a web server in a Lisp application.
+
 **Upstream:** [Project source](https://github.com/pw4ever/cl-server-manager)
 
 **ocicl recipes:** [cl-server-manager](https://github.com/ocicl/cl-server-manager/blob/master/README.org)
@@ -155,6 +172,14 @@
 **System Name:** `trivial-msi`
 
 **Purpose:** Tools for working with Windows Installer files.
+
+**Why Use It:**
+- **Install MSI**: `install` runs a Windows Installer file given its absolute pathname
+- **Uninstall MSI**: `uninstall` removes a package from its MSI file
+- **Install Modes**: `:full`, `:passive` or `:quiet` control how much installer UI is shown
+- **Custom Directory**: `install` takes an optional `directory` keyword for the target location
+
+**Best For:** Best for Lisp programs that need to install or uninstall Windows Installer packages.
 
 **Upstream:** [Project source](https://github.com/roswell/trivial-msi)
 

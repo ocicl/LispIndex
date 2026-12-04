@@ -56,6 +56,17 @@
 
 **Purpose:** A Prolog compiler for Common Lisp, with Lisp and Prolog syntax.
 
+**Why Use It:**
+- **Compiled Predicates**: Compiles each predicate to a Lisp function, in the style of Norvig's PAIP
+- **Two Syntaxes**: Programs can be written as Lisp data or in conventional Prolog syntax sharing the same databases
+- **Built-ins**: Over 180 built-in and library predicates, plus DCGs, exceptions and user-defined operators
+- **Bounded Queries**: Queries can be limited by step count, result count or a cancellation callback
+- **Top Level**: Interactive top level available through the `ag-prolog/syntax` system
+
+**Best For:** Lisp programs with search, parsing or matching problems that are easier to state as rules.
+
+**Note:** Developed and tested on SBCL; the Prolog reader depends on iparse.
+
 **Upstream:** [Project source](https://github.com/atgreen/ag-prolog)
 
 **ocicl recipes:** [ag-prolog](https://github.com/ocicl/ag-prolog/blob/main/README.org)
@@ -110,6 +121,13 @@
 **System Name:** `si-kanren`
 
 **Purpose:** An implementation of microKanren in Common Lisp, with disequality store.
+
+**Why Use It:**
+- **microKanren**: microKanren implementation in Common Lisp based on the 2013 Scheme Workshop paper
+- **Extra Constraints**: Adds disequality, `numbero`, `symbolo` and `absento` constraints
+- **Pure Lisp**: Written in pure and simple Common Lisp without external libraries, record types or structs
+
+**Best For:** Relational programming experiments with constraints in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/rgc69/si-kanren)
 

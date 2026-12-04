@@ -56,6 +56,13 @@
 
 **Purpose:** Defines synonyms for Common Lisp symbols.
 
+**Why Use It:**
+- **Synonyms Only**: Provides synonyms for existing CL functionality, with no new algorithms or data structures
+- **Readability**: Includes names such as TRUE and FALSE
+- **Functional Style**: Includes helpers such as STRCAT and NON-ZERO-P
+
+**Best For:** Programmers who want alternative, more readable names for common CL operations.
+
 **Upstream:** [Project source](https://github.com/stylewarning/synonyms)
 
 **ocicl recipes:** [synonyms](https://github.com/ocicl/synonyms/blob/master/README.org)
@@ -70,6 +77,13 @@
 **System Names:** `-depends-on`, `vault`, `vault/docs`
 
 **Purpose:** A small Common Lisp utility that maps symbols to functions.
+
+**Why Use It:**
+- **Function Namespace**: A vault maps symbols to functions, like a separate namespace for functions
+- **No Package Pollution**: Lets you name functions without polluting a package
+- **Extensible Macros**: Handy for macros where users can define named extensions
+
+**Best For:** Best for macro authors who want user-extensible named functions outside normal packages.
 
 **Upstream:** [Project source](https://github.com/HectareaGalbis/vault)
 

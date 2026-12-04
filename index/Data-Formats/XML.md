@@ -422,6 +422,14 @@
 
 **Purpose:** Read and print XML library for Common Lisp.
 
+**Why Use It:**
+- **Lisp XML Objects**: Reads and writes XML as Lisp lists, with syntax somewhat similar to CL-WHO
+- **Namespaces As Packages**: XML namespaces are represented as Lisp packages, with `define-xml-namespace` for short names
+- **Flexible Element Form**: Elements can be written as `(:foo :a 1 ...)` or `((:foo :a 1) ...)`, and `read-xml` returns the latter
+- **Comments**: XML comments are represented as `(pithy-xml:xml-comment "text")`
+
+**Best For:** Best for reading and generating XML as plain Lisp data.
+
 **Upstream:** [Project source](https://github.com/frodef/pithy-xml)
 
 **ocicl recipes:** [pithy-xml](https://github.com/ocicl/pithy-xml/blob/master/README.org)

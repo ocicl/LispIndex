@@ -80,6 +80,14 @@
 
 **Purpose:** Create and manage virtual machines from Common Lisp.
 
+**Why Use It:**
+- **VM Management**: Creates and manages virtual machines from Common Lisp using VirtualBox
+- **Vagrant Cloud Bases**: Uses Vagrant Cloud as the source of base systems
+- **Defmachine**: Machines are declared with `defmachine` and controlled with `start` and `stop`
+- **Use Cases**: README lists development environments, testing across operating systems, and build servers
+
+**Best For:** Setting up reproducible VMs for development, cross-OS testing or builds from Lisp.
+
 **Upstream:** [Project source](https://github.com/eudoxia0/corona)
 
 **ocicl recipes:** [corona](https://github.com/ocicl/corona/blob/master/README.org)

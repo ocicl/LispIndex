@@ -460,6 +460,15 @@
 
 **Purpose:** Nuklear immediate mode GUI bindings for Common Lisp.
 
+**Why Use It:**
+- **Nuklear Wrapper**: Thin wrapper over the Nuklear immediate mode GUI library
+- **Two Packages**: `%nk` holds all wrapped functions and `nk` has minimally lispified wrappers and utilities
+- **Higher Level Options**: The README points to `bodge-ui` and `bodge-ui-window` for a lispified system built on it
+
+**Best For:** Immediate mode GUIs through a thin Nuklear binding.
+
+**Note:** Load with `nuklear-blob`; targets x86_64/i686 GNU/Linux, macOS or Windows.
+
 **Upstream:** [Project source](https://github.com/borodust/bodge-nuklear)
 
 **ocicl recipes:** [bodge-nuklear](https://github.com/ocicl/bodge-nuklear/blob/master/README.org)
@@ -472,6 +481,15 @@
 **System Name:** `cl-cffi-gtk4`
 
 **Purpose:** Cl-cffi-gtk4 is a Lisp binding to the GTK4 library.
+
+**Why Use It:**
+- **GTK 4 Binding**: Lisp binding to the GTK 4 GUI library
+- **GTK 3 Replacement**: Replaces the deprecated `cl-cffi-gtk3`
+- **Build Info**: `gtk:cl-cffi-gtk-build-info` reports library and system versions
+
+**Best For:** Building GTK 4 graphical applications in Common Lisp.
+
+**Note:** Developed with SBCL on Ubuntu; also reported to run on Windows.
 
 **Upstream:** [Project source](https://github.com/crategus/cl-cffi-gtk4)
 
@@ -512,6 +530,16 @@
 
 **Purpose:** Tagged streams support for GTK in Common Lisp.
 
+**Why Use It:**
+- **Output Stream**: Adds an output stream to `gtk-text-buffer`
+- **Tagged Text**: `with-tag` prints tagged runs of text with your usual Lisp printing functions
+- **Input Streams**: Tagged text can be opened as streams for input
+- **Styled Output**: Gives control of type and color beyond a terminal
+
+**Best For:** Lisp programs wanting styled, clickable text output in a GTK window instead of a terminal.
+
+**Note:** Built on cl-cffi-gtk; the README mentions uncovered memory leaks in it.
+
 **Upstream:** [Project source](https://github.com/stacksmith/gtk-tagged-streams)
 
 **ocicl recipes:** [gtk-tagged-streams](https://github.com/ocicl/gtk-tagged-streams/blob/master/README.org)
@@ -540,6 +568,13 @@
 
 **Purpose:** Precompiled Nuklear GUI library binaries.
 
+**Why Use It:**
+- **Prebuilt Libraries**: ASDF system containing compiled loadable foreign libraries of Nuklear for the `bodge-nuklear` wrapper
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+- **Simple Loading**: Load with `(ql:quickload :nuklear-blob)`
+
+**Best For:** Best for projects using `bodge-nuklear` that need Nuklear binaries without compiling them.
+
 **Upstream:** [Project source](https://github.com/borodust/nuklear-blob)
 
 **ocicl recipes:** [nuklear-blob](https://github.com/ocicl/nuklear-blob/blob/master/README.org)
@@ -554,6 +589,13 @@
 **System Name:** `nuklear-renderer-blob`
 
 **Purpose:** Precompiled Nuklear renderer binaries.
+
+**Why Use It:**
+- **Prebuilt Libraries**: ASDF system containing compiled loadable foreign libraries for the `bodge-nuklear-renderer` wrapper
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+- **Simple Loading**: Load with `(ql:quickload :nuklear-renderer-blob)`
+
+**Best For:** Best for projects using `bodge-nuklear-renderer` that need the binaries without compiling them.
 
 **Upstream:** [Project source](https://github.com/borodust/nuklear-renderer-blob)
 
@@ -570,6 +612,14 @@
 
 **Purpose:** Helper system to ensure the necessary library for CommonQt/Qtools development are available and deployable.
 
+**Why Use It:**
+- **Foreign Library Setup**: Ensures the SmokeQt libraries needed by CommonQt are either found on the system or built automatically
+- **Drop-In Dependency**: Depend on `:qt-libs` instead of `:qt` and it handles foreign library concerns
+- **Prebuilt Binaries**: By default uses prebuilt binaries from relatively recent, but not too recent, systems
+- **Path Handling**: Stores libraries in an accessible location and makes CommonQt use the proper paths when loading them
+
+**Best For:** Projects built on CommonQt or Qtools that need SmokeQt available without manual setup.
+
 **Upstream:** [Project source](https://github.com/Shinmera/qt-libs)
 
 **ocicl recipes:** [qt-libs](https://github.com/ocicl/qt-libs/blob/master/README.org)
@@ -584,6 +634,14 @@
 **System Name:** `qtools`
 
 **Purpose:** Qtools is a collection of utilities to aid development with CommonQt.
+
+**Why Use It:**
+- **CommonQt Utilities**: Collection of tools to help development with CommonQt
+- **Name Mapping**: Includes mapping between Lisp and Qt names
+- **Garbage Handling**: Provides tools for managing garbage collection of Qt objects
+- **Widget Definition**: Supports defining widget classes from Lisp
+
+**Best For:** Lisp developers writing Qt GUI applications through CommonQt.
 
 **Upstream:** [Project source](https://codeberg.org/Shinmera/qtools)
 

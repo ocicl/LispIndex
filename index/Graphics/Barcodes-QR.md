@@ -68,6 +68,14 @@
 
 **Purpose:** Pure Common Lisp, ISO/IEC 18004 conformant QR code encoder.
 
+**Why Use It:**
+- **Pure Lisp Encoder**: Computes the whole QR symbol, including Reed-Solomon error correction and masking, in portable Common Lisp
+- **Wide Coverage**: Supports Model 2 and Micro QR, versions 1-40 and error correction levels L, M, Q and H
+- **Mixed Modes**: Numeric, Alphanumeric, Byte and Kanji modes with optimal mixed-mode segmentation, plus ECI
+- **Model and Display**: Separates the abstract QR symbol from renderers and ships a command line driver
+
+**Best For:** Generating QR codes from Lisp or the command line without external dependencies in the core.
+
 **Upstream:** [Project source](https://github.com/lispnik/clqr)
 
 **ocicl recipes:** [clqr](https://github.com/ocicl/clqr/blob/main/README.org)

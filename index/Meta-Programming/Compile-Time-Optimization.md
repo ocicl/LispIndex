@@ -166,6 +166,14 @@
 
 **Purpose:** A portable loop optimization framework for Common Lisp.
 
+**Why Use It:**
+- **Loop Optimization**: Portable loop optimization framework for Common Lisp
+- **Two Uses**: Can be a building block for a compiler or used directly by application programmers via macros
+
+**Best For:** Programmers interested in loop optimization and contributing to its early development.
+
+**Note:** The README says it is not yet as sophisticated as the author would like.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/Loopus)
 
 **ocicl recipes:** [Loopus](https://github.com/ocicl/Loopus/blob/master/README.org)

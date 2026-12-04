@@ -394,6 +394,14 @@
 
 **Purpose:** Utilities for emitting HTML from Common Lisp.
 
+**Why Use It:**
+- **HTML As Data**: Transforms symbolic expressions into lists of tag structures so HTML can be stored in variables and passed to or returned from functions
+- **Escaped Output**: `print-html` prints its input as properly escaped HTML
+- **Extensible Rendering**: The generic function `render` maps objects to printable forms, with `unsafe` for unescaped content
+- **Only common-lisp**: The package uses only `common-lisp`
+
+**Best For:** Best for programmatically generating and processing HTML as ordinary Lisp values.
+
 **Upstream:** [Project source](https://github.com/oruppert/print-html)
 
 **ocicl recipes:** [print-html](https://github.com/ocicl/print-html/blob/master/README.org)

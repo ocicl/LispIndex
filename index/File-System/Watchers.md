@@ -128,6 +128,16 @@
 
 **Purpose:** FAM (File Access Monitor) API wrapper for Common Lisp, works with both fam and gamin.
 
+**Why Use It:**
+- **File Monitoring**: Wraps the FAM API to watch directories for changes
+- **fam or gamin**: Works with both fam and gamin
+- **Event Loop**: `fam-pending-p` and `fam-next-event` read events such as `:fam-exists`
+- **Multiple Requests**: Several monitoring requests can run at once, distinguished by request object
+
+**Best For:** Watching file system changes on Linux through fam or gamin.
+
+**Note:** Requires fam or gamin and its development header; the README recommends gamin.
+
 **Upstream:** [Project source](https://github.com/7max/cl-fam)
 
 **ocicl recipes:** [cl-fam](https://github.com/ocicl/cl-fam/blob/master/README.org)

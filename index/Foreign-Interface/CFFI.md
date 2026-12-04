@@ -131,6 +131,15 @@
 
 **Purpose:** Precompiled c2ffi binaries for Common Lisp FFI generation.
 
+**Why Use It:**
+- **Prebuilt Binaries**: Precompiled `c2ffi` executables for several platforms
+- **Claw Companion**: Intended for use with the `:claw` project
+- **Build Notes**: Includes CMake and LLVM 8 build instructions
+
+**Best For:** Projects using claw to generate FFI bindings who want a prebuilt `c2ffi`.
+
+**Note:** Needs `libstdc++` on GNU/Linux and `libc++` on macOS.
+
 **Upstream:** [Project source](https://github.com/borodust/c2ffi-blob)
 
 **ocicl recipes:** [c2ffi-blob](https://github.com/ocicl/c2ffi-blob/blob/master/README.org)
@@ -156,6 +165,16 @@
 **System Name:** `cl-slp`
 
 **Purpose:** Common Lisp FFI bindings to OpenSLP library.
+
+**Why Use It:**
+- **OpenSLP Wrapper**: CFFI bindings to OpenSLP for discovering and advertising services over the Service Location Protocol
+- **Thin Wrapper**: Wraps the OpenSLP functions directly, so the official programmer's guide applies
+- **Handle Management**: `slp-open` and `slp-close` open and close the OpenSLP handle
+- **Properties**: `get-property` reads SLP properties
+
+**Best For:** Discovering and advertising network services via SLP from Lisp.
+
+**Note:** Needs libslp.so or slp.dll available; call `slp-open` explicitly in multi-threaded programs.
 
 **Upstream:** [Project source](https://github.com/fjames86/cl-slp)
 

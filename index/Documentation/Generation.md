@@ -598,6 +598,13 @@
 
 **Purpose:** PlantUML diagrams extension for 40ants-doc documentation builder.
 
+**Why Use It:**
+- **PlantUML Diagrams**: Renders PlantUML diagrams inside 40ants-doc documentation
+- **defdiagram Macro**: Defines a diagram from PlantUML source text with the `defdiagram` macro
+- **Section Embedding**: Includes a diagram in a `defsection` with `(@demo diagram)`
+
+**Best For:** Authors using 40ants-doc who want PlantUML diagrams in their generated documentation.
+
 **Upstream:** [Project source](https://github.com/40ants/doc-plantuml)
 
 **ocicl recipes:** [40ants-doc-plantuml](https://github.com/ocicl/40ants-doc-plantuml/blob/master/README.org)
@@ -636,6 +643,13 @@
 
 **Purpose:** Package documentation with clim.
 
+**Why Use It:**
+- **Package Browser**: Shows documentation for a package, e.g. `(clim-pkg-doc:pkg-doc :cl-fad)`
+- **CLIM Example**: Serves as an example of a CLIM treeview application
+- **Threaded Variant**: `pd` runs the browser in a new thread
+
+**Best For:** Browsing package documentation in a CLIM window or studying a small CLIM treeview example.
+
 **Upstream:** [Project source](https://github.com/jschatzer/clim-pkg-doc)
 
 **ocicl recipes:** [clim-pkg-doc](https://github.com/ocicl/clim-pkg-doc/blob/master/README.org)
@@ -662,6 +676,15 @@
 
 **Purpose:** Augment the docstring of built-in CL functions.
 
+**Why Use It:**
+- **Richer Docstrings**: Augments docstrings of built-in functions and macros with more explanations and examples
+- **Newcomer Focus**: Aimed at helping newcomers, for example giving `loop` a docstring where it has none by default
+- **Covered Symbols**: Includes `mapcar`, `maphash`, `sort`, `defun`, `defclass`, `defstruct`, `find`, `with-open-file` and `round`
+
+**Best For:** Best for newcomers who want examples available through the REPL's documentation lookup.
+
+**Note:** Modifies symbols in the `:cl` package, and there is currently no way to undo the additions.
+
 **Upstream:** [Project source](https://github.com/ciel-lang/more-docstrings)
 
 **ocicl recipes:** [more-docstrings](https://github.com/ocicl/more-docstrings/blob/master/README.org)
@@ -677,6 +700,16 @@
 
 **Purpose:** Simple API doc generator.
 
+**Why Use It:**
+- **HTML API Docs**: Dumps names, docstrings and lambda lists of public symbols in given packages to an HTML file
+- **Author Ordering**: Lists symbols in the order given in the `defpackage` `:export` forms and top-level `export` calls
+- **Node Filtering**: `:doc-node-filter` lets you drop unwanted entries, such as per-implementation methods
+- **Uses docparser**: Built on docparser to extract documentation
+
+**Best For:** Best for generating a simple API reference that preserves the author's symbol ordering.
+
+**Note:** Maturity is low; it was only made to produce a decent document for cl+ssl and may need improvement for other libraries.
+
 **Upstream:** [Project source](https://github.com/avodonosov/package-doc-dump)
 
 **ocicl recipes:** [package-doc-dump](https://github.com/ocicl/package-doc-dump/blob/master/README.org)
@@ -691,6 +724,13 @@
 **System Name:** `pkg-doc`
 
 **Purpose:** Generates documentation for Common Lisp packages.
+
+**Why Use It:**
+- **Package Browser**: Views package documentation in a CLIM tree view
+- **Quick Start**: Load with `ql:quickload` and start with `(pkg-doc:pd)`
+- **Your Projects**: Set `my-project-dir` in `pkg-doc.lisp` to see your own projects
+
+**Best For:** Best for browsing the documentation of loaded packages in a CLIM-based tree view.
 
 **Upstream:** [Project source](https://github.com/jschatzer/pkg-doc)
 

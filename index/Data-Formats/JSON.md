@@ -459,6 +459,16 @@
 
 **Purpose:** Common Lisp implementation of JSON Schema.
 
+**Why Use It:**
+- **JSON Schema**: Implements JSON Schema draft 2020-12
+- **Parsing**: `cl-jschema:parse` accepts a string, a stream or previously parsed JSON
+- **Parse Options**: Keyword arguments such as `allow-comments` and `allow-trailing-comma`
+- **Schema Registry**: Registers schemas by their root `$id`
+
+**Best For:** Validating JSON data against JSON Schema in Common Lisp.
+
+**Note:** Only supports draft 2020-12, values parsed by `com.inuoe.jzon:parse`, and does not fetch schemas from the web.
+
 **Upstream:** [Project source](https://github.com/MauDagos/cl-jschema)
 
 **ocicl recipes:** [cl-jschema](https://github.com/ocicl/cl-jschema/blob/main/README.org)
@@ -484,6 +494,14 @@
 **System Names:** `functional-json`, `functional-json.test`
 
 **Purpose:** Adds utilities to make working with JSON at the REPL easier and to make using JSON RPC APIs convenient.
+
+**Why Use It:**
+- **ST-JSON Fork**: A fork of ST-JSON with extra utilities for JSON processing and use from the REPL
+- **Drop-In Replacement**: Aims at backwards compatibility so `(use-package :functional-json)` replaces `st-json`
+- **Field Access**: `fj:with-keys` accesses fields named by strings, keywords or symbols
+- **Accessor Helpers**: `fj:at` and `fj:jsoλ` help read fields from JSON values
+
+**Best For:** Existing ST-JSON users who want more convenient JSON processing.
 
 **Upstream:** [Project source](https://github.com/jl2/functional-json)
 
@@ -515,6 +533,16 @@
 
 **Purpose:** Yet another JSON decoder/encoder for Common Lisp.
 
+**Why Use It:**
+- **RFC 8259 Parser**: Parser is strictly RFC 8259 compliant where it makes sense, with tweakable behaviour
+- **Flexible Representations**: Objects can be hash-tables, alists or plists (default alists); arrays can be vectors or lists (default vectors)
+- **Round-Trip Safe**: Default configuration reads a JSON value and writes it back without loss of information
+- **Configurable Literals**: `true`, `false` and `null` map to `:true`, `:false` and `:null` by default, and can be changed
+
+**Best For:** JSON handling where lossless round-tripping and configurable data representation matter.
+
+**Note:** The serializer only supports a compact pretty printing format.
+
 **Upstream:** [Project source](https://github.com/ralph-schleicher/rs-json)
 
 **ocicl recipes:** [rs-json](https://github.com/ocicl/rs-json/blob/master/README.org)
@@ -529,6 +557,14 @@
 **System Name:** `trivial-json-codec`
 
 **Purpose:** A JSON codec for Common Lisp.
+
+**Why Use It:**
+- **Class Hierarchies**: JSON parser able to handle class hierarchies
+- **Lists Versus Arrays**: Lists serialize as `<1,2,3>` and arrays as `[1,2,3]`
+
+**Best For:** Round-tripping CLOS class hierarchies through JSON.
+
+**Note:** Does not fully follow the JSON specification and needs hierarchy classes to have at least one differently named slot.
 
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-json-codec)
 

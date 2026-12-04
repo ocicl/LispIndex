@@ -77,6 +77,16 @@
 
 **Purpose:** A simple library allowing you to write code using deferred libraries.
 
+**Why Use It:**
+- **Optional Libraries**: Include code that uses a library's symbols without requiring that library as a dependency
+- **Deferred Symbols**: `#^` reader macro refers to symbols in packages that do not exist at read time
+- **Load On Demand**: `with-deferred-library` loads the library when the code block executes
+- **Conditional Compile**: `when-packages` emits code only if the listed packages already exist, otherwise NIL
+
+**Best For:** Libraries with optional integrations that should not add hard dependencies.
+
+**Note:** Deferred SETF functions are unsupported.
+
 **Upstream:** [Project source](https://codeberg.org/shinmera/deferred)
 
 **ocicl recipes:** [deferred](https://github.com/ocicl/deferred/blob/master/README.org)

@@ -320,6 +320,14 @@
 
 **Purpose:** Ergonomic, efficient data processing.
 
+**Why Use It:**
+- **No Intermediate Allocation**: Chain operations like `map` and `filter` without allocating memory between steps
+- **Data-Source Agnostic**: Works over lists, vectors, large files or infinite generators
+- **Not Lazy**: Transducers have nothing to do with lazy evaluation
+- **Composable**: Combine steps with `comp` inside `transduce`
+
+**Best For:** Processing collections or large data sources with composable transformation steps.
+
 **Upstream:** [Project source](https://github.com/fosskers/cl-transducers)
 
 **ocicl recipes:** [cl-transducers](https://github.com/ocicl/cl-transducers/blob/master/README.org)
@@ -335,6 +343,15 @@
 
 **Purpose:** Extended DO iteration macro for Common Lisp.
 
+**Why Use It:**
+- **Iteration DSL**: A higher-level DSL over `CL:DO`, written DO+
+- **No Code Walker**: Designed so iteration does not require a code walker
+- **Extensible**: Extensions are written as ordinary macros that produce doplus syntax
+- **SLIME Friendly**: Uses regular macros and dummy top-level macros so SLIME completion works
+- **Atomic Stepping**: Supports atomic initialization and stepping of iteration variables
+
+**Best For:** Programmers who want an extensible iteration construct simpler than LOOP or iterate.
+
 **Upstream:** [Project source](https://github.com/alessiostalla/doplus)
 
 **ocicl recipes:** [doplus](https://github.com/ocicl/doplus/blob/master/README.org)
@@ -349,6 +366,16 @@
 **System Name:** `hu.dwim.reiterate`
 
 **Purpose:** Iteration framework for Common Lisp.
+
+**Why Use It:**
+- **Iterate Rewrite**: Advanced iteration library that is mostly a rewrite of iterate using a proper code walker
+- **Code Walking Fixes**: Addresses iterate problems inside delimited continuations and the Lisp to SQL query compiler in hu.dwim.perec
+- **Source Locations**: Retains cons cell identity where possible so jumping to source inside a form works in Slime
+- **Compat Layer**: Goal is an improved API plus a compatibility layer for use as a drop-in replacement for iterate
+
+**Best For:** Developers whose iterate usage conflicts with code walking.
+
+**Note:** About 80% complete and unworked on for years; the author invites someone to take over.
 
 **Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.reiterate)
 

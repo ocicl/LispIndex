@@ -81,6 +81,15 @@
 
 **Purpose:** Read-write lock implementation copied from Go.
 
+**Why Use It:**
+- **Reader Locking**: Lock-free when there are only readers
+- **Writer Preference**: Writers are preferred
+- **Go Origin**: Copied from Go's read-write lock
+
+**Best For:** Sharing data among many reader threads with occasional writers.
+
+**Note:** Supports Allegro, CCL, ECL, LispWorks, Mezzano and SBCL only, and is lightly tested on SBCL on Linux.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-rwlock)
 
 **ocicl recipes:** [cl-rwlock](https://github.com/ocicl/cl-rwlock/blob/master/README.org)
@@ -96,6 +105,15 @@
 
 **Purpose:** Rendezvous thread synchronization.
 
+**Why Use It:**
+- **CSP Channels**: CSP style inter-thread communication channel
+- **Call And Accept**: `call-rendezvous` sends a value and `accept-rendezvous` receives it, optionally with a `:reply`
+- **MT-Safe**: All API functions are MT-Safe
+
+**Best For:** Synchronous handoff of values between threads.
+
+**Note:** Currently runs only on SBCL and Clozure CL.
+
 **Upstream:** [Project source](https://github.com/kkazuo/thread.comm.rendezvous)
 
 **ocicl recipes:** [thread.comm.rendezvous](https://github.com/ocicl/thread.comm.rendezvous/blob/master/README.org)
@@ -110,6 +128,14 @@
 **System Name:** `trivial-object-lock`
 
 **Purpose:** A Common Lisp library that allows locking access to any SYMBOL.
+
+**Why Use It:**
+- **Full Locks**: A full lock blocks any access to a symbol
+- **Partial Locks**: A partial lock blocks one property, such as a slot of a class instance
+- **Concurrent Properties**: Partial locks allow simultaneous access to different properties of the same symbol
+- **Lock Macro**: `with-object-lock-held` runs code while holding a lock on an object or property
+
+**Best For:** Best for multi-threaded code that needs per-object or per-slot locking.
 
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-object-lock)
 

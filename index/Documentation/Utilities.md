@@ -113,6 +113,15 @@
 
 **Purpose:** Print licenses used by the given project and its dependencies.
 
+**Why Use It:**
+- **License Report**: Prints the licenses of a project and its dependencies
+- **Group By License**: `:group-by-license t` groups systems under each license
+- **Unspecified Flagged**: Systems with no license in their ASDF definition are listed as `Unspecified`
+
+**Best For:** Best for auditing the licenses of a project's dependency tree.
+
+**Note:** The project must be quickloaded, so consider using a separate Lisp image.
+
 **Upstream:** [Project source](https://github.com/vindarel/print-licenses)
 
 **ocicl recipes:** [print-licenses](https://github.com/ocicl/print-licenses/blob/master/README.org)

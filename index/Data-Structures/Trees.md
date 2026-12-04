@@ -418,6 +418,13 @@
 
 **Purpose:** Quadtree data structure in Common Lisp.
 
+**Why Use It:**
+- **Quadtree Structure**: Implements a quadtree data structure in Common Lisp
+- **Custom Point Types**: You define your own point structure and an `quadtree:intersect-p` method for insertion
+- **Boundary Queries**: Query a built quadtree for the points stored in the leaf containing given `x` and `y`
+
+**Best For:** Storing and looking up 2D points by spatial location.
+
 **Upstream:** [Project source](https://github.com/takagi/quadtree)
 
 **ocicl recipes:** [quadtree](https://github.com/ocicl/quadtree/blob/master/README.org)

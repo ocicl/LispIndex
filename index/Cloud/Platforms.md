@@ -47,6 +47,14 @@
 
 **Purpose:** A simple OpenStack REST client/library implemented in Common Lisp.
 
+**Why Use It:**
+- **OpenStack REST Client**: Simple client library for the OpenStack REST API
+- **Keystone Auth**: `authenticate` obtains a token and service endpoints
+- **Nova Compute**: Lists, creates and deletes servers and manages floating IPs and default security group rules
+- **Glance Images**: Lists available images and Nova flavors
+
+**Best For:** Best for scripting basic OpenStack administration from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/zodmaner/trivial-openstack)
 
 **ocicl recipes:** [trivial-openstack](https://github.com/ocicl/trivial-openstack/blob/master/README.org)

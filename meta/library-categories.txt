@@ -1978,7 +1978,7 @@ bknr-web|Web|Frameworks
 bp|Finance|Cryptocurrency
 burgled-batteries.syntax|Foreign-Interface|Python
 cacau|Testing|Frameworks
-Caramel|Languages|Lisp-Dialects
+Caramel|Text|Templating
 cepl.drm-gbm|Graphics|Windowing
 Cheat-JS|Web|JavaScript-Integration
 cl-aubio|Audio|Processing
@@ -2104,7 +2104,7 @@ osmpbf|Geospatial|Data-Formats
 ospm|System|Package-Management
 package-renaming|System|Packages
 packet-crafting|Networking|Protocols
-packet|Data-Formats|Serialization
+packet|Data-Formats|Binary-Structures
 paiprolog|Languages|Logic-Programming
 pal|Game-Dev|Frameworks
 parameterized-function|Meta-Programming|Functions
@@ -2705,7 +2705,7 @@ dref|Meta-Programming|Reflection
 autoload|Development|Editors
 linear-programming-scip|Numeric|Optimization
 uclp|Parsing|Grammars-Generators
-cl-battlesnake|Game-Dev|Examples
+cl-battlesnake|Game-Dev|Frameworks
 cl-win32-types|Foreign-Interface|Bindings
 clam|Utilities|General
 cl-nbt|Data-Formats|Binary-Formats

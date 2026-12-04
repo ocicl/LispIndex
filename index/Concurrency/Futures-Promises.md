@@ -117,6 +117,16 @@
 
 **Purpose:** A wish is a request for a later computation.
 
+**Why Use It:**
+- **Deferred Computation**: Creates wishes as requests for later computation and fulfils them afterwards
+- **Batching**: Lets you gather data and run a batch of computations together later
+- **Custom Fulfil Methods**: Specialize `wish:fulfil` per wish class; different kinds of wishes can be mixed
+- **Quick Definition**: `wish:define` creates a wish class with data slots
+
+**Best For:** Best for delaying or batching computations without keeping track of the data yourself.
+
+**Note:** Not threaded and unrelated to promises.
+
 **Upstream:** [Project source](https://github.com/stacksmith/trivial-wish)
 
 **ocicl recipes:** [trivial-wish](https://github.com/ocicl/trivial-wish/blob/master/README.org)

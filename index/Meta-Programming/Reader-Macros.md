@@ -504,6 +504,14 @@
 
 **Purpose:** Clojure inspired Common Lisp function literal read macro.
 
+**Why Use It:**
+- **Clojure-style Literals**: `#f(- % %2)` expands to a lambda taking positional arguments
+- **Nestable**: Function literals can be nested freely, unlike Clojure's
+- **Sharp Backquote**: Supports `#f` followed by a backquote, as in `#f`(,% ,%)`
+- **Constant Functions**: `#f10` makes a function that always returns 10
+
+**Best For:** Writing short anonymous functions with Clojure-like syntax.
+
 **Upstream:** [Project source](https://github.com/GordianNaught/Function-Literal)
 
 **ocicl recipes:** [Function-Literal](https://github.com/ocicl/Function-Literal/blob/master/README.org)
@@ -543,6 +551,16 @@
 
 **Purpose:** A reader-macro way to create non-destructive nicknames within portable Common Lisp.
 
+**Why Use It:**
+- **Non-Destructive Nicknames**: Reader-macro way to create package nicknames without `rename-package` side effects
+- **Collision Avoidance**: Addresses nickname collisions, such as `GL` being used by at least three packages
+- **User-Defined**: `defpseudonym` defines one in your code and `pmakunbound` removes it, referenced as `$lpn:something`
+- **Settable Macro Character**: The reader macro character defaults to `$` and can be changed
+
+**Best For:** Best for historical interest in portable package nicknames.
+
+**Note:** The README says not to use it; use package-local nicknames instead.
+
 **Upstream:** [Project source](https://github.com/phoe/pseudonyms)
 
 **ocicl recipes:** [pseudonyms](https://github.com/ocicl/pseudonyms/blob/master/README.org)
@@ -573,6 +591,13 @@
 
 **Purpose:** C-style escape directives for Common Lisp.
 
+**Why Use It:**
+- **C-Style Escapes**: Lets strings use escape sequences like `\n` and `\x4E00` through a `#"..."` reader
+- **Four Readtables**: Provides `readtable`, `dq-readtable` and two mixins
+- **Named Readtables**: Enable with `named-readtables:in-readtable trivesc:readtable`
+
+**Best For:** Writing string literals with the escape sequences found in other languages.
+
 **Upstream:** [Project source](https://github.com/williamyaoh/trivial-escapes)
 
 **ocicl recipes:** [trivial-escapes](https://github.com/ocicl/trivial-escapes/blob/master/README.org)
@@ -588,6 +613,13 @@
 
 **Purpose:** Uneval provides a simple mechanism to do #. printing right and more.
 
+**Why Use It:**
+- **Correct #. Printing**: Prints `#.` notation that reads back correctly
+- **Nested Coalescing**: Avoids unnecessary nested `#.` prefixes
+- **Cross-Library**: Coalescing works across libraries that all use `uneval`
+
+**Best For:** Best for authors who define `#.` printers for their own data types.
+
 **Upstream:** [Project source](https://github.com/kchanqvq/uneval)
 
 **ocicl recipes:** [uneval](https://github.com/ocicl/uneval/blob/main/README.org)
@@ -602,6 +634,16 @@
 **System Name:** `with-c-syntax`
 
 **Purpose:** C language syntax in Common Lisp.
+
+**Why Use It:**
+- **C Syntax in Lisp**: Introduces C language syntax into Common Lisp
+- **ISO C 90**: Has all features of an ISO C 90 freestanding implementation
+- **Preprocessor**: Includes a C preprocessor and C numeric literals
+- **Extensions**: Adds statement expressions and `with-` like macro support
+
+**Best For:** Best for experimenting with writing C-style code inside Lisp.
+
+**Note:** The author describes it as a fun package that is not for practical coding.
 
 **Upstream:** [Project source](https://github.com/y2q-actionman/with-c-syntax)
 

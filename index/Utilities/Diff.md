@@ -155,6 +155,16 @@
 
 **Purpose:** A Common Lisp port of Neil Fraser's library of the same name.
 
+**Why Use It:**
+- **Diff**: Compares two sequences and returns edit operations using Myers 1986 algorithm
+- **Fuzzy Match**: Bitap-based search finds approximate matches near a given position
+- **Patch**: Creates contextual hunks from a diff and applies them to a third sequence, even when it only fuzzily matches
+- **Any Sequences**: Works on sequences of Lisp objects, in particular strings
+
+**Best For:** Synchronizing text or other sequences through diff, fuzzy match and patch operations.
+
+**Note:** A port of Neil Fraser's Diff, Match and Patch library.
+
 **Upstream:** [Project source](https://github.com/agrostis/diff-match-patch)
 
 **ocicl recipes:** [diff-match-patch](https://github.com/ocicl/diff-match-patch/blob/master/README.org)

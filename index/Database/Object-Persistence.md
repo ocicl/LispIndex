@@ -127,6 +127,16 @@
 
 **Purpose:** Pvars is a small library to easily define persistent variables. Use them as normal variables, but they are actually persistent.
 
+**Why Use It:**
+- **Persistent Globals**: Define variables that persist across image restarts but are used like normal variables
+- **Four Macros**: Exposes `define-persistent-global-var`, `define-persistent-global-parameter` and their starred variants
+- **Global Variables**: Semantics follow `global-vars`, so they are global rather than dynamically scoped
+- **CL-STORE Serialization**: Values are serialized with CL-STORE to a given file path
+
+**Best For:** Best for keeping settings or relatively bounded data across runs of a Lisp program.
+
+**Note:** Not a database replacement; variables are serialized to disk on each write.
+
 **Upstream:** [Project source](https://gitlab.com/ralt/pvars)
 
 **ocicl recipes:** [pvars](https://github.com/ocicl/pvars/blob/master/README.org)

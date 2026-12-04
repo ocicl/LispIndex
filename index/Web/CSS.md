@@ -125,6 +125,12 @@
 
 **Purpose:** LASS CSS integration for the Reblocks web framework.
 
+**Why Use It:**
+- **LASS CSS**: Defines CSS dependencies for Reblocks in LASS syntax
+- **Widget Styling**: Helper for the Reblocks framework, depending on `lass` and `reblocks`
+
+**Best For:** Reblocks widgets styled with LASS instead of plain CSS.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-lass)
 
 **ocicl recipes:** [reblocks-lass](https://github.com/ocicl/reblocks-lass/blob/master/README.org)

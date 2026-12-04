@@ -79,6 +79,15 @@
 
 **Purpose:** Common Lisp bindings to GEOS.
 
+**Why Use It:**
+- **Geometric Objects**: Create points, lines, rings, polygons and similar objects
+- **Spatial Queries**: Query for intersections, area, centroid and so on
+- **GEOS Bindings**: Wraps most of the GEOS API for I/O, predicates and topology
+
+**Best For:** Common Lisp programs doing geometric and spatial operations backed by GEOS.
+
+**Note:** Requires the GEOS library and is in beta; it exports `INTERSECTION` and `UNION`, which conflict with CL symbols and need shadowing.
+
 **Upstream:** [Project source](https://github.com/daewok/cl-geos)
 
 **ocicl recipes:** [cl-geos](https://github.com/ocicl/cl-geos/blob/master/README.org)

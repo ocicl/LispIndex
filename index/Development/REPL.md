@@ -253,6 +253,14 @@
 
 **Purpose:** A Slynk server for 40ants projects.
 
+**Why Use It:**
+- **Conditional Slynk**: Starts a Slynk server only if the `SLYNK_PORT` environment variable is set
+- **Connection Tracking**: Stores all Slynk connections in `*connections*`
+- **Connection Logging**: Sets up logging for connected Slynk sessions via 40ants-logging
+- **FASL Redirect**: Writes fasl files to the directory in `FASL_DIR` instead of next to the sources
+
+**Best For:** Web services that need an optional, environment-controlled Slynk server for remote debugging.
+
 **Upstream:** [Project source](https://github.com/40ants/slynk)
 
 **ocicl recipes:** [40ants-slynk](https://github.com/ocicl/40ants-slynk/blob/master/README.org)
@@ -279,6 +287,15 @@
 
 **Purpose:** Prepl is a REPL implementation, also known as a Lisp listener.
 
+**Why Use It:**
+- **Lisp Listener**: REPL implementation written in portable Common Lisp, with portability libraries handling unportable parts
+- **Debugging Added**: Debugging capabilities have been added
+- **Easy Startup**: Load the system and run `(prepl:repl)`
+
+**Best For:** Best for use as an alternative REPL on implementations other than SBCL.
+
+**Note:** Forked from SBCL's `sb-aclrepl`; Allegro compatibility is not a goal.
+
 **Upstream:** [Project source](https://github.com/sharplispers/prepl)
 
 **ocicl recipes:** [prepl](https://github.com/ocicl/prepl/blob/master/README.org)
@@ -293,6 +310,13 @@
 **System Name:** `query-repl`
 
 **Purpose:** REPL for user query.
+
+**Why Use It:**
+- **User Query REPL**: Provides a REPL for querying the user for input
+- **Restart-Case Syntax**: `query-case` has syntax almost the same as `cl:restart-case`
+- **Pagination**: Supports pagination of choices
+
+**Best For:** Command-line programs that need to prompt users to choose among options.
 
 **Upstream:** [Project source](https://github.com/hyotang666/query-repl)
 
@@ -309,6 +333,13 @@
 
 **Purpose:** Helper library for easy Quicklisp SLIME setup.
 
+**Why Use It:**
+- **SLIME Setup**: Makes it easy to use SLIME from Quicklisp
+- **Generated Elisp**: Creates `slime-helper.el` in the Quicklisp base directory
+- **Load-Path Setup**: Loading that file adds the Quicklisp slime path to your Emacs load-path
+
+**Best For:** Emacs users who want to get SLIME through Quicklisp.
+
 **Upstream:** [Project source](https://github.com/quicklisp/quicklisp-slime-helper)
 
 **ocicl recipes:** [quicklisp-slime-helper](https://github.com/ocicl/quicklisp-slime-helper/blob/master/README.org)
@@ -322,6 +353,14 @@
 
 **Purpose:** Common Lisp client to interact with the Slynk server.
 
+**Why Use It:**
+- **Slynk Client**: Common Lisp implementation of the client side of the Slynk debugging protocol
+- **Remote Evaluation**: Evaluate expressions on a remote Lisp running a Slynk server
+- **Independent of Emacs**: The protocol is useful without Emacs
+- **Simple API**: Provides `slime-connect`, `slime-close`, `slime-eval` and `slime-eval-async`
+
+**Best For:** Programs that need to send expressions to a remote Lisp running a Slynk server.
+
 **Upstream:** [Project source](https://github.com/Shookakko/slynk-client)
 
 **ocicl recipes:** [slynk-client](https://github.com/ocicl/slynk-client/blob/master/README.org)
@@ -334,6 +373,12 @@
 **System Name:** `swank.live`
 
 **Purpose:** Some helpers for swank in the area of live coding.
+
+**Why Use It:**
+- **Keep REPL Live**: `update-swank` makes swank handle requests from inside your main loop
+- **Quick Inspect**: `peek` is a shortcut for `swank:inspect-in-emacs`
+
+**Best For:** Livecoding games or demos with Slime while a main loop runs.
 
 **Upstream:** [Project source](https://github.com/cbaggers/swank.live)
 
@@ -349,6 +394,15 @@
 **System Name:** `trivial-toplevel-commands`
 
 **Purpose:** Common Lisp library to portably (un)define REPL toplevel commands.
+
+**Why Use It:**
+- **Portable Commands**: Defines and removes colon-style toplevel commands across implementations
+- **Supported Lisps**: Works on SBCL, CCL, ECL, ABCL, CLISP and Allegro CL
+- **Eval Variant**: `define-toplevel-command/eval` suits CCL, which only accepts evaluated arguments
+
+**Best For:** Best for adding custom REPL commands that work on several Lisp implementations.
+
+**Note:** On SBCL only debugger commands are defined, not REPL commands.
 
 **Upstream:** [Project source](https://github.com/aartaka/trivial-toplevel-commands)
 

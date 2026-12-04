@@ -106,6 +106,14 @@
 
 **Purpose:** A distributed blossom algorithm for computing minimum-weight perfect matchings on graphs.
 
+**Why Use It:**
+- **Distributed Matching**: Implements a distributed variant of Edmonds's blossom algorithm for minimum-weight perfect matchings
+- **Simulation**: Built on `aether`, so you can simulate the solver on large networks and infer performance
+- **Extensible**: Written so application-specific behaviors can go in derived packages
+- **Error Correction Origin**: Motivated by Fowler's program for quantum error correction using a distributed matching solver
+
+**Best For:** Researchers simulating distributed minimum-weight perfect matching, for example for quantum error correction.
+
 **Upstream:** [Project source](https://github.com/dtqec/anatevka)
 
 **ocicl recipes:** [anatevka](https://github.com/ocicl/anatevka/blob/master/README.org)
@@ -119,6 +127,14 @@
 
 **Purpose:** GLPK backend for the linear-programming library.
 
+**Why Use It:**
+- **GLPK Backend**: A solver backend for the linear-programming library using GLPK
+- **Simple Activation**: Set `linear-programming:*solver*` to `glpk:glpk-solver` before `solve-problem`
+
+**Best For:** Solving linear-programming problems with GLPK through the linear-programming library.
+
+**Note:** Requires a GLPK shared library findable by CFFI.
+
 **Upstream:** [Project source](https://github.com/neil-lindquist/linear-programming-glpk)
 
 **ocicl recipes:** [linear-programming-glpk](https://github.com/ocicl/linear-programming-glpk/blob/master/README.org)
@@ -131,6 +147,15 @@
 **System Name:** `linear-programming-scip`
 
 **Purpose:** Implements a SCIP backend for linear-programming.
+
+**Why Use It:**
+- **SCIP Backend**: A solver backend for the linear-programming library using the SCIP solver
+- **Solver Options**: `scip-solver` supports a number of SCIP options, such as `:time-limit`
+- **Simple Activation**: Set `linear-programming:*solver*` to `linear-programming-scip:scip-solver`
+
+**Best For:** Solving linear-programming problems with SCIP through the linear-programming library.
+
+**Note:** Requires a SCIP shared library.
 
 **Upstream:** [Project source](https://github.com/kchanqvq/linear-programming-scip)
 
@@ -146,6 +171,14 @@
 **System Name:** `nlopt`
 
 **Purpose:** Common Lisp interface to Non-linear Optimization Library (NLOpt).
+
+**Why Use It:**
+- **NLopt Bindings**: Common Lisp interface to NLopt, a library for nonlinear optimization with many algorithms
+- **Simple Macro**: The `nloptimize` macro states `:minimize` and `:satisfy` constraints directly
+- **C-Style API**: Also offers functions equivalent to the NLopt C library, such as `create`, `set-lower-bounds` and `optimize-nlp`
+- **Constraints And Bounds**: Supports objectives, inequality constraints, bounds and stopping criteria like `xtol-rel`
+
+**Best For:** Best for Lisp users solving nonlinear optimization problems with NLopt's algorithms.
 
 **Upstream:** [Project source](https://github.com/bpanthi977/nlopt)
 

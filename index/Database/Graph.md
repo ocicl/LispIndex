@@ -59,6 +59,15 @@
 
 **Purpose:** Common Lisp client for the Neo4j graph database.
 
+**Why Use It:**
+- **Thin REST Wrapper**: `cl-neo4j` wraps the Neo4j REST API and returns alists
+- **Lispy Wrapper**: `cl-neo4j-wrapper` offers a higher-level interface
+- **Test Suite**: Run with `cl-neo4j.tests:run-all-tests`
+
+**Best For:** Talking to a Neo4j graph database from Lisp.
+
+**Note:** Tests may corrupt data, so run them against a fresh database.
+
 **Upstream:** [Project source](https://github.com/kraison/cl-neo4j)
 
 **ocicl recipes:** [cl-neo4j](https://github.com/ocicl/cl-neo4j/blob/master/README.org)
@@ -73,6 +82,15 @@
 **System Name:** `cozodb`
 
 **Purpose:** A lisp wrapper for Cozodb.
+
+**Why Use It:**
+- **Cozodb Wrapper**: A Lisp wrapper for embedding the Cozodb database
+- **Datalog Queries**: Queries are raw Datalog strings run with `run-query`, or interpolated
+- **Cozodb Features**: Cozodb offers graph traversals, vector search, full-text search, time travelling and transactions
+
+**Best For:** Lisp programs that want an embedded Datalog database with graph and vector search.
+
+**Note:** Needs the Cozodb shared library; a Linux build is bundled.
 
 **Upstream:** [Project source](https://github.com/pegesund/cozodb-lisp)
 

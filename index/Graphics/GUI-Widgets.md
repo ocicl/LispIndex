@@ -119,6 +119,14 @@
 
 **Purpose:** Premade Qtools UI components.
 
+**Why Use It:**
+- **Widget Collection**: Provides useful widgets and pre-made components for Qt applications
+- **Layouting Focus**: Mostly concerns layouting and other base components usable anywhere
+- **Replaces Weak Components**: Reinvents Qt components it considers scarcely useful or close to broken
+- **Reusable Layouts**: Layouts are designed to be rewriteable and extensible, unlike Qt's usual ones
+
+**Best For:** Qtools users who want reusable, extensible layouts and standard components beyond what Qt provides.
+
 **Upstream:** [Project source](https://codeberg.org/Shinmera/qtools-ui)
 
 **ocicl recipes:** [qtools-ui](https://github.com/ocicl/qtools-ui/blob/master/README.org)
@@ -131,6 +139,14 @@
 **System Name:** `select-file`
 
 **Purpose:** A file chooser for Common Lisp applications.
+
+**Why Use It:**
+- **CLIM File Selector**: File selector dialog for CLIM 2 and McCLIM applications
+- **Customizable**: Includes some programmable customization features
+- **Fills A Gap**: Provides a facility missing from McCLIM, as the CLIM 2 specification has no select-file
+- **Franz-Like API**: API is similar to the select-file in the Franz CLIM 2 User Guide
+
+**Best For:** McCLIM applications that need a file chooser dialog.
 
 **Upstream:** [Project source](https://github.com/tapioco71/select-file)
 
@@ -146,6 +162,16 @@
 **System Name:** `trivial-debug-console`
 
 **Purpose:** Better console behavior for GUI Lisp apps on Windows.
+
+**Why Use It:**
+- **Windows Console Toggle**: Un-hides the console window when the debugger is entered and re-hides it afterwards
+- **Wrap Functions**: `debuggify` applies a function to arguments with the debug wrapper
+- **Wrap Bodies**: `with-debug-console` wraps a series of actions
+- **Normal Errors**: `*debugger-hook*` and regular error handling keep working normally
+
+**Best For:** GUI applications on Windows built with SBCL or CLISP that need a console only when debugging.
+
+**Note:** Works only on Windows.
 
 **Upstream:** [Project source](https://github.com/mtstickney/trivial-debug-console)
 

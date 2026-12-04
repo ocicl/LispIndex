@@ -97,6 +97,15 @@
 
 **Purpose:** The GLSL Spec as a datastructure.
 
+**Why Use It:**
+- **Spec As Data**: All GLSL functions and variables as data, as s-expressions and JSON
+- **Type Shorthand**: Created because man pages use inconsistent Khronos type shorthand like gvec and GenType
+- **Correctable**: Some entries were resolved by hand or affected by man-page errors, so bugs are expected
+
+**Best For:** Tools that need machine-readable GLSL function and variable signatures.
+
+**Note:** Contains known inaccuracies inherited from the GLSL man pages.
+
 **Upstream:** [Project source](https://github.com/cbaggers/glsl-spec)
 
 **ocicl recipes:** [glsl-spec](https://github.com/ocicl/glsl-spec/blob/master/README.org)
@@ -111,6 +120,15 @@
 **System Name:** `shaderc`
 
 **Purpose:** Common Lisp bindings to libshaderc for Vulkan shader compilation.
+
+**Why Use It:**
+- **shaderc Bindings**: Common Lisp/CFFI bindings for shaderc
+- **Runtime Compilation**: Compiles GLSL and HLSL shaders to SPIR-V at runtime from the REPL
+- **Implementations**: Known to work on SBCL, CCL, ABCL and ECL
+
+**Best For:** Compiling shaders to SPIR-V from the Lisp REPL for Vulkan work.
+
+**Note:** Needs the external shaderc library, and is not on Quicklisp yet.
 
 **Upstream:** [Project source](https://github.com/JolifantoBambla/shadercl)
 
@@ -150,6 +168,17 @@
 **System Name:** `varjo`
 
 **Purpose:** Common Lisp to GLSL Compiler.
+
+**Why Use It:**
+- **Lisp to GLSL**: Compiler from a Lisp dialect (Vari) to GLSL
+- **No OpenGL Dependency**: Designed to be integrated into other projects, such as CEPL
+- **Macros**: Supports `defmacro`, `macrolet`, `symbol-macrolet` and compiler macros
+- **Shared Structs**: `defstruct` can be used across multiple shaders
+- **Type Checking**: Type checks within and across shader stages
+
+**Best For:** Best for writing GLSL shaders in a Common Lisp-like syntax.
+
+**Note:** Marked BETA; Vari is statically typed, so it differs from Common Lisp.
 
 **Upstream:** [Project source](https://github.com/cbaggers/varjo)
 

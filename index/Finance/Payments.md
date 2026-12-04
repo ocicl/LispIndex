@@ -151,6 +151,16 @@
 
 **Purpose:** A client for the Stripe payment API.
 
+**Why Use It:**
+- **Stripe Client**: Client for the Stripe payment API written in Common Lisp
+- **Sessions**: Usage example creates a checkout session
+- **Webhooks**: Handles Stripe webhook events
+- **Install Options**: Available through quicklisp, ocicl or from source
+
+**Best For:** Integrating Stripe payments and webhooks into a Common Lisp web application.
+
+**Note:** Requires a Stripe account with API keys.
+
 **Upstream:** [Project source](https://github.com/boogsbunny/stripe)
 
 **ocicl recipes:** [stripe](https://github.com/ocicl/stripe/blob/master/README.org)
@@ -165,6 +175,15 @@
 **System Name:** `stripe-against-the-modern-world`
 
 **Purpose:** Common Lisp implementation of the Stripe API.
+
+**Why Use It:**
+- **Stripe API**: Implementation of the Stripe API covering Core Resources, products, prices, shipping, Checkout sessions and webhooks
+- **Parser Choice**: Uses Jonathan for parsing, defaulting to plists, with `*parse-as*` to choose a hash-table
+- **Error Conversion**: API errors are caught and converted
+
+**Best For:** Reference for existing code that uses it, since the author directs new users elsewhere.
+
+**Note:** No longer maintained; the README points to https://github.com/K1D77A/lisp-pay.
 
 **Upstream:** [Project source](https://github.com/K1D77A/stripe-against-the-modern-world)
 

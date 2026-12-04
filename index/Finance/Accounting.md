@@ -59,6 +59,14 @@
 
 **Purpose:** PEPPOL invoicing code lists for Common Lisp.
 
+**Why Use It:**
+- **Code Lists**: Code lists extracted from OpenPEPPOL BIS Invoice 3
+- **General Lists**: Includes countries, currencies and units of measure
+- **Invoicing Codes**: Also includes invoicing-related codes
+- **Regeneration**: `generate-code-lists` regenerates the lists
+
+**Best For:** Applications producing or validating European electronic invoices with PEPPOL code values.
+
 **Upstream:** [Project source](https://github.com/mmontone/cl-peppol)
 
 **ocicl recipes:** [cl-peppol](https://github.com/ocicl/cl-peppol/blob/master/README.org)
@@ -73,6 +81,13 @@
 **System Name:** `simple-currency`
 
 **Purpose:** Simple-currency is a Common Lisp library which converts between currencies using foreign exchange information published daily by the ECB.
+
+**Why Use It:**
+- **Currency Conversion**: Converts between currencies using foreign exchange data posted daily by the ECB
+- **Update Function**: `CIES:UPDATE-CURRENCIES-HASH` downloads currency info from the ECB
+- **Display**: `CIES:DISPLAY-CURRENCY` formats an amount like money
+
+**Best For:** Simple currency conversions using European Central Bank rates.
 
 **Upstream:** [Project source](https://github.com/a0-prw/simple-currency)
 

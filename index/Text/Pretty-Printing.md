@@ -161,6 +161,15 @@
 
 **Purpose:** A lightweight library to avoid being annoyed by the ugly lisp printer.
 
+**Why Use It:**
+- **Prettier Printing**: Changes how builtin types such as arrays and hash-tables are printed
+- **Print Length Aware**: Hash-table and array output respects `*print-length*`
+- **Easy Enable**: Load it and call `prettify` for the types you want
+
+**Best For:** Best for REPL users who want more readable output for arrays and hash-tables.
+
+**Note:** Currently only arrays and hash-tables are supported.
+
 **Upstream:** [Project source](https://github.com/digikar99/prettier-builtins)
 
 **ocicl recipes:** [prettier-builtins](https://github.com/ocicl/prettier-builtins/blob/master/README.org)
@@ -175,6 +184,15 @@
 **System Name:** `pretty-function`
 
 **Purpose:** Utility for making functions and closures pprint useful information.
+
+**Why Use It:**
+- **Custom Function Printing**: Lets individual functions pprint differently when written to an output stream
+- **Debugging Aid**: Intended to make code with many first-class functions and closures saner to debug
+- **Graceful Fallback**: On unsupported implementations, pretty functions print like normal functions
+
+**Best For:** Best for debugging code that passes around many closures.
+
+**Note:** Works on ACL, CLISP, CMUCL, LispWorks, OpenMCL/MCL and SBCL; creating and garbage-collecting pretty functions has extra cost.
 
 **Upstream:** [Project source](https://github.com/nallen05/pretty-function)
 

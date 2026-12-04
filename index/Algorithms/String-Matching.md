@@ -148,6 +148,13 @@
 
 **Purpose:** Jaro-Winkler and Levenshtein string distance algorithms for Common Lisp.
 
+**Why Use It:**
+- **Similarity Metrics**: Provides Jaro, Jaro-Winkler, Soerensen-Dice and normalized Levenshtein, scored from 0 to 1
+- **Edit Distance**: `levenshtein-distance` returns the minimum insertions, deletions or substitutions
+- **Short Strings**: Jaro-Winkler is a heuristic suited to shorter strings such as names
+
+**Best For:** Best for fuzzy matching and comparing strings by similarity.
+
 **Upstream:** [Project source](https://github.com/vsedach/vas-string-metrics)
 
 **ocicl recipes:** [vas-string-metrics](https://github.com/ocicl/vas-string-metrics/blob/master/README.org)

@@ -9937,6 +9937,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Easy particle systems with fine grained control.
 
+**Why Use It:**
+- **Particle Management**: Manages the creation and movement of particle effects and does no display itself
+- **Per-Particle Control**: Controls individual particles and their change over time instead of describing emitter states
+- **Renderer Agnostic**: Hook it to any graphics system by subclassing `particle` and implementing `paint` and `call-with-translation`
+- **Named Progressions**: `define-progression` creates globally named animation progressions
+
+**Best For:** Adding fine-grained particle effects to an application that already has its own renderer.
+
 **Upstream:** [Project source](https://codeberg.org/shinmera/flare)
 
 **ocicl recipes:** [flare](https://github.com/ocicl/flare/blob/master/README.org)
@@ -10043,6 +10051,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `flow`
 
 **Purpose:** Tools for the representation of graphs and flowcharts.
+
+**Why Use It:**
+- **Ports On Nodes**: Nodes have distinct ports through which connections form, so it records how nodes are connected, not just which
+- **Static And Dynamic Nodes**: `static-node` ports are fixed at class definition and `dynamic-node` ports are determined per instance at runtime
+- **Data Flow Graphs**: Suited to data flow problems such as an audio pipeline of segments exchanging sample buffers
+- **Visualisation**: Allows generic visualisation of graphs in this format
+
+**Best For:** Modelling flowchart or data-flow graphs where connections attach to specific ports.
 
 **Upstream:** [Project source](https://codeberg.org/shinmera/flow)
 
@@ -11748,6 +11764,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `inkwell`
 
 **Purpose:** A client API for the Nintendo Splatoon SplatNet service.
+
+**Why Use It:**
+- **Splatnet Client**: Client library for the Splatoon 2 Splatnet API
+- **Statistics Access**: Exposes the player and battle information available in the official mobile app
+- **Query Functions**: Functions include `list-battles`, `battle` and `single-player`
+
+**Best For:** Retrieving Splatoon 2 battle and player statistics from Lisp.
+
+**Note:** Does not handle login; you must supply a valid `iksm_session` token.
 
 **Upstream:** [Project source](https://codeberg.org/shinmera/inkwell)
 
@@ -25031,6 +25056,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** GrammaTech Common Lisp utilities.
 
+**Why Use It:**
+- **CL Replacement**: Package meant to be `use`d in place of `CL`
+- **Many Libraries**: Re-exports Alexandria, Serapeum, closer-mop, Trivia, Iterate, FSet, split-sequence and cl-ppcre
+- **Reader Macros**: Includes named-readtables and curry-compose-reader-macros if the readtable is used
+
+**Best For:** Projects that want a common set of utility libraries behind one package.
+
 **Upstream:** [Project source](https://github.com/grammatech/cl-utils)
 
 **ocicl recipes:** [cl-utils](https://github.com/ocicl/cl-utils/blob/master/README.org)
@@ -30771,6 +30803,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Client library for the Oxford dictionary API.
 
+**Why Use It:**
+- **Oxford API Client**: Client for the Oxford dictionary API with full access to the available REST endpoints
+- **Native Lisp Results**: Transforms all results into native Lisp instances, such as `lexical-entry` objects
+- **Inspectable Output**: `describe-tree` prints a result's nested structure, including etymologies, senses and grammatical features
+
+**Best For:** Best for Lisp programs that look up word definitions and etymologies through the Oxford dictionary API.
+
+**Note:** Requires an Oxford API app id and key, and is limited by your account's plan.
+
 **Upstream:** [Project source](https://codeberg.org/shinmera/oxenfurt)
 
 **ocicl recipes:** [oxenfurt](https://github.com/ocicl/oxenfurt/blob/master/README.org)
@@ -30831,6 +30872,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** An extensible and cross-compatible testing framework.
 
+**Why Use It:**
+- **Test Forms**: Provides `true`, `false`, `fail`, `is`, `isnt`, `is-values`, `isnt-values`, `of-type` and `finish` by default
+- **Test Dependencies**: `:depends-on` skips a test automatically if its dependency fails, avoiding cascade failures, and supports logical combinations
+- **Test Hierarchy**: Tests can be organised with `:parent` into hierarchies and simple suites
+- **Extensible**: Described as a simple-to-use and extensible testing framework
+
+**Best For:** Best for Common Lisp projects that want a testing framework with dependency-aware, hierarchical tests.
+
 **Upstream:** [Project source](https://codeberg.org/shinmera/parachute)
 
 **ocicl recipes:** [parachute](https://github.com/ocicl/parachute/blob/master/README.org)
@@ -30870,6 +30919,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** ES6 macros for Parenscript.
 
+**Why Use It:**
+- **ES6 Macros**: Set of ES6-style macros for Parenscript, such as `defconstant6` and the `=>` arrow function
+- **Transcription Aid**: Eases translating ES6 examples into Parenscript, and documents existing Parenscript features that cover the same ground
+- **ES5 Output**: Like Parenscript, outputs ES5 compatible code
+
+**Best For:** Best for Parenscript users porting modern ES6 JavaScript examples.
+
 **Upstream:** [Project source](https://github.com/BnMcGn/paren6)
 
 **ocicl recipes:** [paren6](https://github.com/ocicl/paren6/blob/master/README.org)
@@ -30885,6 +30941,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `parsnip`
 
 **Purpose:** Monadic parser combinator library.
+
+**Why Use It:**
+- **Monadic Combinators**: Monadic parser combinator library where small parsers compose together
+- **Simple Interface**: Designed as a simple interface for public consumption, avoiding heavy macro use
+- **Error Recovery**: Targets user-facing compilers and interpreters that recover from or give insight about parser errors
+- **Single Dependency**: Depends only on Alexandria
+
+**Best For:** Best for parsing character-based languages in compilers or interpreters where good parser errors matter.
+
+**Note:** Does not target performance-intensive or byte-based decoders.
 
 **Upstream:** [Project source](https://git.sr.ht/~shunter/parsnip)
 
@@ -30926,6 +30992,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `parseq`
 
 **Purpose:** Parsing of sequences such as strings and lists using parsing expression grammars.
+
+**Why Use It:**
+- **Sequence Parsing**: Parses strings, vectors such as binary data, and lists, including nested structures like trees
+- **PEG Based**: Uses parsing expression grammars with useful extensions, defined through a simple interface similar to Esrap
+- **Packrat Option**: Packrat parsing can be enabled for individual PEG rules
+- **Context-Aware Rules**: Rules can be parameterised, share data, and transform the parse tree
+
+**Best For:** Best for parsing text, binary vectors or nested list structures with PEG grammars.
+
+**Note:** Still under development; some features are not implemented and the interface may change.
 
 **Upstream:** [Project source](https://github.com/mrossini-ethz/parseq)
 
@@ -32479,6 +32555,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `deferred`
 
 **Purpose:** A simple library allowing you to write code using deferred libraries.
+
+**Why Use It:**
+- **Optional Libraries**: Include code that uses a library's symbols without requiring that library as a dependency
+- **Deferred Symbols**: `#^` reader macro refers to symbols in packages that do not exist at read time
+- **Load On Demand**: `with-deferred-library` loads the library when the code block executes
+- **Conditional Compile**: `when-packages` emits code only if the listed packages already exist, otherwise NIL
+
+**Best For:** Libraries with optional integrations that should not add hard dependencies.
+
+**Note:** Deferred SETF functions are unsupported.
 
 **Upstream:** [Project source](https://codeberg.org/shinmera/deferred)
 
@@ -41693,6 +41779,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Zero-configuration networking (mDNS / DNS-SD, RFC 6762 / RFC 6763) for Common Lisp.
 
+**Why Use It:**
+- **mDNS and DNS-SD**: Implements RFC 6762 and RFC 6763 service advertisement and discovery on the local link
+- **Pure Lisp**: Written in Common Lisp, using `sb-bsd-sockets` and `sb-alien` for the multicast transport
+- **Browse Services**: `browse-once` takes a snapshot and `browse-services` gives live async callbacks as services come and go
+- **Responder**: Includes a responder that answers queries, probes with conflict-rename, announces and sends goodbyes
+- **Dual Stack**: Per-interface IPv4 and IPv6 multicast transport
+
+**Best For:** Programs that need to advertise or discover zeroconf services on a local network from SBCL.
+
+**Note:** SBCL only.
+
 **Upstream:** [Project source](https://github.com/lispnik/0conf)
 
 **ocicl recipes:** [0conf](https://github.com/ocicl/0conf/blob/main/README.org)
@@ -41706,6 +41803,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `40ants-doc-plantuml`
 
 **Purpose:** PlantUML diagrams extension for 40ants-doc documentation builder.
+
+**Why Use It:**
+- **PlantUML Diagrams**: Renders PlantUML diagrams inside 40ants-doc documentation
+- **defdiagram Macro**: Defines a diagram from PlantUML source text with the `defdiagram` macro
+- **Section Embedding**: Includes a diagram in a `defsection` with `(@demo diagram)`
+
+**Best For:** Authors using 40ants-doc who want PlantUML diagrams in their generated documentation.
 
 **Upstream:** [Project source](https://github.com/40ants/doc-plantuml)
 
@@ -41743,6 +41847,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Slynk server for 40ants projects.
 
+**Why Use It:**
+- **Conditional Slynk**: Starts a Slynk server only if the `SLYNK_PORT` environment variable is set
+- **Connection Tracking**: Stores all Slynk connections in `*connections*`
+- **Connection Logging**: Sets up logging for connected Slynk sessions via 40ants-logging
+- **FASL Redirect**: Writes fasl files to the directory in `FASL_DIR` instead of next to the sources
+
+**Best For:** Web services that need an optional, environment-controlled Slynk server for remote debugging.
+
 **Upstream:** [Project source](https://github.com/40ants/slynk)
 
 **ocicl recipes:** [40ants-slynk](https://github.com/ocicl/40ants-slynk/blob/master/README.org)
@@ -41754,6 +41866,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `ace.core`
 
 **Purpose:** This is ITA/Google's library containing utilities for working with Common Lisp.
+
+**Why Use It:**
+- **Macro Utilities**: Includes a set of utilities for writing macros
+- **Collectors**: `with-collectors` and `with-collected-values` for gathering results
+- **Assertions**: `check`, `dcheck`, `expect` and `assert*`
+- **defun***: A DEFUN-like macro with an easy interface and type declarations
+- **Data Utilities**: Modules for types, symbols, numbers, strings, vectors and lists
+- **Threads**: Utilities dealing with threads and concurrency
+
+**Best For:** Projects wanting a general-purpose utility collection from ITA/Google.
 
 **Upstream:** [Project source](https://github.com/qitab/ace.core)
 
@@ -41781,6 +41903,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** An extension of the Adopt CLI options parser library that adds support for nested subcommands.
 
+**Why Use It:**
+- **Nested Subcommands**: Extends Adopt to support arbitrarily nested subcommands
+- **Folders and Terminals**: Folders contain other folders and terminals; terminals have a function called on dispatch
+- **Per-level Options**: Both folders and terminals can have options of their own
+- **Folder Hooks**: A folder may have a function run before further argument processing, e.g. to bind dynamic variables
+
+**Best For:** Command line programs built with Adopt that need git-style subcommands.
+
+**Note:** Not all Adopt features are supported yet, such as man pages for subcommands.
+
 **Upstream:** [Project source](https://gitlab.com/daewok/adopt-subcommands)
 
 **ocicl recipes:** [adopt-subcommands](https://github.com/ocicl/adopt-subcommands/blob/master/README.org)
@@ -41795,6 +41927,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A framework for emulating an actor-based distributed system on a family of emulated devices.
 
+**Why Use It:**
+- **Emulation Testbed**: Designs and emulates distributed electronics and instruments the emulation to infer performance
+- **Layered**: Layers cover time-triggered simulation, physical and logical networks, an actor DSL and standard distributed patterns
+- **Subclassable**: Default instances give detail-free emulation and can be subclassed for domain-specific behavior
+
+**Best For:** Prototyping and measuring actor-based distributed algorithms on emulated devices.
+
 **Upstream:** [Project source](https://github.com/dtqec/aether)
 
 **ocicl recipes:** [aether](https://github.com/ocicl/aether/blob/master/README.org)
@@ -41806,6 +41945,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `ag-http2`, `ag-grpc`, `ag-proto`, `ag-proto-cli`, `ag-grpc-all`
 
 **Purpose:** Pure Common Lisp gRPC with Protocol Buffers serialization and HTTP/2 transport.
+
+**Why Use It:**
+- **Pure Lisp gRPC**: Client and server gRPC stack written in portable Common Lisp
+- **Protocol Buffers**: Proto3 encoding and a .proto parser that generates CLOS classes
+- **HTTP/2**: Own HTTP/2 implementation with HPACK, multiplexing and flow control
+- **Streaming**: Unary, server, client and bidirectional streaming
+- **Server Features**: Interceptors, health checking, reflection, retry policies and load balancing
+- **Conformance**: Reports a 100% pass rate on supported features in the ConnectRPC conformance suite
+
+**Best For:** Lisp services and clients that need to speak gRPC without foreign libraries.
 
 **Upstream:** [Project source](https://github.com/atgreen/ag-gRPC)
 
@@ -41821,6 +41970,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Prolog compiler for Common Lisp, with Lisp and Prolog syntax.
 
+**Why Use It:**
+- **Compiled Predicates**: Compiles each predicate to a Lisp function, in the style of Norvig's PAIP
+- **Two Syntaxes**: Programs can be written as Lisp data or in conventional Prolog syntax sharing the same databases
+- **Built-ins**: Over 180 built-in and library predicates, plus DCGs, exceptions and user-defined operators
+- **Bounded Queries**: Queries can be limited by step count, result count or a cancellation callback
+- **Top Level**: Interactive top level available through the `ag-prolog/syntax` system
+
+**Best For:** Lisp programs with search, parsing or matching problems that are easier to state as rules.
+
+**Note:** Developed and tested on SBCL; the Prolog reader depends on iparse.
+
 **Upstream:** [Project source](https://github.com/atgreen/ag-prolog)
 
 **ocicl recipes:** [ag-prolog](https://github.com/ocicl/ag-prolog/blob/main/README.org)
@@ -41835,6 +41995,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** OpenType font shaping for Indic scripts, with GSUB and GPOS table parsing and positioned glyph output.
 
+**Why Use It:**
+- **Indic Shaping**: Shapes Devanagari, Bengali, Tamil, Telugu and Gujarati text
+- **GSUB and GPOS**: Includes a reader for the OpenType GSUB and GPOS tables
+- **Positioned Glyphs**: `shape` returns glyph ids with cluster, advance and offset in font units
+- **HarfBuzz Reference**: Its test suite checks output against HarfBuzz glyph for glyph and position for position
+- **Font File Only**: A Lisp program needs only the font file to set these scripts
+
+**Best For:** Lisp programs that render Indic scripts and need correct glyph selection and positioning.
+
 **Upstream:** [Project source](https://github.com/genworks/akshara)
 
 **ocicl recipes:** [akshara](https://github.com/ocicl/akshara/blob/main/README.org)
@@ -41848,6 +42017,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `alexa`
 
 **Purpose:** A lexical analyzer generator similar to lex/flex, embedded as a DSL in Common Lisp.
+
+**Why Use It:**
+- **Lisp DSL**: Defines lexers inside your Lisp program with `define-string-lexer`, so no separate tool is needed
+- **Match Bounds**: `$<` and `$>` are bound to the start and end of each match
+- **Named Registers**: `(?<DIGIT>\d)` binds the matched text to `$DIGIT`
+- **Regex Aliases**: Aliases such as `:num` make lexical rules easier to read
+- **Parser Pairing**: Can be used with parsing libraries such as `cl-yacc`
+
+**Best For:** Writing lex or flex-style tokenizers directly in Lisp.
 
 **Upstream:** [Project source](https://github.com/rigetti/alexa)
 
@@ -41886,6 +42064,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A distributed blossom algorithm for computing minimum-weight perfect matchings on graphs.
 
+**Why Use It:**
+- **Distributed Matching**: Implements a distributed variant of Edmonds's blossom algorithm for minimum-weight perfect matchings
+- **Simulation**: Built on `aether`, so you can simulate the solver on large networks and infer performance
+- **Extensible**: Written so application-specific behaviors can go in derived packages
+- **Error Correction Origin**: Motivated by Fowler's program for quantum error correction using a distributed matching solver
+
+**Best For:** Researchers simulating distributed minimum-weight perfect matching, for example for quantum error correction.
+
 **Upstream:** [Project source](https://github.com/dtqec/anatevka)
 
 **ocicl recipes:** [anatevka](https://github.com/ocicl/anatevka/blob/master/README.org)
@@ -41897,6 +42083,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `apple-binary-plist`, `apple-binary-plist/cli`
 
 **Purpose:** A minimal-dependency parser for Apple binary property lists (bplist00), with an NSKeyedArchiver unarchiver, a Safari .webarchive resource extractor, and a human-readable structure dumper.
+
+**Why Use It:**
+- **bplist00 Parser**: Parses Apple binary property lists as made by `CFBinaryPlist` and `plutil -convert binary1`
+- **NSKeyedArchiver**: Includes an unarchiver for `NSKeyedArchiver` data
+- **Webarchive Extractor**: Extracts resources from Safari `.webarchive` files
+- **Hostile Input**: Bounds-checks lengths, caps nesting depth and budgets, detects cycles, and signals only `plist-error`
+- **Dump Tool**: Provides a structure dumper and a standalone `bplist-dump` command-line tool
+- **Few Dependencies**: Depends only on `babel`, plus `ieee-floats` on non-SBCL implementations
+
+**Best For:** Reading Apple binary plists, including ones from untrusted sources.
 
 **Upstream:** [Project source](https://github.com/lispnik/apple-binary-plist)
 
@@ -41924,6 +42120,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** ASDF extension that builds macOS .app bundles from SBCL images.
 
+**Why Use It:**
+- **App Bundles**: Builds a macOS `.app` bundle from an SBCL image
+- **ASDF Integration**: Declare a `:macos-app-system` with `:entry-point`, `:bundle-identifier`, `:bundle-name` and `:bundle-icon`
+- **Code Signing**: Accepts a `:code-signing-identity` in the system definition
+- **Image Reuse**: A later build reuses the previous image while it is newer than all sources and foreign libraries are unchanged
+- **Two Entry Points**: Build with `asdf:make` or `macos-app:make-app`, with `:force-image t` forcing a fresh dump
+
+**Best For:** Packaging SBCL applications as macOS app bundles through ASDF.
+
+**Note:** Builds from SBCL images only.
+
 **Upstream:** [Project source](https://github.com/lispnik/asdf-macos-app)
 
 **ocicl recipes:** [asdf-macos-app](https://github.com/ocicl/asdf-macos-app/blob/main/README.org)
@@ -41938,6 +42145,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A project maintenance helper utilities with ASDF.
 
+**Why Use It:**
+- **Document to String**: `convert-from-document-file` reads a plain text or Markdown file from your source tree into a string
+- **Long Description**: `update-long-description` fills a system's `long-description` from a document file
+- **Cache File**: The rendered description is cached in `long-description.cache`
+
+**Best For:** ASDF projects that want the system long description generated from the README.
+
+**Note:** Markdown is not supported on GNU CLISP.
+
 **Upstream:** [Project source](https://github.com/ichimal/asdf-project-helper)
 
 **ocicl recipes:** [asdf-project-helper](https://github.com/ocicl/asdf-project-helper/blob/master/README.org)
@@ -41949,6 +42165,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `aserve`
 
 **Purpose:** AllegroServe, a web server written in Common Lisp.
+
+**Why Use It:**
+- **AllegroServe Port**: Provides the functionality of Franz's AllegroServe web server on other Lisp implementations
+- **Compatibility Layer**: Includes `acl-compat`, a partial implementation of Allegro CL sockets, multiprocessing and extended packages, loadable separately
+- **SBCL Build**: The fork was corrected so that it builds on SBCL
+
+**Best For:** Running or porting AllegroServe-based code on non-Allegro implementations.
+
+**Note:** The maintainer says not all tests pass and serious bugs remain.
 
 **Upstream:** [Project source](https://github.com/sharplispers/portableaserve)
 
@@ -41962,6 +42187,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Asteroids game clone in Common Lisp.
 
+**Why Use It:**
+- **Arcade Clone**: Classic Asteroids game in Common Lisp using SDL
+- **Powerups**: Instead of saucers you ram powerups for super-missiles, shields or stopping time
+- **Built-in REPL**: Pressing ESC opens a REPL inside the game
+- **Quicklisp Start**: Run with `(ql:quickload "asteroids")` then `(asteroids:main)`
+
+**Best For:** Playing a small Lisp game or reading a worked SDL game example.
+
+**Note:** Requires native SDL libraries and SBCL or CCL.
+
 **Upstream:** [Project source](https://github.com/stacksmith/asteroids)
 
 **ocicl recipes:** [asteroids](https://github.com/ocicl/asteroids/blob/master/README.org)
@@ -41974,6 +42209,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Incudine port of the ATS library by Juan Pampin.
 
+**Why Use It:**
+- **Spectral Analysis**: ATS analyzes, transforms and synthesizes sound using a sinusoidal plus critical-band noise model
+- **Incudine Port**: Port of the CLM-based ATS to Incudine to allow realtime synthesis
+- **No CLM**: All dependencies on CLM have been removed to simplify installation
+- **Compatible Instruments**: `sin-noi-synth` and `sin-synth` replicate the CLM versions, but run in realtime
+
+**Best For:** Computer music users of Incudine who want ATS spectral modeling and resynthesis.
+
+**Note:** The repository moved to Codeberg in November 2025 and this copy gets no further updates.
+
 **Upstream:** [Project source](https://github.com/ormf/ats-cuda)
 
 **ocicl recipes:** [ats-cuda](https://github.com/ocicl/ats-cuda/blob/master/README.org)
@@ -41985,6 +42230,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `autoload`, `autoload-doc`
 
 **Purpose:** A library for autoloading similar to Emacs autoload.
+
+**Why Use It:**
+- **Emacs-style Autoload**: Loads ASDF systems on demand, like Emacs autoload
+- **Smaller Deployments**: Optional parts of a large system can be left unloaded, cutting deployment size and compile time
+- **Loaddefs Generation**: ASDF integration can automatically generate loaddefs
+- **Origin**: Factored out of PAX
+
+**Best For:** Large systems with optional parts that should load only when used.
 
 **Upstream:** [Project source](https://github.com/melisgl/autoload)
 
@@ -41999,6 +42252,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `base-blobs`
 
 **Purpose:** ASDF system containing compiled foreign libraries for standard C++.
+
+**Why Use It:**
+- **Compiled Libraries**: ASDF system holding base compiled loadable libraries for all `*-blob` systems
+- **Platforms**: Includes `x86_64` and `i686` `stdc++` and other required libraries for GNU/Linux, macOS and Windows
+
+**Best For:** Systems in the `*-blob` family that need prebuilt C++ runtime libraries.
 
 **Upstream:** [Project source](https://github.com/borodust/base-blobs)
 
@@ -42024,6 +42283,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp library for the Silicon Labs BGAPI protocol for driving Bluetooth NCP radios.
 
+**Why Use It:**
+- **BGAPI Protocol**: Drives Silicon Labs Bluetooth and 802.15.4 NCP targets over a serial port or socket
+- **XAPI Driven**: Reads the SDK's XML XAPI file to provide every class, command, event and enum
+- **Run or Compile Time**: The command surface can be resolved at run time or generated into functions at compile time
+- **pyBGAPI Port**: Byte-level faithful port of pyBGAPI, using its test vectors as the test suite
+- **Device Simulator**: `bgapi/sim` acts as the device, so hosts can be tested with no hardware
+
+**Best For:** Developing and testing Bluetooth NCP hosts from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/lispnik/bgapi)
 
 **ocicl recipes:** [bgapi](https://github.com/ocicl/bgapi/blob/main/README.org)
@@ -42038,6 +42306,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** .NET interop library for Common Lisp.
 
+**Why Use It:**
+- **.NET Core Interop**: Reborn RDNZL on .NET Core without any C++ code
+- **Cross-platform**: Documents a status table for Windows, Linux and macOS across SBCL, CCL and ECL
+
+**Best For:** Calling .NET libraries from Common Lisp.
+
+**Note:** Support varies by implementation and platform; see the README status table.
+
 **Upstream:** [Project source](https://github.com/Lovesan/bike)
 
 **ocicl recipes:** [bike](https://github.com/ocicl/bike/blob/master/README.org)
@@ -42049,6 +42325,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `binstruct`
 
 **Purpose:** Binstruct is a feature-rich declarative binary parsing/emitting library for Common Lisp.
+
+**Why Use It:**
+- **Declarative Structures**: Defines binary structures for both encoding and decoding
+- **Rich Field Types**: Arbitrary-width integers, IEEE 754 floats, bitfields, magic validation, strings and arrays
+- **Pointers and Unions**: Resolves global and local pointers lazily and selects types at runtime for tagged unions
+- **Compiled Accessors**: Monomorphized readers and writers without runtime generic dispatch
+- **I/O Backends**: Works with octet vectors and streams
+
+**Best For:** Parsing and emitting binary file or wire formats from declarative structure definitions.
+
+**Note:** Not on Quicklisp; parsonic and buffered-streams must be cloned into local-projects.
 
 **Upstream:** [Project source](https://github.com/bohonghuang/binstruct)
 
@@ -42098,6 +42385,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Bluetooth Low Energy library for SBCL on Linux.
 
+**Why Use It:**
+- **BLE on Linux**: Bluetooth Low Energy library for SBCL using HCI sockets
+- **Scanning and Advertising**: Adapter enumeration, LE scanning and extended advertising
+- **GATT Client**: ATT/GATT client that runs over either of two transports
+- **NUS Bridge**: Example bridging a Nordic UART peripheral to a pseudo-terminal
+
+**Best For:** Talking to Bluetooth Low Energy peripherals from SBCL on Linux.
+
+**Note:** SBCL on Linux only; it does not speak BR/EDR protocols such as SPP.
+
 **Upstream:** [Project source](https://github.com/lispnik/ble/archive/refs/tags/v0.3.0.tar.gz)
 
 **ocicl recipes:** [ble](https://github.com/ocicl/ble/blob/main/README.org)
@@ -42125,6 +42422,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `bodge-chipmunk`, `bodge-chipmunk-bindings`
 
 **Purpose:** Thin wrapper over the Chipmunk 2D physics library.
+
+**Why Use It:**
+- **Chipmunk Wrapper**: Thin wrapper over the Chipmunk 2D physics library
+- **Separate Blob**: Compiled library comes from `chipmunk-blob`, so loading the wrapper alone does not load a shared library
+- **Own Library**: You can point `cffi` at your own compiled Chipmunk instead
+
+**Best For:** 2D physics in Common Lisp through a thin Chipmunk binding.
+
+**Note:** Targets x86_64/i686 GNU/Linux, macOS or Windows.
 
 **Upstream:** [Project source](https://github.com/borodust/bodge-chipmunk)
 
@@ -42166,6 +42472,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Thin wrapper over GLFW library.
 
+**Why Use It:**
+- **GLFW Wrapper**: Thin wrapper over GLFW for OS abstraction and GL/Vulkan context handling
+- **Two Packages**: `%glfw` holds all wrapped functions and `glfw` has minimally lispified wrappers and utilities
+- **Runnable Example**: Lispified GLFW example runs with `(glfw.example:run)`
+
+**Best For:** Creating windows and GL contexts in the bodge ecosystem.
+
+**Note:** Targets x86_64/i686 GNU/Linux, macOS or Windows; load with `glfw-blob`.
+
 **Upstream:** [Project source](https://github.com/borodust/bodge-glfw)
 
 **ocicl recipes:** [bodge-glfw](https://github.com/ocicl/bodge-glfw/blob/master/README.org)
@@ -42204,6 +42519,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Essential libc bindings for Common Lisp.
 
+**Why Use It:**
+- **libc Bindings**: Bindings to a number of frequently used libc functions
+- **Single Package**: All wrapped functions are in the `%libc.es` package
+
+**Best For:** Calling common libc functions from bodge libraries.
+
+**Note:** Targets x86_64/i686 GNU/Linux, macOS or Windows.
+
 **Upstream:** [Project source](https://github.com/borodust/bodge-libc-essentials)
 
 **ocicl recipes:** [bodge-libc-essentials](https://github.com/ocicl/bodge-libc-essentials/blob/master/README.org)
@@ -42230,6 +42553,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** NanoVG bindings for Common Lisp.
 
+**Why Use It:**
+- **NanoVG Wrapper**: Thin wrapper over NanoVG for hardware-accelerated 2D drawing via OpenGL
+- **Two Packages**: `%nvg` holds all wrapped functions and `nvg` has minimally lispified wrappers and utilities
+- **Runnable Example**: Run the example with `(nanovg.example:run)`
+
+**Best For:** 2D vector drawing on OpenGL from Lisp.
+
+**Note:** Load with `nanovg-blob`; targets x86_64/i686 GNU/Linux, macOS or Windows.
+
 **Upstream:** [Project source](https://github.com/borodust/bodge-nanovg)
 
 **ocicl recipes:** [bodge-nanovg](https://github.com/ocicl/bodge-nanovg/blob/master/README.org)
@@ -42244,6 +42576,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Nuklear immediate mode GUI bindings for Common Lisp.
 
+**Why Use It:**
+- **Nuklear Wrapper**: Thin wrapper over the Nuklear immediate mode GUI library
+- **Two Packages**: `%nk` holds all wrapped functions and `nk` has minimally lispified wrappers and utilities
+- **Higher Level Options**: The README points to `bodge-ui` and `bodge-ui-window` for a lispified system built on it
+
+**Best For:** Immediate mode GUIs through a thin Nuklear binding.
+
+**Note:** Load with `nuklear-blob`; targets x86_64/i686 GNU/Linux, macOS or Windows.
+
 **Upstream:** [Project source](https://github.com/borodust/bodge-nuklear)
 
 **ocicl recipes:** [bodge-nuklear](https://github.com/ocicl/bodge-nuklear/blob/master/README.org)
@@ -42255,6 +42596,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `bodge-ode`
 
 **Purpose:** Open Dynamics Engine (ODE) bindings for Common Lisp.
+
+**Why Use It:**
+- **ODE Wrapper**: Thin wrapper over the Open Dynamics Engine
+- **Two Packages**: `%ode` holds all wrapped functions and `ode` has minimally lispified wrappers and utilities
+- **Runnable Example**: Bouncing sphere example runs with `(ode.example:run)`
+
+**Best For:** Physics simulation with ODE from Common Lisp.
+
+**Note:** Load with `ode-blob`; targets x86_64/i686 GNU/Linux, macOS or Windows.
 
 **Upstream:** [Project source](https://github.com/borodust/bodge-ode)
 
@@ -42269,6 +42619,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `bodge-openal`
 
 **Purpose:** OpenAL audio bindings for Common Lisp.
+
+**Why Use It:**
+- **OpenAL Wrapper**: Thin wrapper over the OpenAL cross-platform 3D audio API
+- **Packages**: Wrapped functions are in the `%alc` and `%al` packages
+- **Runnable Example**: Run the example with `(openal.example:run)`
+
+**Best For:** 3D audio output in the bodge ecosystem.
+
+**Note:** Load with `openal-blob`; targets x86_64/i686 GNU/Linux, macOS or Windows.
 
 **Upstream:** [Project source](https://github.com/borodust/bodge-openal)
 
@@ -42296,6 +42655,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Libsndfile bindings for Common Lisp audio file I/O.
 
+**Why Use It:**
+- **libsndfile Wrapper**: Thin wrapper over libsndfile for reading and writing sampled sound files
+- **Two Packages**: `%sf` holds wrapped functions and `sf` has more lispified functionality
+- **Examples**: Examples print metadata and decode samples from an .ogg file
+
+**Best For:** Reading and writing audio files from Lisp through libsndfile.
+
+**Note:** Load with `sndfile-blob`; targets x86_64/i686 GNU/Linux, macOS or Windows.
+
 **Upstream:** [Project source](https://github.com/borodust/bodge-sndfile)
 
 **ocicl recipes:** [bodge-sndfile](https://github.com/ocicl/bodge-sndfile/blob/master/README.org)
@@ -42307,6 +42675,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `bp`
 
 **Purpose:** Bitcoin protocol library for Common Lisp.
+
+**Why Use It:**
+- **Bitcoin Protocol**: Implements components of the Bitcoin protocol in Common Lisp
+- **Serialization**: Serialization utilities can read block data from peers and from the local database on disk
+- **Crypto**: EC operations use FFI bindings to secp256k1 and hashes come from `ironclad`
+- **Subsystems**: `bp.net` covers peer-to-peer networking and `bp.rpc` connects to an RPC node
+
+**Best For:** Reading and experimenting with Bitcoin data and protocol messages from Lisp.
+
+**Note:** Its consensus rules are not fully compliant with Bitcoin Core, so do not rely on it to validate mainnet transactions.
 
 **Upstream:** [Project source](https://github.com/rodentrabies/bp)
 
@@ -42334,6 +42712,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A bridge between Python and Lisp (FFI bindings, etc.).
 
+**Why Use It:**
+- **CPython Bridge**: Shim between CPython and Common Lisp
+- **Python Libraries**: `import` and `defpyfun` expose Python library functions as Lisp functions
+- **Embedded Python**: `startup-python` and `run` let you evaluate Python strings from Lisp
+- **Deep Integration**: Aims to make Python libraries work without callers caring they are written in Python
+- **Alternative to CLPython**: README suggests it for low-resource machines or Python libraries written in C
+
+**Best For:** Calling Python libraries, including C extensions, from Common Lisp.
+
+**Note:** The README says integration is not complete and may never be.
+
 **Upstream:** [Project source](https://github.com/pinterface/burgled-batteries)
 
 **ocicl recipes:** [burgled-batteries](https://github.com/ocicl/burgled-batteries/blob/master/README.org)
@@ -42345,6 +42734,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `burgled-batteries.syntax`
 
 **Purpose:** Embedded Python syntax for burgled-batteries.
+
+**Why Use It:**
+- **Embedded Python**: Python expressions written inside square brackets in Lisp code
+- **Lisp Variables**: Identifiers starting with `$` are Lisp variable references
+- **Result Conversion**: The `^` operator converts a Python result into a Lisp object
+- **Lisp Expressions**: `$(<lisp expression>)` embeds Lisp inside Python code
+
+**Best For:** Writing burgled-batteries calls with Python-like syntax.
+
+**Note:** Enable with `(python.syntax:enable-python-syntax)`.
 
 **Upstream:** [Project source](https://github.com/mmontone/burgled-batteries.syntax)
 
@@ -42358,6 +42757,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A bridge between Python and Lisp (FFI bindings, etc.).
 
+**Why Use It:**
+- **Python 3 Bridge**: Shim between Python 3 (CPython) and Common Lisp
+- **Python Libraries**: `import` and `defpyfun` expose Python library functions as Lisp functions
+- **Embedded Python**: `startup-python` and `run` evaluate Python from Lisp
+- **Deep Integration**: Aims for CLPython-like integration where users need not care a library is written in Python
+
+**Best For:** Calling Python 3 libraries, including C extensions, from Common Lisp.
+
+**Note:** The README says integration is not complete and may never be.
+
 **Upstream:** [Project source](https://github.com/mbakke/burgled-batteries3)
 
 **ocicl recipes:** [burgled-batteries3](https://github.com/ocicl/burgled-batteries3/blob/master/README.org)
@@ -42369,6 +42778,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `c2ffi-blob`
 
 **Purpose:** Precompiled c2ffi binaries for Common Lisp FFI generation.
+
+**Why Use It:**
+- **Prebuilt Binaries**: Precompiled `c2ffi` executables for several platforms
+- **Claw Companion**: Intended for use with the `:claw` project
+- **Build Notes**: Includes CMake and LLVM 8 build instructions
+
+**Best For:** Projects using claw to generate FFI bindings who want a prebuilt `c2ffi`.
+
+**Note:** Needs `libstdc++` on GNU/Linux and `libc++` on macOS.
 
 **Upstream:** [Project source](https://github.com/borodust/c2ffi-blob)
 
@@ -42382,6 +42800,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Test Runner in Common Lisp.
 
+**Why Use It:**
+- **Test Runner**: Defines tests with `deftest` and runs them with `run`
+- **Return Value**: `run` returns `T` if no tests failed and `NIL` on failures or errors
+- **Reporters**: Several reporters, with `:min` as default
+- **Hooks**: Supports hooks, including in the root suite, with timeouts
+- **Async Tests**: Has support for testing asynchronous code
+
+**Best For:** Writing and running Common Lisp tests with a lightweight runner.
+
 **Upstream:** [Project source](https://github.com/noloop/cacau)
 
 **ocicl recipes:** [cacau](https://github.com/ocicl/cacau/blob/master/README.org)
@@ -42393,6 +42820,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `can`
 
 **Purpose:** A role-based access control library for Common Lisp.
+
+**Why Use It:**
+- **Role-based Access**: Role-based access right control library
+- **Mito Roles**: Example stores user roles in a Mito DAO table
+- **Resource Rules**: Methods like `user-roles-for-resource` grant roles such as `:owner` for a specific resource
+
+**Best For:** Applications using Mito that need role-based permission checks.
 
 **Upstream:** [Project source](https://github.com/fukamachi/can)
 
@@ -42406,7 +42840,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `caramel`
 
-**Purpose:** An experimental lisp-syntax-like programming language compiler.
+**Purpose:** Enlive-like CSS selector-based template system for Common Lisp.
+
+**Why Use It:**
+- **CSS Selectors**: `select` finds nodes in a DOM by CSS selector
+- **HTML Resources**: `html-resource` builds a DOM from an HTML file
+- **Translators**: Functions such as `set-attr`, `add-class`, `content`, `wrap` and `unwrap` transform nodes
+- **Cascading**: `do->` chains several transformations onto one node
+
+**Best For:** Developers who want Enlive-style HTML templating by selecting and transforming DOM nodes.
 
 **Upstream:** [Project source](https://github.com/pocket7878/Caramel)
 
@@ -42420,6 +42862,18 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp web framework with routing and Clack middleware for managing database connections.
 
+**Why Use It:**
+- **Web Framework**: Lightweight web application framework written from scratch, not a micro framework
+- **Ningle Based**: Built on ningle
+- **Database Integration**: Includes database support
+- **Configuration**: Uses the separate Envy configuration system
+- **Routing Macro**: Defines routes with `@route`, such as `@route GET "/"`
+- **Project Skeleton**: `make-project` generates a project skeleton
+
+**Best For:** Building web applications with routing, templates and a database.
+
+**Note:** Its stated design rules are to be extensible, practical and not force anything.
+
 **Upstream:** [Project source](https://github.com/fukamachi/caveman)
 
 **ocicl registry names:** [`caveman2`](https://github.com/orgs/ocicl/packages/container/package/caveman2), [`caveman2-db`](https://github.com/orgs/ocicl/packages/container/package/caveman2-db)
@@ -42430,7 +42884,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `celosia`
 
-**Purpose:** Common Lisp compression and decompression for a graphics image format.
+**Purpose:** Decoders for compressed SNES graphics in Sailor Moon S, for ROM editing.
+
+**Why Use It:**
+- **SNES Graphics**: Decodes the compressed sprites and backgrounds found in the Sailor Moon S ROM
+- **ROM Modding Guide**: README walks through the tools and workflow for editing the ROM
+- **SBCL Decoders**: The graphics decoders were written in SBCL
+
+**Best For:** Fans modding the Sailor Moon S SNES ROM graphics.
 
 **Upstream:** [Project source](https://git.sr.ht/~jungy/celosia)
 
@@ -42446,6 +42907,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Code Evaluate Play Loop - A REPL-friendly Common Lisp graphics library.
 
+**Why Use It:**
+- **REPL-friendly OpenGL**: Lispy library for working with OpenGL from the REPL
+- **Long-lived Session**: Start it at the beginning of a session and treat its window as another output
+- **GPU Programming**: Aims to make GPU programming feel like part of the language
+- **Examples**: Examples live in the cepl.examples repository
+
+**Best For:** Interactive graphics programming with OpenGL from the REPL.
+
+**Note:** CEPL is in beta; use the `release-quicklisp` branch if cloning.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl)
 
 **ocicl recipes:** [cepl](https://github.com/ocicl/cepl/blob/master/README.org)
@@ -42458,6 +42929,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Camera utilities for CEPL.
 
+**Why Use It:**
+- **Camera Type**: Provides a camera type
+- **CEPL Integration**: Works with CEPL's `space` type and other features
+
+**Best For:** Adding a camera to CEPL programs.
+
+**Note:** README is brief and only covers these two points.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.camera)
 
 **ocicl recipes:** [cepl.camera](https://github.com/ocicl/cepl.camera/blob/master/README.org)
@@ -42469,6 +42948,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cepl.devil`
 
 **Purpose:** DevIL image loading integration for CEPL.
+
+**Why Use It:**
+- **DevIL Loading**: Helper functions to load images through DevIL
+- **CEPL Targets**: Loads straight into CEPL c-arrays or textures
+
+**Best For:** Loading image files into CEPL textures.
 
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.devil)
 
@@ -42494,6 +42979,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Glop backend for CEPL window management.
 
+**Why Use It:**
+- **CEPL Host**: Lets GLOP act as a host for CEPL
+- **Host Role**: Hosts create the GL context, interact with the window manager and handle input sources
+
+**Best For:** Running CEPL with GLOP for window and context creation.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.glop)
 
 **ocicl recipes:** [cepl.glop](https://github.com/ocicl/cepl.glop/blob/master/README.org)
@@ -42518,6 +43009,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** SDL2_image integration for CEPL.
 
+**Why Use It:**
+- **Image to c-array**: `load-image-to-c-array` takes a filename and returns a CEPL c-array
+- **Image to Texture**: `load-image-to-texture` takes a filename and returns a CEPL texture
+- **sdl2-image Formats**: Accepts image files supported by sdl2-image
+
+**Best For:** Loading image files into CEPL data through sdl2-image.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.sdl2-image)
 
 **ocicl recipes:** [cepl.sdl2-image](https://github.com/ocicl/cepl.sdl2-image/blob/master/README.org)
@@ -42529,6 +43027,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cepl.sdl2-ttf`
 
 **Purpose:** SDL2_ttf font rendering integration for CEPL.
+
+**Why Use It:**
+- **Text to Texture**: `text-to-tex` renders a string with a font and color into a CEPL texture
+- **Font Scope**: `with-font` opens a font for the scope of its body
+- **Safe Init**: `init` initializes sdl2-ttf only if needed and checks that CEPL is initialized
+- **Safe Quit**: `quit` shuts sdl2-ttf down only if it was initialized
+
+**Best For:** Drawing text into CEPL textures with sdl2-ttf.
 
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.sdl2-ttf)
 
@@ -42542,6 +43048,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Skitter input handling integration for CEPL.
 
+**Why Use It:**
+- **Input Plumbing**: Connects skitter.sdl2 input handling with CEPL
+- **SDL2 Only**: Currently provides only `cepl.skitter.sdl2`
+
+**Best For:** Handling SDL2 input in CEPL programs through skitter.
+
+**Note:** More systems are planned when more CEPL hosts are added.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.skitter)
 
 **ocicl recipes:** [cepl.skitter](https://github.com/ocicl/cepl.skitter/blob/master/README.org)
@@ -42553,6 +43067,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cepl.spaces`
 
 **Purpose:** Coordinate space utilities for CEPL.
+
+**Why Use It:**
+- **Space Graph**: Defines a graph of vector spaces
+- **Transform Queries**: Gets the matrix4 for the transform between any two spaces
+- **Shader Support**: Provides gpu-functions and macros for using spaces in shaders
+- **Compile-time Checks**: Analysis ensures vectors from conflicting spaces are not added or multiplied together
+
+**Best For:** CEPL programs that keep track of several coordinate spaces in shaders.
 
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.spaces)
 
@@ -42615,6 +43137,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Pure-Lisp ANSI terminal control library.
 
+**Why Use It:**
+- **No ncurses**: Pure Lisp terminal control with no FFI dependency on ncurses or other C libraries
+- **ANSI Output**: 256 and 24-bit RGB colors, cursor control and screen management
+- **Raw Input**: Character-by-character raw terminal mode with cleanup
+- **Key Events**: Parses arrow keys, function keys, mouse events and UTF-8
+- **Widgets**: Base panel class and scrollable list for building TUIs
+
+**Best For:** Building terminal user interfaces in pure Lisp.
+
+**Note:** Full support is stated for SBCL, CCL and ECL on Linux.
+
 **Upstream:** [Project source](https://github.com/parenworks/charmed)
 
 **ocicl recipes:** [charmed](https://github.com/ocicl/charmed/blob/main/README.org)
@@ -42626,6 +43159,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cheat-js`
 
 **Purpose:** Macros for JavaScript. Kinda.
+
+**Why Use It:**
+- **JavaScript Macros**: Lets you define macros that transform JavaScript code
+- **S-expression AST**: Parses JavaScript into an s-expression AST with `parse-js`, transforms it, and regenerates code with `cl-uglify-js`
+- **Macro Syntax**: Macros are named with an `@` prefix, such as `@defclass`, with `@` allowed in identifiers
+
+**Best For:** Experimenting with Lisp-style macros for JavaScript source.
+
+**Note:** The author calls it a proof of concept not used on large projects.
 
 **Upstream:** [Project source](https://github.com/mbrezu/Cheat-JS)
 
@@ -42641,6 +43183,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Precompiled Chipmunk 2D physics library binaries.
 
+**Why Use It:**
+- **Prebuilt Library**: ASDF system holding compiled Chipmunk libraries for `bodge-chipmunk`
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+
+**Best For:** Supplying the compiled Chipmunk library to `bodge-chipmunk`.
+
 **Upstream:** [Project source](https://github.com/borodust/chipmunk-blob)
 
 **ocicl recipes:** [chipmunk-blob](https://github.com/ocicl/chipmunk-blob/blob/master/README.org)
@@ -42654,6 +43202,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-adoc`
 
 **Purpose:** An AsciiDoc parser for Common Lisp.
+
+**Why Use It:**
+- **AsciiDoc Parser**: Reads an AsciiDoc file into a document tree, then renders it to HTML5 in a separate step
+- **Inspectable Tree**: A program can read attributes, build a table of contents or check image paths before rendering
+- **Tree Walking**: `map-nodes`, `collect-nodes` and `find-node` visit block and inline nodes
+- **Spec Document**: SPEC.adoc lists supported and unsupported AsciiDoc features
+
+**Best For:** Programs that need to parse AsciiDoc and inspect or render the result as HTML.
+
+**Note:** Built and tested on SBCL and meant for documents you control; the project is new and interfaces may change.
 
 **Upstream:** [Project source](https://github.com/chrismecca/cl-adoc)
 
@@ -42669,6 +43227,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** AMQP 0.9.1 with RabbitMQ extensions in Common Lisp.
 
+**Why Use It:**
+- **AMQP 0.9.1**: Implements AMQP 0.9.1 with RabbitMQ extensions
+- **Frame Encoding**: Encodes method frames to bytes with `frame-encode`
+- **Frame Decoding**: Parses bytes with a callback-driven frame parser from `make-frame-parser`
+
+**Best For:** Talking to RabbitMQ or other AMQP 0.9.1 brokers from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/cl-rabbit/cl-amqp)
 
 **ocicl recipes:** [cl-amqp](https://github.com/ocicl/cl-amqp/blob/master/README.org)
@@ -42683,6 +43248,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A zero-dependency Common Lisp implementation of Apache Arrow (columnar format + IPC).
 
+**Why Use It:**
+- **Zero Dependencies**: Depends only on ANSI Common Lisp, not even a test framework
+- **Arrow Format**: Implements the Apache Arrow columnar format and IPC serialization
+- **Type System**: Covers integer and float widths, strings, dates, timestamps, decimals, lists, structs, maps, unions and dictionaries
+- **pyarrow Interop**: Round-trips with pyarrow in both directions, though pyarrow is never a dependency
+- **Streaming**: Incremental stream writing via `open-stream-writer` and `stream-write-batch`
+- **Bundle Loading**: `make bundle` makes a single source file for bare Lisps; verified on SBCL, ECL and ABCL
+
+**Best For:** Reading and writing Arrow data and IPC streams from Lisp without foreign dependencies.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-arrow/archive/refs/tags/v0.1.0.tar.gz)
 
 **ocicl recipes:** [cl-arrow](https://github.com/ocicl/cl-arrow/blob/main/README.org)
@@ -42694,6 +43269,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-aubio`
 
 **Purpose:** Aubio bindings for Common Lisp.
+
+**Why Use It:**
+- **aubio Bindings**: C bindings for the aubio audio library
+- **Lispy Package**: `aubio` (nickname `cl-aubio`) has Lisp-style translations and utility wrappers
+- **Raw Package**: `aubio/bindings` has the raw bindings for functions without a lispy wrapper
+- **Optional Backends**: aubio can be built with libsndfile or FFTW
+
+**Best For:** Audio analysis through aubio from Common Lisp.
+
+**Note:** Requires `libaubio` to be installed.
 
 **Upstream:** [Project source](https://github.com/Lautaro-Garcia/cl-aubio)
 
@@ -42719,7 +43304,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Names:** `cl-battlesnake`, `cl-battlesnake/examples`
 
-**Purpose:** Runs Battlesnake game endpoints through Hunchentoot and provides game-related test utilities.
+**Purpose:** A Common Lisp framework for writing Battlesnake AIs, with move safety checks and pathfinding helpers.
+
+**Why Use It:**
+- **Battlesnake Framework**: Framework for writing Battlesnake AIs, distilled from the author's own snake code
+- **defsnake**: `defsnake` defines a snake with a name, color and `:move` handler, and `start-server` serves it
+- **Safety Checks**: `safe-moves` returns non-lethal moves and `safe-moves-avoiding-heads` also dodges bigger snakes
+- **Pathfinding**: `nearest-food`, `direction-toward`, `manhattan-distance` and `reachable-area` flood fill
+
+**Best For:** Writing Battlesnake bots in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/ispringle/cl-battlesnake)
 
@@ -42735,6 +43328,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Feature-rich game framework for Common Lisp.
 
+**Why Use It:**
+- **Game Framework**: Experimental game engine written in Common Lisp
+- **Modular**: Modules cover foundations, host, resources, graphics, audio, physics, text, 2D GUI and distribution
+- **Graphics**: OpenGL-driven rendering with shared shader libraries, vertex array objects, GPU buffers and framebuffers
+- **Physics**: 2D and 3D rigid body physics with collision detection
+- **Distribution**: Utilities for dumping images, creating executables and packing assets and foreign dependencies
+
+**Best For:** Building games in Common Lisp on the bodge framework.
+
+**Note:** Described as experimental.
+
 **Upstream:** [Project source](https://github.com/borodust/cl-bodge)
 
 **ocicl recipes:** [cl-bodge](https://github.com/ocicl/cl-bodge/blob/master/README.org)
@@ -42747,6 +43351,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Builds Homebrew formulas for Common Lisp applications.
 
+**Why Use It:**
+- **Homebrew Formulas**: Generates Homebrew formulas for Common Lisp applications
+- **Complete Formulas**: Can generate a complete formula, not just a dependency list
+- **Any ASDF System**: Works for any ASDF system whose dependencies are on Quicklisp
+- **CI Friendly**: Has a command line interface for generating formulas automatically in CI
+
+**Best For:** Distributing Common Lisp command line applications to macOS users via Homebrew.
+
+**Note:** Uses SBCL and targets command line apps; GUI apps are untested.
+
 **Upstream:** [Project source](https://github.com/40ants/cl-brewer)
 
 **ocicl recipes:** [cl-brewer](https://github.com/ocicl/cl-brewer/blob/master/README.org)
@@ -42758,6 +43372,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-brotli`
 
 **Purpose:** Cl-brotli is a library with Common Lisp bindings for the brotli compression library, providing Gray-stream-based compression and decompression.
+
+**Why Use It:**
+- **Brotli Bindings**: Common Lisp bindings for the brotli compression library
+- **Gray Streams**: Compression and decompression through Gray streams
+- **cl-zstd Style**: File structure, class design and API naming follow cl-zstd
+- **SSE Backend**: Used as the brotli backend in datastar-cl
+
+**Best For:** Brotli-compressing or decompressing streams from Lisp, particularly for readers familiar with cl-zstd.
+
+**Note:** Functional but not thoroughly tested.
 
 **Upstream:** [Project source](https://codeberg.org/fsm/cl-brotli)
 
@@ -42772,6 +43396,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-bunny`
 
 **Purpose:** AMQP client library for Common Lisp, compatible with RabbitMQ.
+
+**Why Use It:**
+- **RabbitMQ Client**: AMQP client for RabbitMQ
+- **Inspired By**: Based on IOLib and inspired by Ruby's bunny and Python's pika
+- **Macro API**: `with-connection` and `with-channel` wrap connections and channels, with `queue.declare` and `subscribe`
+
+**Best For:** Talking to RabbitMQ from Common Lisp.
+
+**Note:** Examples assume RabbitMQ on localhost with the `guest` user.
 
 **Upstream:** [Project source](https://github.com/cl-rabbit/cl-bunny)
 
@@ -42809,6 +43442,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp bindings for the Capstone disassembler.
 
+**Why Use It:**
+- **Capstone Bindings**: Bindings to the Capstone disassembler, version 4
+- **Raw API**: The `CAPSTONE` package gives raw access to the C API
+- **CLOS Interface**: `CAPSTONE/CLOS` offers a Lispier interface with `capstone-engine` and `disasm`
+- **Iteration**: `disasm-iter` iterates over disassembled instructions
+
+**Best For:** Disassembling machine code from Lisp.
+
 **Upstream:** [Project source](https://github.com/GrammaTech/cl-capstone)
 
 **ocicl recipes:** [cl-capstone](https://github.com/ocicl/cl-capstone/blob/master/README.org)
@@ -42821,6 +43462,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** C2FFI based wrapper for CBLAS.
 
+**Why Use It:**
+- **CBLAS Bindings**: Wrapper for CBLAS generated with c2ffi and cl-autowrap
+- **Layout Parameter**: Matrix functions take a LAYOUT argument allowing row-major or column-major matrices
+- **No WORK Arguments**: Avoids the WORK parameters of several high-level FORTRAN BLAS functions
+- **Array Friendly**: Pointer arguments map naturally to displaced arrays used by numcl and dense-numericals
+
+**Best For:** Calling BLAS routines from Lisp for numeric code, especially with numcl.
+
+**Note:** OpenBLAS is the recommended installation.
+
 **Upstream:** [Project source](https://github.com/digikar99/cl-cblas)
 
 **ocicl recipes:** [cl-cblas](https://github.com/ocicl/cl-cblas/blob/master/README.org)
@@ -42832,6 +43483,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `cl-cdp`, `cl-cdp/codegen`
 
 **Purpose:** A Common Lisp library to interact with Chrome using the Developer Tools Protocol.
+
+**Why Use It:**
+- **Chrome DevTools Protocol**: Client for CDP, auto-generated from the official protocol specification
+- **Full Coverage**: Covers all 54 CDP domains
+- **Sync and Async**: Commands can be sent synchronously or asynchronously
+- **Events**: `add-event-handler`, `wait-for-event` and `collecting-events` handle browser events
+- **Lisp Names**: `Page.navigate` becomes `cdp/page:navigate`
+
+**Best For:** Driving Chrome from Lisp for automation and inspection.
+
+**Note:** Early alpha; the WebSocket transport needs `websocket-driver` or an equivalent chosen at load time.
 
 **Upstream:** [Project source](https://github.com/SkyWriter/cl-cdp)
 
@@ -42847,6 +43509,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A cost-bounded Common Expression Language (CEL) compiler and evaluator for Common Lisp.
 
+**Why Use It:**
+- **CEL Evaluator**: Compiler and evaluator for the Common Expression Language
+- **Compile Once**: Compiles expressions once and checks declared variables and function overloads
+- **Cost Limit**: Evaluates against caller-owned bindings with a deterministic cost limit
+- **Built-in Library**: Includes strings, regular expressions, lists, sets, timestamps, durations, IP addresses, CIDRs and semantic versions
+
+**Best For:** Evaluating user-supplied CEL expressions under bounded cost.
+
+**Note:** Depends on cl-re2.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-cel)
 
 **ocicl recipes:** [cl-cel](https://github.com/ocicl/cl-cel/blob/main/README.org)
@@ -42861,6 +43533,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Lisp wrapper to the libcerf library for complex error functions.
 
+**Why Use It:**
+- **libcerf Wrapper**: Front-end to libcerf for complex error functions
+- **Two Layers**: `cl-cerf-cffi` is the CFFI layer and `cl-cerf` is the Lisp wrapper
+- **Real or Complex**: Generic functions accept real or complex arguments, as in `erf` and `faddeeva-w`
+
+**Best For:** Numerical code needing the complex error function family.
+
 **Upstream:** [Project source](https://github.com/ghollisjr/cl-cerf)
 
 **ocicl recipes:** [cl-cerf](https://github.com/ocicl/cl-cerf/blob/master/README.org)
@@ -42873,6 +43552,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Cl-cffi-gtk4 is a Lisp binding to the GTK4 library.
 
+**Why Use It:**
+- **GTK 4 Binding**: Lisp binding to the GTK 4 GUI library
+- **GTK 3 Replacement**: Replaces the deprecated `cl-cffi-gtk3`
+- **Build Info**: `gtk:cl-cffi-gtk-build-info` reports library and system versions
+
+**Best For:** Building GTK 4 graphical applications in Common Lisp.
+
+**Note:** Developed with SBCL on Ubuntu; also reported to run on Windows.
+
 **Upstream:** [Project source](https://github.com/crategus/cl-cffi-gtk4)
 
 **ocicl recipes:** [cl-cffi-gtk4](https://github.com/ocicl/cl-cffi-gtk4/blob/master/README.org)
@@ -42884,6 +43572,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-clsparse`
 
 **Purpose:** Common Lisp bindings for clSPARSE.
+
+**Why Use It:**
+- **clSPARSE Bindings**: Common Lisp bindings for clSPARSE
+- **Tests**: Test suite runs with rove
+
+**Best For:** Calling clSPARSE sparse linear algebra routines from Lisp.
+
+**Note:** Requires clSPARSE 0.10.2.0; verified on Ubuntu 18.04 with SBCL 1.4.14.
 
 **Upstream:** [Project source](https://github.com/gos-k/cl-clsparse)
 
@@ -42910,6 +43606,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-commonmark-gfm`
 
 **Purpose:** Common Lisp bindings to cmark-gfm, GitHub's Markdown parser. Renders Markdown to HTML, an HTML tree or plain text, and parses it to an AST.
+
+**Why Use It:**
+- **cmark-gfm Binding**: Binds cmark-gfm, GitHub's Markdown parser, for SBCL, CCL and ECL
+- **Output Forms**: Renders to HTML, an HTML tree or plain text
+- **AST**: Parses Markdown into an AST you can read and walk
+- **Safe by Default**: Raw HTML becomes a comment, dangerous URLs are blanked, and size limits guard against crash-inducing documents
+
+**Best For:** Rendering or parsing GitHub Flavored Markdown in Lisp.
+
+**Note:** Needs exactly cmark-gfm 0.29.0.gfm.13.
 
 **Upstream:** [Project source](https://github.com/Kiyomi-Computation-Systems/cl-commonmark-gfm/archive/refs/tags/v0.1.0.tar.gz)
 
@@ -42947,6 +43653,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Timezone-correct cron expression parsing and scheduling (next/most-recent) for Common Lisp.
 
+**Why Use It:**
+- **Cron Parsing**: Parses five-field expressions with lists, ranges, steps, and month and weekday names
+- **Macros**: Supports `@yearly`, `@monthly`, `@weekly`, `@daily`, `@hourly` and `@every`
+- **Next and Previous**: Finds the next or the most recent matching instant
+- **Time Zones**: Reads named zones from TZif v1/v2/v3 files, including recurring POSIX rules
+- **RFC 3339**: Formats times with the correct offset at a given instant
+- **Input Errors**: Signals a dedicated `invalid-cron-schedule` condition
+
+**Best For:** Scheduling code that must handle daylight-saving transitions and missed runs correctly.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-cronexpr)
 
 **ocicl recipes:** [cl-cronexpr](https://github.com/ocicl/cl-cronexpr/blob/main/README.org)
@@ -42960,6 +43676,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-dasl`
 
 **Purpose:** A Common Lisp based implementation of DASL (Data-Addressed Structures & Links), a subset of IPLD for IPFS.
+
+**Why Use It:**
+- **DASL**: Implements DASL, a subset of IPLD, the IPFS data model layer
+- **CID Tools**: Provides a CID generator and CID converter
+- **DRISL Codec**: Includes a DRISL (dCBOR42) encoder and decoder
+- **CBOR Base**: Based on the cbor.lisp encoder/decoder
+
+**Best For:** Working with content-addressed DASL and IPLD data from Lisp.
+
+**Note:** The README says it currently provides only CID tools and the DRISL codec.
 
 **Upstream:** [Project source](https://gitlab.chise.org/CHISE/cl-dasl)
 
@@ -42987,6 +43713,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp bindings for DevIL.
 
+**Why Use It:**
+- **DevIL Bindings**: Direct bindings to the DevIL image library's C API
+- **Utility Wrappers**: Includes some utility functions that wrap the C API
+- **Quicklisp Install**: Installable through Quicklisp, with DevIL's dynamic libraries made visible to CFFI
+
+**Best For:** Loading and manipulating images through DevIL from Lisp.
+
 **Upstream:** [Project source](https://github.com/zkat/cl-devil)
 
 **ocicl recipes:** [cl-devil](https://github.com/ocicl/cl-devil/blob/master/README.org)
@@ -42998,6 +43731,18 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-dns-proxy`
 
 **Purpose:** A bounded caching DNS proxy with UDP and TCP listeners.
+
+**Why Use It:**
+- **Caching Proxy**: Small caching DNS proxy for SBCL serving UDP and TCP on the same port
+- **Local Answers**: Caller-provided authoritative answers, with everything else forwarded
+- **Bounded Cache**: Thread-safe positive and negative response caches with transaction-ID replacement and TTL aging
+- **Conditional Forwarding**: Longest-suffix forwarding rules
+- **Failure Containment**: Bounded retry across upstreams and SERVFAIL conversion keep the listener available
+- **Metrics**: Process-local Prometheus text metrics
+
+**Best For:** Applications that embed a resolver for local names, split DNS or controlled forwarding.
+
+**Note:** Targets SBCL.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-dns-proxy)
 
@@ -43027,6 +43772,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A pure Common Lisp implementation of Lawrence Philips’ Double Metaphone phonetic encoding algorithm.
 
+**Why Use It:**
+- **Phonetic Keys**: Encodes words by how they sound and returns primary and secondary keys
+- **Reference Compatible**: Aims for complete compatibility with the reference C version, tested with over a hundred English homophone pairs
+- **No Dependencies**: Needs only ANSI Common Lisp
+- **Use Cases**: README lists fuzzy matching, deduplication, record linkage and genealogy research
+
+**Best For:** Fuzzy matching of English names and words by pronunciation.
+
 **Upstream:** [Project source](https://github.com/dancamper/cl-double-metaphone)
 
 **ocicl recipes:** [cl-double-metaphone](https://github.com/ocicl/cl-double-metaphone/blob/master/README.org)
@@ -43055,6 +43808,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp library for reading and writing Excel (.xlsx) and LibreOffice (.ods) spreadsheets.
 
+**Why Use It:**
+- **XLSX and ODS**: Reads and writes Excel `.xlsx` and LibreOffice `.ods` files
+- **Unified API**: `read-file` and `write-file` handle both formats
+- **Format Detection**: Inspects internal ZIP markers instead of file extensions
+- **Rich Text**: Parses cells with mixed formatting such as bold, italic and colors
+- **Large Files**: Supports eager (DOM) and lazy streaming reading
+- **Successor**: Extends cl-xlsx, which was read-only, with writing support
+
+**Best For:** Reading and writing spreadsheets in Common Lisp.
+
 **Upstream:** [Project source](https://github.com/gwangjinkim/cl-excel)
 
 **ocicl recipes:** [cl-excel](https://github.com/ocicl/cl-excel/blob/main/README.org)
@@ -43069,6 +43832,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Factoring numbers in Common Lisp.
 
+**Why Use It:**
+- **Factor Function**: `factor` returns a list of primes whose product is the input
+- **Algorithms**: Trial division, Pollard's Rho, Brent's cycle and a hypercubic polynomial quadratic sieve
+- **Direct Access**: Specific methods are in the `cl-factoring-algorithms` package
+
+**Best For:** Experimenting with integer factorization algorithms.
+
+**Note:** The README says time complexities are exponential.
+
 **Upstream:** [Project source](https://github.com/smithzvk/cl-factoring)
 
 **ocicl recipes:** [cl-factoring](https://github.com/ocicl/cl-factoring/blob/master/README.org)
@@ -43080,6 +43852,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-fam`
 
 **Purpose:** FAM (File Access Monitor) API wrapper for Common Lisp, works with both fam and gamin.
+
+**Why Use It:**
+- **File Monitoring**: Wraps the FAM API to watch directories for changes
+- **fam or gamin**: Works with both fam and gamin
+- **Event Loop**: `fam-pending-p` and `fam-next-event` read events such as `:fam-exists`
+- **Multiple Requests**: Several monitoring requests can run at once, distinguished by request object
+
+**Best For:** Watching file system changes on Linux through fam or gamin.
+
+**Note:** Requires fam or gamin and its development header; the README recommends gamin.
 
 **Upstream:** [Project source](https://github.com/7max/cl-fam)
 
@@ -43093,6 +43875,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Generic Version of SB-FastCGI, runs on mostly Common Lisp implementations.
 
+**Why Use It:**
+- **FastCGI Server**: Generic version of SB-FastCGI with the same API
+- **Implementations**: Supports SBCL, CMUCL, CLISP, Clozure CL, LispWorks and ECL
+- **Dependencies**: Depends on cffi and usocket
+
+**Best For:** Serving FastCGI applications from non-SBCL implementations.
+
+**Note:** No unix-domain socket or multithreaded server; the README recommends SB-FastCGI on SBCL.
+
 **Upstream:** [Project source](https://github.com/KDr2/cl-fastcgi)
 
 **ocicl recipes:** [cl-fastcgi](https://github.com/ocicl/cl-fastcgi/blob/master/README.org)
@@ -43104,6 +43895,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-fbclient`
 
 **Purpose:** Common Lisp library for working with firebird databases.
+
+**Why Use It:**
+- **Firebird Access**: Classes and methods for working with Firebird databases
+- **Core Classes**: `fb-database`, `fb-transaction`, `fb-statement` and `fb-error`
+- **Auto Transactions**: Query helpers create, start and commit transactions automatically
+- **SQL Types**: Supports float, double, integer, decimal, varchar, timestamp and BLOB
+
+**Best For:** Querying Firebird databases from Common Lisp.
 
 **Upstream:** [Project source](https://github.com/klimenko-serj/cl-fbclient)
 
@@ -43128,6 +43927,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-fluidinfo`
 
 **Purpose:** Common Lisp client for the FluidDB/Fluidinfo database.
+
+**Why Use It:**
+- **Fluidinfo Client**: Accesses the Fluidinfo FluidDB service from Common Lisp
+- **Dependencies**: Builds on Drakma, cl-json, flexi-streams, bordeaux-threads and split-sequence
+- **Test Suite**: Includes the beginnings of tests written with Lift
+
+**Best For:** Developers experimenting with the Fluidinfo service from SBCL.
+
+**Note:** Work in progress, expect breaking changes, and only SBCL is supported.
 
 **Upstream:** [Project source](https://github.com/hdurer/cl-fluiddb)
 
@@ -43167,6 +43975,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Lock-free concurrency primitives, written in pure Common Lisp.
 
+**Why Use It:**
+- **Lock-Free Queues**: Provides thread-safe, lock-free queues in three types for different concurrency patterns
+- **Batch Operations**: Offers batch push and pop operations for bulk throughput
+- **Single-Threaded Mode**: Includes an optimization mode for single-threaded use
+- **Cross-Platform**: Works on Linux, macOS and Windows
+- **Benchmarks**: README includes benchmark tables and a Docker and Jenkins testing and benchmarking pipeline
+
+**Best For:** Multi-threaded programs that need lock-free queues between producer and consumer threads.
+
+**Note:** README says it is not yet available in Quicklisp; clone it into local-projects.
+
 **Upstream:** [Project source](https://github.com/ItsMeForLua/cl-freelock)
 
 **ocicl recipes:** [cl-freelock](https://github.com/ocicl/cl-freelock/blob/master/README.org)
@@ -43195,6 +44014,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common lisp libraries to search for genes of interest in HG18 or HG19.
 
+**Why Use It:**
+- **Local Gene Lookup**: Searches UCSC gene information from a local database
+- **Name Queries**: `query-gene-by-name` looks up one or more genes by name
+- **Range Queries**: `query-gene-by-range` finds genes in a chromosome region with `:chr`, `:start` and `:stop`
+- **SQLite Backend**: Uses an sqlite database, hg18 in the README
+
+**Best For:** Looking up UCSC gene records by name or genomic location without network access.
+
+**Note:** README says API-based UCSC access is planned and the hg19 database is not yet available.
+
 **Upstream:** [Project source](https://github.com/TheDarkTrumpet/cl-gene-searcher)
 
 **ocicl recipes:** [cl-gene-searcher](https://github.com/ocicl/cl-gene-searcher/blob/master/README.org)
@@ -43206,6 +44035,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-generic-arithmetic`
 
 **Purpose:** Generic arithmetic operators for Common Lisp.
+
+**Why Use It:**
+- **CLOS-ified Operators**: Arithmetic and numeric functions such as `+`, `max`, `cos` and `sqrt` become generic functions
+- **Alternative Packages**: Provided as packages like `CL/GA` and `CL/GA-USER` that replace the standard ones
+- **Custom Types**: Define methods like `binary-+` to make `+` work on strings or other types
+- **Extensible Functions**: Methods on `abs` and similar functions can be defined for your own types
+
+**Best For:** Code that wants to overload standard arithmetic operators for user-defined types.
+
+**Note:** Operators with `&rest` arguments need nullary, unary and binary methods defined; depends on CONDUIT-PACKAGES.
 
 **Upstream:** [Project source](https://github.com/stylewarning/cl-generic-arithmetic)
 
@@ -43219,6 +44058,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp geocoding library.
 
+**Why Use It:**
+- **Forward Geocoding**: `place-to-location` turns an address or place name into latitude and longitude
+- **Reverse Geocoding**: `location-to-place` turns coordinates back into a place name
+- **Distance Calculation**: `distance-between` computes the distance between two locations
+- **Low-Level API**: `make-location` builds locations from explicit latitude and longitude
+
+**Best For:** Programs that need to convert between addresses and coordinates.
+
+**Note:** Set `cl-geocode:*default-key*` before use, as shown in the README examples.
+
 **Upstream:** [Project source](https://github.com/e40/cl-geocode)
 
 **ocicl recipes:** [cl-geocode](https://github.com/ocicl/cl-geocode/blob/master/README.org)
@@ -43231,6 +44080,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Wrapper around libGeoIP.
 
+**Why Use It:**
+- **Country Lookup**: `get-country-code` returns the country code for an IP string, or NIL if not found
+- **IPv4 and IPv6**: Opens separate IPv4 and IPv6 databases with `open-databases`
+- **libGeoIP Wrapper**: Simple CFFI wrapper around basic libGeoIP functionality
+
+**Best For:** Looking up the country of an IP address using local GeoIP databases.
+
+**Note:** Tested only under SBCL on Linux x64; implements only the functionality the author needed.
+
 **Upstream:** [Project source](https://github.com/dasuxullebt/cl-geoip)
 
 **ocicl recipes:** [cl-geoip](https://github.com/ocicl/cl-geoip/blob/master/README.org)
@@ -43242,6 +44100,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-geos`
 
 **Purpose:** Common Lisp bindings to GEOS.
+
+**Why Use It:**
+- **Geometric Objects**: Create points, lines, rings, polygons and similar objects
+- **Spatial Queries**: Query for intersections, area, centroid and so on
+- **GEOS Bindings**: Wraps most of the GEOS API for I/O, predicates and topology
+
+**Best For:** Common Lisp programs doing geometric and spatial operations backed by GEOS.
+
+**Note:** Requires the GEOS library and is in beta; it exports `INTERSECTION` and `UNION`, which conflict with CL symbols and need shadowing.
 
 **Upstream:** [Project source](https://github.com/daewok/cl-geos)
 
@@ -43278,6 +44145,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-inix`
 
 **Purpose:** A flexible library for .INI/.conf file parsing.
+
+**Why Use It:**
+- **Configurable Keys**: Convert keys to keywords, strings, symbols or via a custom function
+- **Arbitrary Names**: Supports arbitrary section and key names
+- **Output Formats**: Returns an alist by default or a hash table with `:format :hash-table`
+- **Safe Defaults**: Aims for defaults that do not break anything
+
+**Best For:** Reading .ini and .conf files such as `.gitconfig` when you need control over key and output formats.
 
 **Upstream:** [Project source](https://codeberg.org/aartaka/cl-inix)
 
@@ -43329,6 +44204,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp implementation of JSON Schema.
 
+**Why Use It:**
+- **JSON Schema**: Implements JSON Schema draft 2020-12
+- **Parsing**: `cl-jschema:parse` accepts a string, a stream or previously parsed JSON
+- **Parse Options**: Keyword arguments such as `allow-comments` and `allow-trailing-comma`
+- **Schema Registry**: Registers schemas by their root `$id`
+
+**Best For:** Validating JSON data against JSON Schema in Common Lisp.
+
+**Note:** Only supports draft 2020-12, values parsed by `com.inuoe.jzon:parse`, and does not fetch schemas from the web.
+
 **Upstream:** [Project source](https://github.com/MauDagos/cl-jschema)
 
 **ocicl recipes:** [cl-jschema](https://github.com/ocicl/cl-jschema/blob/main/README.org)
@@ -43365,6 +44250,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Interface to Velleman's K8055D USB kit.
 
+**Why Use It:**
+- **Digital and Analog I/O**: Read inputs and set outputs with `digital`, `analog`, `analogf` and `analogv`
+- **Counters**: `counter` and `reset-counter` access the board counters
+- **Voltage Mapping**: Adjust the default voltage mapping with the `voltage` accessor
+- **Bundled Driver**: Includes the K8055 driver library for x86-64 and ARM
+
+**Best For:** Controlling a Velleman K8055 USB experiment board from Lisp.
+
+**Note:** Uses the K8055 Linux driver and needs udev rules installed to run without administrator privileges.
+
 **Upstream:** [Project source](https://codeberg.org/shinmera/cl-k8055)
 
 **ocicl recipes:** [cl-k8055](https://github.com/ocicl/cl-k8055/blob/master/README.org)
@@ -43377,6 +44272,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** CFFI interface to Kyoto Cabinet.
 
+**Why Use It:**
+- **Key-Value Access**: `dbm-put`, `dbm-get` and `dbm-remove` store, fetch and delete records
+- **Iteration**: `iter-open`, `iter-first` and `iter-next` walk over records
+- **Key Types**: Keys can be strings or integers, and values can be octet vectors
+- **Put Modes**: `dbm-put` takes a `:mode` such as `:keep` or `:replace`
+
+**Best For:** Using Kyoto Cabinet database files from Common Lisp.
+
+**Note:** Tests need Kyoto Cabinet, SBCL and Quicklisp; README advises running tests in their own process.
+
 **Upstream:** [Project source](https://github.com/kraison/cl-kyoto-cabinet)
 
 **ocicl recipes:** [cl-kyoto-cabinet](https://github.com/ocicl/cl-kyoto-cabinet/blob/master/README.org)
@@ -43388,6 +44293,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `cl-lastfm-test`, `cl-lastfm`
 
 **Purpose:** A Common Lisp wrapper around Last.fm 2.0 web service.
+
+**Why Use It:**
+- **Last.fm Wrapper**: Wraps the Last.fm 2.0 web service
+- **API Coverage**: README checklist marks implemented methods such as `artist.getInfo`, `album.search` and `artist.getTopAlbums`
+- **API Key**: Requests take a Last.fm API key
+
+**Best For:** Fetching artist, album and other music data from Last.fm.
+
+**Note:** Only part of the Last.fm API is implemented; the README marks the rest unchecked.
 
 **Upstream:** [Project source](https://github.com/nlamirault/cl-lastfm)
 
@@ -43415,6 +44329,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp bindings for libiio.
 
+**Why Use It:**
+- **Complete Bindings**: CFFI bindings for Analog Devices libiio v0.18
+- **Consistent Errors**: All functions return NIL plus an error code and message on failure
+- **Extra Helpers**: Exports extra functions not in libiio, such as `iio-channel-get-type`
+
+**Best For:** Accessing Industrial I/O devices through libiio from Lisp.
+
+**Note:** Needs `libiio.so.0.18` installed.
+
 **Upstream:** [Project source](https://github.com/mihaiolteanu/cl-libiio)
 
 **ocicl recipes:** [cl-libiio](https://github.com/ocicl/cl-libiio/blob/master/README.org)
@@ -43427,6 +44350,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp wrapper for libinput.
 
+**Why Use It:**
+- **libinput Interface**: Common Lisp interface to libinput, the input device library for Wayland compositors
+- **Event Handling**: Query event types and read keyboard and pointer events
+- **Origin**: Developed mainly in support of the ulubis compositor
+
+**Best For:** Reading keyboard and pointer input in a Lisp Wayland compositor.
+
+**Note:** Feature incomplete; requires libinput.
+
 **Upstream:** [Project source](https://github.com/malcolmstill/cl-libinput)
 
 **ocicl recipes:** [cl-libinput](https://github.com/ocicl/cl-libinput/blob/master/README.org)
@@ -43438,6 +44370,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-libpuzzle`
 
 **Purpose:** Libpuzzle binding for Common Lisp.
+
+**Why Use It:**
+- **FFI Interface**: Provides the libpuzzle FFI interface
+- **Convenience Macro**: `with-context-cvecs` sets up and frees the context and vectors for you
+- **Distance Comparison**: `puzzle-vector-normalized-distance` compares two vectors filled from files
+
+**Best For:** Using libpuzzle from Common Lisp to compare files.
 
 **Upstream:** [Project source](https://github.com/pocket7878/cl-libpuzzle)
 
@@ -43463,6 +44402,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp bindings to libusb-0.1.
 
+**Why Use It:**
+- **Two Systems**: `libusb-ffi` is a lispified FFI and `cl-libusb` is an easier interface
+- **Static Vectors**: Buffers are unsigned-byte static vectors
+- **Bulk and Interrupt**: Includes `usb-bulk-write`, `usb-interrupt-write` and matching read functions
+
+**Best For:** Talking to USB devices through libusb-0.1 from Lisp.
+
+**Note:** Not complete but should be usable; static vectors must be freed with `free-static-vector`.
+
 **Upstream:** [Project source](https://github.com/soemraws/cl-libusb)
 
 **ocicl recipes:** [cl-libusb](https://github.com/ocicl/cl-libusb/blob/master/README.org)
@@ -43474,6 +44422,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-llm-provider`
 
 **Purpose:** Easy interface to connect with multiple LLM providers.
+
+**Why Use It:**
+- **Single Interface**: One `complete` and `embedding` call works across providers
+- **Many Providers**: Anthropic, OpenAI, Gemini, Ollama, OpenRouter, Groq and any OpenAI-compatible API
+- **Tool Calling**: Define tools once and they work across provider formats
+- **Error Conditions**: Uses conditions with intent annotations so agents have recovery options
+
+**Best For:** Common Lisp programs that need to call multiple LLM providers through one API.
+
+**Note:** README states it was designed by its author and implemented by Claude.
 
 **Upstream:** [Project source](https://github.com/quasi/cl-llm-provider)
 
@@ -43489,6 +44447,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A simple Common Lisp testing framework that focuses on usability and great reporting.
 
+**Why Use It:**
+- **CLOS Protocol**: Based on a simple CLOS protocol that is easy to extend
+- **Reporting**: Focuses on usability and great reporting, including an HTML report
+- **Multiple Implementations**: CI-tested on SBCL, ABCL and ECL
+
+**Best For:** Testing Common Lisp code when you want readable reports.
+
+**Note:** CLISP is unsupported; the HTML report needs Java.
+
 **Upstream:** [Project source](https://github.com/renatoathaydes/cl-lustre-tests)
 
 **ocicl recipes:** [cl-lustre-tests](https://github.com/ocicl/cl-lustre-tests/blob/main/README.org)
@@ -43503,6 +44470,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Parses and matches browser extension URL match patterns.
 
+**Why Use It:**
+- **Match Patterns**: Parses browser extension match patterns such as `*://*/*`
+- **URL Matching**: `match` checks a URL against a parsed pattern
+- **Error Reporting**: Signals `malformed-pattern` with an explanation
+- **Web Engine Interop**: README suggests lightweight URL matching or interop with engines like WebKit
+
+**Best For:** Matching URLs against WebExtensions-style patterns.
+
 **Upstream:** [Project source](https://codeberg.org/aartaka/cl-match-patterns)
 
 **ocicl recipes:** [cl-match-patterns](https://github.com/ocicl/cl-match-patterns/blob/master/README.org)
@@ -43516,6 +44491,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-mcp`
 
 **Purpose:** Model Context Protocol server for Common Lisp.
+
+**Why Use It:**
+- **MCP Server**: JSON-RPC 2.0 over stdio, TCP and HTTP
+- **REPL Evaluation**: Evaluate forms and inspect results with structured error context
+- **Sandboxed Files**: File operations limited to the project root and ASDF source directories
+- **Structure-Aware Editing**: Replace, insert and patch top-level forms using Eclector CST parsing
+- **Code Intelligence**: Symbol lookup, callers and CLOS class and method introspection
+
+**Best For:** Letting AI agents work with a running Common Lisp environment.
 
 **Upstream:** [Project source](https://github.com/cl-ai-project/cl-mcp)
 
@@ -43550,6 +44534,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Usable wrapper over the Olm C bindings.
 
+**Why Use It:**
+- **Olm Wrapper**: Usable wrapper over the Olm and Megolm encryption library used by Matrix
+- **Class Interface**: Classes such as `account` and `session`, with `make-account`
+- **Key Operations**: Functions like `identity-keys` and `generate-one-time-keys`
+- **Test Suite**: Includes 71 tests
+
+**Best For:** Matrix clients in Lisp that need Olm and Megolm encryption.
+
+**Note:** Call `(cleanup <object>)` on instances when done or memory will not be freed.
+
 **Upstream:** [Project source](https://github.com/K1D77A/cl-megolm)
 
 **ocicl recipes:** [cl-megolm](https://github.com/ocicl/cl-megolm/blob/master/README.org)
@@ -43561,6 +44555,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-minifloats`
 
 **Purpose:** Minifloats (minifloat < single-float) support for Common Lisp.
+
+**Why Use It:**
+- **Minifloat Conversion**: Converts between CL single floats and 8-, 6-, 4-, 3- and 2-bit float formats
+- **Experimental**: README describes it as an experiment
+
+**Best For:** Experimenting with sub-16-bit floating point formats.
+
+**Note:** Only conversion is supported and it requires float-features.
 
 **Upstream:** [Project source](https://codeberg.org/aartaka/cl-minifloats)
 
@@ -43576,6 +44578,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Lisp interface to mongo db.
 
+**Why Use It:**
+- **Document Operations**: Insert, update and delete documents
+- **Querying**: Indexing and searching using regexes
+- **Map-Reduce**: Supports JavaScript in the REPL for MongoDB map-reduce
+- **Threaded Queries**: `do-query` uses multithreading to process batch results during a query
+
+**Best For:** Working with MongoDB documents from the Lisp REPL.
+
+**Note:** Not a full driver yet; GridFS is not implemented.
+
 **Upstream:** [Project source](https://github.com/fons/cl-mongo)
 
 **ocicl recipes:** [cl-mongo](https://github.com/ocicl/cl-mongo/blob/master/README.org)
@@ -43587,6 +44599,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-morse`
 
 **Purpose:** Encodes and decodes Morse code.
+
+**Why Use It:**
+- **Two-Way Translation**: Translates text to Morse code and back, ignoring case
+- **Slash Separators**: Letters end with `/`, a space is `/` and a full stop is `//`
+- **Error Restart**: Signals an error on unknown characters and provides a restart to continue with the next one
+
+**Best For:** Simple text to Morse code conversion.
+
+**Note:** Version 0.1.0 supports only letters, spaces and a full stop.
 
 **Upstream:** [Project source](https://github.com/em7/cl-morse)
 
@@ -43602,6 +44623,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** MPI bindings for Common Lisp with many useful extras.
 
+**Why Use It:**
+- **MPI Bindings**: Convenient CFFI bindings for the Message Passing Interface
+- **No Raw Pointers**: Spares the programmer raw memory pointers and mandatory C arguments
+- **Tested MPI Variants**: Tested with MPICH, MPICH2, IntelMPI and Open MPI
+- **Static Binaries**: README describes deploying applications as statically linked binaries
+
+**Best For:** Writing parallel high-performance computing programs in Lisp that communicate between MPI ranks.
+
+**Note:** Programs must be launched with `mpirun` or `mpiexec`.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/cl-mpi)
 
 **ocicl recipes:** [cl-mpi](https://github.com/ocicl/cl-mpi/blob/master/README.org)
@@ -43613,6 +44644,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-muth`
 
 **Purpose:** Multithreading utilities for Common Lisp.
+
+**Why Use It:**
+- **Thread Pool**: Simple conventional thread pool
+- **Blocking Queue**: Queue with thread-blocking reads and writes
+- **Scheduler**: Schedules tasks at a given time or at intervals
+- **Sync Primitives**: Includes `latch`, `guarded-reference` and `spin-lock`
+- **Atomic Counter**: Thread-safe counter with atomic increment and decrement
+
+**Best For:** Multithreaded programs that need small concurrency building blocks in one library.
+
+**Note:** `atomic-counter` and `spin-lock` are efficient only on SBCL and CCL and fall back to blocking operations elsewhere.
 
 **Upstream:** [Project source](https://github.com/borodust/cl-muth)
 
@@ -43661,6 +44703,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A library to generate Minecraft bedrock NBT files.
 
+**Why Use It:**
+- **Tag Types**: Provides tags for bytes, shorts, integers, longs, floats, doubles, strings, lists and compounds
+- **Serialization**: `serialize-tags` writes a tag tree to a file
+- **Bedrock Format**: Targets Minecraft Bedrock NBT files
+
+**Best For:** Generating Minecraft Bedrock NBT files from Lisp.
+
 **Upstream:** [Project source](https://github.com/myonX/cl-nbt)
 
 **ocicl recipes:** [cl-nbt](https://github.com/ocicl/cl-nbt/blob/main/README.org)
@@ -43674,6 +44723,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-neo4j`
 
 **Purpose:** Common Lisp client for the Neo4j graph database.
+
+**Why Use It:**
+- **Thin REST Wrapper**: `cl-neo4j` wraps the Neo4j REST API and returns alists
+- **Lispy Wrapper**: `cl-neo4j-wrapper` offers a higher-level interface
+- **Test Suite**: Run with `cl-neo4j.tests:run-all-tests`
+
+**Best For:** Talking to a Neo4j graph database from Lisp.
+
+**Note:** Tests may corrupt data, so run them against a fresh database.
 
 **Upstream:** [Project source](https://github.com/kraison/cl-neo4j)
 
@@ -43689,6 +44747,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp NLP toolset.
 
+**Why Use It:**
+- **NLP Pipelines**: Aims to support constructing arbitrary NLP pipelines
+- **Utility Layer**: Tools for preparing text and corpora, basic language modelling and machine learning training algorithms
+- **Treebank Access**: Provides easy access to treebanks
+- **Teaching Goal**: Intended as a framework for teaching NLP concepts
+
+**Best For:** Contributors and researchers experimenting with NLP in Common Lisp.
+
+**Note:** Not production-ready; the README warns to expect bleeding-edge instability.
+
 **Upstream:** [Project source](https://github.com/vseloved/cl-nlp)
 
 **ocicl recipes:** [cl-nlp](https://github.com/ocicl/cl-nlp/blob/master/README.org)
@@ -43700,6 +44768,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `nst-mop-utils`, `mnst-relay`, `comp-set`, `masdfnst`, `nst`, `asdf-nst`
 
 **Purpose:** Unit testing for Common Lisp.
+
+**Why Use It:**
+- **Fixtures**: Supports test fixture data with stateful setup and cleanup
+- **Test Groups**: Groups tests together
+- **Runtime Interface**: Includes a runtime system for running and inspecting tests
+- **ASDF Integration**: Has a manual section on integration with ASDF
+- **Sampled Invariants**: Can test invariants against sampled data
+
+**Best For:** Unit testing Common Lisp code with fixtures and grouped tests.
 
 **Upstream:** [Project source](https://github.com/jphmrst/cl-nst)
 
@@ -43724,6 +44801,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `opendaq`
 
 **Purpose:** Cl-opendaq wraps the openDAQ API allowing you to interact with data acquisition devices from lisp.
+
+**Why Use It:**
+- **openDAQ Bindings**: Interact with openDAQ data acquisition devices from Lisp
+- **Native Binaries**: Prebuilt binaries for x64 Linux, x64 Windows and ARM macOS download automatically on first load
+- **Device Access**: Discover devices, set properties and read samples with a stream reader
+- **Simulator Device**: Quickstart reads from a `daqref://` reference device
+
+**Best For:** Reading data from openDAQ devices in Lisp.
+
+**Note:** Developed against SBCL.
 
 **Upstream:** [Project source](https://github.com/adolenc/cl-opendaq)
 
@@ -43751,6 +44838,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp bindings for libpam (Pluggable Authentication Modules).
 
+**Why Use It:**
+- **Two Packages**: `PAM/RAW` gives thin CFFI wrappers and `PAM` a high-level interface
+- **MOP Handle Class**: PAM items such as user and service are CLOS slots on `pam:handle`
+- **Condition Errors**: Failures signal `pam:pam-error` with handle, function name, arguments and errno
+- **Cross-Platform**: Supports Linux-PAM and OpenPAM on macOS and BSD from one system
+
+**Best For:** Authenticating users against PAM from Lisp.
+
+**Note:** Depends on CFFI, closer-mop and split-sequence.
+
 **Upstream:** [Project source](https://github.com/calsys456/cl-pam)
 
 **ocicl recipes:** [cl-pam](https://github.com/ocicl/cl-pam/blob/main/README.org)
@@ -43763,6 +44860,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Password management for Common Lisp (web) applications.
 
+**Why Use It:**
+- **Hashed Storage**: Stores no cleartext, using a hash algorithm of your choice through ironclad
+- **SQL Backend**: Stores users in any database supported by clsql
+- **Reset Tokens**: One-time tokens for password reset, suitable for mailing
+- **Confirmed Signup**: User creation can use confirmation tokens
+- **Extensible Users**: Users can be strings or subclasses of `user-token-mixin`
+
+**Best For:** Web applications that need user and password management on an SQL database.
+
+**Note:** Tested on Allegro Common Lisp and SBCL; licensed under LLGPL.
+
 **Upstream:** [Project source](https://github.com/u-u-h/cl-password-store)
 
 **ocicl recipes:** [cl-password-store](https://github.com/ocicl/cl-password-store/blob/master/README.org)
@@ -43774,6 +44882,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `peppol`
 
 **Purpose:** PEPPOL invoicing code lists for Common Lisp.
+
+**Why Use It:**
+- **Code Lists**: Code lists extracted from OpenPEPPOL BIS Invoice 3
+- **General Lists**: Includes countries, currencies and units of measure
+- **Invoicing Codes**: Also includes invoicing-related codes
+- **Regeneration**: `generate-code-lists` regenerates the lists
+
+**Best For:** Applications producing or validating European electronic invoices with PEPPOL code values.
 
 **Upstream:** [Project source](https://github.com/mmontone/cl-peppol)
 
@@ -43789,6 +44905,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Permutations and permutation groups in Common Lisp.
 
+**Why Use It:**
+- **Immutable Permutations**: The `perm` structure is read-only at the API boundary
+- **One-Based**: Permutations use numbers 1 to N, the mathematical convention
+- **Validated Creation**: `make-perm` checks the permutation is valid
+- **Conversions**: Convert with `list-to-perm`, `vector-to-perm` and their inverses
+- **Permutation Groups**: Operates on permutation groups as well as single permutations
+
+**Best For:** Computing with permutations and permutation groups.
+
 **Upstream:** [Project source](https://github.com/stylewarning/cl-permutation)
 
 **ocicl recipes:** [cl-permutation](https://github.com/ocicl/cl-permutation/blob/master/README.org)
@@ -43800,6 +44925,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `pixman`
 
 **Purpose:** Common Lisp bindings for Pixman using CFFI.
+
+**Why Use It:**
+- **Pixman Wrapper**: CFFI wrapper for pixman, a low-level pixel manipulation library
+- **SDL2 Alternative**: Written as an alternative to SDL2 blitting
+- **Direct Pointers**: Uses CFFI pointers directly
+
+**Best For:** Low-level pixel operations on images.
+
+**Note:** Only part of the `pixman_image_*` API is implemented; needs the pixman shared object at runtime.
 
 **Upstream:** [Project source](https://github.com/ReinUsesLisp/cl-pixman)
 
@@ -43814,6 +44948,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-plplot`
 
 **Purpose:** A CFFI based interface to the PLplot scientific plotting library.
+
+**Why Use It:**
+- **PLplot Interface**: CFFI-based interface to the PLplot scientific plotting library
+- **Plot Objects**: Source files for axis, bar-graph, contour-plot and other plot objects
+- **GUI Examples**: Examples combine it with cl-cffi-gtk and CommonQt
+- **Updated Examples**: Lisp examples updated to match PLplot v5.11 examples
+
+**Best For:** Scientific plotting from Lisp using PLplot.
 
 **Upstream:** [Project source](https://github.com/HazenBabcock/cl-plplot)
 
@@ -43850,6 +44992,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp bindings to portaudio library.
 
+**Why Use It:**
+- **PortAudio Bindings**: Bindings to the free, cross-platform PortAudio audio I/O library
+- **Tested Platforms**: Tested on Linux, Windows and Mac OS X with SBCL
+- **Echo Test**: Includes a read-write echo test
+
+**Best For:** Audio input and output from Lisp.
+
+**Note:** Depends on cffi and ffa.
+
 **Upstream:** [Project source](https://github.com/filonenko-mikhail/cl-portaudio)
 
 **ocicl recipes:** [cl-portaudio](https://github.com/ocicl/cl-portaudio/blob/master/README.org)
@@ -43861,6 +45012,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `portmanteau`
 
 **Purpose:** Common Lisp portmanteau library.
+
+**Why Use It:**
+- **Word Blending**: `portmanteau:portmanteau` blends two words, such as "mock" and "documentary" into "mocumentary"
+- **CLI Mode**: Run from the command line via Roswell
+- **Test Suite**: Includes `portmanteau-tests`
+
+**Best For:** Generating portmanteau words from two inputs.
 
 **Upstream:** [Project source](https://github.com/traut/cl-portmanteau)
 
@@ -43876,6 +45034,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A high-level PostgreSQL client for Common Lisp offering named parameters, row mapping, transactions, and result streaming, built on cl-postgres.
 
+**Why Use It:**
+- **Named Parameters**: Shaped after Spring Framework's `JdbcClient`, with named parameters and row mapping
+- **Transactions**: Transactions with savepoints
+- **Streaming and COPY**: Supports result streaming, COPY and LISTEN/NOTIFY
+- **Two Styles**: Use one-line functions or a fluent statement builder
+- **Single Dependency**: cl-postgres is the only runtime dependency
+
+**Best For:** PostgreSQL access from Lisp with a high-level, JDBC-client-like API.
+
+**Note:** Supported on SBCL, Clozure CL and ECL; pending inclusion in Quicklisp, so load via Ultralisp.
+
 **Upstream:** [Project source](https://github.com/making/cl-postgres-client)
 
 **ocicl recipes:** [cl-postgres-client](https://github.com/ocicl/cl-postgres-client/blob/main/README.org)
@@ -43889,6 +45058,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-protobufs`
 
 **Purpose:** Common Lisp protocol buffer implementation.
+
+**Why Use It:**
+- **Protocol Buffers**: Implementation of Google protocol buffers for Common Lisp
+- **Code Generation**: Generates Lisp code from `.proto` files through a `protoc` plug-in, including via ASDF
+- **Proto3 Features**: Supports proto3 optional fields, maps, enums and oneof
+- **Well-Known Types**: `pack-any` and `unpack-any` handle the `Any` type
+- **JSON Mapping**: The `cl-protobufs.json` package converts messages to and from JSON
+
+**Best For:** Common Lisp programs that need protobuf messages and services.
+
+**Note:** Needs `protoc` and Google's ABSL C++ library to build the Lisp plug-in; groups in `oneof` and `[deprecated=true]` are unsupported.
 
 **Upstream:** [Project source](https://github.com/qitab/cl-protobufs)
 
@@ -43940,6 +45120,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp API for USGS Earthquake info retrieval.
 
+**Why Use It:**
+- **USGS Data**: Retrieves recent earthquake data from USGS CSV feeds
+- **Location Filtering**: Filters earthquakes by coordinates near a given place
+- **City Names**: Uses cl-geocode to convert coordinates into city names
+
+**Best For:** Looking up recent earthquakes near a place.
+
 **Upstream:** [Project source](https://github.com/e40/cl-quakeinfo)
 
 **ocicl recipes:** [cl-quakeinfo](https://github.com/ocicl/cl-quakeinfo/blob/master/README.org)
@@ -43952,6 +45139,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** RabbitMQ interface to Common Lisp.
 
+**Why Use It:**
+- **RabbitMQ Interface**: CFFI-based interface to the RabbitMQ client libraries
+- **Close to C API**: Interface designed to be fairly close to the native C API
+- **Examples**: `examples.lisp` shows simple usage
+
+**Best For:** Using RabbitMQ from Lisp with an API that mirrors the C client.
+
+**Note:** The underlying C API is in beta, so breaking changes may occur.
+
 **Upstream:** [Project source](https://github.com/lokedhs/cl-rabbit)
 
 **ocicl recipes:** [cl-rabbit](https://github.com/ocicl/cl-rabbit/blob/master/README.org)
@@ -43963,6 +45159,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `cl-raft`, `cl-raft/wal`
 
 **Purpose:** A transport-independent Raft state machine with write-ahead logging support.
+
+**Why Use It:**
+- **Raft Consensus**: Transport-independent implementation of the Raft algorithm
+- **Callbacks**: Applications supply callbacks for message delivery, state-machine application, snapshots, restoration, timeouts and durable state
+- **No Threads**: Creates no threads and chooses no transport; drive it with `raft-tick` and `raft-handle-message`
+- **Write-Ahead Log**: Optional `cl-raft/wal` provides a crash-safe log with checkpoints and corruption detection
+
+**Best For:** Building replicated state machines with your own networking and storage.
+
+**Note:** The `cl-raft/wal` system is for SBCL on Linux.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-raft)
 
@@ -43990,6 +45196,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Runtime configuration files support for Common Lisp.
 
+**Why Use It:**
+- **Per-System Init Files**: Loads `system.lisp` rc files automatically after ASDF loads a system
+- **Pre and Post**: Separate directories for pre-loading and post-loading initialization
+- **Configurable Location**: Change directories through `*directory*`, `*pre-directory*` and `*post-directory*`
+
+**Best For:** Adding per-system customizations without cluttering a global init file.
+
 **Upstream:** [Project source](https://github.com/didierverna/cl-rcfiles)
 
 **ocicl recipes:** [cl-rcfiles](https://github.com/ocicl/cl-rcfiles/blob/master/README.org)
@@ -44001,6 +45214,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-re2`
 
 **Purpose:** A linear-time regular expression engine compatible with RE2 syntax.
+
+**Why Use It:**
+- **Linear-Time Matching**: Compiles patterns to a Pike VM program and matches in time linear in the input
+- **Untrusted Patterns**: README says it is safe for patterns and text from untrusted users
+- **Native Closures**: Small programs are transpiled to a native closure
+- **Search API**: `re2-search` returns match offsets and `re2-match-p` returns a boolean
+
+**Best For:** Matching regular expressions where the pattern may come from an attacker.
+
+**Note:** Backreferences and lookaround are unsupported and signal `re2-syntax-error`.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-re2)
 
@@ -44016,6 +45239,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Google reCAPTCHA integration for Common Lisp.
 
+**Why Use It:**
+- **reCAPTCHA Integration**: Connects Lisp web code to the reCAPTCHA service
+- **Page Challenges**: `challenge-js` and `challenge-ns` insert the challenge into a page
+- **Verification**: `verify-captcha` checks the user's response
+- **Dependencies**: Requires cl-ppcre, flexi-streams, jsown and drakma
+
+**Best For:** Adding reCAPTCHA verification to a Lisp web site.
+
 **Upstream:** [Project source](https://github.com/madnificent/cl-recaptcha)
 
 **ocicl recipes:** [cl-recaptcha](https://github.com/ocicl/cl-recaptcha/blob/master/README.org)
@@ -44030,6 +45261,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Wrappers for the renderdoc in application api.
 
+**Why Use It:**
+- **In-App API**: Wraps the RenderDoc in-application API
+- **Programmatic Control**: Control RenderDoc from inside Lisp code
+- **Setup Guidance**: README gives high-level steps, such as launching with `renderdoccmd capture -w sbcl`
+
+**Best For:** Controlling RenderDoc captures from Lisp graphics programs.
+
+**Note:** README says it is neither necessary nor sufficient for getting started with RenderDoc.
+
 **Upstream:** [Project source](https://github.com/djeis97/cl-renderdoc)
 
 **ocicl recipes:** [cl-renderdoc](https://github.com/ocicl/cl-renderdoc/blob/master/README.org)
@@ -44041,6 +45281,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-rmath`
 
 **Purpose:** Common Lisp wrapper for libRmath.
+
+**Why Use It:**
+- **Autogenerated Bindings**: Simple foreign interface to the standalone R libRmath API
+- **Building Block**: Meant as a base for a higher-level interface, with function names preserved
+- **Package Qualifiers**: Refer to symbols with `cl-rmath` or `rmath` qualifiers rather than using the package
+
+**Best For:** Calling R's standalone math library functions from Lisp.
+
+**Note:** README marks it unsupported; needs libRmath installed, and random-number functions are not expected to work out of the box.
 
 **Upstream:** [Project source](https://github.com/tpapp/cl-rmath)
 
@@ -44066,6 +45315,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp binding to the RSVG Library for rendering SVGs onto Cairo surfaces (fork of cl-rsvg).
 
+**Why Use It:**
+- **SVG Rendering**: Renders SVG files and data onto Cairo surfaces
+- **High-Level Wrappers**: `draw-svg-file` and `draw-svg-data` are the highest-level wrappers
+- **Broad FFI**: FFI declarations for most non-deprecated librsvg functions, only some tested
+- **Cairo2 Fork**: Fork of cl-rsvg that uses cl-cairo2 instead of cl-cairo
+
+**Best For:** Drawing SVG images onto Cairo surfaces from Lisp.
+
+**Note:** Requires cffi, cl-cairo2, cl-gtk2, trivial-gray-streams and librsvg; tested against librsvg 2.34.1 with SBCL on Ubuntu.
+
 **Upstream:** [Project source](https://github.com/roerd/cl-rsvg2)
 
 **ocicl recipes:** [cl-rsvg2](https://github.com/ocicl/cl-rsvg2/blob/master/README.org)
@@ -44077,6 +45336,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-rtnetlink`
 
 **Purpose:** A direct Linux NETLINK_ROUTE client for Common Lisp.
+
+**Why Use It:**
+- **Direct Netlink**: Encodes the kernel UAPI directly instead of invoking command-line networking tools
+- **Broad Operations**: Link inspection and updates, IPv4/IPv6 addresses, routes and permanent neighbors
+- **Per-Transaction Sockets**: Opens a private netlink socket per transaction, using the thread's network namespace
+- **Typed Errors**: Reports `rtnetlink-error` with the original errno and `rtnetlink-protocol-error` for malformed data
+
+**Best For:** Inspecting and configuring Linux network interfaces from SBCL without shelling out.
+
+**Note:** SBCL client for Linux only; mutation operations generally require `CAP_NET_ADMIN`.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-rtnetlink)
 
@@ -44092,6 +45361,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Read-write lock implementation copied from Go.
 
+**Why Use It:**
+- **Reader Locking**: Lock-free when there are only readers
+- **Writer Preference**: Writers are preferred
+- **Go Origin**: Copied from Go's read-write lock
+
+**Best For:** Sharing data among many reader threads with occasional writers.
+
+**Note:** Supports Allegro, CCL, ECL, LispWorks, Mezzano and SBCL only, and is lightly tested on SBCL on Linux.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-rwlock)
 
 **ocicl recipes:** [cl-rwlock](https://github.com/ocicl/cl-rwlock/blob/master/README.org)
@@ -44105,6 +45383,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-safe-yaml`
 
 **Purpose:** A restricted, data-only YAML parser for untrusted configuration in Common Lisp.
+
+**Why Use It:**
+- **Restricted Parser**: Parses data-only YAML into hash tables, vectors, strings, numbers, booleans and `null`
+- **Rejects Risky Syntax**: Rejects anchors, aliases, tags, merge keys, directives and executable object construction
+- **Error Reporting**: Reports duplicate keys with source line numbers
+- **Nesting Limit**: Fixed nesting limit for hostile input
+
+**Best For:** Reading untrusted configuration that needs only JSON-shaped YAML with comments and block scalars.
+
+**Note:** Deliberately not a complete YAML implementation.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-safe-yaml)
 
@@ -44131,6 +45419,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `sanitize`
 
 **Purpose:** Whitelist-based Common Lisp HTML sanitizer.
+
+**Why Use It:**
+- **Whitelist Sanitizing**: Removes all HTML not in a list of acceptable elements and attributes
+- **Port of Sanitize**: Common Lisp port of the Ruby Sanitize library
+
+**Best For:** Cleaning HTML strings from untrusted sources against an allowlist.
+
+**Note:** Requires cl-libxml2.
 
 **Upstream:** [Project source](https://github.com/archimag/cl-sanitize)
 
@@ -44171,6 +45467,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Implements SCRAM-SHA-1 authentication in Common Lisp.
 
+**Why Use It:**
+- **SCRAM-SHA-1**: Supports everything a client needs to do SCRAM login with SHA1
+- **Ironclad Crypto**: Uses ironclad for all cryptographic functions, with no DIY crypto
+- **MongoDB Motivation**: Written because cl-mongo lacked SCRAM-SHA1 authentication
+
+**Best For:** Clients needing SCRAM-SHA-1 authentication, such as MongoDB logins.
+
 **Upstream:** [Project source](https://github.com/mprelude/cl-scram)
 
 **ocicl recipes:** [cl-scram](https://github.com/ocicl/cl-scram/blob/master/README.org)
@@ -44182,6 +45485,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-scripting`
 
 **Purpose:** Cl-scripting, utilities for scripting in Common Lisp.
+
+**Why Use It:**
+- **Script Utilities**: Collection of utilities for writing Common Lisp scripts instead of shell scripts
+- **Failure Tracking**: `failure.lisp` records subtask failures so a script can report what went wrong at the end
+- **Shell Commands**: `commands.lisp` runs and registers functions callable from the shell command line
+
+**Best For:** Writing command-line scripts in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/fare/cl-scripting)
 
@@ -44208,6 +45518,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `secp256k1`
 
 **Purpose:** Common Lisp bindings for bitcoin-core/secp256k1.
+
+**Why Use It:**
+- **secp256k1 Bindings**: CFFI bindings to bitcoin-core/secp256k1 public-key cryptography
+- **Signatures**: Covers signatures and recoverable signatures
+- **Keys**: Public and secret key handling, plus serialization and parsing
+- **Conditions**: README documents error conditions
+
+**Best For:** Using secp256k1 signatures, as in Bitcoin and Ethereum, from Lisp.
+
+**Note:** Not on Quicklisp; some features such as recoverable signatures depend on how the C library was built.
 
 **Upstream:** [Project source](https://github.com/dvush/cl-secp256k1)
 
@@ -44251,6 +45571,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Send emails with SendGrid's API.
 
+**Why Use It:**
+- **Send Email**: `sendgrid:send-mail` sends email through the SendGrid API
+- **API Key Options**: Read the key from an environment variable or pass it as the `api-key` parameter
+- **Default Variable**: Environment variable defaults to `SENDGRID_API_KEY` and its name is configurable
+
+**Best For:** Sending transactional email through SendGrid from Lisp.
+
 **Upstream:** [Project source](https://github.com/vindarel/cl-sendgrid)
 
 **ocicl recipes:** [cl-sendgrid](https://github.com/ocicl/cl-sendgrid/blob/master/README.org)
@@ -44265,6 +45592,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Sentry client for Common Lisp.
 
+**Why Use It:**
+- **Error Reporting**: `capture-exception` sends conditions to Sentry
+- **Error Handler Macro**: `with-sentry-error-handler` wraps code to report errors
+- **Hunchentoot Support**: `sentry-client.hunchentoot` system adds a Hunchentoot handler
+- **Async Client**: Optional async client sends HTTP requests in the background using simple-tasks
+
+**Best For:** Reporting Lisp application errors to Sentry.
+
+**Note:** README marks it as WIP.
+
 **Upstream:** [Project source](https://github.com/mmontone/cl-sentry-client)
 
 **ocicl recipes:** [cl-sentry-client](https://github.com/ocicl/cl-sentry-client/blob/master/README.org)
@@ -44278,6 +45615,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-server-manager`
 
 **Purpose:** A library for managing server processes.
+
+**Why Use It:**
+- **Unified Interface**: Manages port-based servers such as Swank and Hunchentoot through one interface
+- **Multiple Instances**: Manage multiple instances of port-based servers
+- **Quick Launch**: Provided shell script launches the manager
+
+**Best For:** Embedding a Swank console and a web server in a Lisp application.
 
 **Upstream:** [Project source](https://github.com/pw4ever/cl-server-manager)
 
@@ -44301,6 +45645,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp library with basic functions for matrices.
 
+**Why Use It:**
+- **Basic Matrix Functions**: Implements some functions to work with matrices
+- **Number Elements**: Matrices are 2D arrays of `number`, so integers, rationals, floats and complexes can mix
+- **Single File**: Code is in one file and can be loaded directly
+
+**Best For:** A few simple, generic matrix computations.
+
+**Note:** README says it is not for fast work on many big matrices.
+
 **Upstream:** [Project source](https://codeberg.org/glv/cl-simple-matrix)
 
 **ocicl recipes:** [cl-simple-matrix](https://github.com/ocicl/cl-simple-matrix/blob/master/README.org)
@@ -44315,6 +45668,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp FFI bindings to OpenSLP library.
 
+**Why Use It:**
+- **OpenSLP Wrapper**: CFFI bindings to OpenSLP for discovering and advertising services over the Service Location Protocol
+- **Thin Wrapper**: Wraps the OpenSLP functions directly, so the official programmer's guide applies
+- **Handle Management**: `slp-open` and `slp-close` open and close the OpenSLP handle
+- **Properties**: `get-property` reads SLP properties
+
+**Best For:** Discovering and advertising network services via SLP from Lisp.
+
+**Note:** Needs libslp.so or slp.dll available; call `slp-open` explicitly in multi-threaded programs.
+
 **Upstream:** [Project source](https://github.com/fjames86/cl-slp)
 
 **ocicl recipes:** [cl-slp](https://github.com/ocicl/cl-slp/blob/master/README.org)
@@ -44327,6 +45690,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp high-level API for Sophia key-value storage.
 
+**Why Use It:**
+- **Key-Value Access**: `($ key)` reads and `(setf ($ key) value)` writes entries inside `with-database`
+- **Delete by Nil**: Setting a key to `nil` deletes it
+- **Transactions**: `with-transaction` groups writes and rolls back on error
+- **Nested Transactions**: Transactions can be nested
+- **Comparators**: Databases can use options such as `:comparator :u32`
+
+**Best For:** Using the Sophia key-value store from Lisp with a high-level API.
+
+**Note:** libsophia must be built and installed first.
+
 **Upstream:** [Project source](https://github.com/multimethod/cl-sophia)
 
 **ocicl recipes:** [cl-sophia](https://github.com/ocicl/cl-sophia/blob/master/README.org)
@@ -44338,6 +45712,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `spath`
 
 **Purpose:** A Common Lisp library for running search queries against s-expressions.
+
+**Why Use It:**
+- **S-Expression Queries**: Runs search queries against s-expressions to match the parts you need
+- **Finds All Matches**: Finds all instances of a match, as XPath does
+- **XML-Agnostic**: Works independently of the XML generation system in use
+- **Lazy Lists**: Uses the Heresy lazy list library
+
+**Best For:** Digging through nested s-expression or XML-like structures without writing nests of list operations.
+
+**Note:** README says it lacks the full expressive power of XPath.
 
 **Upstream:** [Project source](https://github.com/svetlyak40wt/cl-spath)
 
@@ -44363,6 +45747,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Macro, that actually inject several forms into surrounding macros, not just PROGN.
 
+**Why Use It:**
+- **Multi-Form Splicing**: Lets a macro inject several forms, not just one, into the surrounding macro's body
+- **Definition Macro**: `define-maybe-splicing-macro` defines such macros, which use `sprogn`
+- **Sampling Expansion**: `&sample` in the lambda list supplies a characteristic expansion used to detect splicing macros
+- **DEFMACRO! Integration**: Usable from `defmacro!` in the DEFMACRO-ENHANCE system
+
+**Best For:** Writing macros whose expansion should merge into the enclosing macro's argument list.
+
 **Upstream:** [Project source](https://github.com/mabragor/cl-splicing-macro)
 
 **ocicl recipes:** [cl-splicing-macro](https://github.com/ocicl/cl-splicing-macro/blob/master/README.org)
@@ -44374,6 +45766,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-squirrel`
 
 **Purpose:** A packrat parser with left recursion, bounded error recovery, and customizable syntax trees.
+
+**Why Use It:**
+- **Left Recursion**: Handles direct and indirect left recursion
+- **Error Recovery**: Two-phase parsing with bounded error recovery
+- **PEG Grammars**: Parses Parsing Expression Grammars with memoization
+- **Custom Trees**: Build abstract or concrete syntax trees with factory functions
+
+**Best For:** Parsing PEG-style grammars that need left recursion and error recovery.
+
+**Note:** Transpiled from the Python Squirrel Parser under supervision of OpenCode.
 
 **Upstream:** [Project source](https://github.com/amb007/cl-squirrel)
 
@@ -44388,6 +45790,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `sse-client`, `sse-server`
 
 **Purpose:** Server Side Events (SSE) support/demo in Common Lisp.
+
+**Why Use It:**
+- **Server Push**: `server.lisp` sends events according to the SSE protocol
+- **Client Receive**: `client.lisp` lets Lisp services receive SSE pushes
+- **Browser Demo**: Small demo you can try with a browser
+
+**Best For:** Sending or receiving Server-Sent Events from Common Lisp services.
+
+**Note:** Partial implementation of the protocol; the server module requires an event name that the spec treats as optional.
 
 **Upstream:** [Project source](https://github.com/dtenny/cl-sse)
 
@@ -44417,6 +45828,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp CFFI interface for libtcod, the roguelike library (fork for latest libtcod).
 
+**Why Use It:**
+- **libtcod Wrapper**: Interface between Common Lisp and libtcod, a roguelike development library
+- **Console and Input**: libtcod provides a true color console, input and other roguelike utilities
+- **Tutorial Port**: Works with the author's cl-tcod-tutorial port of the roguelike tutorial
+
+**Best For:** Writing roguelike games in Lisp on libtcod.
+
+**Note:** Fork tracking libtcod 1.6.2, expected to be merged upstream.
+
 **Upstream:** [Project source](https://github.com/podiki/cl-tcod)
 
 **ocicl recipes:** [cl-tcod](https://github.com/ocicl/cl-tcod/blob/master/README.org)
@@ -44443,6 +45863,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp bindings for the Tesseract OCR library.
 
+**Why Use It:**
+- **Tesseract Bindings**: CFFI bindings for the Tesseract OCR library
+- **Text Extraction**: `image-to-text` takes a pathname and optional language and returns a string
+- **hOCR Output**: `image-to-hocr` returns hOCR output
+
+**Best For:** Extracting text from images with Tesseract OCR.
+
+**Note:** Requires Tesseract 3.04; earlier versions such as 3.02 will not work.
+
 **Upstream:** [Project source](https://github.com/GOFAI/cl-tesseract)
 
 **ocicl recipes:** [cl-tesseract](https://github.com/ocicl/cl-tesseract/blob/master/README.org)
@@ -44454,6 +45883,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `text-splitter`
 
 **Purpose:** A Common Lisp text splitting library.
+
+**Why Use It:**
+- **Document Splitting**: `split` breaks a document into a list of strings
+- **Structure Aware**: Uses document structure, such as `html-document`, when computing splits
+- **Size and Overlap**: Defaults to 5000 and 200 characters, adjustable with `:size` and `:overlap`
+- **File Loading**: `make-document-from-file` creates a document, for example from a PDF
+
+**Best For:** Chunking documents for LLM or embedding workflows.
+
+**Note:** Returns `nil` for unrecognized document types.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-text-splitter)
 
@@ -44495,6 +45934,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A transport-independent BitTorrent v2 library for Common Lisp.
 
+**Why Use It:**
+- **BitTorrent v2**: Creates and validates canonical BEP 52 metainfo
+- **Merkle Verification**: Verifies files through Merkle piece layers
+- **Transport Independent**: Peer-wire code uses a bidirectional binary stream, so TCP, `pure-tls` or ag-gRPC can be chosen
+- **Tracker Client**: Discovers peers via HTTP or HTTPS trackers
+- **Separate Systems**: Optional ASDF systems for TCP, TLS, tracker and ag-gRPC support
+
+**Best For:** Building BitTorrent v2 functionality with a choice of transport.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-torrent)
 
 **ocicl recipes:** [cl-torrent](https://github.com/ocicl/cl-torrent/blob/main/README.org)
@@ -44509,6 +45957,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Search for torrents from Common Lisp.
 
+**Why Use It:**
+- **Torrent Search**: Searches popular trackers such as 1337x.to, torrentdownloads.me and torrents-paradise
+- **Sorted Results**: Results are sorted by seeders
+- **Several Frontends**: Available as a Lisp library, command line, readline interface, simple GUI and web UI
+- **Standalone Binary**: Self-contained executable for GNU/Linux 64 bits
+
+**Best For:** Searching for torrents and opening them in a local or remote client.
+
+**Note:** Works by scraping the tracker sites.
+
 **Upstream:** [Project source](https://gitlab.com/vindarel/cl-torrents)
 
 **ocicl recipes:** [cl-torrents](https://github.com/ocicl/cl-torrents/blob/master/README.org)
@@ -44520,6 +45978,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `transducers`
 
 **Purpose:** Ergonomic, efficient data processing.
+
+**Why Use It:**
+- **No Intermediate Allocation**: Chain operations like `map` and `filter` without allocating memory between steps
+- **Data-Source Agnostic**: Works over lists, vectors, large files or infinite generators
+- **Not Lazy**: Transducers have nothing to do with lazy evaluation
+- **Composable**: Combine steps with `comp` inside `transduce`
+
+**Best For:** Processing collections or large data sources with composable transformation steps.
 
 **Upstream:** [Project source](https://github.com/fosskers/cl-transducers)
 
@@ -44535,6 +46001,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Libtree-sitter bindings for Common Lisp.
 
+**Why Use It:**
+- **High-Level API**: `treesitter` package (nickname `ts`) is garbage collected with finalizers and aims to be lispier
+- **Low-Level Bindings**: `treesitter/bindings` is a thin wrapper prefixed with `ts-*`
+- **Parsing and Queries**: Load a grammar, parse strings and run queries for matching nodes
+
+**Best For:** Parsing source code with tree-sitter grammars from Lisp.
+
 **Upstream:** [Project source](https://github.com/garlic0x1/cl-treesitter)
 
 **ocicl recipes:** [cl-treesitter](https://github.com/ocicl/cl-treesitter/blob/master/README.org)
@@ -44547,7 +46020,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `cl-uf2`
 
-**Purpose:** A Common Lisp library for parsing UF2 files.
+**Purpose:** Common Lisp command line converter between UF2 and raw binary (BIN) formats.
+
+**Why Use It:**
+- **UF2 Converter**: Command-line converter between Microsoft UF2 and raw BIN formats
+- **Subcommands**: `pack` wraps BIN into UF2 blocks, `dump` unwraps it and `info` shows header details
+- **Built With ASDF**: `make build` produces a `uf2` executable
+
+**Best For:** Converting firmware files between UF2 and BIN from the command line.
+
+**Note:** Building requires SBCL with Quicklisp.
 
 **Upstream:** [Project source](https://github.com/turtle-bazon/cl-uf2)
 
@@ -44563,6 +46045,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp port of Universal Tween Engine for animation timelines.
 
+**Why Use It:**
+- **Port of Java Engine**: Common Lisp port of the Universal Tween Engine, with some bug fixes
+- **Timelines**: Build sequences and parallel groups of tweens
+- **Lispier API**: API adjusted from the Java version to fit Lisp conventions
+- **Demos**: Includes demos with easing and timeline screenshots
+
+**Best For:** Animating values with tweens and timelines.
+
 **Upstream:** [Project source](https://github.com/bohonghuang/cl-universal-tween-engine)
 
 **ocicl recipes:** [cl-universal-tween-engine](https://github.com/ocicl/cl-universal-tween-engine/blob/master/README.org)
@@ -44577,6 +46067,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Unix domain sockets for Common Lisp.
 
+**Why Use It:**
+- **Unix Domain Sockets**: FFI-based Unix socket support for implementations without built-in support
+- **Stability First**: Prioritizes stability over performance
+- **Interruptible IO**: Interruptible IO is currently supported only on LispWorks, using its native socket stack
+
+**Best For:** Communicating over Unix domain sockets from Lisp.
+
+**Note:** `stream-read-sequence` is not implemented.
+
 **Upstream:** [Project source](https://github.com/tdrhq/cl-unix-sockets)
 
 **ocicl recipes:** [cl-unix-sockets](https://github.com/ocicl/cl-unix-sockets/blob/master/README.org)
@@ -44590,6 +46089,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-unum`
 
 **Purpose:** A Common Lisp implementation of universal numbers (unums).
+
+**Why Use It:**
+- **Unum Implementation**: Implements John Gustafson's universal numbers from The End of Error
+- **Bit-Level Printing**: `print-object` methods show a visual bit-level representation
+- **Scratchpad Transfer**: `gbound` and `ubound` convert between host and scratchpad numbers, with `with-scratchpad` measuring transfer
+
+**Best For:** Exploring unum arithmetic and its bit-level corner cases.
+
+**Note:** Only SBCL is supported.
 
 **Upstream:** [Project source](https://github.com/amb007/cl-unum)
 
@@ -44616,6 +46124,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `vega-lite-wip`
 
 **Purpose:** A Common Lisp interface to Vega-Lite for data visualization.
+
+**Why Use It:**
+- **Vega-Lite Interface**: Common Lisp interface for plotting with Vega-Lite
+- **Browser Rendering**: Uses the browser with hunchensocket to obtain svg and png files
+- **Three API Levels**: Low-level plot specification, mid-level CLOS classes and higher-level plotting
+- **Early Checks**: Uses Lisp types and assertions to check specifications before the JSON reaches the browser
+
+**Best For:** Experimenting with grammar-of-graphics plots from Lisp.
+
+**Note:** README describes it as work in progress and experimental.
 
 **Upstream:** [Project source](https://github.com/digikar99/cl-vega-lite)
 
@@ -44651,6 +46169,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp HTTP api client to the voip.ms api.
 
+**Why Use It:**
+- **voip.ms Client**: HTTP API client for the voip.ms API
+- **SMS Retrieval**: `voipms:get-sms` fetches messages by contact and start date
+- **Auth Object**: `make-voipms-auth` holds the username and password
+
+**Best For:** Accessing a voip.ms account from Lisp.
+
 **Upstream:** [Project source](https://github.com/erjoalgo/cl-voipms)
 
 **ocicl recipes:** [cl-voipms](https://github.com/ocicl/cl-voipms/blob/master/README.org)
@@ -44677,6 +46202,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** WAV audio file writer for Common Lisp.
 
+**Why Use It:**
+- **WAV Output**: Generates .wav audio files
+- **Sample Formats**: Supports 8, 16 and 24 bit samples, any sample rate and any number of channels
+- **No Buffering**: Does not buffer samples in memory
+
+**Best For:** Writing WAV files from generated audio samples.
+
 **Upstream:** [Project source](https://github.com/Frechmatz/cl-wave-file-writer)
 
 **ocicl recipes:** [cl-wave-file-writer](https://github.com/ocicl/cl-wave-file-writer/blob/master/README.org)
@@ -44691,6 +46223,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A set of CFFI bindings for webview.
 
+**Why Use It:**
+- **webview Bindings**: CFFI bindings to the tiny cross-platform webview library
+- **Native Window**: `with-webview` opens a window you can fill with HTML via `webview-set-html`
+- **CLOG Example**: README shows combining it with CLOG
+
+**Best For:** Building desktop GUIs that display web content from Lisp.
+
 **Upstream:** [Project source](https://github.com/li-yiyang/cl-webview)
 
 **ocicl recipes:** [cl-webview](https://github.com/ocicl/cl-webview/blob/main/README.org)
@@ -44702,6 +46241,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-win32-errors`
 
 **Purpose:** A library for translating Windows API error codes.
+
+**Why Use It:**
+- **Error Mapping**: Translates over 2,300 Windows system error codes into names, hex values and descriptions
+- **Condition System**: Provides a `win32-error` condition
+- **Extensible**: Structured so new error code definitions are easy to add
+- **Companion Library**: Companion to cl-win32-types
+
+**Best For:** Making Windows API error codes returned through CFFI readable.
+
+**Note:** README says it is not yet in a Quicklisp distribution.
 
 **Upstream:** [Project source](https://github.com/ItsMeForLua/cl-win32-errors)
 
@@ -44717,6 +46266,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp definitions for Win32 types.
 
+**Why Use It:**
+- **Type Definitions**: 45 CFFI type definitions for the Windows C API such as `DWORD`, `HANDLE` and `BOOL`
+- **Lisp Naming**: Lowercase names, with a `win-` prefix where they clash with CL symbols, such as `win-char`
+- **Platform Checks**: Compile-time checks for 32-bit and 64-bit pointer-sized types
+- **Tests and Benchmarks**: FiveAM unit tests and benchmark suite as separate systems
+
+**Best For:** Writing CFFI code against the Windows API with shared type definitions.
+
+**Note:** Built for SBCL on Windows.
+
 **Upstream:** [Project source](https://github.com/ItsMeForLua/cl-win32-types)
 
 **ocicl recipes:** [cl-win32-types](https://github.com/ocicl/cl-win32-types/blob/main/README.org)
@@ -44730,6 +46289,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-wireguard-overlay`
 
 **Purpose:** Deterministic topology and adaptive path planning for WireGuard overlays in Common Lisp.
+
+**Why Use It:**
+- **Topology Planning**: Plans the peering graph, using a full mesh for small networks and bounded zone and region rings as they grow
+- **Path Selection**: Chooses among reachable paths with hysteresis, leaving unhealthy paths immediately
+- **MTU Search**: Runs a bounded MTU search, shrinking at once and growing only after repeated confirmation
+- **Pure Policy**: Uses `observe` and `apply` callbacks so it works with netlink clients, `wg` helpers, cloud APIs or simulators
+
+**Best For:** Building the control plane of a multi-node WireGuard overlay with deterministic, testable decisions.
+
+**Note:** It decides policy only and does not configure WireGuard itself.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-wireguard-overlay)
 
@@ -44745,6 +46314,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Keyed, lane-limited background work queues for Common Lisp.
 
+**Why Use It:**
+- **Keyed Lanes**: Each lane has its own concurrency limit, so a stalled lane does not block unrelated lanes
+- **Job Coalescing**: A second submission for an active key joins the existing job and all waiters get the same value or condition
+- **Safe Callbacks**: Completion callbacks run outside queue locks and a failing callback does not kill a worker
+- **Orderly Shutdown**: Stopping refuses new work, fails unstarted jobs, and lets callers wait for running workers
+- **Retry Backoff**: Per-key exponential retry backoff with configurable initial delay and maximum
+
+**Best For:** Applications that run keyed background jobs and need per-key concurrency isolation and duplicate-work coalescing.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-work-queue)
 
 **ocicl recipes:** [cl-work-queue](https://github.com/ocicl/cl-work-queue/blob/main/README.org)
@@ -44758,6 +46336,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-workflow`
 
 **Purpose:** A Common Lisp durable workflow engine.
+
+**Why Use It:**
+- **Crash Survival**: Workflows survive process crashes and resume where they left off via deterministic replay
+- **Activity Retries**: Activities declare a retry policy with max attempts, initial interval and backoff coefficient, plus timeouts
+- **Declarative Definitions**: `defactivity` defines side effects and `defworkflow` defines deterministic orchestration
+- **Signals**: Running workflows can be sent signals with payloads via `signal-workflow`
+
+**Best For:** Long-running multi-step computations such as agentic AI workflows and business process orchestration.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-workflow)
 
@@ -44795,6 +46381,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Yet Another Common Lisp YaML processor.
 
+**Why Use It:**
+- **YAML 1.2 Loader**: Loads YAML and tries to adhere to the YAML 1.2 specification
+- **Schema Choice**: Optional `SCHEMA` parameter accepts `:FAILSAFE`, `:JSON` or `:CORE` (default) to control tag resolution
+- **Config Loading**: `YAML-LOAD-FILE` takes a size limit and can error, warn or return NIL when exceeded
+- **Single Document**: `yaml-simple-load` returns the data directly when the stream holds one document
+
+**Best For:** Reading YAML documents and config files into Lisp data; it is a loader only, with no dumper.
+
+**Note:** Loader only; there is no YAML dumper.
+
 **Upstream:** [Project source](https://github.com/mabragor/cl-yaclyaml)
 
 **ocicl recipes:** [cl-yaclyaml](https://github.com/ocicl/cl-yaclyaml/blob/master/README.org)
@@ -44806,6 +46402,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cl-z3`
 
 **Purpose:** Common Lisp bindings for the Z3 SMT solver's C API.
+
+**Why Use It:**
+- **Z3 Interface**: Lets Common Lisp code use the Z3 SMT solver from inside the Lisp image
+- **Rich Constraints**: Z3 can solve constraints over numbers, strings, bitvectors, uninterpreted functions and more
+- **Optimization**: Supports optimization problems as well as satisfiability
+
+**Best For:** Lisp programs that need to pose constraint or optimization problems to the Z3 SMT solver.
+
+**Note:** Requires Z3 4.8.15 or newer installed on the system, plus a C compiler.
 
 **Upstream:** [Project source](https://github.com/mister-walter/cl-z3)
 
@@ -44853,6 +46458,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `zyre`
 
 **Purpose:** Zyre and ZeroMQ for Common Lisp. Zyre is for cluster messaging and LAN service discovery. Available in quicklisp (ql:quickload :zyre).
+
+**Why Use It:**
+- **Zyre Bindings**: Exposes a mostly complete interface to the Zyre clustering and service discovery library
+- **CZMQ Subset**: Also provides a partial interface to the CZMQ functions that Zyre depends on
+- **Fast Peer Detection**: Per the README, nodes join in under a second and crashed or rebooted nodes are detected within about 30 seconds
+- **Sample Application**: Includes a zpinger port in `zyre.lisp` that discovers peers, whispers, and shouts to a group
+
+**Best For:** Applications that need peer discovery plus reliable message passing and broadcasting between nodes on a network.
 
 **Upstream:** [Project source](https://github.com/jesseoff/cl-zyre)
 
@@ -44949,6 +46562,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Fully auto-generated Common Lisp bindings to Raylib and Raygui using claw and cffi-object.
 
+**Why Use It:**
+- **Generated Bindings**: Fully auto-generated bindings to Raylib, Raymath, Rlgl and Raygui using claw and cffi-object
+- **Prebuild Branch**: A `prebuild` branch lets you skip the first two build steps
+- **Build Control**: Ships no prebuilt binaries; you build the adapters against your installed Raylib, Raygui and a C compiler
+
+**Best For:** Lisp developers who want to use Raylib and Raygui through generated bindings.
+
+**Note:** Not in Quicklisp; cffi-object and cffi-ops must be cloned into local-projects, and binding generation uses Clozure CL.
+
 **Upstream:** [Project source](https://github.com/bohonghuang/claw-raylib)
 
 **ocicl recipes:** [claw-raylib](https://github.com/ocicl/claw-raylib/blob/master/README.org)
@@ -44975,6 +46597,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A minimalist command-line parser for Common Lisp.
 
+**Why Use It:**
+- **Declarative Options**: Command-line options are defined with a simple declarative syntax
+- **Generated Help**: The same specification is used to parse arguments and generate `--help`
+- **Zero Dependencies**: No dependencies, even for the test suite
+- **Wide Testing**: Tested on SBCL, CCL, ECL, ABCL, CLISP and Clasp
+
+**Best For:** Programs that want a minimalist, portable command-line parser built from a declarative option spec.
+
 **Upstream:** [Project source](https://github.com/aadcg/cleopter)
 
 **ocicl recipes:** [cleopter](https://github.com/ocicl/cleopter/blob/master/README.org)
@@ -44989,6 +46619,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp Erlang Interface - implementation of the Erlang distribution protocol.
 
+**Why Use It:**
+- **Erlang Distribution**: Implements the Erlang distribution protocol so Lisp can talk to Erlang nodes
+- **Comparable Tools**: Described as comparable to `erl_interface` and `jinterface`
+- **Quicklisp Install**: Loads with `(ql:quickload :cleric)`, pulling in its dependencies automatically
+
+**Best For:** Lisp programs that need to interoperate with Erlang nodes.
+
 **Upstream:** [Project source](https://github.com/flambard/CLERIC)
 
 **ocicl recipes:** [CLERIC](https://github.com/ocicl/CLERIC/blob/main/README.org)
@@ -45001,6 +46638,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Tetris game written in Common Lisp.
 
+**Why Use It:**
+- **Classic Tetris**: Implements the classic Tetris game in Common Lisp
+- **Keyboard Controls**: Move, rotate, drop, pause and view score with simple keys
+- **Roswell Build**: Builds a binary with `make binary` and launches via roswell
+
+**Best For:** Anyone wanting a small playable Tetris written in Common Lisp.
+
+**Note:** Requires SBCL, Quicklisp and SDL 1.2 libraries.
+
 **Upstream:** [Project source](https://github.com/nlamirault/cletris)
 
 **ocicl recipes:** [cletris](https://github.com/ocicl/cletris/blob/master/README.org)
@@ -45012,6 +46658,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `clgrep`
 
 **Purpose:** Semantic grep for Common Lisp codebases.
+
+**Why Use It:**
+- **Form Context**: Returns the complete top-level form (function, macro, class, etc.) containing each match
+- **Package Aware**: Identifies which package each match belongs to by tracking `in-package` declarations
+- **Gitignore Support**: Automatically excludes files and directories listed in .gitignore
+- **JSON Output**: Machine-readable output for AI agents, IDEs and other tools
+- **Regex Search**: Pattern matching uses `cl-ppcre` over `.lisp`, `.asd` and `.ros` files
+
+**Best For:** Searching Common Lisp codebases when you need whole-form and package context rather than single matching lines.
 
 **Upstream:** [Project source](https://github.com/masatoi/clgrep)
 
@@ -45027,6 +46682,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A schema-free data interchange format for Common Lisp with a canonical representation.
 
+**Why Use It:**
+- **Lisp Data Notation**: Described as a natural data notation for Common Lisp, as JSON is for JavaScript
+- **Typed Values**: Text profile uses `[head ...]` forms for uuid, decimal, instant, date, duration, bytes and more
+- **Rich Containers**: Supports objects, maps with explicit pairs, vectors, sets and lists
+- **Cross-Ecosystem**: Designed to be rich enough that other ecosystems can exchange the same values
+
+**Best For:** Exchanging typed Lisp data between systems in a readable text format.
+
 **Upstream:** [Project source](https://github.com/Xs-and-10s/cliif-common-lisp)
 
 **ocicl recipes:** [cliif](https://github.com/ocicl/cliif/blob/main/README.org)
@@ -45041,6 +46704,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Package documentation with clim.
 
+**Why Use It:**
+- **Package Browser**: Shows documentation for a package, e.g. `(clim-pkg-doc:pkg-doc :cl-fad)`
+- **CLIM Example**: Serves as an example of a CLIM treeview application
+- **Threaded Variant**: `pd` runs the browser in a new thread
+
+**Best For:** Browsing package documentation in a CLIM window or studying a small CLIM treeview example.
+
 **Upstream:** [Project source](https://github.com/jschatzer/clim-pkg-doc)
 
 **ocicl recipes:** [clim-pkg-doc](https://github.com/ocicl/clim-pkg-doc/blob/master/README.org)
@@ -45052,6 +46722,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `climc`
 
 **Purpose:** A Common Lisp Instant Messaging Client.
+
+**Why Use It:**
+- **IM Client**: A Common Lisp instant messaging client
+- **McCLIM Interface**: Built on McCLIM and McCLIM-TrueType
+- **XMPP Backend**: Uses cl-xmpp for messaging; started with `(climc:start-climc)`
+
+**Best For:** Experimenting with an XMPP chat client built on McCLIM.
+
+**Note:** Not available via Quicklisp; manual installation required.
 
 **Upstream:** [Project source](https://github.com/nlamirault/climc)
 
@@ -45065,6 +46744,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Simon game written in Common Lisp.
 
+**Why Use It:**
+- **Simon Game**: Implements the classic Simon memory game in Common Lisp
+- **Mouse and Keys**: Click a color or press g, b, y or r to choose it
+- **Roswell Build**: Builds a binary with `make binary` and launches via roswell
+
+**Best For:** Anyone wanting a small playable Simon game in Common Lisp.
+
+**Note:** Requires SBCL, Quicklisp and SDL 1.2 libraries.
+
 **Upstream:** [Project source](https://github.com/nlamirault/climon)
 
 **ocicl recipes:** [climon](https://github.com/ocicl/climon/blob/master/README.org)
@@ -45077,6 +46765,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A moldable Common Lisp object inspector based on CLOG.
 
+**Why Use It:**
+- **Moldable Inspector**: A moldable Common Lisp object inspector where custom views can be defined
+- **Browser Based**: Built on CLOG, so the inspector is shown in a web browser
+- **Built-in Views**: The companion html-inspector-views system provides views for lists, vectors, hash tables, pathnames, systems, packages and more
+- **Built-in Tutorial**: Run `(clog-moldable-inspector:tutorial)` to explore it
+
+**Best For:** Developers who want to inspect Lisp objects in a browser with custom views for their own data types.
+
+**Note:** In active development; backwards compatibility is not promised.
+
 **Upstream:** [Project source](https://codeberg.org/khinsen/clog-moldable-inspector)
 
 **ocicl recipes:** [clog-moldable-inspector](https://github.com/ocicl/clog-moldable-inspector/blob/master/README.org)
@@ -45088,6 +46786,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `clop`
 
 **Purpose:** Common Lisp tOml Parser.
+
+**Why Use It:**
+- **TOML 1.0**: Strictly follows the TOML 1.0 specification and passes all 296 tests in BurntSushi/toml-test
+- **Single Entry Point**: `clop:parse` decodes TOML text
+- **Output Styles**: Optional `style` argument controls output, with alists as the default and a `:jsown` style also available
+- **ESRAP Based**: Implemented using the ESRAP parsing library
+
+**Best For:** Reading TOML configuration files into Lisp data.
+
+**Note:** Parser (decoder) only.
 
 **Upstream:** [Project source](https://github.com/sheepduke/clop)
 
@@ -45103,6 +46811,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Pure Common Lisp, ISO/IEC 18004 conformant QR code encoder.
 
+**Why Use It:**
+- **Pure Lisp Encoder**: Computes the whole QR symbol, including Reed-Solomon error correction and masking, in portable Common Lisp
+- **Wide Coverage**: Supports Model 2 and Micro QR, versions 1-40 and error correction levels L, M, Q and H
+- **Mixed Modes**: Numeric, Alphanumeric, Byte and Kanji modes with optimal mixed-mode segmentation, plus ECI
+- **Model and Display**: Separates the abstract QR symbol from renderers and ships a command line driver
+
+**Best For:** Generating QR codes from Lisp or the command line without external dependencies in the core.
+
 **Upstream:** [Project source](https://github.com/lispnik/clqr)
 
 **ocicl recipes:** [clqr](https://github.com/ocicl/clqr/blob/main/README.org)
@@ -45117,6 +46833,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Libsystemd bindings for Common Lisp.
 
+**Why Use It:**
+- **Raw Bindings**: CFFI bindings for `sd-daemon.h`, `sd-device.h`, `sd-event.h`, `sd-journal.h` and `sd-login.h` in `CLSD/RAW`
+- **High-Level API**: Fine-grained high-level bindings for sd-device, sd-journal and sd-login in package `CLSD`
+- **Device Macros**: `with-device` and `with-enumerated-devices` manage device references and enumeration
+- **Login Queries**: Functions like `get-seats`, `get-sessions` and `uid-get-sessions` query systemd-logind
+
+**Best For:** Lisp programs on systemd systems that need to query devices, login sessions or the journal.
+
 **Upstream:** [Project source](https://github.com/calsys456/clsd)
 
 **ocicl recipes:** [clsd](https://github.com/ocicl/clsd/blob/main/README.org)
@@ -45128,6 +46852,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `clutter`
 
 **Purpose:** Common Lisp utilities collection.
+
+**Why Use It:**
+- **Class Attributes**: Attach attributes (annotations or decorators) to CLOS classes and slots via `:attributes`
+- **Querying**: `attribute` looks up an attribute on a class or slot and is SETFable
+- **Inheritance**: Attributes in subclasses can override those in superclasses
+- **Alist Syntax**: Stored in hash tables internally but written as alists in `defclass` forms
+
+**Best For:** CLOS code that needs per-class or per-slot metadata such as pretty names or validators.
+
+**Note:** Attribute values in defclass are not evaluated; call `finalize-inheritance` before querying if in doubt.
 
 **Upstream:** [Project source](https://github.com/alessiostalla/clutter)
 
@@ -45155,6 +46889,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** X11 XKeyboard extension for common lisp x client (clx).
 
+**Why Use It:**
+- **XKB Extension**: Implements a small part of the XKeyboard extension for CLX, per the XKB protocol spec
+- **StumpWM Layouts**: Includes a script to store keyboard layout per window in StumpWM via `enable-per-window-layout`
+
+**Best For:** CLX and StumpWM users who need XKeyboard access, such as per-window keyboard layouts.
+
 **Upstream:** [Project source](https://github.com/filonenko-mikhail/clx-xkeyboard)
 
 **ocicl recipes:** [clx-xkeyboard](https://github.com/ocicl/clx-xkeyboard/blob/master/README.org)
@@ -45169,6 +46909,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Realtime bindings to Common Music 2 using incudine.
 
+**Why Use It:**
+- **Realtime Common Music**: Extends Common Music 2 with realtime capabilities using the incudine system
+- **Output Protocols**: Supports realtime MIDI, FUDI, OSC and arbitrary function calls
+- **Process Invocation**: Realtime processes run via `events` with an incudine stream or `*rts-out*`, or via `sprout`
+
+**Best For:** Composers using Common Music who want realtime MIDI, OSC or FUDI output through incudine.
+
+**Note:** Deprecated and merged into Clamps; incudine works only with SBCL and needs JACK or PortMidi.
+
 **Upstream:** [Project source](https://github.com/ormf/cm-incudine)
 
 **ocicl recipes:** [cm-incudine](https://github.com/ocicl/cm-incudine/blob/master/README.org)
@@ -45180,6 +46929,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `cm-svg`, `cm-svg.rts`
 
 **Purpose:** Glue code for a svg import/export backend (similar to a piano-roll editor) of Common Music (version 2.12).
+
+**Why Use It:**
+- **SVG Backend**: Adds an SVG backend to Common Music
+- **Visualization Options**: `events` can write an SVG file with piano-roll, staff-system and grid options
+- **SVG Import**: Supports importing from SVG via svg-import-export
+
+**Best For:** Common Music users who want to render events as SVG or import SVG data.
+
+**Note:** Deprecated and merged into Clamps.
 
 **Upstream:** [Project source](https://github.com/ormf/cm-svg)
 
@@ -45193,6 +46951,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Cm-utils adds coroutine-like process constructs for realtime common music 2.
 
+**Why Use It:**
+- **Coroutine Processes**: Adds coroutine-like process constructs for realtime Common Music 2
+- **Arbitrary Bodies**: `rt-proc` works on arbitrary Lisp bodies, allowing multiple waits and recursive synchronous subprocesses
+- **Subprocess Macros**: `rt-sprout` starts a non-blocking subprocess and `rt-sub` a blocking one
+- **Works With events**: cm's `events` function can also be used with `rt-proc`
+
+**Best For:** Realtime Common Music 2 users who need more general processes than cm's loop-like `process` macro.
+
+**Note:** Deprecated and merged into Clamps; limitations of cl-cont apply.
+
 **Upstream:** [Project source](https://github.com/ormf/cm-utils)
 
 **ocicl recipes:** [cm-utils](https://github.com/ocicl/cm-utils/blob/master/README.org)
@@ -45205,6 +46973,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp IRC bot with a modular framework.
 
+**Why Use It:**
+- **IRC Bot Framework**: A relatively large IRC bot framework with event handling, modules, command parsing and threading
+- **Ready To Run**: Included default modules make it usable as a bot straight away
+- **File Configuration**: Settings are stored in a configuration file such as `colleen.uc.lisp`
+
+**Best For:** Historical reference for IRC bots in Lisp; use Maiden for new work.
+
+**Note:** No longer maintained and superseded by Maiden.
+
 **Upstream:** [Project source](https://codeberg.org/Shinmera/colleen)
 
 **ocicl recipes:** [colleen](https://github.com/ocicl/colleen/blob/master/README.org)
@@ -45216,6 +46993,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `com.djhaskin.svers`
 
 **Purpose:** Version comparison library supporting multiple schemes.
+
+**Why Use It:**
+- **Many Schemes**: Compares versions for Debian, Maven, RPM, SemVer 2.0, RubyGem, Python PEP 440 and a naive scheme
+- **Debian Core**: Normalizes other schemes so the Debian comparison algorithm handles them
+- **Easy Extension**: Adding a scheme only requires writing a normalization function
+- **Liberal Input**: Does its best rather than failing when versions do not strictly conform to the chosen scheme
+
+**Best For:** Tools that must compare package version strings from several ecosystems.
 
 **Upstream:** [Project source](https://github.com/djha-skin/svers)
 
@@ -45230,6 +47015,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `com.djhaskin.zick`
 
 **Purpose:** Zip files In Concert: package manager for source-code repos.
+
+**Why Use It:**
+- **Project-Level Packages**: Installs zip archives into a project tree, like RPM or DEB for a project rather than a machine
+- **Ownership Tracking**: Keeps a database in `.zick-db/` of which files each package owns
+- **Verification**: Verifies that files on disk match what was installed
+- **Plain Zips**: Based on ordinary zip files with no special archive format or build step to publish
+
+**Best For:** Projects that depend on vendored binary artifacts or prebuilt bundles and want them declared, tracked and verified.
 
 **Upstream:** [Project source](https://github.com/djha-skin/zick)
 
@@ -45257,6 +47050,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A tiny library for reading and writing RFC 4180 CSV data.
 
+**Why Use It:**
+- **RFC 4180 CSV**: Reads and writes CSV data per RFC 4180
+- **Tiny**: About 200 lines of code
+- **No Dependencies**: Has no dependencies
+
+**Best For:** Simple CSV reading and writing without extra dependencies.
+
 **Upstream:** [Project source](https://github.com/sjl/conserve)
 
 **ocicl recipes:** [conserve](https://github.com/ocicl/conserve/blob/main/README.org)
@@ -45270,6 +47070,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `consfigurator`
 
 **Purpose:** Lisp declarative configuration management system.
+
+**Why Use It:**
+- **Declarative Config**: Declarative configuration management in Common Lisp for hosts, services, containers, OS installs and disc images
+- **Lisp Image Deployment**: Applies configuration by transparently starting another Lisp image on the target machine
+- **POSIX Properties**: A restricted `:POSIX` property language works over just SSH or serial where Lisp cannot be installed
+- **Chained Connections**: Connection methods can be chained, e.g. SSH, sudo, start Lisp, then enter a Linux container
+
+**Best For:** Administrators who want declarative host and service configuration with the full power of Common Lisp.
 
 **Upstream:** [Project source](https://github.com/spwhitton/consfigurator)
 
@@ -45285,6 +47093,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Redis-like key-value database in Common Lisp with multiple storage backends.
 
+**Why Use It:**
+- **Redis-Like Store**: A key-value database with strings, lists, sets, hashes and sorted sets
+- **Pluggable Backends**: A generic core interface with file-based (B+tree) and in-memory backends
+- **Redis-Style Operations**: Functions such as `conskivi-put`, `conskivi-sadd`, `conskivi-hset` and `conskivi-zadd`
+
+**Best For:** Lisp programs wanting an embedded Redis-style key-value database with file or in-memory storage.
+
 **Upstream:** [Project source](https://github.com/turtle-bazon/conskivi)
 
 **ocicl recipes:** [conskivi](https://github.com/ocicl/conskivi/blob/main/README.org)
@@ -45298,6 +47113,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `copimap`
 
 **Purpose:** IMAP client library for Common Lisp.
+
+**Why Use It:**
+- **IMAP Client**: An IMAP client library driven by commands like `(imap-command imap '(:fetch 1 (uid flags)))`
+- **Maildir Sync**: Has OfflineIMAP-like features to synchronize email into a Maildir, including Gmail
+- **Password Scripts**: `:password` can be a command whose output supplies the password
+
+**Best For:** Syncing IMAP mail into a Maildir for tools like Emacs mu4e or notmuch, used from the REPL.
+
+**Note:** Incomplete and has no CLI, though the author reports it has been stable in personal use.
 
 **Upstream:** [Project source](https://github.com/mishoo/copimap.lisp)
 
@@ -45313,6 +47137,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Create and manage virtual machines from Common Lisp.
 
+**Why Use It:**
+- **VM Management**: Creates and manages virtual machines from Common Lisp using VirtualBox
+- **Vagrant Cloud Bases**: Uses Vagrant Cloud as the source of base systems
+- **Defmachine**: Machines are declared with `defmachine` and controlled with `start` and `stop`
+- **Use Cases**: README lists development environments, testing across operating systems, and build servers
+
+**Best For:** Setting up reproducible VMs for development, cross-OS testing or builds from Lisp.
+
 **Upstream:** [Project source](https://github.com/eudoxia0/corona)
 
 **ocicl recipes:** [corona](https://github.com/ocicl/corona/blob/master/README.org)
@@ -45324,6 +47156,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `cose`
 
 **Purpose:** COSE_Sign1 implementation (Ed25519/ECDSA) for Common Lisp.
+
+**Why Use It:**
+- **COSE_Sign1**: Implements a small subset of COSE: COSE_Sign1 messages with ES256
+- **Verification**: `cose:verify1` returns the embedded or supplied detached payload
+- **JWK Keys**: `cose:p256-jwk->public-key` builds a P-256 key from x and y coordinate bytes
+
+**Best For:** Verifying ES256 COSE_Sign1 messages from Lisp.
+
+**Note:** Depends on cbor and ironclad.
 
 **Upstream:** [Project source](https://github.com/nathanvy/cose-sign1)
 
@@ -45337,6 +47178,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A lisp wrapper for Cozodb.
 
+**Why Use It:**
+- **Cozodb Wrapper**: A Lisp wrapper for embedding the Cozodb database
+- **Datalog Queries**: Queries are raw Datalog strings run with `run-query`, or interpolated
+- **Cozodb Features**: Cozodb offers graph traversals, vector search, full-text search, time travelling and transactions
+
+**Best For:** Lisp programs that want an embedded Datalog database with graph and vector search.
+
+**Note:** Needs the Cozodb shared library; a Linux build is bundled.
+
 **Upstream:** [Project source](https://github.com/pegesund/cozodb-lisp)
 
 **ocicl recipes:** [cozodb-lisp](https://github.com/ocicl/cozodb-lisp/blob/master/README.org)
@@ -45348,6 +47198,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `curlcl`, `curlcl/cli`, `curlcl/generator`
 
 **Purpose:** Comprehensive libcurl bindings for Common Lisp.
+
+**Why Use It:**
+- **Comprehensive Binding**: Covers all 308 libcurl options and 78 info values, plus multi, share, URL parser, MIME, header API and websockets
+- **Built-in HTTP Client**: Includes an HTTP client built on the binding
+- **No C Toolchain**: Nothing is groveled or compiled, so no C compiler is needed to build it
+- **Side-by-Side Docs**: Documentation shows each libcurl C call beside the equivalent Lisp
+
+**Best For:** Programs that want direct libcurl access or an HTTP client backed by libcurl.
+
+**Note:** Requires libcurl 7.83 or newer.
 
 **Upstream:** [Project source](https://github.com/lispnik/curlcl)
 
@@ -45363,6 +47223,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Email address parsing and validation for Common Lisp.
 
+**Why Use It:**
+- **RFC 5322 Parser**: A fully RFC 5322 compliant parser for email addresses
+- **Formatting Helpers**: A few helpers format addresses compliantly
+- **Unicode Option**: `*allow-unicode*` accepts characters above code 127
+- **Obsolete Syntax**: `*allow-obsolete-syntax*` enables some obs- productions, off by default
+
+**Best For:** Validating and parsing email addresses strictly per RFC 5322.
+
+**Note:** Tested on SBCL, Clozure CL, LispWorks and ABCL.
+
 **Upstream:** [Project source](https://github.com/deterministic-arts/DartsCLEmailAddress)
 
 **ocicl recipes:** [dartsclemailaddress](https://github.com/ocicl/dartsclemailaddress/blob/master/README.org)
@@ -45374,6 +47244,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `datastar-cl`, `datastar-cl/brotli`, `datastar-cl/clack`, `datastar-cl/core`, `datastar-cl/hunchentoot`, `datastar-cl/profile`, `datastar-cl/registry`, `datastar-cl/snooze`, `datastar-cl/snooze-doc`, `datastar-cl/woo`, `glitch-demo`, `glitch-demo/clack`, `glitch-demo/hunchentoot`, `glitch-simple-demo`, `horizons-demo`, `rep-detect-demo`, `rep-detect-demo/clack`, `rep-detect-demo/hunchentoot`
 
 **Purpose:** A Common Lisp SDK for the Datastar hypermedia framework.
+
+**Why Use It:**
+- **Datastar SDK**: A Common Lisp implementation of the Datastar SDK following the Datastar Architecture Decision Record
+- **Two Layers**: `lc-sse` is a generic Server-Sent Events engine with streaming compression and backend adapters, and `datastar-cl` is built on it; both are usable independently
+- **Backend Choices**: Hunchentoot and Clack backends, with optional Snooze routing, connection registry and brotli subsystems
+
+**Best For:** Building hypermedia web applications in Common Lisp with Datastar and server-sent events.
+
+**Note:** The brotli subsystem and cl-brotli are not yet in Quicklisp.
 
 **Upstream:** [Project source](https://github.com/fsmunoz/datastar-cl)
 
@@ -45389,6 +47268,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A fork of the Wilbur RDF toolkit with MCL and SBCL support.
 
+**Why Use It:**
+- **Wilbur Fork**: A maintenance fork of the Wilbur Semantic Web Toolkit for CLOS
+- **Runtime Compatibility**: Updates the February 2010 version to stay compatible with Lisp runtimes, listing MCL 5.2 and SBCL 1.0.36
+- **Quicklisp Install**: Loads with `(ql:quickload "wilbur")`
+
+**Best For:** Semantic web and RDF work in CLOS using the Wilbur toolkit.
+
 **Upstream:** [Project source](https://github.com/lisp/de.setf.wilbur)
 
 **ocicl recipes:** [de.setf.wilbur](https://github.com/ocicl/de.setf.wilbur/blob/master/README.org)
@@ -45402,6 +47288,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `semz.decompress`
 
 **Purpose:** A pure Common Lisp decompression library.
+
+**Why Use It:**
+- **Many Formats**: Supports Deflate, zlib, gzip, bzip2, LZMA, LZMA2 and XZ
+- **Defensive**: Edge cases are detected and malformed data is rejected early; no FFI is used anywhere
+- **No Overreads**: Reading a well-formed member from a byte stream reads no bytes past the end of the compressed data
+- **Hard To Misuse**: Single-member and multi-member data have separate functions, and integrity checks run automatically
+
+**Best For:** Safely decompressing untrusted data in pure Common Lisp.
+
+**Note:** Decompression only; a compressor is highly unlikely.
 
 **Upstream:** [Project source](https://github.com/se-mz/decompress)
 
@@ -45430,6 +47326,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `defmain`
 
 **Purpose:** A helper to simplify command line arguments usage in Common Lisp.
+
+**Why Use It:**
+- **Clon Wrapper**: A wrapper around net.didierverna.clon that makes command line parsing easier
+- **Simple Cases**: Aims to cover about 80% of cases where Clon is too complicated
+- **defmain Macro**: Command line programs are declared with the `defmain` macro
+
+**Best For:** Writing small command-line programs without learning all of Clon.
 
 **Upstream:** [Project source](https://github.com/40ants/defmain)
 
@@ -45467,6 +47370,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp port of Neil Fraser's library of the same name.
 
+**Why Use It:**
+- **Diff**: Compares two sequences and returns edit operations using Myers 1986 algorithm
+- **Fuzzy Match**: Bitap-based search finds approximate matches near a given position
+- **Patch**: Creates contextual hunks from a diff and applies them to a third sequence, even when it only fuzzily matches
+- **Any Sequences**: Works on sequences of Lisp objects, in particular strings
+
+**Best For:** Synchronizing text or other sequences through diff, fuzzy match and patch operations.
+
+**Note:** A port of Neil Fraser's Diff, Match and Patch library.
+
 **Upstream:** [Project source](https://github.com/agrostis/diff-match-patch)
 
 **ocicl recipes:** [diff-match-patch](https://github.com/ocicl/diff-match-patch/blob/master/README.org)
@@ -45491,6 +47404,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Extended DO iteration macro for Common Lisp.
 
+**Why Use It:**
+- **Iteration DSL**: A higher-level DSL over `CL:DO`, written DO+
+- **No Code Walker**: Designed so iteration does not require a code walker
+- **Extensible**: Extensions are written as ordinary macros that produce doplus syntax
+- **SLIME Friendly**: Uses regular macros and dummy top-level macros so SLIME completion works
+- **Atomic Stepping**: Supports atomic initialization and stepping of iteration variables
+
+**Best For:** Programmers who want an extensible iteration construct simpler than LOOP or iterate.
+
 **Upstream:** [Project source](https://github.com/alessiostalla/doplus)
 
 **ocicl recipes:** [doplus](https://github.com/ocicl/doplus/blob/master/README.org)
@@ -45505,6 +47427,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** DRef is a library for definition introspection, a bit like sb-introspect, but portable.
 
+**Why Use It:**
+- **First-Class Definitions**: Introduces `DREF` objects for definitions that lack first-class objects, such as variables
+- **Locatives**: Locative types cover variables, macros, functions, methods, types, conditions, packages and readtables
+- **Listing Definitions**: Includes operations for listing the definitions of a name
+- **Extensible**: Can be extended with new locative types and backends
+
+**Best For:** Tools such as documentation systems that need to refer to Lisp definitions as objects.
+
 **Upstream:** [Project source](https://github.com/melisgl/dref)
 
 **ocicl recipes:** [dref](https://github.com/ocicl/dref/blob/main/README.org)
@@ -45516,6 +47446,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `dsl-quote`
 
 **Purpose:** Quotation forms for controlling nested DSL expansion and resolving names across DSLs.
+
+**Why Use It:**
+- **Expansion Preservation**: Preserves expressions at the current DSL level so a later DSL layer can expand them
+- **Quote Family**: `dq`, `dqq` and `dc` mirror `quote`, `quasiquote` and `comma` but accept multiple values
+- **Scoped DSLs**: `with-dsl` and `with-local-dsl` define DSL code transformations
+
+**Best For:** Authors of multi-layer DSLs where adjacent layers have conflicting expansion timing.
 
 **Upstream:** [Project source](https://github.com/cppnb2023/dsl-quote)
 
@@ -45543,6 +47480,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Dyna is an AWS DynamoDB ORM for Common Lisp.
 
+**Why Use It:**
+- **DynamoDB ORM**: An AWS DynamoDB ORM for Common Lisp
+- **CLOS Tables**: Tables are CLOS classes using the `<dyna-table-class>` metaclass with hash and range key slots
+- **Simple Operations**: `save-dyna` and `find-dyna` store and fetch instances
+- **Low-Level API**: Also exposes low-level calls such as `put-item` and `get-item`
+
+**Best For:** Storing and fetching CLOS objects in AWS DynamoDB.
+
 **Upstream:** [Project source](https://github.com/Rudolph-Miller/dyna)
 
 **ocicl recipes:** [dyna](https://github.com/ocicl/dyna/blob/master/README.org)
@@ -45554,6 +47499,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `eazy-opencl`
 
 **Purpose:** OpenCL binding for Common Lisp.
+
+**Why Use It:**
+- **OpenCL Binding**: Basic CFFI binding to OpenCL with grovelling
+- **Error Handling**: Provides proper error handling and integration with the Lisp GC
+- **Tested Platforms**: Tested with several ICD implementations such as POCL and Mesa
+
+**Best For:** Calling OpenCL from Common Lisp through a minimal binding.
+
+**Note:** Needs an OpenCL ICD loader and a platform ICD installed.
 
 **Upstream:** [Project source](https://github.com/guicho271828/eazy-opencl)
 
@@ -45567,6 +47521,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Boost your development!
 
+**Why Use It:**
+- **Interactive Generator**: An interactive project generator and manager with a menu, launched with `eazy-project` or `!` at the REPL
+- **Template Projects**: Creates projects from templates, as shown in its tutorial
+- **Saved State**: `!!` restores the saved Lisp state
+
+**Best For:** Generating and managing Common Lisp projects interactively from the shell or REPL.
+
+**Note:** Originally forked from cl-project but almost entirely rewritten.
+
 **Upstream:** [Project source](https://github.com/guicho271828/eazy-project)
 
 **ocicl recipes:** [eazy-project](https://github.com/ocicl/eazy-project/blob/master/README.org)
@@ -45578,6 +47541,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `eventbus`
 
 **Purpose:** An event bus in Common Lisp.
+
+**Why Use It:**
+- **Event Bus**: An event bus created with `make-eventbus`
+- **Once Listeners**: `once` adds a listener removed after its first emission
+- **Repeating Listeners**: `on` adds a listener that can fire multiple times
+- **Listener Arguments**: Arguments can be passed to listeners with both `once` and `on`
+
+**Best For:** Decoupling parts of a program through named events.
 
 **Upstream:** [Project source](https://github.com/noloop/eventbus)
 
@@ -45602,6 +47573,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `fare-scripts`
 
 **Purpose:** Scripts written Common Lisp.
+
+**Why Use It:**
+- **Script Examples**: Small personal scripts published as examples of writing scripts in Common Lisp
+- **Multicall Binary**: `make-multi.sh` builds one multicall binary combining the scripts for fast startup and memory savings
+- **Varied Utilities**: Includes helpers for bazel, git, EDGAR from SEC.gov and Project Gutenberg
+
+**Best For:** Learning by example how to write Common Lisp scripts.
+
+**Note:** Personal scripts without ambition of wide use; general utilities move to cl-scripting.
 
 **Upstream:** [Project source](https://github.com/fare/fare-scripts)
 
@@ -45638,6 +47618,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Pure Common Lisp library for parsing FASTQ files and multithreading their processing.
 
+**Why Use It:**
+- **FASTQ Processing**: Library for working with FASTQ files in bioinformatics
+- **Record Loop**: `faster:run` calls a work function on each record and an output function on each result
+- **Multithreading**: Optional worker threads while keeping output unmangled
+
+**Best For:** Bioinformatics code that loops over FASTQ records and writes a result per record.
+
 **Upstream:** [Project source](https://github.com/sjl/faster)
 
 **ocicl recipes:** [faster](https://github.com/ocicl/faster/blob/main/README.org)
@@ -45651,6 +47638,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `fiveam-asdf`
 
 **Purpose:** ASDF plug-in for defining test systems based on the FiveAM test library.
+
+**Why Use It:**
+- **Test System Class**: `FIVEAM-TESTER-SYSTEM` runs FiveAM tests as the system's `ASDF:TEST-OP`
+- **Failure Detection**: Raises an error if tests fail or an unexpected number of tests run
+- **CI Friendly**: Described as useful for continuous integration frameworks
+- **Package-Inferred**: `PACKAGE-INFERRED-FIVEAM-TESTER-SYSTEM` combines it with package-inferred systems
+
+**Best For:** Projects that want `asdf:test-op` to run FiveAM tests from a separate test subsystem.
 
 **Upstream:** [Project source](https://github.com/rpgoldman/fiveam-asdf)
 
@@ -45666,6 +47661,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** FOLD-LEFT and FOLD-RIGHT for Common Lisp.
 
+**Why Use It:**
+- **Left And Right Folds**: Provides `fold-left` and `fold-right`
+- **Multiple Sequences**: `fold-left` accepts several sequences, which may be lists, strings or vectors of differing types
+- **Dotted Lists**: Dotted lists signal a continuable error unless `*truncate-fold*` is true
+
+**Best For:** Folding functions over one or more sequences in the style of Scheme-like fold.
+
 **Upstream:** [Project source](https://github.com/jrm-code-project/fold)
 
 **ocicl recipes:** [fold](https://github.com/ocicl/fold/blob/master/README.org)
@@ -45680,6 +47682,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Basic functionality to format text with ANSI colors and styles for Common Lisp.
 
+**Why Use It:**
+- **ANSI Styling**: Formats text with ANSI colors and styles via `ansi:format-ansi`
+- **Format-Like API**: The API resembles `CL:FORMAT`, and each string is a control string that can take arguments
+- **Per-Segment Styles**: A list of arguments gives each segment its own style, with optional outer styles
+- **Easy Disabling**: `format-ansi:*enable*` switches colors and styles off, e.g. in the REPL
+
+**Best For:** Printing colored or bold terminal output with a FORMAT-like interface.
+
 **Upstream:** [Project source](https://github.com/renatoathaydes/format-ansi)
 
 **ocicl recipes:** [format-ansi](https://github.com/ocicl/format-ansi/blob/main/README.org)
@@ -45693,6 +47703,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `frame-chronicle`
 
 **Purpose:** A small library to help debug game code by recording data on specific frame numbers for later querying.
+
+**Why Use It:**
+- **Frame Recording**: `record` calls inserted in game code store values per frame under a key
+- **Selective Sampling**: Choose frames by list, `:sample-always`, `:sample-every-nth-frame` or a custom function
+- **Later Querying**: `query` retrieves the recorded values later, typically from the REPL
+- **Thread Safe**: Locks are used to make operations thread-safe
+
+**Best For:** Recording and inspecting per-frame values when debugging game loops.
 
 **Upstream:** [Project source](https://github.com/Jach/frame-chronicle)
 
@@ -45720,6 +47738,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** FreeBSD's sysctl interface to common lisp.
 
+**Why Use It:**
+- **Sysctl Wrapper**: Wraps the FreeBSD `sysctl` system call to get and set variables
+- **Format Detection**: Automatically detects value formats, including temperatures and strings
+- **Node Listing**: `list-sysctls` lists sysctl nodes and `sysctl-type` queries a variable's type
+- **MIB Access**: Variables can be accessed by name or by MIB
+
+**Best For:** FreeBSD Lisp programs such as StumpWM mode-line monitors that read system values like CPU temperature.
+
+**Note:** FreeBSD only.
+
 **Upstream:** [Project source](https://github.com/shamazmazum/freebsd-sysctl)
 
 **ocicl recipes:** [freebsd-sysctl](https://github.com/ocicl/freebsd-sysctl/blob/master/README.org)
@@ -45731,6 +47759,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `frostlake`
 
 **Purpose:** A dependency-free Common Lisp database driver for the Frostlake HTTP protocol.
+
+**Why Use It:**
+- **No Dependencies**: `frostlake.asd` names no dependencies; no Quicklisp packages, foreign library or build needed
+- **HTTP Protocol**: Speaks the Frostlake engine's HTTP protocol against a running `DatabaseHttpServer`
+- **Portable Core**: JSON reader, DSN parser, SQL scanner and HTTP client are portable ANSI Common Lisp, with sockets and locks isolated in one file
+- **Connection Macro**: `with-connection` opens a connection from a `frostlake://` DSN
+
+**Best For:** Lisp programs that need to query a Frostlake database without extra dependencies.
+
+**Note:** Requires Frostlake engine 0.2.0 or newer; not in Quicklisp yet.
 
 **Upstream:** [Project source](https://github.com/Frostlake-DB/frostlake-lisp)
 
@@ -45746,6 +47784,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** The For The Win (FTW) library is a collection of Common Lisp utilities and functions that I've found useful in my projects.
 
+**Why Use It:**
+- **Thin Win32 Layer**: A very thin interface to the APIs for writing native Windows GUIs
+- **Lisp-Style Names**: Win32 functions have Lisp equivalents, mostly with CamelCase converted to kebab-case
+- **Extra Utilities**: Provides extra functions, macros and Win32 constants in `ftw.lisp`
+
+**Best For:** Developers familiar with Win32 C programming who want to write native Windows GUIs in Lisp.
+
+**Note:** Windows only; resource IDs normally linked by the resource compiler are not supported.
+
 **Upstream:** [Project source](https://github.com/fjames86/ftw)
 
 **ocicl recipes:** [ftw](https://github.com/ocicl/ftw/blob/main/README.org)
@@ -45760,6 +47807,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** FU Compiler-Compiler - Parser generator for Common Lisp.
 
+**Why Use It:**
+- **Grammar Compiler**: Converts LALR(1) or LR(1) context-free grammars into Common Lisp parsers with actions
+- **Generator And Parser**: The generator produces parsing tables and the parser uses them
+- **Generator Optional**: If the grammar is fixed, the generator is needed only for compilation and need not be distributed
+
+**Best For:** Building LALR(1) or LR(1) parsers in Common Lisp from a grammar.
+
 **Upstream:** [Project source](https://github.com/monoid/fucc)
 
 **ocicl recipes:** [fucc](https://github.com/ocicl/fucc/blob/master/README.org)
@@ -45771,6 +47825,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `function`
 
 **Purpose:** Function utilities and higher-order programming support for Common Lisp.
+
+**Why Use It:**
+- **Composition**: Provides `compose`, `compose2` and binary compose variants
+- **Currying**: `curry-left` fixes the left argument of a binary function
+- **Higher-Order Utilities**: Utilities for partial application and argument manipulation
+
+**Best For:** Functional-style Lisp code that composes and curries functions.
 
 **Upstream:** [Project source](https://github.com/jrm-code-project/function)
 
@@ -45784,6 +47845,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Clojure inspired Common Lisp function literal read macro.
 
+**Why Use It:**
+- **Clojure-style Literals**: `#f(- % %2)` expands to a lambda taking positional arguments
+- **Nestable**: Function literals can be nested freely, unlike Clojure's
+- **Sharp Backquote**: Supports `#f` followed by a backquote, as in `#f`(,% ,%)`
+- **Constant Functions**: `#f10` makes a function that always returns 10
+
+**Best For:** Writing short anonymous functions with Clojure-like syntax.
+
 **Upstream:** [Project source](https://github.com/GordianNaught/Function-Literal)
 
 **ocicl recipes:** [Function-Literal](https://github.com/ocicl/Function-Literal/blob/master/README.org)
@@ -45795,6 +47864,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `functional-json`, `functional-json.test`
 
 **Purpose:** Adds utilities to make working with JSON at the REPL easier and to make using JSON RPC APIs convenient.
+
+**Why Use It:**
+- **ST-JSON Fork**: A fork of ST-JSON with extra utilities for JSON processing and use from the REPL
+- **Drop-In Replacement**: Aims at backwards compatibility so `(use-package :functional-json)` replaces `st-json`
+- **Field Access**: `fj:with-keys` accesses fields named by strings, keywords or symbols
+- **Accessor Helpers**: `fj:at` and `fj:jsoλ` help read fields from JSON values
+
+**Best For:** Existing ST-JSON users who want more convenient JSON processing.
 
 **Upstream:** [Project source](https://github.com/jl2/functional-json)
 
@@ -45822,6 +47899,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Generic arithmetic operations for Common Lisp.
 
+**Why Use It:**
+- **Generic Numerics**: Re-implements the standard numeric functions as CLOS generic functions
+- **Custom Number Types**: Lets you add types such as quaternions, dual numbers or intervals and use ordinary operators
+- **Shadowed Names**: Shadows the standard `cl` names so existing arithmetic syntax stays natural
+
+**Best For:** Defining new number-like types that work with `+`, `-`, `*` and `/`.
+
+**Note:** Not yet in Quicklisp.
+
 **Upstream:** [Project source](https://github.com/jrm-code-project/generic-arithmetic)
 
 **ocicl recipes:** [generic-arithmetic](https://github.com/ocicl/generic-arithmetic/blob/master/README.org)
@@ -45833,6 +47919,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `glad-blob`
 
 **Purpose:** Precompiled GLAD OpenGL loader binaries.
+
+**Why Use It:**
+- **Prebuilt GLAD**: ASDF system holding compiled GLAD libraries for the `bodge-glad` wrapper
+- **Platform Coverage**: Includes x86_64 and i686 builds for GNU/Linux, macOS and Windows
+
+**Best For:** Projects using bodge-glad that want bundled binaries instead of building GLAD.
 
 **Upstream:** [Project source](https://github.com/borodust/glad-blob)
 
@@ -45848,6 +47940,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Precompiled GLFW library binaries.
 
+**Why Use It:**
+- **Prebuilt GLFW**: ASDF system holding compiled GLFW libraries for the `bodge-glfw` wrapper
+- **Platform Coverage**: Includes x86_64 and i686 builds for GNU/Linux, macOS and Windows
+
+**Best For:** Projects using bodge-glfw that want bundled binaries instead of building GLFW.
+
 **Upstream:** [Project source](https://github.com/borodust/glfw-blob)
 
 **ocicl recipes:** [glfw-blob](https://github.com/ocicl/glfw-blob/blob/master/README.org)
@@ -45862,6 +47960,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** The GLSL Spec as a datastructure.
 
+**Why Use It:**
+- **Spec As Data**: All GLSL functions and variables as data, as s-expressions and JSON
+- **Type Shorthand**: Created because man pages use inconsistent Khronos type shorthand like gvec and GenType
+- **Correctable**: Some entries were resolved by hand or affected by man-page errors, so bugs are expected
+
+**Best For:** Tools that need machine-readable GLSL function and variable signatures.
+
+**Note:** Contains known inaccuracies inherited from the GLSL man pages.
+
 **Upstream:** [Project source](https://github.com/cbaggers/glsl-spec)
 
 **ocicl recipes:** [glsl-spec](https://github.com/ocicl/glsl-spec/blob/master/README.org)
@@ -45875,6 +47982,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `gordon`
 
 **Purpose:** A common lisp library to create flash files programmatically.
+
+**Why Use It:**
+- **Flash Generation**: Generates Flash files programmatically
+- **Flash 7**: Supports a large subset of the Flash 7.0 specification
+- **Demos**: Examples are in `./demos`, and torta is a larger program using it
+
+**Best For:** Producing Flash 7 files from Lisp code.
 
 **Upstream:** [Project source](https://github.com/sgarciac/gordon)
 
@@ -45900,6 +48014,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** GrammaTech Intermediate Representation for Binaries.
 
+**Why Use It:**
+- **Binary IR**: GTIRB is a data structure for machine code analysis and rewriting
+- **Tool Interchange**: Intended for communicating binary IR between disassembly, analysis, transformation and pretty printing tools
+- **Rich Structure**: Holds modules, an inter-procedural CFG, symbols, sections, byte intervals and `AuxData` tables
+- **LLVM-IR Inspired**: Modeled on LLVM-IR to encourage interoperability between tools
+
+**Best For:** Reading, analyzing and rewriting binary programs represented as GTIRB.
+
 **Upstream:** [Project source](https://github.com/grammatech/gtirb)
 
 **ocicl recipes:** [gtirb](https://github.com/ocicl/gtirb/blob/master/README.org)
@@ -45911,6 +48033,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `gtirb-capstone`
 
 **Purpose:** Capstone disassembly integration for GTIRB.
+
+**Why Use It:**
+- **Instruction Access**: Integrates GTIRB with Capstone and Keystone for transparent access to instructions
+- **Fills A Gap**: GTIRB itself has no notion of instructions or their semantics
+- **Multi-ISA**: Capstone and Keystone are described as covering multiple ISAs
+
+**Best For:** Disassembling and assembling instructions inside GTIRB instances.
+
+**Note:** Requires the Keystone library installed.
 
 **Upstream:** [Project source](https://github.com/grammatech/gtirb-capstone)
 
@@ -45924,6 +48055,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Function analysis for GTIRB programs.
 
+**Why Use It:**
+- **Function Objects**: Provides first-class function objects over GTIRB instances
+- **AuxData Backed**: Persists function information in three sanctioned AuxData tables
+
+**Best For:** Working with functions in GTIRB, which does not support them in its own API.
+
 **Upstream:** [Project source](https://github.com/grammatech/gtirb-functions)
 
 **ocicl recipes:** [gtirb-functions](https://github.com/ocicl/gtirb-functions/blob/master/README.org)
@@ -45935,6 +48072,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `gtk-tagged-streams`
 
 **Purpose:** Tagged streams support for GTK in Common Lisp.
+
+**Why Use It:**
+- **Output Stream**: Adds an output stream to `gtk-text-buffer`
+- **Tagged Text**: `with-tag` prints tagged runs of text with your usual Lisp printing functions
+- **Input Streams**: Tagged text can be opened as streams for input
+- **Styled Output**: Gives control of type and color beyond a terminal
+
+**Best For:** Lisp programs wanting styled, clickable text output in a GTK window instead of a terminal.
+
+**Note:** Built on cl-cffi-gtk; the README mentions uncovered memory leaks in it.
 
 **Upstream:** [Project source](https://github.com/stacksmith/gtk-tagged-streams)
 
@@ -45949,6 +48096,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `halftone`
 
 **Purpose:** A simple image viewer in Common Lisp.
+
+**Why Use It:**
+- **Image Viewer**: A simple image viewer application
+- **Qt Based**: Written in Common Lisp using the Qt framework
+
+**Best For:** Viewing images in a small Lisp Qt application.
 
 **Upstream:** [Project source](https://codeberg.org/Shinmera/halftone)
 
@@ -45973,6 +48126,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `hu.dwim.bluez`
 
 **Purpose:** BlueZ Bluetooth bindings for Common Lisp.
+
+**Why Use It:**
+- **Bluez FFI**: Common Lisp FFI for Bluez (libbluetooth), a Bluetooth stack for Linux
+- **Generated Definitions**: CFFI definitions generated from the C headers using CFFI/C2FFI
+- **Full C API**: The entire C side of the Bluez API is available
+
+**Best For:** Experimenting with Bluetooth on Linux from the Lisp REPL.
+
+**Note:** Little-endian only for now.
 
 **Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.bluez)
 
@@ -46026,6 +48188,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Iteration framework for Common Lisp.
 
+**Why Use It:**
+- **Iterate Rewrite**: Advanced iteration library that is mostly a rewrite of iterate using a proper code walker
+- **Code Walking Fixes**: Addresses iterate problems inside delimited continuations and the Lisp to SQL query compiler in hu.dwim.perec
+- **Source Locations**: Retains cons cell identity where possible so jumping to source inside a form works in Slime
+- **Compat Layer**: Goal is an improved API plus a compatibility layer for use as a drop-in replacement for iterate
+
+**Best For:** Developers whose iterate usage conflicts with code walking.
+
+**Note:** About 80% complete and unworked on for years; the author invites someone to take over.
+
 **Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.reiterate)
 
 **ocicl recipes:** [hu.dwim.reiterate](https://github.com/ocicl/hu.dwim.reiterate/blob/master/README.org)
@@ -46039,6 +48211,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `hu.dwim.sdl`
 
 **Purpose:** SDL bindings for Common Lisp.
+
+**Why Use It:**
+- **Complete SDL2 Binding**: Uses CFFI/C2FFI to generate a complete binding for the SDL2 subsystems, where the README says alternatives are partial
+- **Vanilla CFFI**: Needs only plain CFFI when used, with no extra dependencies
+- **Checked-In Specs**: The c2ffi spec files are generated and checked in
+
+**Best For:** Using the full SDL2 API from Common Lisp.
 
 **Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.sdl)
 
@@ -46068,6 +48247,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Zlib compression bindings for Common Lisp.
 
+**Why Use It:**
+- **Complete FFI**: CFFI/C2FFI definitions generated from the C headers for zlib
+- **Deflate And Gzip**: zlib's gzip format can be used for compressing HTTP responses
+- **Raw Interface**: The raw FFI is almost complete, apart from some `va_list` parts, with no overlay API
+
+**Best For:** Calling zlib directly for deflate or gzip compression from Lisp.
+
 **Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.zlib)
 
 **ocicl recipes:** [hu.dwim.zlib](https://github.com/ocicl/hu.dwim.zlib/blob/master/README.org)
@@ -46094,6 +48280,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Improved multithreading taskmasters for Hunchentoot that recycle threads.
 
+**Why Use It:**
+- **Thread Pooling**: A Hunchentoot taskmaster that uses thread pooling to improve connection establishment efficiency
+- **Flexible Thread Count**: Supports flexible thread count adjustment
+- **Non-Keep-Alive Workloads**: README says it may be useful if your workload does not use keep-alive connections
+
+**Best For:** Hunchentoot servers handling many short connections without keep-alive.
+
 **Upstream:** [Project source](https://github.com/y2q-actionman/hunchentoot-recycling-taskmaster)
 
 **ocicl recipes:** [hunchentoot-recycling-taskmaster](https://github.com/ocicl/hunchentoot-recycling-taskmaster/blob/main/README.org)
@@ -46105,6 +48298,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `hyperluminal-mem`
 
 **Purpose:** High performance serialization library for Common Lisp.
+
+**Why Use It:**
+- **Serialization**: High-performance serialization and deserialization for Common Lisp
+- **Untrusted Data**: Designed to be safe on possibly malicious data such as packets or files from the internet
+- **Portable Format**: Independent of the Lisp implementation, with choice of little or big endian and 32 or 64 bit formats
+- **Custom Types**: Adding support for user-defined types is usually straightforward
+
+**Best For:** Fast serialization of Lisp data, including data received from untrusted sources.
 
 **Upstream:** [Project source](https://github.com/cosmos72/hyperluminal-mem)
 
@@ -46132,6 +48333,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** POP, IMAP and SMTP client support for Common Lisp.
 
+**Why Use It:**
+- **Mail Client**: A client library for sending and receiving email
+- **Server-Side Mail**: IMAP allows working with mail on the server and creating archive folders, unlike POP
+- **Franz Origin**: Written by John Foderaro of Franz Inc
+
+**Best For:** Programs that need to read and send email from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/franzinc/imap)
 
 **ocicl recipes:** [imap](https://github.com/ocicl/imap/blob/master/README.org)
@@ -46156,6 +48364,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** CFFI bindings for querying and managing KeyNub USB license dongles.
 
+**Why Use It:**
+- **Dongle SDK Binding**: CFFI binding over the flat C API of the KeyNub USB-C license dongle SDK
+- **No Driver**: The dongle is a vendor-defined USB HID device, so no driver install is needed
+- **Cross-Platform**: SDK targets Windows, Linux and macOS
+- **Samples**: Common Lisp sample code is provided alongside the binding
+
+**Best For:** Lisp applications that license software with a KeyNub USB dongle.
+
 **Upstream:** [Project source](https://github.com/AB-KeyNub/KeyNub-SDK)
 
 **ocicl recipes:** [keynub-licdongle](https://github.com/ocicl/keynub-licdongle/blob/main/README.org)
@@ -46170,6 +48386,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Keystone assembler framework: Core (Arm, Arm64, Hexagon, Mips, PowerPC, Sparc, SystemZ & X86) + bindings.
 
+**Why Use It:**
+- **Multi-Architecture**: Assembler framework supporting Arm, Arm64, Ethereum Virtual Machine, Hexagon, Mips, PowerPC, Sparc, SystemZ and X86
+- **Neutral API**: Clean, simple, architecture-neutral API
+- **Many Bindings**: Implemented in C/C++ with bindings for many languages
+
+**Best For:** Assembling instructions for many CPU architectures through one API.
+
+**Note:** The README is the upstream Keystone engine's own.
+
 **Upstream:** [Project source](https://github.com/GrammaTech/keystone)
 
 **ocicl recipes:** [keystone](https://github.com/ocicl/keystone/blob/master/README.org)
@@ -46182,6 +48407,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Last.fm API for Common Lisp.
 
+**Why Use It:**
+- **Last.fm API**: Interface for the last.fm API, including services that need authentication
+- **Song Generators**: Includes song generators for extra functionality
+- **Config File**: API key and shared secret are stored in a `.lastfmrc` config file
+
+**Best For:** Querying Last.fm data and services from Common Lisp.
+
+**Note:** Requires a last.fm API key and shared secret.
+
 **Upstream:** [Project source](https://github.com/mihaiolteanu/lastfm)
 
 **ocicl recipes:** [lastfm](https://github.com/ocicl/lastfm/blob/master/README.org)
@@ -46193,6 +48427,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `lc-sse`, `lc-sse/brotli`, `lc-sse/clack`, `lc-sse/core`, `lc-sse/doc`, `lc-sse/doc-ci`, `lc-sse/hunchentoot`, `lc-sse/registry`, `lc-sse/woo`
 
 **Purpose:** Server-Sent Events library with Hunchentoot and Clack backends.
+
+**Why Use It:**
+- **SSE Streaming**: Thread-safe Server-Sent Events streaming with a clean generator lifecycle
+- **Keep-Alive**: Proxy-safe keep-alive with automatic client-disconnect detection
+- **Compression**: Streaming compression with built-in zstd and optional brotli
+- **Backends**: Hunchentoot and Clack backends, optional Woo dispatch, and an optional connection registry for broadcast and unicast
+
+**Best For:** Adding Server-Sent Events to a Lisp web server, independent of any higher-level framework.
 
 **Upstream:** [Project source](https://codeberg.org/fsm/lc-sse)
 
@@ -46208,6 +48450,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Base16 themes for Lem editor/IDE.
 
+**Why Use It:**
+- **Base16 Themes**: Provides base16 color themes for the Lem editor
+- **Easy Switching**: Load with `(load-theme "espresso")` or interactively with `M-x load-theme`
+- **Regenerable**: `src/themes.lisp` can be regenerated with `regenerate-themes`
+
+**Best For:** Lem users who want base16 color schemes.
+
 **Upstream:** [Project source](https://github.com/lukpank/lem-base16-themes)
 
 **ocicl recipes:** [lem-base16-themes](https://github.com/ocicl/lem-base16-themes/blob/master/README.org)
@@ -46221,6 +48470,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `lemmy-api`, `lemmy-api/base`
 
 **Purpose:** Bindings to the Lemmy API.
+
+**Why Use It:**
+- **Lemmy Bindings**: Object-oriented bindings to the Lemmy API
+- **OpenAPI Based**: Interfaces, endpoints, enums and types are defined according to the OpenAPI specification
+
+**Best For:** Programs that interact with Lemmy instances from Common Lisp.
 
 **Upstream:** [Project source](https://git.sr.ht/~yana/lemmy-api)
 
@@ -46236,6 +48491,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** LevelDB bindings for Common Lisp.
 
+**Why Use It:**
+- **LevelDB Bindings**: Bindings to LevelDB for Common Lisp
+- **Dependencies**: Depends on CFFI, Babel and Trivial-Garbage
+
+**Best For:** Using LevelDB as a key-value store from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/death/leveldb)
 
 **ocicl recipes:** [leveldb](https://github.com/ocicl/leveldb/blob/master/README.org)
@@ -46247,6 +48508,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `libarchive`, `libarchive/ffi`, `libarchive/cli`
 
 **Purpose:** CFFI bindings and a command-line interface for inspecting, creating, and extracting archives with libarchive.
+
+**Why Use It:**
+- **Many Archive Formats**: Reads, writes and extracts tar, zip, 7z, cpio, iso9660, ar and xar, and reads rar and cab
+- **Filters**: Supports gzip, bzip2, xz, lzma, zstd, lz4, lzip, compress, uuencode and base64 filters
+- **Two Layers**: `libarchive/ffi` wraps every function in the archive headers, and `libarchive` adds readers, writers and entries
+- **Flexible Sources**: Readers and writers work on files, octet vectors and any binary Lisp stream
+
+**Best For:** Reading, creating and extracting archives of many formats from Lisp.
+
+**Note:** Requires the libarchive shared library installed.
 
 **Upstream:** [Project source](https://github.com/lispnik/libarchive)
 
@@ -46287,6 +48558,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** GLPK backend for the linear-programming library.
 
+**Why Use It:**
+- **GLPK Backend**: A solver backend for the linear-programming library using GLPK
+- **Simple Activation**: Set `linear-programming:*solver*` to `glpk:glpk-solver` before `solve-problem`
+
+**Best For:** Solving linear-programming problems with GLPK through the linear-programming library.
+
+**Note:** Requires a GLPK shared library findable by CFFI.
+
 **Upstream:** [Project source](https://github.com/neil-lindquist/linear-programming-glpk)
 
 **ocicl recipes:** [linear-programming-glpk](https://github.com/ocicl/linear-programming-glpk/blob/master/README.org)
@@ -46298,6 +48577,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `linear-programming-scip`
 
 **Purpose:** Implements a SCIP backend for linear-programming.
+
+**Why Use It:**
+- **SCIP Backend**: A solver backend for the linear-programming library using the SCIP solver
+- **Solver Options**: `scip-solver` supports a number of SCIP options, such as `:time-limit`
+- **Simple Activation**: Set `linear-programming:*solver*` to `linear-programming-scip:scip-solver`
+
+**Best For:** Solving linear-programming problems with SCIP through the linear-programming library.
+
+**Note:** Requires a SCIP shared library.
 
 **Upstream:** [Project source](https://github.com/kchanqvq/linear-programming-scip)
 
@@ -46313,6 +48601,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Qt client for Lichat.
 
+**Why Use It:**
+- **Lichat Client**: A Qt GUI client for the Lichat protocol
+- **Chat Features**: Multiple connections, private conversations, user muting, autojoining, highlighting and tray support
+- **Customisable**: Customisable looks, desktop notifications and a REPL in the interface
+- **Standalone Build**: Can be built as a standalone binary with `asdf:operate :program-op`
+
+**Best For:** Chatting on Lichat servers from a Qt desktop client.
+
 **Upstream:** [Project source](https://codeberg.org/shirakumo/lionchat)
 
 **ocicl recipes:** [lionchat](https://github.com/ocicl/lionchat/blob/master/README.org)
@@ -46324,6 +48620,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `lisp-interface-library`
 
 **Purpose:** The long-form ASDF alias for LIL, a library of abstract interfaces and concrete data structures.
+
+**Why Use It:**
+- **Interface-Passing Style**: Abstract interfaces and concrete data structures in Common Lisp
+- **Two Polymorphisms**: Combines CLOS ad-hoc polymorphism with parametric polymorphism like ML functors
+- **Pure And Stateful**: Offers persistent immutable and mutable variants of data structures, with transforms between them
+- **Object-Oriented Variants**: Also supports traditional object-oriented style in `POSH` and `CLASSY` packages
+
+**Best For:** Programmers wanting generic data structure interfaces with both pure and stateful variants.
+
+**Note:** No manual or tutorial; start with the tests, docstrings and the ILC 2012 article.
 
 **Upstream:** [Project source](https://github.com/fare/lisp-interface-library)
 
@@ -46339,6 +48645,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A portable loop optimization framework for Common Lisp.
 
+**Why Use It:**
+- **Loop Optimization**: Portable loop optimization framework for Common Lisp
+- **Two Uses**: Can be a building block for a compiler or used directly by application programmers via macros
+
+**Best For:** Programmers interested in loop optimization and contributing to its early development.
+
+**Note:** The README says it is not yet as sophisticated as the author would like.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/Loopus)
 
 **ocicl recipes:** [Loopus](https://github.com/ocicl/Loopus/blob/master/README.org)
@@ -46350,6 +48664,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `lp-hash-table`, `lp-hash-table/benchmark`
 
 **Purpose:** Lp-hash-table provides pretty fast insertion-ordered linear-probing hash tables and sets.
+
+**Why Use It:**
+- **Linear Probing**: Insertion-ordered linear-probing hash tables and sets
+- **Large Tables**: Aims at high throughput when keys or values are Lisp objects and the table is much larger than the last level cache
+- **Benchmarked**: README reports 1.4x-1.8x faster than a stock `equal` hash table on 4-element fixnum list keys with a custom hash function
+
+**Best For:** Very large hash tables where insertion order and throughput matter and you can supply a good hash function.
 
 **Upstream:** [Project source](https://github.com/kchanqvq/lp-hash-table)
 
@@ -46365,6 +48686,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** HTTP server for Lisp-Stat, serving plots, data frames, and DataTables views.
 
+**Why Use It:**
+- **Lisp-Stat Server**: HTTP server for the Lisp-Stat system, built on Hunchentoot
+- **Browser Layer**: A lightweight browser-facing layer over Lisp-Stat data frames and registered plots
+- **Endpoints**: Provides data, table and plot endpoints
+
+**Best For:** Serving Lisp-Stat data frames and plots to a browser.
+
 **Upstream:** [Project source](https://github.com/Lisp-Stat/ls-server)
 
 **ocicl recipes:** [ls-server](https://github.com/ocicl/ls-server/blob/main/README.org)
@@ -46376,6 +48704,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `lucerne`
 
 **Purpose:** A web framework for Common Lisp, built on Clack.
+
+**Why Use It:**
+- **Web Framework**: A web framework with `defapp`, `defview` and `@route` macros
+- **Route Parameters**: Routes can capture parameters, as in `/greet/:name`
+
+**Best For:** Building small web applications in Common Lisp with route-annotated views.
 
 **Upstream:** [Project source](https://github.com/eudoxia0/lucerne)
 
@@ -46389,6 +48723,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp library for searching and storing song lyrics.
 
+**Why Use It:**
+- **Lyrics Search**: Fetches lyrics given an artist and song name
+- **Reverse Search**: `search-song` finds songs in a local database whose lyrics contain a string
+
+**Best For:** Looking up song lyrics or finding songs from a lyric fragment.
+
 **Upstream:** [Project source](https://github.com/mihaiolteanu/lyrics)
 
 **ocicl recipes:** [lyrics](https://github.com/ocicl/lyrics/blob/master/README.org)
@@ -46400,6 +48740,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `mandelascii`
 
 **Purpose:** A fast, multithreaded ascii art mandelbrot zoomer in common lisp.
+
+**Why Use It:**
+- **Realtime Zoomer**: A realtime ASCII Mandelbrot zoomer in Common Lisp for SBCL
+- **Multithreaded**: Spawns n threads per frame and joins them
+- **Typed Fast Paths**: README describes selective type declarations for raw speed on SBCL
+
+**Best For:** Exploring the Mandelbrot set in a terminal or studying SBCL performance tuning.
+
+**Note:** Targets SBCL.
 
 **Upstream:** [Project source](https://github.com/bonkzwonil/mandelascii)
 
@@ -46415,6 +48764,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A solution to the CL package manager bootstrapping problem.
 
+**Why Use It:**
+- **No Dependencies**: Implements Minisign signature verification in Common Lisp without any dependencies
+- **Single Function**: Exports `verify`, which returns the signature comments if valid and signals `verification-error` otherwise
+- **Easy To Vendor**: A single small file with crypto primitives written from scratch, aimed at bootstrapping package managers
+- **Octet-Based I/O**: Input and output use octets rather than characters for portability
+
+**Best For:** Best for package managers or tools that must verify Minisign signatures before they can install anything else.
+
+**Note:** Blake2b-512 uses heavy 64-bit arithmetic, which is very fast on SBCL but much slower on many other implementations; keep bootstrapping data small.
+
 **Upstream:** [Project source](https://github.com/se-mz/minisign-verify)
 
 **ocicl recipes:** [minisign-verify](https://github.com/ocicl/minisign-verify/blob/master/README.org)
@@ -46429,6 +48788,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Monomyth is a distributed data processing system built using Common Lisp and based heavily on Broadway.
 
+**Why Use It:**
+- **Distributed Processing**: Distributed data processing system based heavily on Broadway, with workers controlled by a single master server
+- **Orchestration Protocol**: Handles system orchestration itself through the Monomyth Orchestration Protocol (MMOP)
+- **User-Defined Nodes**: Workers run concurrent, user-defined nodes that process data moving between persisted data streams
+- **Map/Reduce Example**: Includes basic and map/reduce examples runnable with qlot and roswell
+
+**Best For:** Best for experimenting with distributed, queue-based data processing pipelines in Common Lisp.
+
+**Note:** Basic architecture only; lacks most of the functionality planned for a 1.0 release.
+
 **Upstream:** [Project source](https://gitlab.com/smaller-infinity/monomyth)
 
 **ocicl recipes:** [monomyth](https://github.com/ocicl/monomyth/blob/master/README.org)
@@ -46440,6 +48809,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `more-docstrings`
 
 **Purpose:** Augment the docstring of built-in CL functions.
+
+**Why Use It:**
+- **Richer Docstrings**: Augments docstrings of built-in functions and macros with more explanations and examples
+- **Newcomer Focus**: Aimed at helping newcomers, for example giving `loop` a docstring where it has none by default
+- **Covered Symbols**: Includes `mapcar`, `maphash`, `sort`, `defun`, `defclass`, `defstruct`, `find`, `with-open-file` and `round`
+
+**Best For:** Best for newcomers who want examples available through the REPL's documentation lookup.
+
+**Note:** Modifies symbols in the `:cl` package, and there is currently no way to undo the additions.
 
 **Upstream:** [Project source](https://github.com/ciel-lang/more-docstrings)
 
@@ -46481,6 +48859,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Named LET special form for Common Lisp -- a Scheme-style named let.
 
+**Why Use It:**
+- **Scheme Binding Forms**: Provides `named-let`, `named-lambda`, `letrec`, `letrec*`, `flambda`, and a Lisp-1 style `define`
+- **Extended let**: `let` accepts an optional name for recursion, `_` ignored bindings, and multi-form inits
+- **No Dependencies**: Needs nothing beyond Common Lisp
+- **Optional Shadowing**: Shadowing-import `let` to replace it, or just use `named-let` for the named form
+
+**Best For:** Best for Common Lisp programmers who want Scheme-style local recursion and self-reference.
+
+**Note:** The `NAMED-LET` package shadows `COMMON-LISP:LET`, so it must be shadowing-imported to use the extended `let`.
+
 **Upstream:** [Project source](https://github.com/jrm-code-project/named-let)
 
 **ocicl recipes:** [named-let](https://github.com/ocicl/named-let/blob/main/README.org)
@@ -46492,6 +48880,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `nanovg-blob`
 
 **Purpose:** Precompiled NanoVG library binaries.
+
+**Why Use It:**
+- **Prebuilt Libraries**: ASDF system containing compiled loadable foreign libraries of nanovg for the `bodge-nanovg` wrapper
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+- **Simple Loading**: Load with `(ql:quickload :nanovg-blob)`
+
+**Best For:** Best for projects using `bodge-nanovg` that need nanovg binaries without compiling them.
 
 **Upstream:** [Project source](https://github.com/borodust/nanovg-blob)
 
@@ -46533,6 +48928,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A library of common GPU functions.
 
+**Why Use It:**
+- **GPU Function Library**: Library of common GPU functions and GL helper functions, intended as a standard library for GPU programming
+- **GPU Functions**: Covers math beyond the GLSL spec, hashing, noise, color-space conversion, curves, tonemapping, graphing and normal generation
+- **CPU Helpers**: Provides primitive mesh generation, cube-map and HDR texture loading, and cube fbo helpers
+
+**Best For:** Best for Lisp graphics programmers writing GPU code who want ready-made shader functions.
+
+**Note:** Marked WIP; `master` is not the stable branch, use `release-quicklisp` for stable code.
+
 **Upstream:** [Project source](https://github.com/cbaggers/nineveh)
 
 **ocicl recipes:** [nineveh](https://github.com/ocicl/nineveh/blob/master/README.org)
@@ -46544,6 +48948,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `ningle-actions`
 
 **Purpose:** Ningle-actions is a ningle extension for hypermedia-driven apps that keeps page URLs and partial-update URLs in separate namespaces.
+
+**Why Use It:**
+- **Server Actions**: `defaction` defines a partial-update endpoint for ningle and a function of the same name returning its URL
+- **No Hand-Written URLs**: Views call the function instead of writing action URLs, so references are checked by the compiler and editor
+- **Separate Namespace**: Action URLs live under their own `/actions/` namespace, apart from page routes
+- **Hypermedia Friendly**: Designed for partial HTML updates with libraries such as htmx, with no client library dependency
+
+**Best For:** Best for ningle applications that use htmx-style partial HTML updates.
 
 **Upstream:** [Project source](https://github.com/skyizwhite/ningle-actions)
 
@@ -46559,6 +48971,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp interface to Non-linear Optimization Library (NLOpt).
 
+**Why Use It:**
+- **NLopt Bindings**: Common Lisp interface to NLopt, a library for nonlinear optimization with many algorithms
+- **Simple Macro**: The `nloptimize` macro states `:minimize` and `:satisfy` constraints directly
+- **C-Style API**: Also offers functions equivalent to the NLopt C library, such as `create`, `set-lower-bounds` and `optimize-nlp`
+- **Constraints And Bounds**: Supports objectives, inequality constraints, bounds and stopping criteria like `xtol-rel`
+
+**Best For:** Best for Lisp users solving nonlinear optimization problems with NLopt's algorithms.
+
 **Upstream:** [Project source](https://github.com/bpanthi977/nlopt)
 
 **ocicl recipes:** [nlopt](https://github.com/ocicl/nlopt/blob/master/README.org)
@@ -46570,6 +48990,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `nuklear-blob`
 
 **Purpose:** Precompiled Nuklear GUI library binaries.
+
+**Why Use It:**
+- **Prebuilt Libraries**: ASDF system containing compiled loadable foreign libraries of Nuklear for the `bodge-nuklear` wrapper
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+- **Simple Loading**: Load with `(ql:quickload :nuklear-blob)`
+
+**Best For:** Best for projects using `bodge-nuklear` that need Nuklear binaries without compiling them.
 
 **Upstream:** [Project source](https://github.com/borodust/nuklear-blob)
 
@@ -46585,6 +49012,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Precompiled Nuklear renderer binaries.
 
+**Why Use It:**
+- **Prebuilt Libraries**: ASDF system containing compiled loadable foreign libraries for the `bodge-nuklear-renderer` wrapper
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+- **Simple Loading**: Load with `(ql:quickload :nuklear-renderer-blob)`
+
+**Best For:** Best for projects using `bodge-nuklear-renderer` that need the binaries without compiling them.
+
 **Upstream:** [Project source](https://github.com/borodust/nuklear-renderer-blob)
 
 **ocicl recipes:** [nuklear-renderer-blob](https://github.com/ocicl/nuklear-renderer-blob/blob/master/README.org)
@@ -46598,6 +49032,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `num-utils`
 
 **Purpose:** Numerical utilities for array operations, statistics, and other Lisp-Stat calculations.
+
+**Why Use It:**
+- **Float Comparison**: Includes `num=`, a comparison operator for floats
+- **Arithmetic Helpers**: Simple arithmetic functions like `sum` and `l2norm`, plus element-wise operations for arrays and vectors
+- **Numerical Methods**: Provides intervals, Chebyshev polynomials, quadratures and univariate root finding
+- **Statistics And Matrices**: Includes sample statistics and special matrices with shorthand input
+
+**Best For:** Best for statistical computing and numerical code that needs small numerical building blocks in one system.
 
 **Upstream:** [Project source](https://github.com/Lisp-Stat/numerical-utilities)
 
@@ -46624,6 +49066,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `objc`
 
 **Purpose:** The LispWorks Objective-C and Cocoa interface, reimplemented for SBCL on macOS.
+
+**Why Use It:**
+- **LispWorks Compatible**: Superset of the LispWorks Objective-C interface, using the same names and lambda lists in packages `OBJC` and `COCOA`
+- **Native Apps**: Builds macOS apps with SBCL or ECL and iOS apps with ECL
+- **Define Classes In Lisp**: `define-objc-class` and `define-objc-method` define Objective-C classes and methods from Lisp
+- **Live Development**: Connect to an iOS app via SLIME/SLY and redefine code at runtime
+
+**Best For:** Best for writing macOS and iOS applications in Common Lisp, or porting LispWorks Objective-C code.
+
+**Note:** iOS support needs a fork of ECL, and GCD use on macOS needs a safepoint build of SBCL.
 
 **Upstream:** [Project source](https://github.com/lispnik/objc)
 
@@ -46673,6 +49125,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Foreign library collection for bodge-ode.
 
+**Why Use It:**
+- **Prebuilt Libraries**: ASDF system containing compiled loadable foreign libraries of ODE for the `bodge-ode` wrapper
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+- **Simple Loading**: Load with `(ql:quickload :ode-blob)`
+
+**Best For:** Best for projects using `bodge-ode` that need ODE binaries without compiling them.
+
 **Upstream:** [Project source](https://github.com/borodust/ode-blob)
 
 **ocicl recipes:** [ode-blob](https://github.com/ocicl/ode-blob/blob/master/README.org)
@@ -46684,6 +49143,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `openal-blob`
 
 **Purpose:** Foreign library collection for bodge-openal.
+
+**Why Use It:**
+- **Prebuilt Libraries**: ASDF system containing compiled loadable foreign libraries of OpenAL Soft for the `bodge-openal` wrapper
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+- **Simple Loading**: Load with `(ql:quickload :openal-blob)`
+
+**Best For:** Best for projects using `bodge-openal` that need OpenAL Soft binaries without compiling them.
 
 **Upstream:** [Project source](https://github.com/borodust/openal-blob)
 
@@ -46697,6 +49163,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp client for the OpenWeatherMap API.
 
+**Why Use It:**
+- **Multiple APIs**: Client library for several OpenWeatherMap APIs, with modules for current weather, forecast, geocoding and air pollution
+- **Simple Setup**: Configure the key with `configure-api-key`, then call functions like `fetch-current-weather`
+- **Hash-Table Results**: JSON responses are decoded to hash-tables with string keys via `com.inuoe.jzon`, read with `ht-get`
+- **Separate Test Suites**: Unit tests are separate from live-API integration tests, with per-API OpenAPI specs kept in the project
+
+**Best For:** Best for Common Lisp programs that need weather, forecast or geocoding data from OpenWeatherMap.
+
+**Note:** Under active development with large portions AI-assisted; requires an OpenWeatherMap API key.
+
 **Upstream:** [Project source](https://github.com/DarrenN/openweathermap)
 
 **ocicl recipes:** [openweathermap](https://github.com/ocicl/openweathermap/blob/main/README.org)
@@ -46708,6 +49184,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `opsis`, `opsis/conditions`, `opsis/vigil`
 
 **Purpose:** Condition-based observability for Common Lisp. Libraries signal structured events. Applications decide what to do with them.
+
+**Why Use It:**
+- **Condition-based Events**: `emit` is a thin wrapper around `cl:signal` that carries structured events
+- **Library Side**: Libraries depend only on `opsis/conditions`, which has zero external dependencies
+- **Application Sinks**: Applications choose sinks with `with-observability` to format, filter and route events
+- **Correlation IDs**: `with-correlation` gives all events in a scope the same ID
+- **Rich Payloads**: Event data is a plist of arbitrary Lisp objects, not pre-formatted strings
+
+**Best For:** Library authors who want to signal observability events and leave output decisions to the application.
 
 **Upstream:** [Project source](https://github.com/quasi/opsis)
 
@@ -46723,6 +49208,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** RFC2229 client for Common Lisp.
 
+**Why Use It:**
+- **RFC 2229 Client**: Provides client classes, functions and macros for the RFC 2229 dictionary protocol used by dictd
+- **Example Included**: The `org-davep-dictrepl` project shows how the code might be used
+
+**Best For:** Best for Common Lisp programs that need to query a dict (RFC 2229) server.
+
+**Note:** AUTH support is not yet implemented.
+
 **Upstream:** [Project source](https://github.com/davep/org-davep-dict)
 
 **ocicl recipes:** [org-davep-dict](https://github.com/ocicl/org-davep-dict/blob/master/README.org)
@@ -46734,6 +49227,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `org-davep-dictrepl`
 
 **Purpose:** RFC2229 client REPL for Common Lisp.
+
+**Why Use It:**
+- **Dict REPL**: REPL-like dict client started by evaluating `(dict:repl)`
+- **Built On org-davep-dict**: Serves as a simple test and example of using `org-davep-dict`
+- **Built-In Help**: Type `help` at the prompt to see the available commands
+
+**Best For:** Best for looking up dictionary entries from a Lisp REPL or as a small example of the `org-davep-dict` client.
 
 **Upstream:** [Project source](https://github.com/davep/org-davep-dictrepl)
 
@@ -46773,6 +49273,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Simple API doc generator.
 
+**Why Use It:**
+- **HTML API Docs**: Dumps names, docstrings and lambda lists of public symbols in given packages to an HTML file
+- **Author Ordering**: Lists symbols in the order given in the `defpackage` `:export` forms and top-level `export` calls
+- **Node Filtering**: `:doc-node-filter` lets you drop unwanted entries, such as per-implementation methods
+- **Uses docparser**: Built on docparser to extract documentation
+
+**Best For:** Best for generating a simple API reference that preserves the author's symbol ordering.
+
+**Note:** Maturity is low; it was only made to produce a decent document for cl+ssl and may need improvement for other libraries.
+
 **Upstream:** [Project source](https://github.com/avodonosov/package-doc-dump)
 
 **ocicl recipes:** [package-doc-dump](https://github.com/ocicl/package-doc-dump/blob/master/README.org)
@@ -46799,7 +49309,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `packet`
 
-**Purpose:** A simple Common Lisp binary serializer.
+**Purpose:** Library for defining C-style structures and packing/unpacking them into Common Lisp arrays.
+
+**Why Use It:**
+- **C-Style Structures**: `defpacket` defines C-style structures that expand to a CLOS class plus pack/unpack code
+- **Pack And Unpack**: `pack` fills a buffer from an object and `unpack` extracts an object from a buffer
+- **Primitive Types**: Provides 8, 16, 32 and 64 bit integers, 32/64-bit floats, characters and arrays such as strings
+- **Bitwise Flags**: Includes utilities such as `defflags` for bitwise flags
+
+**Best For:** Best for encoding and decoding UDP packets or other binary data such as mmap'ed files.
 
 **Upstream:** [Project source](https://github.com/fjames86/packet)
 
@@ -46855,6 +49373,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp client for the Pantry JSON storage service.
 
+**Why Use It:**
+- **Pantry Client**: Client for the Pantry JSON storage service, which stores data in objects called baskets
+- **Basket Operations**: Provides `create-basket`, `get-basket`, `update-basket` and `delete-basket`
+- **Merging Updates**: `update-basket` merges new data with the existing basket contents
+- **Automatic JSON**: Common Lisp data structures are converted to JSON, and non-object payloads are wrapped as `{"value": ...}`
+
+**Best For:** Best for Lisp programs that keep small JSON settings or state in the Pantry cloud service.
+
+**Note:** Requires dexador and com.inuoe.jzon.
+
 **Upstream:** [Project source](https://github.com/dotemacs/pantry)
 
 **ocicl recipes:** [pantry](https://github.com/ocicl/pantry/blob/main/README.org)
@@ -46866,6 +49394,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `parameterized-function`
 
 **Purpose:** Utilities for defining parameterized functions.
+
+**Why Use It:**
+- **Compile-Time Dispatch**: Functions are dispatched on parameters at compile time when the first argument is a constant quoted list
+- **Runtime Fallback**: If the first argument is not constant, dispatch occurs at runtime
+- **Declared Dispatchers**: `define-dispatch-function` declares the dispatch parameters, and `define-parameterized-function` defines each variant
+
+**Best For:** Best for code that wants type-parameterized function variants selected at macroexpansion time.
 
 **Upstream:** [Project source](https://github.com/stylewarning/parameterized-function)
 
@@ -46880,6 +49415,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `parcom`
 
 **Purpose:** Simple parser combinators for Common Lisp.
+
+**Why Use It:**
+- **Parser Combinators**: Concise parser combinator library in the style of Haskell's `parsec` and Rust's `nom`
+- **Format Subsystems**: Includes independent subsystems `parcom/json`, `parcom/toml`, `parcom/xml`, `parcom/datetime` and `parcom/email`
+- **No Dependencies**: `parcom` and its child systems have no dependencies
+- **Zero Copy**: Extracted substrings of the original input are not reallocated
+
+**Best For:** Best for writing string parsers in Common Lisp or reading JSON, TOML, XML, datetime and email formats.
+
+**Note:** Operates strictly on strings, not streamed byte data.
 
 **Upstream:** [Project source](https://github.com/fosskers/parcom)
 
@@ -46908,6 +49453,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `paren-jquery`
 
 **Purpose:** Parenscript macros for jQuery.
+
+**Why Use It:**
+- **jQuery Macros**: Parenscript macros that compile Lisp forms to jQuery calls, e.g. `($ ".avatar" (show))`
+- **Shorthand Forms**: Shortcuts like `$show`, `$data` and `$-get-json` map to single jQuery methods
+- **Chaining**: `$->` chains calls on `jQuery`, such as `getJSON` followed by `done`
+
+**Best For:** Best for Parenscript projects that use jQuery.
+
+**Note:** BETA quality; the API is likely to change.
 
 **Upstream:** [Project source](https://github.com/Junker/paren-jquery/archive/refs/tags/0.2.3.tar.gz)
 
@@ -46951,6 +49505,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Monadic parsing for Common Lisp.
 
+**Why Use It:**
+- **Parsec-Inspired**: Token parsing library based on Haskell's Parsec, using macros to be more accessible to Lisp
+- **Parsing Style**: Top-down, recursive-descent, backtracking LL(k), combinatory and monadic
+- **Token Function Input**: `parse` takes a zero-arity next-token function returning a token class and optional value
+
+**Best For:** Best for building parsers over a stream of tokens with Parsec-style combinators.
+
 **Upstream:** [Project source](https://github.com/massung/parse)
 
 **ocicl recipes:** [parse](https://github.com/ocicl/parse/blob/master/README.org)
@@ -46964,6 +49525,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `parse-front-matter`
 
 **Purpose:** A Jekyll-style front matter parser.
+
+**Why Use It:**
+- **Front Matter Parser**: Parses front matter, as used by Jekyll, from the start of a text
+- **Simple Result**: `parse` returns the front matter string and the remaining text as two values
+
+**Best For:** Best for static site or document tools that need to split front matter from content.
 
 **Upstream:** [Project source](https://github.com/eudoxia0/parse-front-matter)
 
@@ -46979,6 +49546,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A monadic parser combinator library for Common Lisp.
 
+**Why Use It:**
+- **Parser Combinators**: Parser combinator library for Common Lisp inspired by SMUG
+- **Do-Style Syntax**: `parser` and `defparser` forms give syntax familiar to users of Haskell's do notation
+- **Extensible Input**: `next` is defined for lists and strings by default and can be extended to other inputs
+- **No Monad Knowledge Needed**: You only need to know what parsers are, how to combine them, and the `parser` syntax
+
+**Best For:** Best for writing monadic-style parsers in Common Lisp.
+
+**Note:** Parsers return a list of `parser-pair` structs, each pairing a parse with the remaining input.
+
 **Upstream:** [Project source](https://github.com/VincentToups/parseltongue)
 
 **ocicl recipes:** [parseltongue](https://github.com/ocicl/parseltongue/blob/master/README.org)
@@ -46992,6 +49569,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `parsonic`, `parsonic.stream`
 
 **Purpose:** A parser combinator framework for Common Lisp with an optimizing compiler that compiles parsers into efficient Lisp functions.
+
+**Why Use It:**
+- **Optimizing Compiler**: Parser combinator framework that compiles parser definitions to Lisp code specialized for the input type
+- **Compile-Time Analysis**: Automatic inlining, CSE optimization and Trie jump table generation
+- **Flexible Rules**: Supports context-sensitive rules, right-recursion, higher-order parsers and runtime parser selection
+- **Worked Examples**: Example parsers include a JSON parser in roughly 100 lines and a YAML 1.2 parser
+
+**Best For:** Best for building efficient parsers in Common Lisp using combinators.
+
+**Note:** Developed mainly for the author's own projects, with no guarantee of API or implementation stability.
 
 **Upstream:** [Project source](https://github.com/bohonghuang/parsonic)
 
@@ -47018,6 +49605,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `path-string`
 
 **Purpose:** String pathname utilities.
+
+**Why Use It:**
+- **Node.js-Style Paths**: Path utilities based on Node.js `path`, such as `normalize`, `join`, `resolve` and `relative`
+- **Path Parts**: Provides `dirname`, `basename`, `extname` and `parse` to split paths
+- **String Only**: Performs string transformations without consulting the file system
+
+**Best For:** Best for manipulating Unix-style path strings the way Node.js `path` does.
+
+**Note:** The Windows-compatible version is not yet implemented.
 
 **Upstream:** [Project source](https://github.com/wemeetagain/path-string)
 
@@ -47047,6 +49643,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Port of Python's pdfminer to Lisp.
 
+**Why Use It:**
+- **pdfminer Port**: Direct port of parts of the Python library pdfminer to Common Lisp
+- **Text Extraction**: `process-pdf` with the example `simple-pdf-device` dumps the PDF text to standard output
+- **Device Based**: Rendering goes through a device object that you supply
+
+**Best For:** Best for experimenting with extracting text from PDF files in Common Lisp.
+
+**Note:** The README says it is not quite useful yet.
+
 **Upstream:** [Project source](https://github.com/jasom/pdfparse)
 
 **ocicl recipes:** [pdfparse](https://github.com/ocicl/pdfparse/blob/master/README.org)
@@ -47059,6 +49664,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Reading and rendering PDF files in Common Lisp.
 
+**Why Use It:**
+- **PDF Reading**: Reads and renders PDF files in Common Lisp, with the original goal of extracting text
+- **Octet Reader Macros**: Reader macros `#!` and `#"` produce octets and octet vectors for parsing PDF's binary format
+- **Octet Streams**: Octet file and vector streams provide a `peek-byte` style operation
+
+**Best For:** Best for early experimentation with text extraction from PDF files.
+
+**Note:** Very early days for the project.
+
 **Upstream:** [Project source](https://github.com/splittist/pdfreader)
 
 **ocicl recipes:** [pdfreader](https://github.com/ocicl/pdfreader/blob/master/README.org)
@@ -47070,6 +49684,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `percent-encoding`
 
 **Purpose:** RFC 3986 percent-encoding library.
+
+**Why Use It:**
+- **RFC 3986 Encoding**: Handles percent-encoding as defined in RFC 3986 and its varieties
+- **Custom Test**: `encode` takes a `test` function that decides which octets need encoding, defaulting to `unreservedp`
+- **Form Encoding**: The `www-form` option supports application/x-www-form-urlencoded style
+- **Encoding Option**: Takes an `encoding` keyword for the character encoding
+
+**Best For:** Best for encoding and decoding URL components in Common Lisp.
+
+**Note:** Requires Anaphora and Babel.
 
 **Upstream:** [Project source](https://github.com/llibra/percent-encoding)
 
@@ -47085,6 +49709,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Perceptual image hashing for Common Lisp.
 
+**Why Use It:**
+- **Image Similarity**: Computes perceptual hashes for images as a measure of similarity
+- **Three Algorithms**: Supports aHash (fastest, poor quality), dHash (fast enough, fair quality) and pHash (most robust)
+- **Hamming Distance**: `hamming-distance` compares two hashes; a distance of about 5 or less means similar images
+- **Image Formats**: Supports formats handled by imago plus jpeg
+
+**Best For:** Best for detecting similar or near-duplicate images.
+
 **Upstream:** [Project source](https://github.com/shamazmazum/perceptual-hashes)
 
 **ocicl recipes:** [perceptual-hashes](https://github.com/ocicl/perceptual-hashes/blob/master/README.org)
@@ -47098,6 +49730,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `pero`
 
 **Purpose:** A logging library for Common Lisp.
+
+**Why Use It:**
+- **Template Logging**: Configure log templates with `create-template` and write entries by calling `write-log` with a template key
+- **Log Directory**: `logger-setup` sets the directory where logs are written
+- **Text File Operations**: Described as a logging and text file operations library
+
+**Best For:** Best for simple template-based file logging.
+
+**Note:** README usage section is marked as to be updated.
 
 **Upstream:** [Project source](https://github.com/walpurgisnatch/pero)
 
@@ -47113,6 +49754,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Persistent, functional hash tables for Common Lisp.
 
+**Why Use It:**
+- **Functional Hash Tables**: Persistent hash tables where `ptbl-set` returns a new table and leaves the previous one unmodified
+- **SRFI-101 Basis**: Built on a port of persistent random-access lists from SRFI-101
+- **Quick Construction**: `{}` creates a new table or derives an updated one from an existing table
+
+**Best For:** Best for code that needs immutable key-value tables with functional updates.
+
 **Upstream:** [Project source](https://github.com/VincentToups/persistent-tables)
 
 **ocicl recipes:** [persistent-tables](https://github.com/ocicl/persistent-tables/blob/master/README.org)
@@ -47126,6 +49774,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `persistent-variables`
 
 **Purpose:** A lisp library for easily persisting variables. Ideal for use in scripts where you don't want to hardcode the values, nor deal with configuration files.
+
+**Why Use It:**
+- **Serializable Variables**: Variables defined with `defpvar` can be saved and loaded from streams with `p-save` and `p-load`
+- **Variable Sets**: Group variables into sets that are saved and loaded independently
+- **Late Binding**: Loaded values are cached until the variable is defined, so values can be loaded before your code
+- **Error Restarts**: Serialization and deserialization problems signal errors with restarts
+
+**Best For:** Best for keeping values such as configuration or credentials out of source files and restoring them at startup.
 
 **Upstream:** [Project source](https://github.com/WarrenWilkinson/persistent-variables)
 
@@ -47141,6 +49797,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Elegant High Performance Computing.
 
+**Why Use It:**
+- **JIT Compilation**: Generates code for parallel computers by JIT-compiling array definitions
+- **Lazy Evaluation**: Adds parallelism and lazy evaluation to Common Lisp
+- **Lazy Array Operations**: Provides `lazy-reshape`, `lazy` and `lazy-reduce` for things like matrix transposition and multiplication
+
+**Best For:** Array and numerical programs that should run in parallel from Common Lisp.
+
+**Note:** The README says it is still under development.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/Petalisp)
 
 **ocicl recipes:** [Petalisp](https://github.com/ocicl/Petalisp/blob/master/README.org)
@@ -47154,6 +49819,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `petit.package-utils`
 
 **Purpose:** Petit utilities for packaging.
+
+**Why Use It:**
+- **Conflict-Tolerant Use**: `use-conflict-package` is an alternative to `use-package` that works for packages with conflicting external symbols
+- **Shortest Name**: `package-shortest-name` returns the shortest name or nickname of a package designator
+- **Short Nicknames**: Package nicknames are `PPU` and `PETIT.PU`
+
+**Best For:** Best for package manipulation tasks where symbol conflicts get in the way of `use-package`.
 
 **Upstream:** [Project source](https://github.com/ichimal/petit.package-utils)
 
@@ -47169,6 +49841,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A toolbox Common Lisp about string modification.
 
+**Why Use It:**
+- **Coercion**: Generic function `coerce-string` converts strings, characters, symbols and numbers to strings, extensible for your own types
+- **Concatenation**: `string-++` concatenates objects, recursing into lists and vectors
+- **Prefix Matching**: `head-match-p` tests whether an item matches the head of a string and returns its length
+- **Short Nicknames**: Package nicknames are `PSU` and `PETIT.SU`
+
+**Best For:** Best for small string conversion and concatenation helpers.
+
 **Upstream:** [Project source](https://github.com/ichimal/petit.string-utils)
 
 **ocicl recipes:** [petit.string-utils](https://github.com/ocicl/petit.string-utils/blob/master/README.org)
@@ -47182,6 +49862,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `petri`
 
 **Purpose:** Implementation of Petri nets in Common Lisp.
+
+**Why Use It:**
+- **Petri Nets**: Common Lisp implementation of Petri nets, with "bags" in place of places
+- **Funcallable Nets**: Each net is a funcallable object, with `:compress` and `:ignore-errors` keyword arguments
+- **Immutable Structure**: Nets are immutable after creation; only the referenced bag objects are mutable
+- **Bag Interface**: Bags are queried with `bag-contents`, `bag-insert`, `bag-remove` and `bag-count`
+
+**Best For:** Best for modelling concurrent processes or workflows as Petri nets in Common Lisp.
+
+**Note:** README is beta quality and builds on `phoe-toolbox/bag`.
 
 **Upstream:** [Project source](https://github.com/phoe/petri)
 
@@ -47239,6 +49929,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Migrate to PostgreSQL in a single command!
 
+**Why Use It:**
+- **PostgreSQL Loading**: Data loading tool for PostgreSQL using the `COPY` command
+- **Rejected Data Handling**: Keeps a separate file of rejected rows and continues copying good data, instead of aborting on one bad line
+- **Data Reformatting**: Transforms data on load, such as MySQL `0000-00-00` datestamps to PostgreSQL `NULL`
+- **Migration Sources**: Examples migrate from SQLite and MySQL, including schema definition
+
+**Best For:** Best for loading or migrating data into PostgreSQL where some input rows may be bad.
+
+**Note:** Version 4 is a Clojure/JVM rewrite requiring Java 21; the Common Lisp implementation is v3.
+
 **Upstream:** [Project source](https://github.com/dimitri/pgloader/archive/refs/tags/v3.6.9.tar.gz)
 
 **ocicl recipes:** [pgloader](https://github.com/ocicl/pgloader/blob/master/README.org)
@@ -47252,6 +49952,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `phoe-toolbox`
 
 **Purpose:** Personal utility library.
+
+**Why Use It:**
+- **Personal Utilities**: Collection of Lisp utilities gathered over time, with all exported functions expected to be documented
+- **Bag Data Structure**: `phoe-toolbox/bag` offers random-in, random-out storage with O(1) random retrieval and count
+- **Bag Operations**: `make-bag`, `bag-insert`, `bag-remove`, `bag-count` and `bag-compress`
+
+**Best For:** Best for projects that want phoe's utility collection or the bag structure, such as `petri`.
 
 **Upstream:** [Project source](https://github.com/phoe/phoe-toolbox)
 
@@ -47267,6 +49974,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Gemini client library and experimental GUI.
 
+**Why Use It:**
+- **Gemini Client**: Gemini protocol client library for Common Lisp
+- **Gemtext Parsing**: `phos/gemtext` parses text/gemini into element objects with `parse` and writes them back with `unparse`
+- **Request Functions**: `with-gemini-request` streams a reply, while `request` loads it into memory as a string or binary
+- **Experimental UI**: `phos/ui` is an experiment at a GUI in Lisp
+
+**Best For:** Best for Common Lisp programs that fetch or process Gemini content.
+
+**Note:** The `phos/ui` package is not really maintained.
+
 **Upstream:** [Project source](https://github.com/omar-polo/phos)
 
 **ocicl recipes:** [phos](https://github.com/ocicl/phos/blob/master/README.org)
@@ -47280,6 +49997,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `physical-quantities`
 
 **Purpose:** A common lisp library that provides a numeric type with optional unit and/or uncertainty for computations with automatic error propagation.
+
+**Why Use It:**
+- **Values With Units**: Handles quantities made of a value, an uncertainty and a unit, with any `real` subtype as value
+- **Error Propagation**: Error propagation and unit checking are performed for all defined operations
+- **Custom Units**: User-defined units with abbreviations and prefixes are supported, and `define-si-units` provides SI units
+- **Read Macro**: `#q(1.00 +/- 0.01 kg)` creates quantities, with conversion such as `#q(e -> PJ)`
+
+**Best For:** Best for scientific calculations that need unit checking and uncertainty propagation.
 
 **Upstream:** [Project source](https://github.com/mrossini-ethz/physical-quantities)
 
@@ -47295,6 +50020,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A port of Python's itertools with lazy sequence operations where applicable.
 
+**Why Use It:**
+- **Itertools Port**: Very nearly complete port of Python's `itertools` to Common Lisp
+- **Lazy Where Applicable**: Provides laziness where Python's itertools do
+- **No cl-cont**: Does not rely on `cl-cont`, which the README says can interfere with the condition system in cl-itertools and snakes
+
+**Best For:** Best for Lisp programmers who want Python itertools-style iteration helpers.
+
+**Note:** Do not `:use` the package, as it may export new symbols in the future.
+
 **Upstream:** [Project source](https://github.com/anlsh/picl)
 
 **ocicl recipes:** [picl](https://github.com/ocicl/picl/blob/master/README.org)
@@ -47308,6 +50042,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `picolens`
 
 **Purpose:** A tiny library for working with lenses on Common Lisp.
+
+**Why Use It:**
+- **Lens Operations**: `view` reads and `set` updates a value through a lens
+- **List Lenses**: Includes lenses like `picolens:caar` for nested conses
+- **Tiny Library**: Described as a tiny library for working with lenses
+
+**Best For:** Best for functional-style access and updates of nested data with lenses.
 
 **Upstream:** [Project source](https://github.com/shamazmazum/picolens)
 
@@ -47323,6 +50064,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** This is a Common Lisp configuration system that supports local file and database based parameter storage.
 
+**Why Use It:**
+- **Layered Storage**: Parameter system supporting local file and database parameter storage
+- **Read Strategies**: `get-value` accepts a strategy such as `:local-only`, `:file-only` or `:file-first` to choose the source
+- **Database Table**: Parameters are stored in a `_OPTIONS_` table with parameter and value columns
+
+**Best For:** Best for applications that keep configuration parameters in a config file backed by a database table.
+
+**Note:** Requires `trivial-pooled-database` to be initialized before reading parameters from the database.
+
 **Upstream:** [Project source](https://gitlab.com/ediethelm/piggyback-parameters)
 
 **ocicl recipes:** [piggyback-parameters](https://github.com/ocicl/piggyback-parameters/blob/master/README.org)
@@ -47336,6 +50086,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `pithy-xml`
 
 **Purpose:** Read and print XML library for Common Lisp.
+
+**Why Use It:**
+- **Lisp XML Objects**: Reads and writes XML as Lisp lists, with syntax somewhat similar to CL-WHO
+- **Namespaces As Packages**: XML namespaces are represented as Lisp packages, with `define-xml-namespace` for short names
+- **Flexible Element Form**: Elements can be written as `(:foo :a 1 ...)` or `((:foo :a 1) ...)`, and `read-xml` returns the latter
+- **Comments**: XML comments are represented as `(pithy-xml:xml-comment "text")`
+
+**Best For:** Best for reading and generating XML as plain Lisp data.
 
 **Upstream:** [Project source](https://github.com/frodef/pithy-xml)
 
@@ -47351,6 +50109,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp library for interfacing with PJLink enabled devices.
 
+**Why Use It:**
+- **PJLink Support**: Interfaces with PJLink standard compliant projectors over TCP/IP, implementing class 1 and class 2
+- **Projector Control**: Query and set power, input, audio-video mute, and query error status and lamp information
+- **Class 2 Features**: LAN projector discovery, status notifications, resolution query, microphone and speaker control, and freeze control
+- **Simple Calls**: Functions such as `get-power-status` take the projector IP address
+
+**Best For:** Best for controlling and monitoring network projectors from Common Lisp.
+
+**Note:** Depends on alexandria, bordeaux-threads, ip-interfaces, md5, split-sequence and trivial-garbage.
+
 **Upstream:** [Project source](https://github.com/Zulu-Inuoe/pjlink)
 
 **ocicl recipes:** [pjlink](https://github.com/ocicl/pjlink/blob/master/README.org)
@@ -47362,6 +50130,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `pk-serialize`
 
 **Purpose:** Common Lisp Serialization.
+
+**Why Use It:**
+- **Object Serialization**: Stores and restores collections of Lisp objects, including instances, hash-tables, arrays and functions
+- **Readable Format**: All data is stored in a form readable by the normal Lisp reader
+- **Preserves Identity**: Non-list objects that were `eq` before the dump are `eq` after restore, and circular references are supported
+- **Instance Tracking**: An instance-tracking metaclass lets you dump all instances of a class by listing the class
+
+**Best For:** Best for persisting interconnected Lisp object graphs to disk without a database.
+
+**Note:** Not meant to replace databases for very large amounts of data.
 
 **Upstream:** [Project source](https://github.com/plkrueger/pk-serialize)
 
@@ -47376,6 +50154,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `pkg-doc`
 
 **Purpose:** Generates documentation for Common Lisp packages.
+
+**Why Use It:**
+- **Package Browser**: Views package documentation in a CLIM tree view
+- **Quick Start**: Load with `ql:quickload` and start with `(pkg-doc:pd)`
+- **Your Projects**: Set `my-project-dir` in `pkg-doc.lisp` to see your own projects
+
+**Best For:** Best for browsing the documentation of loaded packages in a CLIM-based tree view.
 
 **Upstream:** [Project source](https://github.com/jschatzer/pkg-doc)
 
@@ -47405,6 +50190,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp PCAP Interface.
 
+**Why Use It:**
+- **libpcap Interface**: Lispy interface to libpcap built on a CFFI portability layer, with complete bindings in `pcap.lisp`
+- **Capture And Injection**: Supports realtime packet capture and packet injection
+- **Dumpfiles And BPF**: Reads and writes PCAP dumpfiles and supports BPF filters
+- **Non-Blocking Mode**: Supports timeouts and non-blocking operation, with Windows support through WinPCAP
+
+**Best For:** Best for capturing, analyzing or injecting network packets from Common Lisp.
+
+**Note:** Tested on SBCL (linux/darwin), ClozureCL and LispWorks (darwin/win32).
+
 **Upstream:** [Project source](https://github.com/atomontage/plokami)
 
 **ocicl recipes:** [plokami](https://github.com/ocicl/plokami/blob/master/README.org)
@@ -47416,6 +50211,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `plot`
 
 **Purpose:** A vega-lite DSL for Common Lisp.
+
+**Why Use It:**
+- **REPL Plotting**: Text-based plotting that works in the REPL
+- **Vega Output**: JavaScript visualizations rendered through Vega and Vega-Lite, built with `make-plot`
+- **Data-Frame Integration**: Integrates with `data-frame`, and can also be used independently
+- **Authoring Packages**: Public `geom` and `gg` packages provide high-level fragments merged into a plot specification
+
+**Best For:** Best for visualizing data from Common Lisp, especially alongside the Lisp-Stat data-frame.
 
 **Upstream:** [Project source](https://github.com/Lisp-Stat/plot)
 
@@ -47431,6 +50234,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Practically Lenient and Unimpressive DOM Element Construction Kit.
 
+**Why Use It:**
+- **Plump DOM Builder**: Friendly interface for creating a Plump DOM
+- **Macro Names**: Exported macros all start with `<`, with element-like names such as `<?xml` and `<!--`
+- **Nested Syntax**: Documents are written as nested `<>` forms with attributes and text content
+- **Small Dependencies**: Depends only on Plump
+
+**Best For:** Best for building XML or HTML documents as Plump DOM trees in Lisp code.
+
 **Upstream:** [Project source](https://github.com/jorams/pludeck)
 
 **ocicl recipes:** [pludeck](https://github.com/ocicl/pludeck/blob/master/README.org)
@@ -47445,6 +50256,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A fast binary storage format for Plump documents.
 
+**Why Use It:**
+- **Binary Format**: Implementation and specification of a binary file format to store Plump documents
+- **Store And Parse**: `output` stores a document and `input` parses it back
+- **Flexible Targets**: Accept namestrings, pathnames, vectors, or a fast-io buffer
+- **All Node Types**: The format handles all node types defined in Plump-DOM 1.2
+
+**Best For:** Best for saving parsed Plump documents to a binary file and loading them back.
+
 **Upstream:** [Project source](https://github.com/Shinmera/plump-bundle)
 
 **ocicl recipes:** [plump-bundle](https://github.com/ocicl/plump-bundle/blob/master/README.org)
@@ -47458,6 +50277,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `png-read`
 
 **Purpose:** A PNG decoder for Common Lisp.
+
+**Why Use It:**
+- **PNG Decoder**: PNG decoder implementing all critical chunks and most ancillary chunks
+- **Simple Entry Points**: `read-png-file` and `read-png-datastream` return a `png-state` object with `image-data`, width, height, bit depth and colour type
+- **CRC Control**: `*crc-fail-behaviour*` selects `:error`, `:warn` or `:no-action` on checksum failure
+- **Indexed Images**: For indexed images, `index-data` holds palette indices and `image-data` the decoded colors
+
+**Best For:** Best for decoding PNG files into arrays in Common Lisp.
+
+**Note:** Interlaced files are read without progressive loading, and ancillary chunks are mostly untested.
 
 **Upstream:** [Project source](https://github.com/Ramarren/png-read)
 
@@ -47487,6 +50316,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** An infix notation macro generator for Common Lisp.
 
+**Why Use It:**
+- **Infix To Prefix**: Generates macros that convert infix notation to prefix notation
+- **Operator Types**: Supports `:infixl`, `:infixr`, `:infix` and `:prefix-n` operator types with precedence
+- **Easy DSLs**: Aims to make building DSLs on Common Lisp easy via `define-poler`
+
+**Best For:** Best for defining custom infix-notation macros or DSLs.
+
 **Upstream:** [Project source](https://github.com/carrotflakes/poler)
 
 **ocicl recipes:** [poler](https://github.com/ocicl/poler/blob/master/README.org)
@@ -47501,6 +50337,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Infix notation to S-expression (Polish notation) translator for Common Lisp.
 
+**Why Use It:**
+- **Infix Reader Macro**: Formulae inside `#i{ ... }` are interpreted as infix notation after `activate-infix-syntax`
+- **Function Form**: The `polish` macro does the same translation without the reader macro
+- **Function Calls**: Supports calls like `#i{atan(1.0d0, 1.0d0)}` and complex literals such as `#c(1 2)`
+- **Flexible Spacing**: Spaces can be inserted anywhere, though some are needed after literals like `#b101`
+
+**Best For:** Best for writing math expressions in infix notation inside Common Lisp code.
+
 **Upstream:** [Project source](https://github.com/mrcdr/polisher)
 
 **ocicl recipes:** [polisher](https://github.com/ocicl/polisher/blob/master/README.org)
@@ -47514,6 +50358,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `portable-condition-system`
 
 **Purpose:** A portable Common Lisp condition system.
+
+**Why Use It:**
+- **Condition System Implementation**: Example implementation of the Common Lisp condition system, based on Kent Pitman's original
+- **Modernized**: Cleaned to compile without warnings, follows the ANSI CL symbol list, and has docstrings
+- **Installable**: Can be installed as a system-wide condition system integrating with the host condition system
+- **Tested**: Tested with the ANSI-TEST suites related to the condition system
+
+**Best For:** Best for studying or experimenting with a portable implementation of the Common Lisp condition system.
+
+**Note:** Defines a `common-lisp+portable-condition-system` package equivalent to `common-lisp` except for condition-related symbols.
 
 **Upstream:** [Project source](https://github.com/phoe/portable-condition-system)
 
@@ -47543,6 +50397,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp bindings and wrapper for the POSIX shared memory API.
 
+**Why Use It:**
+- **POSIX Shared Memory**: Bindings and wrapper for the POSIX shared memory API
+- **Two Layers**: `posix-shm/ffi` offers slim bindings, while `posix-shm` is a lispy wrapper with utilities and macros
+- **Object Management**: Open, close, create, resize, change ownership and permissions of, and memory map shared memory objects
+- **Scoped Macros**: `with-open-shm`, `with-mmap` and similar macros provide dynamic-extent access
+
+**Best For:** Best for sharing memory regions between processes on POSIX systems from Common Lisp.
+
 **Upstream:** [Project source](https://git.sr.ht/~shunter/posix-shm)
 
 **ocicl recipes:** [posix-shm](https://github.com/ocicl/posix-shm/blob/master/README.org)
@@ -47571,6 +50433,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Migrations for postmodern.
 
+**Why Use It:**
+- **Migration Manager**: Migration manager for postmodern, similar to alembic for sqlalchemy
+- **Project Config**: A `pigeon.toml` file sets `migration-directory` and optionally `database-url`
+- **Environment Fallback**: Falls back to the `DATABASE_URL` environment variable when no URL is configured
+- **Revision Tracking**: Tracks the current migration in a `pigeon_revision` table
+
+**Best For:** Best for managing database schema migrations in postmodern-based projects.
+
 **Upstream:** [Project source](https://github.com/fisxoj/postmodern-passenger-pigeon)
 
 **ocicl recipes:** [postmodern-passenger-pigeon](https://github.com/ocicl/postmodern-passenger-pigeon/blob/master/README.org)
@@ -47585,6 +50455,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Utility library for the Common Lisp Postmodern library.
 
+**Why Use It:**
+- **Struct Row Readers**: `defpgstruct` defines a Lisp structure and a matching Postmodern row reader
+- **Result Styles**: Registers keyword result formats usable with `postmodern:query`, `prepare`, `defprepared` and `defprepared-with-names`
+- **Alternative To Lists**: Intended as an alternative to list and alist row readers, not to Postmodern's data access objects
+
+**Best For:** Best for Postmodern users who want query rows returned as structures.
+
+**Note:** Accesses unexported symbols of the POSTMODERN package and depends on Postmodern and Alexandria.
+
 **Upstream:** [Project source](https://github.com/michaeljforster/postmodernity)
 
 **ocicl recipes:** [postmodernity](https://github.com/ocicl/postmodernity/blob/master/README.org)
@@ -47598,6 +50477,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `pp-toml`
 
 **Purpose:** Paul's Parser for Tom's Own Minimal Language.
+
+**Why Use It:**
+- **TOML Parser**: Common Lisp parser for TOML, supporting the v0.1.0 spec
+- **Lenient Arrays**: Does not enforce array homogeneity
+- **Lisp Numbers**: Treats floats and integers uniformly as numbers and lets your Lisp handle them
+
+**Best For:** Best for reading simple TOML v0.1.0 configuration files.
+
+**Note:** Needs to be brought up to the 1.0.0 spec; quote and comment escaping issues and Unicode support are known caveats.
 
 **Upstream:** [Project source](https://github.com/pnathan/pp-toml)
 
@@ -47641,6 +50529,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Pseudo-random binary sequence generators (LFSR-2 and LFSR-4) in Common Lisp.
 
+**Why Use It:**
+- **PRBS Generators**: Higher-order functions generating pseudo-random binary sequences (LFSR-2 and LFSR-4) of degree 3 through 786, 1024, 2048 and 4096
+- **Output Formats**: Generator closures produce bitvectors, byte arrays, lists of bit-vectors or lists of unsigned integers
+- **Seedable**: Generators can be seeded with an integer; the default seed is 2
+- **Error Analysis**: Includes functions for detecting and tracking errors in PRBS data and finding the degree of unknown PRBS data
+
+**Best For:** Best for generating and checking PRBS test sequences.
+
 **Upstream:** [Project source](https://github.com/jlowder/prbs)
 
 **ocicl recipes:** [prbs](https://github.com/ocicl/prbs/blob/master/README.org)
@@ -47654,6 +50550,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `pregexp`
 
 **Purpose:** A portable regular-expression implementation for Scheme and Common Lisp.
+
+**Why Use It:**
+- **Perl-Compatible Notation**: Regular expression notation compatible with Perl's
+- **Rich Directives**: Supports numeric and non-greedy quantifiers, POSIX classes, backreferences, lookahead and lookbehind, and more
+- **Shared Scheme API**: `pregexp.lisp` implements the same routines as `pregexp.scm`, such as `pregexp-match` and `pregexp-replace`
+
+**Best For:** Best for code shared between Scheme and Common Lisp that needs Perl-style regular expressions.
 
 **Upstream:** [Project source](https://github.com/uternet/pregexp)
 
@@ -47669,6 +50572,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Prepl is a REPL implementation, also known as a Lisp listener.
 
+**Why Use It:**
+- **Lisp Listener**: REPL implementation written in portable Common Lisp, with portability libraries handling unportable parts
+- **Debugging Added**: Debugging capabilities have been added
+- **Easy Startup**: Load the system and run `(prepl:repl)`
+
+**Best For:** Best for use as an alternative REPL on implementations other than SBCL.
+
+**Note:** Forked from SBCL's `sb-aclrepl`; Allegro compatibility is not a goal.
+
 **Upstream:** [Project source](https://github.com/sharplispers/prepl)
 
 **ocicl recipes:** [prepl](https://github.com/ocicl/prepl/blob/master/README.org)
@@ -47682,6 +50594,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `prettier-builtins`
 
 **Purpose:** A lightweight library to avoid being annoyed by the ugly lisp printer.
+
+**Why Use It:**
+- **Prettier Printing**: Changes how builtin types such as arrays and hash-tables are printed
+- **Print Length Aware**: Hash-table and array output respects `*print-length*`
+- **Easy Enable**: Load it and call `prettify` for the types you want
+
+**Best For:** Best for REPL users who want more readable output for arrays and hash-tables.
+
+**Note:** Currently only arrays and hash-tables are supported.
 
 **Upstream:** [Project source](https://github.com/digikar99/prettier-builtins)
 
@@ -47697,6 +50618,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Utility for making functions and closures pprint useful information.
 
+**Why Use It:**
+- **Custom Function Printing**: Lets individual functions pprint differently when written to an output stream
+- **Debugging Aid**: Intended to make code with many first-class functions and closures saner to debug
+- **Graceful Fallback**: On unsupported implementations, pretty functions print like normal functions
+
+**Best For:** Best for debugging code that passes around many closures.
+
+**Note:** Works on ACL, CLISP, CMUCL, LispWorks, OpenMCL/MCL and SBCL; creating and garbage-collecting pretty functions has extra cost.
+
 **Upstream:** [Project source](https://github.com/nallen05/pretty-function)
 
 **ocicl recipes:** [pretty-function](https://github.com/ocicl/pretty-function/blob/master/README.org)
@@ -47710,6 +50640,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `primecount`
 
 **Purpose:** Prime counting of sublinear complexity in Common Lisp.
+
+**Why Use It:**
+- **Prime Counting**: `prime-count` counts primes up to a bound with O(x^(3/4)) time and O(x^(1/2)) space
+- **Extra Sums**: `prime-sum` sums primes, and it can count primes of the forms 4m+1 and 4m+3
+- **Benchmarks Provided**: README benchmarks show primes up to 10^12 counted in 7.61s on SBCL on the author's laptop
+
+**Best For:** Best for counting or summing primes up to very large bounds.
 
 **Upstream:** [Project source](https://github.com/AaronChen0/primecount)
 
@@ -47725,6 +50662,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Utilities for emitting HTML from Common Lisp.
 
+**Why Use It:**
+- **HTML As Data**: Transforms symbolic expressions into lists of tag structures so HTML can be stored in variables and passed to or returned from functions
+- **Escaped Output**: `print-html` prints its input as properly escaped HTML
+- **Extensible Rendering**: The generic function `render` maps objects to printable forms, with `unsafe` for unescaped content
+- **Only common-lisp**: The package uses only `common-lisp`
+
+**Best For:** Best for programmatically generating and processing HTML as ordinary Lisp values.
+
 **Upstream:** [Project source](https://github.com/oruppert/print-html)
 
 **ocicl recipes:** [print-html](https://github.com/ocicl/print-html/blob/master/README.org)
@@ -47738,6 +50683,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `print-licenses`
 
 **Purpose:** Print licenses used by the given project and its dependencies.
+
+**Why Use It:**
+- **License Report**: Prints the licenses of a project and its dependencies
+- **Group By License**: `:group-by-license t` groups systems under each license
+- **Unspecified Flagged**: Systems with no license in their ASDF definition are listed as `Unspecified`
+
+**Best For:** Best for auditing the licenses of a project's dependency tree.
+
+**Note:** The project must be quickloaded, so consider using a separate Lisp image.
 
 **Upstream:** [Project source](https://github.com/vindarel/print-licenses)
 
@@ -47767,6 +50721,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp output stream that masks secret strings.
 
+**Why Use It:**
+- **Secret Masking**: Wraps another stream, such as `*standard-output*`, and replaces secrets with a series of `*`
+- **Concealed Secrets**: Secrets are given as values concealed with `secret-values:conceal-value`
+- **Ordered Processing**: Secrets are processed in order, so sort them longest first when one is a substring of another
+
+**Best For:** Best for keeping passwords and other secrets out of logs and console output.
+
+**Note:** Only masks secrets written in full as part of a string or sequence, not secrets written in fragments.
+
 **Upstream:** [Project source](https://github.com/atgreen/privacy-output-stream)
 
 **ocicl recipes:** [privacy-output-stream](https://github.com/ocicl/privacy-output-stream/blob/master/README.org)
@@ -47781,6 +50744,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Source analysis for Common Lisp programming style.
 
+**Why Use It:**
+- **Static Analysis**: Lisp code critiquing package designed for professional use, based on Lisp Critic
+- **Extra Rules**: Adds new rules for professional Lisp projects
+- **Recorded Deviations**: Ability to record deviations from rules
+- **File Critiques**: `critique-file` returns critiques and `print-critique-responses` prints a readable report
+
+**Best For:** Best for reviewing Lisp source files against coding rules in a professional setting.
+
+**Note:** Critiquing a whole ASDF system and a rule suggester are planned but not yet implemented.
+
 **Upstream:** [Project source](https://github.com/gpcz/pro-lisp-critic)
 
 **ocicl recipes:** [pro-lisp-critic](https://github.com/ocicl/pro-lisp-critic/blob/master/README.org)
@@ -47794,6 +50767,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `projectured.document`, `projectured.editor`, `projectured.executable`, `projectured.projection`, `projectured.sdl`, `projectured.sdl.test`, `projectured.swank`, `projectured.test`
 
 **Purpose:** A generic purpose projectional editor.
+
+**Why Use It:**
+- **Projectional Editor**: General purpose projectional editor for presenting and editing arbitrary domains such as word processing, spreadsheets, programming languages and graphs
+- **Domain Data Structures**: Edited data is kept in natural, domain-specific data structures rather than a flat string of characters
+- **Multiple Projections**: The same data can have several simultaneous notations, textual or graphical, potentially all editable
+
+**Best For:** Best for studying the original Common Lisp implementation of a projectional editor.
+
+**Note:** Archived and no longer maintained; this is the original implementation kept for historical reference.
 
 **Upstream:** [Project source](https://github.com/projectured/projectured)
 
@@ -47821,6 +50803,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Type safe user input.
 
+**Why Use It:**
+- **Type-Safe Input**: `prompt-for` re-prompts until user input matches the requested type, such as `integer`
+- **Predicate Checks**: If the first argument is a function, it validates input with that function
+- **Any Lisp Type**: Supports any Lisp types and interacts through `query-io`
+- **Secret Input**: Secret input is supported on SBCL with a Unix OS only
+
+**Best For:** Best for command-line Lisp programs that need validated interactive user input.
+
 **Upstream:** [Project source](https://github.com/hyotang666/prompt-for)
 
 **ocicl recipes:** [prompt-for](https://github.com/ocicl/prompt-for/blob/master/README.org)
@@ -47834,6 +50824,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `prompter`
 
 **Purpose:** Live-narrowing, fuzzy-matching, extensible prompt framework.
+
+**Why Use It:**
+- **Backend Only**: Heavily inspired by Emacs' minibuffer and Helm, and deals only with the backend, not display
+- **Prompts And Sources**: A prompt holds one or more sources, each populated by suggestions
+- **Marks And Actions**: Sources support marks and actions on return, on marks change and on current-suggestion change
+
+**Best For:** Best for building Helm-style interactive selection interfaces on top of your own display layer.
 
 **Upstream:** [Project source](https://github.com/atlas-engineer/prompter)
 
@@ -47849,6 +50846,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** PROtocol and TESTcase manager.
 
+**Why Use It:**
+- **Protocol Definitions**: `PROTEST/BASE` and `PROTEST/PROTOCOL` define and execute protocols, with protocol classes and condition types
+- **Test Cases**: `PROTEST/TEST-CASE` defines test cases
+- **Test Library Integration**: Integrates with Parachute through `PROTEST/PARACHUTE` and with 1AM through `PROTEST/1AM`
+- **FTYPE Forms**: `PROTEST/FTYPE` produces FTYPE forms from typed lambda lists
+
+**Best For:** Best for defining protocols and protocol-driven test cases in Common Lisp.
+
+**Note:** Web output modules are only planned, not yet implemented.
+
 **Upstream:** [Project source](https://github.com/phoe/protest)
 
 **ocicl recipes:** [protest](https://github.com/ocicl/protest/blob/master/README.org)
@@ -47862,6 +50869,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `protobuf`
 
 **Purpose:** Common Lisp implementation of Google's protocol buffers.
+
+**Why Use It:**
+- **Proto2 Implementation**: Common Lisp implementation of Google's protocol buffers version 2
+- **Compiler And Runtime**: Includes a compiler from `.proto` files to Lisp and the run-time support the generated code needs
+- **Conformance**: Passes all but a couple of the required proto2 tests in Google's conformance test suite
+- **Tested Implementations**: Tested with ABCL, CCL, CLISP, Lispworks and SBCL
+
+**Best For:** Best for Lisp programs that exchange proto2 protocol buffer messages.
+
+**Note:** Implemented as a plugin to Google's `protoc`, which must be installed first; JSON and text encodings are not implemented.
 
 **Upstream:** [Project source](https://github.com/brown/protobuf)
 
@@ -47877,6 +50894,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A reader-macro way to create non-destructive nicknames within portable Common Lisp.
 
+**Why Use It:**
+- **Non-Destructive Nicknames**: Reader-macro way to create package nicknames without `rename-package` side effects
+- **Collision Avoidance**: Addresses nickname collisions, such as `GL` being used by at least three packages
+- **User-Defined**: `defpseudonym` defines one in your code and `pmakunbound` removes it, referenced as `$lpn:something`
+- **Settable Macro Character**: The reader macro character defaults to `$` and can be changed
+
+**Best For:** Best for historical interest in portable package nicknames.
+
+**Note:** The README says not to use it; use package-local nicknames instead.
+
 **Upstream:** [Project source](https://github.com/phoe/pseudonyms)
 
 **ocicl recipes:** [pseudonyms](https://github.com/ocicl/pseudonyms/blob/master/README.org)
@@ -47890,6 +50917,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `psychiq`
 
 **Purpose:** Background job processing for Common Lisp.
+
+**Why Use It:**
+- **Background Jobs**: Background job processing for Common Lisp applications, inspired by Ruby's Sidekiq
+- **Worker Classes**: Define workers as subclasses of `psy:worker` with a `perform` method
+- **Enqueueing Options**: `enqueue`, `enqueue-in-sec` for delayed jobs, and `enqueue-bulk` for many jobs at once
+- **Redis Connection**: Connects to a server with `connect-toplevel`, using host and port 6379 in the example
+
+**Best For:** Best for running asynchronous background jobs from a Common Lisp web application.
+
+**Note:** Alpha quality; APIs are likely to change.
 
 **Upstream:** [Project source](https://github.com/fukamachi/psychiq)
 
@@ -47947,6 +50984,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Provides a parser and defines a type for URLs as specified in RFC1738.
 
+**Why Use It:**
+- **URL Parser**: Parser for URLs as specified in RFC1738
+- **URL Type**: Defines a type for URLs
+- **Documented API**: Has separate API documentation
+
+**Best For:** Best for parsing RFC1738 URLs into structured objects.
+
+**Note:** Depends on maxpc and percent-encoding.
+
 **Upstream:** [Project source](https://github.com/eugeneia/purl)
 
 **ocicl recipes:** [purl](https://github.com/ocicl/purl/blob/master/README.org)
@@ -47960,6 +51006,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `pvars`
 
 **Purpose:** Pvars is a small library to easily define persistent variables. Use them as normal variables, but they are actually persistent.
+
+**Why Use It:**
+- **Persistent Globals**: Define variables that persist across image restarts but are used like normal variables
+- **Four Macros**: Exposes `define-persistent-global-var`, `define-persistent-global-parameter` and their starred variants
+- **Global Variables**: Semantics follow `global-vars`, so they are global rather than dynamically scoped
+- **CL-STORE Serialization**: Values are serialized with CL-STORE to a given file path
+
+**Best For:** Best for keeping settings or relatively bounded data across runs of a Lisp program.
+
+**Note:** Not a database replacement; variables are serialized to disk on each write.
 
 **Upstream:** [Project source](https://gitlab.com/ralt/pvars)
 
@@ -47975,6 +51031,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** This package provides the same functionality as the Python configparser module, implemented in pure Common Lisp.
 
+**Why Use It:**
+- **Python Port**: Same functionality as the Python `configparser` module, in pure Common Lisp
+- **Config Objects**: Separates the parser from in-memory storage, using `config` objects created with `make-config`
+- **Read And Write**: `read-stream`, `read-files` and `write-stream` map to Python's `readfp`, `read` and `write`
+- **API Mapping**: Provides functions like `get-option` with `:type`, `add-section` and `has-option-p`
+
+**Best For:** Best for reading and writing INI-style configuration files in Common Lisp.
+
 **Upstream:** [Project source](https://github.com/mtstickney/py-configparser)
 
 **ocicl recipes:** [py-configparser](https://github.com/ocicl/py-configparser/blob/master/README.org)
@@ -47989,6 +51053,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Configuration validation utilities.
 
+**Why Use It:**
+- **Config Validation**: Adds validation for configs read with py-configparser
+- **Declarative Templates**: Uses an INI-style template format to specify basic types and constraints
+- **Rich Conditions**: Exposes Common Lisp conditions that describe validation failures
+
+**Best For:** Best for applications that read INI-style config files and want validation separate from application code.
+
 **Upstream:** [Project source](https://github.com/arbscht/py-configvalidator)
 
 **ocicl recipes:** [py-configvalidator](https://github.com/ocicl/py-configvalidator/blob/master/README.org)
@@ -48000,6 +51071,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `py4cl`
 
 **Purpose:** Call python from Common Lisp.
+
+**Why Use It:**
+- **Lisp-Python Bridge**: Lets Common Lisp interact with Python code
+- **Stream Communication**: Talks to a separate Python process over streams, unlike the CFFI approach of burgled-batteries
+- **Optional NumPy**: NumPy can be used for multidimensional arrays
+
+**Best For:** Best for calling Python libraries from Common Lisp without CFFI.
+
+**Note:** Needs ASDF 3.2.0 or later for `uiop:launch-program`, and CLISP is not supported.
 
 **Upstream:** [Project source](https://github.com/bendudson/py4cl)
 
@@ -48014,6 +51094,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `py4cl2-cffi`
 
 **Purpose:** CFFI based alternative to py4cl2.
+
+**Why Use It:**
+- **CFFI Python Interface**: Interfaces with Python from Common Lisp through CFFI rather than a separate process
+- **Documented Design**: A published paper describes the broad design
+
+**Best For:** Best for calling Python from Common Lisp via CFFI.
+
+**Note:** The author does not recommend it yet for production or long-term projects.
 
 **Upstream:** [Project source](https://github.com/digikar99/py4cl2-cffi)
 
@@ -48043,6 +51131,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Checks out upstream source for Quicklisp projects.
 
+**Why Use It:**
+- **VCS Checkout**: Checks out Quicklisp-maintained libraries using version control
+- **One-Call Usage**: `(ql-checkout:checkout "1am")` checks out a library by name
+- **Roswell Install**: Installed with `ros install roswell/ql-checkout`
+
+**Best For:** Best for getting source checkouts of Quicklisp libraries for development.
+
 **Upstream:** [Project source](https://github.com/roswell/ql-checkout)
 
 **ocicl recipes:** [ql-checkout](https://github.com/ocicl/ql-checkout/blob/master/README.org)
@@ -48057,6 +51152,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** QITAB MySQL Native Driver for Common Lisp.
 
+**Why Use It:**
+- **Native Protocol**: MySQL client that uses the native network protocol to talk to the server
+- **Queries And Statements**: Supports simple queries with `mysql-query` and prepared statements
+- **Local Sockets**: `mysql-local-connect` supports local sockets on CCL, ECL and SBCL
+
+**Best For:** Best for connecting to MySQL from Common Lisp without a C client library.
+
+**Note:** The README says it is rather undocumented; use the source and tests to learn it.
+
 **Upstream:** [Project source](https://github.com/qitab/qmynd)
 
 **ocicl recipes:** [qmynd](https://github.com/ocicl/qmynd/blob/master/README.org)
@@ -48070,6 +51174,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `qoi`
 
 **Purpose:** Encodes and decodes the Quite OK Image format in Common Lisp.
+
+**Why Use It:**
+- **QOI Reader**: `decode` reads a QOI image from an octet stream, returning image, width, height, channels and colorspace
+- **QOI Writer**: `encode` writes an image array to a binary output stream
+- **Simple Image Array**: Images are 1D arrays of size width x height x channels, for RGB or RGBA
+
+**Best For:** Best for reading and writing Quite OK Image Format files.
 
 **Upstream:** [Project source](https://github.com/bpanthi977/qoi)
 
@@ -48097,6 +51208,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Helper system to ensure the necessary library for CommonQt/Qtools development are available and deployable.
 
+**Why Use It:**
+- **Foreign Library Setup**: Ensures the SmokeQt libraries needed by CommonQt are either found on the system or built automatically
+- **Drop-In Dependency**: Depend on `:qt-libs` instead of `:qt` and it handles foreign library concerns
+- **Prebuilt Binaries**: By default uses prebuilt binaries from relatively recent, but not too recent, systems
+- **Path Handling**: Stores libraries in an accessible location and makes CommonQt use the proper paths when loading them
+
+**Best For:** Projects built on CommonQt or Qtools that need SmokeQt available without manual setup.
+
 **Upstream:** [Project source](https://github.com/Shinmera/qt-libs)
 
 **ocicl recipes:** [qt-libs](https://github.com/ocicl/qt-libs/blob/master/README.org)
@@ -48111,6 +51230,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Qtools is a collection of utilities to aid development with CommonQt.
 
+**Why Use It:**
+- **CommonQt Utilities**: Collection of tools to help development with CommonQt
+- **Name Mapping**: Includes mapping between Lisp and Qt names
+- **Garbage Handling**: Provides tools for managing garbage collection of Qt objects
+- **Widget Definition**: Supports defining widget classes from Lisp
+
+**Best For:** Lisp developers writing Qt GUI applications through CommonQt.
+
 **Upstream:** [Project source](https://codeberg.org/Shinmera/qtools)
 
 **ocicl recipes:** [qtools](https://github.com/ocicl/qtools/blob/master/README.org)
@@ -48122,6 +51249,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `qtools-ui`
 
 **Purpose:** Premade Qtools UI components.
+
+**Why Use It:**
+- **Widget Collection**: Provides useful widgets and pre-made components for Qt applications
+- **Layouting Focus**: Mostly concerns layouting and other base components usable anywhere
+- **Replaces Weak Components**: Reinvents Qt components it considers scarcely useful or close to broken
+- **Reusable Layouts**: Layouts are designed to be rewriteable and extensible, unlike Qt's usual ones
+
+**Best For:** Qtools users who want reusable, extensible layouts and standard components beyond what Qt provides.
 
 **Upstream:** [Project source](https://codeberg.org/Shinmera/qtools-ui)
 
@@ -48149,6 +51284,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Quadtree data structure in Common Lisp.
 
+**Why Use It:**
+- **Quadtree Structure**: Implements a quadtree data structure in Common Lisp
+- **Custom Point Types**: You define your own point structure and an `quadtree:intersect-p` method for insertion
+- **Boundary Queries**: Query a built quadtree for the points stored in the leaf containing given `x` and `y`
+
+**Best For:** Storing and looking up 2D points by spatial location.
+
 **Upstream:** [Project source](https://github.com/takagi/quadtree)
 
 **ocicl recipes:** [quadtree](https://github.com/ocicl/quadtree/blob/master/README.org)
@@ -48162,6 +51304,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `quaviver`
 
 **Purpose:** A portable and extensible floating point base conversion and string library.
+
+**Why Use It:**
+- **Base Conversion**: Implements algorithms for changing the base (radix) of floating point numbers
+- **Number I/O**: Provides parsing, reading and writing of numbers in various formats via the QUAVIVER/STREAM package
+- **Style Selection**: Functions take a `:STYLE` keyword to select the overall number format, such as `:BLUB` or `:C89`
+- **Binary Encoding**: Includes utilities for encoding floating point numbers into formats like binary32
+
+**Best For:** Code that needs control over how floating point numbers are converted, printed and parsed.
 
 **Upstream:** [Project source](https://github.com/s-expressionists/Quaviver)
 
@@ -48177,6 +51327,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Chess utilities for Common Lisp.
 
+**Why Use It:**
+- **Board Representation**: Represents the board using the 0x88 method
+- **Move Generation**: Generates moves and passes perft tests
+- **Notation Support**: Parses and generates FEN, SAN and PGN
+- **Basic Engine**: Includes a basic, weak evaluation engine
+
+**Best For:** Building chess tools in Common Lisp, such as move generation and game notation handling.
+
+**Note:** Only tested on SBCL, though it contains no SBCL-specific code.
+
 **Upstream:** [Project source](https://github.com/mishoo/queen.lisp)
 
 **ocicl recipes:** [queen.lisp](https://github.com/ocicl/queen.lisp/blob/master/README.org)
@@ -48190,6 +51350,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `query-fs`
 
 **Purpose:** A queryable filesystem built on CL-Fuse.
+
+**Why Use It:**
+- **FUSE Filesystem**: Virtual filesystem implemented using FUSE in Common Lisp
+- **SQL As Directories**: Browse and modify SQL database tables as directories and files
+- **Query DSL**: Define file layouts with `on-read`, `on-write`, `on-remove` and `on-create-file` handlers
+- **Lisp Queries**: Queries can also be written in Common Lisp using forms like `mk-pair-generator`
+
+**Best For:** Exposing SQL database data through a POSIX filesystem interface.
 
 **Upstream:** [Project source](https://github.com/fb08af68/query-fs)
 
@@ -48205,6 +51373,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** REPL for user query.
 
+**Why Use It:**
+- **User Query REPL**: Provides a REPL for querying the user for input
+- **Restart-Case Syntax**: `query-case` has syntax almost the same as `cl:restart-case`
+- **Pagination**: Supports pagination of choices
+
+**Best For:** Command-line programs that need to prompt users to choose among options.
+
 **Upstream:** [Project source](https://github.com/hyotang666/query-repl)
 
 **ocicl recipes:** [query-repl](https://github.com/ocicl/query-repl/blob/master/README.org)
@@ -48218,6 +51393,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `quick-patch`
 
 **Purpose:** Easily override quicklisp projects without using git submodules.
+
+**Why Use It:**
+- **Override Systems**: Overrides systems in Quicklisp or adds libraries not available in Quicklisp
+- **Pinned Commits**: Checks out a repository at a commit you specify and adds it to `asdf:*central-registry*`
+- **Offline Reruns**: On subsequent runs, if set up correctly, it does not hit the network
+- **Easier Contributions**: Avoids waiting a month for Quicklisp updates or maintaining git submodules
+
+**Best For:** Teams that need patched or unreleased versions of libraries without git submodules.
+
+**Note:** Not designed to be interactive; do not rely on it for removing patches interactively.
 
 **Upstream:** [Project source](https://github.com/tdrhq/quick-patch)
 
@@ -48244,6 +51429,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `quickdist`
 
 **Purpose:** Create a Quicklisp distribution from a directory of local projects.
+
+**Why Use It:**
+- **Distribution Builder**: Creates and updates Quicklisp distributions from a directory of local projects
+- **Generated Files**: Maintains distinfo.txt, releases.txt, systems.txt and the source archive
+- **Configurable Layout**: Dynamic variables set file layout templates on disk and on the web server
+- **Single Function**: The only exported function is `quickdist`, taking `name`, `version`, `base-url`, `projects-dir` and `dists-dir`
+
+**Best For:** Publishing your own Quicklisp distribution from local projects.
+
+**Note:** Requires GNU tar (configurable with `*gnutar*`).
 
 **Upstream:** [Project source](https://github.com/orivej/quickdist)
 
@@ -48292,6 +51487,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Helper library for easy Quicklisp SLIME setup.
 
+**Why Use It:**
+- **SLIME Setup**: Makes it easy to use SLIME from Quicklisp
+- **Generated Elisp**: Creates `slime-helper.el` in the Quicklisp base directory
+- **Load-Path Setup**: Loading that file adds the Quicklisp slime path to your Emacs load-path
+
+**Best For:** Emacs users who want to get SLIME through Quicklisp.
+
 **Upstream:** [Project source](https://github.com/quicklisp/quicklisp-slime-helper)
 
 **ocicl recipes:** [quicklisp-slime-helper](https://github.com/ocicl/quicklisp-slime-helper/blob/master/README.org)
@@ -48303,6 +51505,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `quicklisp-stats`
 
 **Purpose:** Fetches and operates on Quicklisp download statistics.
+
+**Why Use It:**
+- **Download Counts**: `system-downloads` returns how many times a system was downloaded from Quicklisp in a given month and year
+- **Stats Fetching**: Helper functions download the Quicklisp statistics for a given month and return them
+
+**Best For:** Looking up monthly Quicklisp download numbers for a system.
+
+**Note:** The CSV files only cover the top 1000 projects each month, and the data is not a true measure of popularity.
 
 **Upstream:** [Project source](https://github.com/phoe/quicklisp-stats)
 
@@ -48332,6 +51542,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A contract programming library for Common Lisp in the style of Eiffel's Design by Contract.
 
+**Why Use It:**
+- **Design By Contract**: Contract programming for Common Lisp in the style of Eiffel
+- **CLOS Contracts**: Pre- and postconditions and invariants are specified by qualified methods of type `contract`
+- **Standard Combinations**: The usual before, after and around method combinations are available for contract methods
+
+**Best For:** CLOS-based code that wants Eiffel-style preconditions, postconditions and invariants.
+
+**Note:** Does not work on ECL or Corman per its implementation support list; LispWorks currently fails tests.
+
 **Upstream:** [Project source](https://github.com/sellout/quid-pro-quo)
 
 **ocicl recipes:** [quid-pro-quo](https://github.com/ocicl/quid-pro-quo/blob/main/README.org)
@@ -48345,6 +51564,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `boondoggle-tests`, `boondoggle`, `cl-quil-benchmarking`, `cl-quil-tests`, `cl-quil`, `quilc-tests`, `quilc`
 
 **Purpose:** The optimizing Quil compiler.
+
+**Why Use It:**
+- **Quil Compiler**: Optimizing compiler for the quantum instruction language Quil
+- **Two Projects**: `cl-quil` parses, compiles and optimizes Quil code; `quilc` provides the external interface
+- **Flexible Interface**: Use the `quilc` binary directly or communicate with an RPCQ server
+- **Custom Gates**: Quil's `DEFGATE` defines new non-standard gates
+
+**Best For:** Compiling and optimizing quantum programs written in Quil.
 
 **Upstream:** [Project source](https://github.com/quil-lang/quilc)
 
@@ -48386,6 +51613,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** The high-performance and featureful Quil simulator.
 
+**Why Use It:**
+- **Quil Simulator**: Flexible simulator for Quil, implementing the Quantum Abstract Machine
+- **Hardware Modelling**: Models characteristics of a true quantum computer without needing access to one
+- **Library And App**: `qvm` is the library; `qvm-app` provides the binary and server interface
+- **Runs Compiled Programs**: Evaluates Quil programs parsed and compiled by quilc
+
+**Best For:** Simulating Quil quantum programs classically.
+
 **Upstream:** [Project source](https://github.com/quil-lang/qvm)
 
 **ocicl recipes:** [qvm](https://github.com/ocicl/qvm/blob/master/README.org)
@@ -48398,6 +51633,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Racer is a knowledge representation system that implements a highly optimized tableau calculus for the description logic SRIQ(D).
 
+**Why Use It:**
+- **Description Logic**: Knowledge representation system implementing a tableau calculus for the description logic SRIQ(D)
+- **Server Mode**: Can run as a server with `(racer:racer-toplevel)` on ACL, CCL or LW, and is also usable directly from Lisp
+- **Documentation**: Ships a User's Guide and Reference Manual in the `doc` directory
+
+**Best For:** Knowledge representation and description logic reasoning from Common Lisp.
+
+**Note:** The server toplevel is not available on SBCL.
+
 **Upstream:** [Project source](https://github.com/ha-mo-we/Racer)
 
 **ocicl recipes:** [Racer](https://github.com/ocicl/Racer/blob/master/README.org)
@@ -48409,6 +51653,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `radiance`, `radiance-core`
 
 **Purpose:** A Common Lisp web application environment.
+
+**Why Use It:**
+- **Web Environment**: Web application environment, more general and flexible than a typical web framework
+- **Module Ecosystem**: Modules and applications are distributed via a separate Quicklisp dist and loaded with `quickload`
+- **Tutorial**: A tutorial introduces the important concepts and walks through writing a web application
+
+**Best For:** Writing personal websites and deployable web applications in Common Lisp.
 
 **Upstream:** [Project source](https://codeberg.org/shirakumo/radiance)
 
@@ -48438,6 +51689,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** SRFI-101 For Common Lisp: pure, random access lists.
 
+**Why Use It:**
+- **SRFI-101 Port**: Implementation of purely functional random-access pairs and lists as described in SRFI-101
+- **Functional Lists**: Based on David Van Horn's design of purely functional random access lists
+
+**Best For:** Code that wants SRFI-101 style functional random-access lists in Common Lisp.
+
 **Upstream:** [Project source](https://github.com/VincentToups/random-access-lists)
 
 **ocicl recipes:** [random-access-lists](https://github.com/ocicl/random-access-lists/blob/master/README.org)
@@ -48465,6 +51722,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `random-sample`
 
 **Purpose:** Take a random sample from a sequence.
+
+**Why Use It:**
+- **Sequence Sampling**: `random-sample` takes a random sample of a sequence, e.g. `(random-sample (iota 100) 5)`
+- **Without Replacement**: Sampling without replacement uses basically Vitter's Algorithm D
+- **Index Access**: `map-random-below` calls a function on each sampled index when you only need indices
+
+**Best For:** Reliably drawing random samples from sequences.
 
 **Upstream:** [Project source](https://github.com/ruricolist/random-sample)
 
@@ -48508,6 +51772,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A periodic thread scheduling library.
 
+**Why Use It:**
+- **Periodic Scheduling**: Library for scheduling periodic threads
+- **RTEMS-Inspired API**: API inspired by the RTEMS Rate Monotonic Manager
+- **Period Statistics**: `period-statistics` reports count, missed periods, and min, average and max times
+- **Timer Periods**: `rm:period` waits for the next period, such as every 500 milliseconds
+
+**Best For:** Running threads at fixed periods while tracking missed deadlines.
+
+**Note:** GPL licensed.
+
 **Upstream:** [Project source](https://github.com/npatrick04/rate-monotonic)
 
 **ocicl recipes:** [rate-monotonic](https://github.com/ocicl/rate-monotonic/blob/master/README.org)
@@ -48536,6 +51810,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Utilities for Rational Numbers in Common Lisp (rational approximations and interval arithmetic) Available in quicklisp (ql:quickload :ratmath).
 
+**Why Use It:**
+- **Rational Approximation**: `rat` finds the closest rational given a maximum numerator or denominator, extending `rationalize`
+- **Interval Bounds**: `infsup` finds the smallest bounded rational interval for a number
+- **Interval Arithmetic**: `with-interval-math` carries out further arithmetic on intervals instead of exact values
+
+**Best For:** Working with rational numbers, approximations and interval arithmetic.
+
 **Upstream:** [Project source](https://github.com/jesseoff/ratmath)
 
 **ocicl recipes:** [ratmath](https://github.com/ocicl/ratmath/blob/master/README.org)
@@ -48550,6 +51831,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** URL router for Clack applications.
 
+**Why Use It:**
+- **Prefix Tree Router**: Prefix tree based URL router for Clack applications
+- **Path Parameters**: Routes like `/user/:user-id/profile` bind parameters available in the Clack environment
+- **Route Metadata**: Associate a struct or class instance with a route, exposed under `RAVEN.METADATA`
+
+**Best For:** Clack applications that need URL routing with path parameters.
+
+**Note:** Depends on fast-generic-functions, which needs a patch to compile on recent SBCL.
+
 **Upstream:** [Project source](https://github.com/lisplizards/raven)
 
 **ocicl recipes:** [raven](https://github.com/ocicl/raven/blob/master/README.org)
@@ -48561,6 +51851,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `re`
 
 **Purpose:** Lua-style Pattern Matching for Common Lisp.
+
+**Why Use It:**
+- **Regex Library**: Small, portable, lightweight regular expression library, implemented as a non-recursive backtracking VM
+- **Lua-Style Syntax**: Pattern syntax is similar to Lua-style patterns, such as `%d+`
+- **Read-Time Compilation**: Use `compile-re` or the `#r` dispatch macro, which compiles the pattern at read time
+
+**Best For:** Programs wanting a compact regular expression engine with Lua-like patterns.
 
 **Upstream:** [Project source](https://github.com/massung/re)
 
@@ -48575,6 +51872,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `read-number`
 
 **Purpose:** Reading numbers from an input stream without using the Lisp reader.
+
+**Why Use It:**
+- **Reader-Free Parsing**: Reads numbers from an input stream without using the Lisp reader
+- **Integers And Floats**: `read-integer` and `read-float` read integers and floating-point numbers
+- **Read-Like Arguments**: Optional stream, `eof-error-p`, `eof-value` and `recursivep` arguments behave similar to `read`
+- **Configurable Syntax**: Keywords control sign conventions, group separators, radix, decimal point and exponent markers
+
+**Best For:** Parsing numbers from streams with controllable syntax, without invoking the Lisp reader.
 
 **Upstream:** [Project source](https://github.com/ralph-schleicher/read-number)
 
@@ -48604,6 +51909,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A fork of Weblocks Common Lisp web framework.
 
+**Why Use It:**
+- **Widget-Based Pages**: Application pages are built from widgets
+- **Server-Side Logic**: All business logic can be implemented in Common Lisp on the server side
+- **Smaller Core**: Fork of Weblocks refactored into a smaller core plus separate libraries for advanced features
+- **Interactive Docs**: Hyperlinked documentation with code snippets and embedded interactive demos
+
+**Best For:** Building web applications out of widgets with server-side Common Lisp.
+
+**Note:** The API is still under active development; see the ChangeLog.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks)
 
 **ocicl recipes:** [reblocks](https://github.com/ocicl/reblocks/blob/master/README.org)
@@ -48617,6 +51932,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `reblocks-auth`
 
 **Purpose:** An authentication framework for the Reblocks web framework.
+
+**Why Use It:**
+- **Authentication**: Adds authentication to a Reblocks application
+- **Identity Providers**: Users can log in through identity providers; right now only GitHub is supported
+- **Mito Storage**: Uses Mito to store users and their provider data
+- **User Records**: Each user has a unique nickname and an optional email
+
+**Best For:** Reblocks sites that want GitHub login with users stored in a database.
 
 **Upstream:** [Project source](https://github.com/40ants/reblocks-auth)
 
@@ -48632,6 +51955,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A file server widget for the Reblocks web framework.
 
+**Why Use It:**
+- **Static Files**: Reblocks extension for creating routes that serve static files from disk
+- **Route Integration**: Add the result of a library call to your application's routes
+
+**Best For:** Serving files from a directory within a Reblocks application.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-file-server)
 
 **ocicl recipes:** [reblocks-file-server](https://github.com/ocicl/reblocks-file-server/blob/master/README.org)
@@ -48645,6 +51974,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `reblocks-lass`
 
 **Purpose:** LASS CSS integration for the Reblocks web framework.
+
+**Why Use It:**
+- **LASS CSS**: Defines CSS dependencies for Reblocks in LASS syntax
+- **Widget Styling**: Helper for the Reblocks framework, depending on `lass` and `reblocks`
+
+**Best For:** Reblocks widgets styled with LASS instead of plain CSS.
 
 **Upstream:** [Project source](https://github.com/40ants/reblocks-lass)
 
@@ -48660,6 +51995,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A navigation widget for the Reblocks web framework.
 
+**Why Use It:**
+- **URL Switching**: Container widget that switches between child widgets when the user changes the URL
+- **Path-Based Display**: Defines which widgets are shown depending on the URL path
+- **Defroutes Macro**: The main entry point is the `defroutes` macro, which defines a subclass of the navigation widget
+
+**Best For:** Reblocks apps that show different widgets for different URL paths.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-navigation-widget)
 
 **ocicl recipes:** [reblocks-navigation-widget](https://github.com/ocicl/reblocks-navigation-widget/blob/master/README.org)
@@ -48673,6 +52015,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `reblocks-parenscript`
 
 **Purpose:** An utility to define JavaScript dependencies for Reblocks widgets using Parenscript.
+
+**Why Use It:**
+- **JavaScript Dependencies**: Defines JavaScript dependencies for Weblocks widgets
+- **Parenscript Source**: Dependencies are written in Parenscript rather than raw JavaScript
+
+**Best For:** Reblocks widgets that need client-side JavaScript written in Parenscript.
 
 **Upstream:** [Project source](https://github.com/40ants/reblocks-parenscript)
 
@@ -48688,6 +52036,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Prometheus metrics integration for the Reblocks web framework.
 
+**Why Use It:**
+- **Prometheus Metrics**: Gathers application metrics in Prometheus format
+- **Metrics Route**: The `reblocks-prometheus:metrics` macro defines a route you add to the app's route list
+
+**Best For:** Reblocks applications that need to expose metrics to Prometheus.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-prometheus)
 
 **ocicl recipes:** [reblocks-prometheus](https://github.com/ocicl/reblocks-prometheus/blob/master/README.org)
@@ -48701,6 +52055,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `reblocks-typeahead`
 
 **Purpose:** A typeahead/autocomplete widget for the Reblocks web framework.
+
+**Why Use It:**
+- **Typeahead Widget**: Reblocks widget implementing typeahead search
+- **Inheritable Widget**: Inherit from `reblocks-typeahead:typeahead-widget` and provide at least two methods
+
+**Best For:** Adding typeahead search inputs to Reblocks pages.
 
 **Upstream:** [Project source](https://github.com/40ants/reblocks-typeahead)
 
@@ -48716,6 +52076,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A set of UI widgets and utilities for the Reblocks web framework.
 
+**Why Use It:**
+- **Foundation Styling**: Brings Zurb Foundation styling to a Weblocks application
+- **Automatic Assets**: Inheriting from `reblocks-ui/core:ui-widget` makes Reblocks fetch Foundation styles and JS automatically
+- **UI Widgets**: Provides a set of UI widgets for the Reblocks web framework
+
+**Best For:** Reblocks apps that want Zurb Foundation styled widgets.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-ui)
 
 **ocicl recipes:** [reblocks-ui](https://github.com/ocicl/reblocks-ui/blob/master/README.org)
@@ -48729,6 +52096,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `reblocks-ui2`
 
 **Purpose:** A new version of UI widgets for the Reblocks web framework.
+
+**Why Use It:**
+- **Component Pack**: Pack of UI components for the Reblocks web framework
+- **Theme-Aware**: Widgets know nothing about markup and are rendered by the current theme via `reblocks-ui2/widget:render`
+
+**Best For:** Reblocks apps that want reusable widgets whose markup comes from swappable themes.
 
 **Upstream:** [Project source](https://github.com/40ants/reblocks-ui2)
 
@@ -48744,6 +52117,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Websocket support for Reblocks framework.
 
+**Why Use It:**
+- **Bidirectional Communication**: Adds websocket communication between the backend and Reblocks widgets
+- **Server Push**: Server can initiate widget state updates on the client
+- **Long-Running Status**: Suited to showing the status of a long running server process to the user
+
+**Best For:** Reblocks apps where the server needs to push updates to the browser.
+
+**Note:** Depends on websocket-driver; Woo users may need a particular fork of it.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-websocket)
 
 **ocicl recipes:** [reblocks-websocket](https://github.com/ocicl/reblocks-websocket/blob/master/README.org)
@@ -48757,6 +52139,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `reckless-utf8`
 
 **Purpose:** Reckless-utf8 is about the only way to encode/decode UTF-8 (strictly according to RFC-3629) without memory allocation (or calling into babel's internals).
+
+**Why Use It:**
+- **No Allocation**: Encodes and decodes UTF-8 without memory allocation, filling buffers you already hold
+- **In-Place Validation**: Validation of octets is done in place with no new heap storage
+- **Named Conditions**: Bound errors and ill-formed sequences are signalled by their own named conditions
+- **RFC 3629 Conformance**: Written because the author found no alternative conforming to RFC 3629 without fresh-string decoding
+
+**Best For:** Code that decodes UTF-8 repeatedly and wants to avoid garbage collector pressure.
 
 **Upstream:** [Project source](https://github.com/hckiang/reckless-utf8)
 
@@ -48772,6 +52162,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Simple rectangle packing code, useful for creating textures for OpenGL.
 
+**Why Use It:**
+- **Rectangle Packing**: Packs a set of rectangles into a target square or rectangle
+- **Placement List**: `pack-rectangles` returns placements of the form `(x y orientation rectangle)`
+- **Tree Output**: `pack-rectangles-tree` returns a tree representation, mostly useful as an intermediate form
+- **Texture Packing**: Written to pack multiple graphics into an OpenGL texture
+
+**Best For:** Packing multiple images or rectangles into a single texture or area.
+
 **Upstream:** [Project source](https://github.com/woudshoo/rectangle-packing)
 
 **ocicl recipes:** [rectangle-packing](https://github.com/ocicl/rectangle-packing/blob/master/README.org)
@@ -48785,6 +52183,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `recur`
 
 **Purpose:** A recursion utility for Common Lisp.
+
+**Why Use It:**
+- **Named LET**: Provides a single macro, `recur:recur`, replacing Scheme's named-LET
+- **Scheme Idiom**: Lets Scheme-style named iteration be written directly in Common Lisp
+
+**Best For:** Lisp programmers who like the Scheme named-LET looping idiom.
+
+**Note:** Tail recursion is not strictly supported, though many implementations support it with suitable OPTIMIZE declarations.
 
 **Upstream:** [Project source](https://github.com/stylewarning/recur)
 
@@ -48800,6 +52206,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp library that allows CL-PPCRE regexes to call each other recursively and return a parse tree of matching groups.
 
+**Why Use It:**
+- **CL-PPCRE Integration**: Makes named regex groups dispatch to custom matcher functions
+- **Recursive Matching**: Custom matchers can recursively call another regex in the context of the original
+- **Parse Trees**: Returns a tree of results, with named groups in `*` expressions returning all their matches
+- **Non-Regular Matches**: Deferring to custom match functions allows matches beyond regular expressions
+
+**Best For:** Extending existing CL-PPCRE patterns to return structured parse results.
+
+**Note:** No streaming interface, and the README says it is not as theoretically founded as other parser kits.
+
 **Upstream:** [Project source](https://github.com/AccelerationNet/recursive-regex)
 
 **ocicl recipes:** [recursive-regex](https://github.com/ocicl/recursive-regex/blob/master/README.org)
@@ -48813,6 +52229,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `recursive-restart`
 
 **Purpose:** Utilities for recursive use of Common Lisp restarts.
+
+**Why Use It:**
+- **Recursive Restarts**: `recursive-restart-case` works like `restart-case` but handlers can invoke restarts mutually recursively
+- **Labels-Style Syntax**: `restart-labels` specifies handlers before the body, mirroring `labels`, with an implicit PROGN
+
+**Best For:** Code with restarts that need to invoke one another.
 
 **Upstream:** [Project source](https://github.com/heegaiximephoomeeghahyaiseekh/recursive-restart)
 
@@ -48868,6 +52290,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Build a terminal application in no time from an existing library.
 
+**Why Use It:**
+- **Readline REPL**: Builds a REPL around readline, handling the loop, command reading, help and completion
+- **Executable Or Library**: Use it as a ready-to-use executable or as a library
+- **Existing Functions**: Turn functions you already have into commands at the readline prompt
+- **Init File**: Define functions and variables with completion candidates in `~/.replic.lisp`
+
+**Best For:** Command-line applications that want a REPL with completion and help built from existing functions.
+
 **Upstream:** [Project source](https://github.com/vindarel/replic)
 
 **ocicl recipes:** [replic](https://github.com/ocicl/replic/blob/master/README.org)
@@ -48881,6 +52311,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `resignal-bind`
 
 **Purpose:** Tiny signal capturing facility for common lisp.
+
+**Why Use It:**
+- **Condition Resignaling**: Provides a single exported symbol for resignaling conditions
+- **Small API**: README contrasts its 1 symbol with 38 symbols in more-conditions
+
+**Best For:** Adding context to errors raised from deeper calls by resignaling them.
 
 **Upstream:** [Project source](https://github.com/hyotang666/resignal-bind)
 
@@ -48910,6 +52346,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Utilities for implementing REST APIs.
 
+**Why Use It:**
+- **JSON REST APIs**: Spin up a JSON API over HTTP by providing a simple class
+- **Standards Following**: Closely follows RFC 7230, RFC 7231 and RFC 5789
+- **Hunchentoot Acceptor**: Defines a new acceptor for use with hunchentoot
+- **Custom Rendering**: Uses jonathan for JSON, and objects can define a method to handle their own rendering
+
+**Best For:** Exposing CLOS classes as JSON REST APIs on hunchentoot.
+
+**Note:** README says it is not yet available on Quicklisp.
+
 **Upstream:** [Project source](https://github.com/Ralt/restful)
 
 **ocicl recipes:** [restful](https://github.com/ocicl/restful/blob/master/README.org)
@@ -48923,6 +52369,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `restricted-functions`
 
 **Purpose:** Reasoning about functions with restricted argument types.
+
+**Why Use It:**
+- **Narrowed Functions**: `restrict` creates functions narrowed to particular argument types
+- **Funcallable Instances**: Each restricted function is a `funcallable-standard-class` instance queryable for return types, name and arity
+- **Type Inference**: `infer-type` derives types for a wide range of standard Common Lisp functions
+
+**Best For:** Compilers and tools that need to reason about argument and return types of standard functions.
 
 **Upstream:** [Project source](https://github.com/marcoheisig/restricted-functions)
 
@@ -48961,6 +52414,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `rexxparse`
 
 **Purpose:** A string parsing tool inspired by the REXX PARSE construct.
+
+**Why Use It:**
+- **Parsing DSL**: DSL to scan, tokenize, extract and transform semi-structured strings
+- **Variable Binding**: Binds the extracted results to variables in the body of `parse`
+- **REXX-Inspired**: Inspired by the REXX PARSE command
+- **Typed Captures**: Templates can convert pieces, such as `(float dollars)`
+
+**Best For:** Extracting fields from log lines and other semi-structured text.
 
 **Upstream:** [Project source](https://github.com/dtenny/rexxparse)
 
@@ -49032,6 +52493,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Asset manager and compiler for Common Lisp web apps.
 
+**Why Use It:**
+- **Asset Manager**: Downloads specific versions of common libraries such as jQuery, Bootstrap and FontAwesome
+- **Multiple Versions**: Keep several versions of the same library, for example to migrate an application piece by piece
+- **Asset Bundling**: Compiles JS and CSS from libraries and your own files into single files
+- **Multiple Bundles**: Produce many bundles per application
+
+**Best For:** Common Lisp web apps that need to manage and bundle JavaScript and CSS assets.
+
 **Upstream:** [Project source](https://github.com/eudoxia0/rock)
 
 **ocicl recipes:** [rock](https://github.com/ocicl/rock/blob/master/README.org)
@@ -49046,6 +52515,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A library for reading game roms.
 
+**Why Use It:**
+- **ROM Parsing**: Extensible reader of ROM formats in portable CL
+- **Simple Loading**: `load-rom` parses a ROM in a supported format
+- **New Formats**: `defreader` teaches it to parse a new format
+- **Rom Accessors**: Access ROM contents with `rom-metadata` and `rom-binary`
+
+**Best For:** Reading metadata and binary data from game ROM files.
+
 **Upstream:** [Project source](https://github.com/kingcons/romreader)
 
 **ocicl recipes:** [romreader](https://github.com/ocicl/romreader/blob/master/README.org)
@@ -49059,6 +52536,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `rpcq-tests`, `rpcq`
 
 **Purpose:** RPC framework and message specification for Rigetti Quantum Cloud Services.
+
+**Why Use It:**
+- **Async RPC**: Asynchronous RPC client-server framework and message specification for Rigetti QCS
+- **ZeroMQ Transport**: Uses ZeroMQ sockets with MessagePack serialization
+
+**Best For:** Communicating with Rigetti Quantum Cloud Services components such as quilc.
+
+**Note:** Not intended to be a full-featured replacement for gRPC or Apache Thrift.
 
 **Upstream:** [Project source](https://github.com/rigetti/rpcq)
 
@@ -49088,6 +52573,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A color data type for Common Lisp.
 
+**Why Use It:**
+- **Color Data Type**: Color type for Common Lisp covering generic RGB, HSV, HSL, CMY and CMYK
+- **Standard Spaces**: Also implements CIE RGB, XYZ, xyY, L*u*v*, L*a*b*, L*C*h, sRGB and Adobe RGB
+- **CLOS Conversion**: Color space conversion is resolved by CLOS, e.g. via `change-class`
+- **Reading And Writing**: Colors can be read and written in formats such as HTML and CSS3
+
+**Best For:** Programs that need to represent and convert colors between color spaces.
+
 **Upstream:** [Project source](https://github.com/ralph-schleicher/rs-colors)
 
 **ocicl recipes:** [rs-colors](https://github.com/ocicl/rs-colors/blob/master/README.org)
@@ -49101,6 +52594,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `rs-dlx`
 
 **Purpose:** A Common Lisp implementation of Knuth's Algorithm X using the dancing links technique.
+
+**Why Use It:**
+- **Algorithm X**: Implements Knuth's Algorithm X using the dancing links technique
+- **Incidence Matrices**: Define the problem with `matrix-from-array` and name columns
+- **Solving**: `solve` finds solutions as lists of row indices
+
+**Best For:** Exact cover problems such as those from Knuth's Dancing Links paper.
 
 **Upstream:** [Project source](https://github.com/ralph-schleicher/rs-dlx)
 
@@ -49116,6 +52616,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Yet another JSON decoder/encoder for Common Lisp.
 
+**Why Use It:**
+- **RFC 8259 Parser**: Parser is strictly RFC 8259 compliant where it makes sense, with tweakable behaviour
+- **Flexible Representations**: Objects can be hash-tables, alists or plists (default alists); arrays can be vectors or lists (default vectors)
+- **Round-Trip Safe**: Default configuration reads a JSON value and writes it back without loss of information
+- **Configurable Literals**: `true`, `false` and `null` map to `:true`, `:false` and `:null` by default, and can be changed
+
+**Best For:** JSON handling where lossless round-tripping and configurable data representation matter.
+
+**Note:** The serializer only supports a compact pretty printing format.
+
 **Upstream:** [Project source](https://github.com/ralph-schleicher/rs-json)
 
 **ocicl recipes:** [rs-json](https://github.com/ocicl/rs-json/blob/master/README.org)
@@ -49130,6 +52640,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp Real-Time (like) event library for multi-threaded applications.
 
+**Why Use It:**
+- **Event Notification**: Simple event notification utility for multi-threaded applications
+- **RTOS-Style Interface**: Provides an event interface similar to VxWorks, RTEMS and other real-time operating systems
+- **Minimal Dependency**: Depends only on Bordeaux Threads
+- **Enumerated Events**: Generates the maximum number of events possible, enumerated by `+event-1+` onward
+
+**Best For:** Multi-threaded programs that want RTOS-like event signalling between threads.
+
+**Note:** Uses a mutex and condition variable, so it cannot be used in an interrupt context.
+
 **Upstream:** [Project source](https://github.com/npatrick04/rt-events)
 
 **ocicl recipes:** [rt-events](https://github.com/ocicl/rt-events/blob/master/README.org)
@@ -49143,6 +52663,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `rtg-math`
 
 **Purpose:** Math routines for realtime graphics in Common Lisp.
+
+**Why Use It:**
+- **Vectors**: 2, 3 and 4 component vectors with arithmetic, dot and cross products, normalize, lerp, bezier and spline
+- **Matrices**: 3x3 and 4x4 matrices with multiplication, transpose, determinant and inverse
+- **Consing Choices**: Both consing and non-consing APIs, with an optional generic API
+- **Graphics Focus**: Selection of math routines most commonly needed for realtime graphics
+
+**Best For:** Realtime graphics and game code in Lisp that needs vector and matrix math.
 
 **Upstream:** [Project source](https://github.com/cbaggers/rtg-math)
 
@@ -49170,6 +52698,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp Riemann client - https://github.com/aphyr/riemann.
 
+**Why Use It:**
+- **Riemann Client**: Common Lisp client to Riemann
+- **Sending Events**: `send-event` and `send-events` send events with tags, attrs, service and state
+- **Querying**: `query` runs Riemann queries on a connection
+
+**Best For:** Sending events to and querying a Riemann monitoring server from Lisp.
+
 **Upstream:** [Project source](https://github.com/AeroNotix/ryeboy)
 
 **ocicl recipes:** [ryeboy](https://github.com/ocicl/ryeboy/blob/master/README.org)
@@ -49196,6 +52731,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** An s-expression representation of GraphViz DOT Language.
 
+**Why Use It:**
+- **S-Expression DOT**: S-expression presentation of the GraphViz DOT language
+- **Full DOT Compatibility**: Aims for full compatibility with original DOT syntax
+- **Two Functions**: `format-graph` and `render-graph` are the exported functions
+
+**Best For:** Generating GraphViz graphs from Lisp data instead of writing DOT text.
+
 **Upstream:** [Project source](https://github.com/jingtaozf/s-graphviz)
 
 **ocicl recipes:** [s-graphviz](https://github.com/ocicl/s-graphviz/blob/master/README.org)
@@ -49209,6 +52751,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `s-http-server`
 
 **Purpose:** A Common Lisp HTTP Server.
+
+**Why Use It:**
+- **Minimal Server**: Minimal standalone HTTP server
+- **Handler Plugins**: Configured with plugins or handlers, including a builtin status handler
+- **Bundled Handlers**: Comes with static resource, favicon and redirect handlers
+- **Custom Handlers**: You can write and install your own handlers
+- **HTTPS**: Supports HTTPS on LispWorks
+
+**Best For:** Embedding a small HTTP server in a Lisp program.
 
 **Upstream:** [Project source](https://github.com/svenvc/s-http-server)
 
@@ -49236,6 +52787,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A variant of READ secure against internbombing, excessive input and macro characters.
 
+**Why Use It:**
+- **Untrusted Input**: Wraps the standard Lisp reader so it can read input from untrusted sources such as sockets
+- **Internbomb Protection**: Secure against internbombing, where READ interns every unknown symbol
+- **Size Limits**: Protects against excessive input that causes out of memory errors
+- **Macro Characters**: Protects against reader macro characters
+
+**Best For:** Reading S-expressions from network peers, such as in an S-expression based protocol.
+
 **Upstream:** [Project source](https://github.com/phoe/safe-read)
 
 **ocicl recipes:** [safe-read](https://github.com/ocicl/safe-read/blob/master/README.org)
@@ -49249,6 +52808,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `safety-params`
 
 **Purpose:** Validates parameter values.
+
+**Why Use It:**
+- **Value Checking**: Library for checking values
+- **Two Macros**: Provides `sanitize` and `validate` macros
+- **Conversions**: Since v0.3.0, value conversions are supported after validation, such as string input to an integer
+
+**Best For:** Validating and converting request-style parameters.
+
+**Note:** Formerly called Sanitized-Params; its APIs were revised in v0.3.0.
 
 **Upstream:** [Project source](https://github.com/fukamachi/safety-params)
 
@@ -49278,6 +52846,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** CL Lambda list parsing and usage.
 
+**Why Use It:**
+- **Lambda List Parsing**: Parses a lambda list and a grammar into an object of class `LAMBDA-LIST`
+- **Binding Generation**: The other basic component generates bindings
+- **General Handling**: Handles the different types of lambda lists, unlike ALEXANDRIA:PARSE-ORDINARY-LAMBDA-LIST
+
+**Best For:** Existing code that already depends on it for manipulating lambda lists.
+
+**Note:** No longer updated; consider Alexandria's parse-ordinary-lambda-list, Ecclesia or CST instead.
+
 **Upstream:** [Project source](https://github.com/Bike/sandalphon.lambda-list)
 
 **ocicl recipes:** [sandalphon.lambda-list](https://github.com/ocicl/sandalphon.lambda-list/blob/master/README.org)
@@ -49291,6 +52868,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `sanity-clause`
 
 **Purpose:** A data serialization/contract library for common lisp.
+
+**Why Use It:**
+- **Data Validation**: Data validation and contract library for configuration, API responses or datastore documents
+- **Schemas**: Define schemas as plists of keys and field instances such as `integer-field` and `string-field`
+- **Class-Based Schemas**: `validated-metaclass` offers a class-based interface
+- **Loadable Schemas**: Schemas can be written as sexps in a file and loaded with `load-schema`
+
+**Best For:** Validating external data against declared schemas.
 
 **Upstream:** [Project source](https://github.com/fisxoj/sanity-clause)
 
@@ -49306,6 +52891,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** FastCGI low-level API and WSGI-Style API for SBCL.
 
+**Why Use It:**
+- **FastCGI Toolkit**: FastCGI API toolkit for SBCL
+- **Layered API**: Low-level APIs like the C FastCGI API, fcgi-server implementations, and a high-level WSGI-style interface
+
+**Best For:** Serving SBCL web applications through FastCGI.
+
+**Note:** Requires SBCL and libfcgi shared object; CL-FastCGI is suggested for other implementations.
+
 **Upstream:** [Project source](https://github.com/KDr2/sb-fastcgi)
 
 **ocicl recipes:** [sb-fastcgi](https://github.com/ocicl/sb-fastcgi/blob/master/README.org)
@@ -49319,6 +52912,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `sb-vector-io`
 
 **Purpose:** Writing and reading raw vector data in SBCL.
+
+**Why Use It:**
+- **Raw Vector I/O**: Writes and reads raw vector data in SBCL
+- **Vector Types**: Works with simple and non-simple vectors whose element type has a normal platform representation
+- **Floats**: Floating points use the IEEE format
+
+**Best For:** Saving and loading raw numeric vectors in SBCL.
+
+**Note:** Requires SBCL; endianness is unspecified, and the package nickname VECTOR-IO is deprecated.
 
 **Upstream:** [Project source](https://github.com/nikodemus/sb-vector-io)
 
@@ -49334,6 +52936,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A linter for Common Lisp source code using SBCL.
 
+**Why Use It:**
+- **Linter**: Linter for Common Lisp source code using SBCL
+- **Project-Wide**: Running `sblint` loads all ASD files and lints all their CL source files
+- **Targeted Runs**: Accepts directories or files as arguments
+- **Reviewdog Output**: Output can be piped to reviewdog for code review comments
+
+**Best For:** Linting Common Lisp projects from the command line or in review workflows.
+
+**Note:** Requires SBCL.
+
 **Upstream:** [Project source](https://github.com/cxxxr/sblint)
 
 **ocicl recipes:** [sblint](https://github.com/ocicl/sblint/blob/master/README.org)
@@ -49347,6 +52959,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `sc-extensions`
 
 **Purpose:** Additional library for cl-collider.
+
+**Why Use It:**
+- **cl-collider Add-On**: Additional library collection for cl-collider
+- **Server-Side Sequencing**: Includes a server-side sequencing tool and alias ugens
+- **Extempore pc Library**: Implements the `pc` library from Andrew Sorensen's Extempore
+
+**Best For:** cl-collider users doing live-coded music with SuperCollider.
 
 **Upstream:** [Project source](https://github.com/byulparan/sc-extensions)
 
@@ -49362,6 +52981,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp Windows SChannel API.
 
+**Why Use It:**
+- **Windows TLS**: CFFI bindings to the Windows SChannel API, providing TLS for Common Lisp on Windows
+- **No OpenSSL Binaries**: Uses the TLS implementation Microsoft ships with Windows rather than OpenSSL binaries users must keep updated
+- **Low-Level Wrappers**: Functions wrap the underlying SChannel APIs at a low level, plus some utility functions
+
+**Best For:** Windows Lisp programs that need TLS without installing and maintaining OpenSSL for CL+SSL.
+
+**Note:** Windows only.
+
 **Upstream:** [Project source](https://github.com/fjames86/schannel)
 
 **ocicl recipes:** [schannel](https://github.com/ocicl/schannel/blob/master/README.org)
@@ -49376,6 +53004,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Extensible Scheduler written in Common Lisp.
 
+**Why Use It:**
+- **Cron-Style Entries**: Tasks are specified in a format similar to cron tables with minute, hour, day, month and weekday fields
+- **Lisp Forms**: Each entry ends with a Lisp form evaluated at the given time
+- **Field Operators**: Operators such as `*` and `M-N` specify multiple values per field
+
+**Best For:** Running regular or date-specific Lisp tasks such as report generation or cleanups.
+
 **Upstream:** [Project source](https://github.com/endsec/scheduler)
 
 **ocicl recipes:** [scheduler](https://github.com/ocicl/scheduler/blob/master/README.org)
@@ -49389,6 +53024,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `scrapycl`
 
 **Purpose:** The web scraping framework for writing crawlers in Common Lisp.
+
+**Why Use It:**
+- **Scraping Framework**: Web scraping framework for writing crawlers in Common Lisp
+- **Fetch And Parse**: Builds on dexador, plump and lquery for fetching and parsing pages
+
+**Best For:** Writing web crawlers in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/40ants/scrapycl)
 
@@ -49428,6 +53069,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Shell scripting made Lisp-like! Or, live-coding remote function calls for the shell.
 
+**Why Use It:**
+- **Live Commands**: `make-command` exposes a Lisp function as a shell command that calls your running Lisp
+- **Live Coding**: Redefine functions in the running image and the shell command picks up the change
+- **Script Manager**: Loading it creates the `scriptl` command for managing scripts
+
+**Best For:** Developers who want to write shell commands as live Lisp functions.
+
+**Note:** The server must be started first with `(scriptl:start)`.
+
 **Upstream:** [Project source](https://github.com/rpav/ScriptL)
 
 **ocicl recipes:** [ScriptL](https://github.com/ocicl/ScriptL/blob/master/README.org)
@@ -49441,6 +53091,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `scrutiny`
 
 **Purpose:** Common Lisp Unit Testing.
+
+**Why Use It:**
+- **Slime-Friendly Testing**: Unit testing package designed to be Slime-friendly
+- **Lisp-Unit Heritage**: Based loosely on lisp-unit
+- **Assertions**: Provides `assert-true`, `assert-false` and `assert-error` for checking expressions and signalled conditions
+- **Test Definition**: `define-test` defines a test and a 0-ary function of the same name, run with `(run-tests)`
+
+**Best For:** Unit testing Lisp code from a Slime workflow.
 
 **Upstream:** [Project source](https://github.com/jimka2001/scrutiny)
 
@@ -49456,6 +53114,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Provides gamepad bindings for cl-sdl2.
 
+**Why Use It:**
+- **Controller Mappings**: Makes the SDL_GameControllerDB definitions available to Lisp programs
+- **Single Function**: Exposes `load-db`, which loads the definitions into cl-sdl2
+
+**Best For:** cl-sdl2 programs that need game controller mappings loaded.
+
 **Upstream:** [Project source](https://github.com/cbaggers/sdl2-game-controller-db)
 
 **ocicl recipes:** [sdl2-game-controller-db](https://github.com/ocicl/sdl2-game-controller-db/blob/master/README.org)
@@ -49469,6 +53133,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `sdl2kit`
 
 **Purpose:** Utility kit for CL-SDL2.
+
+**Why Use It:**
+- **GLUT-Like Kit**: Utility kit for cl-sdl2 providing something similar to GLUT, geared at real applications and games
+- **Event Loop**: Provides a generalized event loop
+- **Multiple Windows**: Manages multiple windows by subclassing `WINDOW` or `GL-WINDOW`
+- **Render Loop**: Manages the rendering loop, including GL
+- **Binary Generation**: Integrates with binary generation for easy startup and exit
+
+**Best For:** cl-sdl2 applications and games that want window and event handling scaffolding.
 
 **Upstream:** [Project source](https://github.com/lispgames/sdl2kit)
 
@@ -49484,6 +53157,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Programmatic modification and evaluation of software.
 
+**Why Use It:**
+- **Software Modification**: Enables programmatic modification and evaluation of software
+- **Common Interface**: One interface abstracts over source code ASTs (primarily via tree-sitter), compiled assembler and binary software objects
+- **Built-In Techniques**: Transformation, analysis and evaluation techniques are implemented on top of the interface
+
+**Best For:** Research and tooling that automates software engineering tasks by transforming and evaluating programs.
+
 **Upstream:** [Project source](https://github.com/GrammaTech/sel)
 
 **ocicl recipes:** [sel](https://github.com/ocicl/sel/blob/master/README.org)
@@ -49497,6 +53177,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `select-file`
 
 **Purpose:** A file chooser for Common Lisp applications.
+
+**Why Use It:**
+- **CLIM File Selector**: File selector dialog for CLIM 2 and McCLIM applications
+- **Customizable**: Includes some programmable customization features
+- **Fills A Gap**: Provides a facility missing from McCLIM, as the CLIM 2 specification has no select-file
+- **Franz-Like API**: API is similar to the select-file in the Franz CLIM 2 User Guide
+
+**Best For:** McCLIM applications that need a file chooser dialog.
 
 **Upstream:** [Project source](https://github.com/tapioco71/select-file)
 
@@ -49526,6 +53214,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** An abstract class for serializable CLOS objects.
 
+**Why Use It:**
+- **FASL Serialization**: Abstract class for serializing CLOS objects in a FASL file
+- **Small Interface**: Exposes the `serializable-object` class, `save` generic function and `load-instance` function
+- **Reference Correctness**: Combines `make-load-form` and the file compiler so cyclic references and displaced arrays are stored and loaded correctly
+- **Compression**: `:compression t` compresses the fasl file
+
+**Best For:** Saving and restoring CLOS object graphs, including cyclic structures.
+
+**Note:** FASL format is implementation- and version-dependent; the focus is simplicity and conformance rather than speed.
+
 **Upstream:** [Project source](https://github.com/guicho271828/serializable-object)
 
 **ocicl recipes:** [serializable-object](https://github.com/ocicl/serializable-object/blob/master/README.org)
@@ -49552,6 +53250,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Shadchen is a common lisp pattern matching library.
 
+**Why Use It:**
+- **Pattern Matching**: Pattern matching library combining destructuring with type-checking
+- **Match Expression**: `MATCH` takes a value and clauses of a pattern followed by code run on success
+- **Emacs Lisp Port**: An Emacs Lisp port of the library exists
+
+**Best For:** Destructuring Lisp data with pattern matching.
+
 **Upstream:** [Project source](https://github.com/VincentToups/shadchen)
 
 **ocicl recipes:** [shadchen](https://github.com/ocicl/shadchen/blob/master/README.org)
@@ -49565,6 +53270,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `shaderc`
 
 **Purpose:** Common Lisp bindings to libshaderc for Vulkan shader compilation.
+
+**Why Use It:**
+- **shaderc Bindings**: Common Lisp/CFFI bindings for shaderc
+- **Runtime Compilation**: Compiles GLSL and HLSL shaders to SPIR-V at runtime from the REPL
+- **Implementations**: Known to work on SBCL, CCL, ABCL and ECL
+
+**Best For:** Compiling shaders to SPIR-V from the Lisp REPL for Vulkan work.
+
+**Note:** Needs the external shaderc library, and is not on Quicklisp yet.
 
 **Upstream:** [Project source](https://github.com/JolifantoBambla/shadercl)
 
@@ -49604,6 +53318,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Running external programs from Common Lisp.
 
+**Why Use It:**
+- **Forking Control**: Sub-programs launch in a separate shell, avoiding forking the Lisp image
+- **Output Handling**: Stream, filter or collect output, with stdout and stderr distinguishable
+- **Exit Codes**: Returns the exit code of the program
+- **Graceful Interruption**: After an interrupt you can `:continue` the program or `:q` to terminate it
+- **Multithreading**: Can safely launch multiple programs from multiple threads
+
+**Best For:** Running external programs from Lisp, especially in large-memory or multithreaded images.
+
 **Upstream:** [Project source](https://github.com/jaredcdavis/shellpool)
 
 **ocicl recipes:** [shellpool](https://github.com/ocicl/shellpool/blob/master/README.org)
@@ -49617,6 +53340,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `shelly`
 
 **Purpose:** A Common Lisp command-line tool superseded by Roswell.
+
+**Why Use It:**
+- **Functions As Commands**: Executes Common Lisp functions like shell commands
+- **Make-Like Builds**: Can also be used as a Make-like build tool
+- **Command Examples**: e.g. `shly asdf:test-system :clack` runs a system's tests from the shell
+- **Shell Script**: Since v0.7.0 it is rewritten in shell script, so Perl5 is not required
+
+**Best For:** Invoking Lisp functions directly from the command line.
 
 **Upstream:** [Project source](https://github.com/fukamachi/shelly)
 
@@ -49632,6 +53363,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A hierarchical task network planner with support for PDDL domains.
 
+**Why Use It:**
+- **HTN Planner**: Open source version of the SHOP3 Hierarchical Task Network AI planner
+- **PDDL Axioms**: Version 4.2 supports PDDL axioms via `:derived-predicates`
+- **PDDL Translation**: Translates PDDL domains into SHOP, with numeric fluents without initial values handled
+
+**Best For:** AI planning work with hierarchical task networks, including PDDL domains.
+
 **Upstream:** [Project source](https://github.com/shop-planner/shop3)
 
 **ocicl recipes:** [shop3](https://github.com/ocicl/shop3/blob/master/README.org)
@@ -49645,6 +53383,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `should-test`
 
 **Purpose:** A minimal yet feature-rich Common Lisp test framework.
+
+**Why Use It:**
+- **Minimal Framework**: Minimal yet feature-rich test framework, methodology-agnostic and non-opinionated
+- **Test Definition**: Define tests with `deftest` and assertions like `(should be = 1 (some-fn 2))`
+- **CI Output**: Pipe test output to upstream systems like CI, with xUnit available and TAP coming soon
+
+**Best For:** Projects wanting a flexible test framework that doesn't impose a testing methodology.
+
+**Note:** At early stages of development per the README.
 
 **Upstream:** [Project source](https://github.com/vseloved/should-test)
 
@@ -49660,6 +53407,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A music player based on search and tagging, with a terminal UI, for Linux, written in Common Lisp.
 
+**Why Use It:**
+- **Terminal Player**: Text-mode music player for Linux, written in Common Lisp
+- **Search And Tagging**: Oriented around searching for songs and tagging, then playing them
+- **Search Syntax**: Searches are performed by typing `/` followed by the search string
+- **Format Support**: Flac and Ogg support need libflac-dev and libvorbis-dev, via mixalot packages
+
+**Best For:** Playing a music collection from a Linux terminal.
+
+**Note:** Linux only.
+
 **Upstream:** [Project source](https://github.com/ahefner/shuffletron)
 
 **ocicl recipes:** [shuffletron](https://github.com/ocicl/shuffletron/blob/master/README.org)
@@ -49673,6 +53430,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `si-kanren`
 
 **Purpose:** An implementation of microKanren in Common Lisp, with disequality store.
+
+**Why Use It:**
+- **microKanren**: microKanren implementation in Common Lisp based on the 2013 Scheme Workshop paper
+- **Extra Constraints**: Adds disequality, `numbero`, `symbolo` and `absento` constraints
+- **Pure Lisp**: Written in pure and simple Common Lisp without external libraries, record types or structs
+
+**Best For:** Relational programming experiments with constraints in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/rgc69/si-kanren)
 
@@ -49688,6 +53452,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A common lisp library to store data in a simple binary format.
 
+**Why Use It:**
+- **Binary Storage**: Stores data in a simple binary format on streams
+- **Typed Read/Write**: Read and write functions for integers (32-bit or varint), octets, strings and bit-vectors
+- **Optional Header**: Optional 8 byte header made of a `BINS` signature and four reserved bytes
+- **No Limits**: No size limits, no index, unstructured
+
+**Best For:** Storing many strings or values in a simple length-prefixed flat file.
+
 **Upstream:** [Project source](https://github.com/fstamour/simpbin)
 
 **ocicl recipes:** [simpbin](https://github.com/ocicl/simpbin/blob/master/README.org)
@@ -49702,6 +53474,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Simple-currency is a Common Lisp library which converts between currencies using foreign exchange information published daily by the ECB.
 
+**Why Use It:**
+- **Currency Conversion**: Converts between currencies using foreign exchange data posted daily by the ECB
+- **Update Function**: `CIES:UPDATE-CURRENCIES-HASH` downloads currency info from the ECB
+- **Display**: `CIES:DISPLAY-CURRENCY` formats an amount like money
+
+**Best For:** Simple currency conversions using European Central Bank rates.
+
 **Upstream:** [Project source](https://github.com/a0-prw/simple-currency)
 
 **ocicl recipes:** [simple-currency](https://github.com/ocicl/simple-currency/blob/master/README.org)
@@ -49715,6 +53494,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `simple-finalizer`
 
 **Purpose:** A simple finalizer for Common Lisp when using CFFI.
+
+**Why Use It:**
+- **Foreign Object Wrapper**: Wraps a CFFI foreign object together with the function that frees it
+- **Explicit Free**: Call `free` to delete the foreign object explicitly
+- **GC Finalization**: Frees the object automatically when the wrapper is garbage collected
+
+**Best For:** Managing the lifetime of CFFI foreign objects.
+
+**Note:** Depends on TRIVIAL-GARBAGE and CFFI.
 
 **Upstream:** [Project source](https://github.com/Balooga/Simple-Finalizer)
 
@@ -49772,6 +53560,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp library for manipulating colors in RGB format.
 
+**Why Use It:**
+- **Basic Color Manipulation**: Small set of operations such as lightening and complements for building color palettes
+- **No Dependencies**: Depends on no other libraries; LIFT is needed only for unit tests
+- **HSV Checking**: `hsv` signals `hsv-type-error` when a value falls outside 0.0 through 1.0
+
+**Best For:** Generating GUI or web palettes, such as for SVG generation.
+
+**Note:** README recommends Dufy for serious color manipulation needs.
+
 **Upstream:** [Project source](https://github.com/wmannis/simple-rgb)
 
 **ocicl recipes:** [simple-rgb](https://github.com/ocicl/simple-rgb/blob/master/README.org)
@@ -49785,6 +53582,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `simple-routes`
 
 **Purpose:** A simple Common Lisp RESTful routing facility on top of Hunchentoot.
+
+**Why Use It:**
+- **Centralized Routing**: Simple centralized RESTful routing on top of Hunchentoot
+- **Takes Priority**: When used, it takes priority over the default Hunchentoot routing system
+- **Route List**: Searches `*routeslist*` for a handler matching each incoming URL
+
+**Best For:** Hunchentoot RESTful APIs that need structured routing without a heavier framework.
 
 **Upstream:** [Project source](https://gitlab.com/vancan1ty/simple-routes)
 
@@ -49814,6 +53618,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Simple test runner in Common Lisp.
 
+**Why Use It:**
+- **Test Runner**: Simple test runner defining suites and tests with `suite` and `test`
+- **No Dependencies**: Has no dependencies
+- **Portability**: Author believes it works in all implementations but only tested SBCL
+
+**Best For:** Lightweight test suites without external dependencies.
+
 **Upstream:** [Project source](https://github.com/noloop/simplet/archive/refs/tags/v1.2.0.tar.gz)
 
 **ocicl recipes:** [simplet](https://github.com/ocicl/simplet/blob/master/README.org)
@@ -49827,6 +53638,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `simplified-types`
 
 **Purpose:** Simplification of Common Lisp type specifiers.
+
+**Why Use It:**
+- **Type Simplification**: `simplify-type` takes a type specifier and optionally an environment and returns the simplified type
+- **Object Types**: `simplified-type-of` returns the simplified type of an object
+- **Small Hierarchy**: Simplified type hierarchy balances simplicity and expressiveness
+
+**Best For:** Tools that manipulate Common Lisp type specifiers and want a simpler form to reason about.
 
 **Upstream:** [Project source](https://github.com/marcoheisig/simplified-types)
 
@@ -49856,6 +53674,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp implementation of the SipHash family of cryptographically secure hash functions.
 
+**Why Use It:**
+- **SipHash Implementation**: Common Lisp implementation of SipHash, a cryptographically strong family of hash functions
+- **Variants**: Provides `hash-64-1-3`, `hash-64-2-4` and `hash-64-4-8`
+- **Octet Ranges**: Hashes positions `start` through `end` of an octet vector with keys `k0` and `k1`
+
+**Best For:** Hashing octet vectors with SipHash in Common Lisp.
+
 **Upstream:** [Project source](https://github.com/brown/sip-hash)
 
 **ocicl recipes:** [sip-hash](https://github.com/ocicl/sip-hash/blob/master/README.org)
@@ -49870,6 +53695,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Create projects from a skeleton directory.
 
+**Why Use It:**
+- **Project Scaffolding**: Creates projects from a skeleton directory
+- **Dependencies**: Uses conf, cl-fad and cl-ppcre
+
+**Best For:** Generating new projects from a template directory.
+
+**Note:** Author tested only on Linux with SBCL.
+
 **Upstream:** [Project source](https://github.com/noloop/skeleton-creator)
 
 **ocicl recipes:** [skeleton-creator](https://github.com/ocicl/skeleton-creator/blob/master/README.org)
@@ -49881,6 +53714,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `sketch`, `sketch-examples`
 
 **Purpose:** A framework for creative coding, including visual design, interactive graphics, and game prototyping.
+
+**Why Use It:**
+- **Creative Coding**: Environment for electronic art, visual design, game prototyping and computer graphics
+- **Processing-Inspired**: Inspired by the Processing language
+- **Platform Reach**: Should be compatible with the implementations and operating systems cl-sdl2 runs on
+
+**Best For:** Making visual art and graphical prototypes in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/vydd/sketch/archive/refs/tags/2023-11.tar.gz)
 
@@ -49896,6 +53736,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** GIF renderer for SKIPPY.
 
+**Why Use It:**
+- **GIF Frame Rendering**: `render` turns GIF frames into full-size decompressed ARGB frames
+- **Partial Frames**: Solves the issue that each GIF frame may only update part of the image
+- **Conversion Use**: Frames can be encoded into a different file format
+
+**Best For:** Converting GIF animations into other formats using SKIPPY.
+
 **Upstream:** [Project source](https://github.com/phoe/skippy-renderer)
 
 **ocicl recipes:** [skippy-renderer](https://github.com/ocicl/skippy-renderer/blob/master/README.org)
@@ -49909,6 +53756,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `skiptrace`
 
 **Purpose:** Audits Common Lisp reader conditionals and ASDF `:if-feature` expressions, reporting impossible chains and typo-like feature names without loading or reading the audited system.
+
+**Why Use It:**
+- **Reader Conditional Audit**: Audits `#+`, `#-` and ASDF `:if-feature` guards without loading the code
+- **Feature Profiles**: Evaluates guards against captured `*features*` profiles
+- **Dead Branches**: Reports branches that are impossible or suspicious for target implementations
+
+**Best For:** Finding code that your target Lisp implementations never read.
 
 **Upstream:** [Project source](https://github.com/Michael-A-Kuykendall/skiptrace)
 
@@ -49950,6 +53804,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Slippery chicken: algorithmic composition software in common lisp and clos.
 
+**Why Use It:**
+- **Algorithmic Composition**: A Common Lisp and CLOS package for composing music algorithmically
+- **Sound Output**: Outputs sound files via Common Lisp Music, plus reaper files and MIDI files
+- **Score Output**: Writes scores as PDF, Lilypond and MusicXML, and in antescofo~ format for Max/MSP
+- **Csound Scores**: Can also produce scores for Csound
+- **ASDF Install**: Installable via ASDF since March 2024
+
+**Best For:** Composers who want to generate music and notated scores programmatically from Lisp.
+
 **Upstream:** [Project source](https://github.com/mdedwards/slippery-chicken)
 
 **ocicl recipes:** [slippery-chicken](https://github.com/ocicl/slippery-chicken/blob/master/README.org)
@@ -49964,6 +53827,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A SLIme-based TEst runner for FiveAM and Parachute Tests.
 
+**Why Use It:**
+- **Interactive Runner**: Runs Common Lisp tests from inside Emacs, supporting FiveAM and Parachute
+- **Failure Summary**: Shows a table of test results with failed tests listed first
+- **Jump To Tests**: Jump to test definitions and view failure details from the results table
+- **Rerun With Debugger**: Press `r` to re-run a test with the debugger
+- **SLIME and SLY**: Works with both SLIME and SLY
+
+**Best For:** Emacs users doing test-driven development with FiveAM or Parachute.
+
+**Note:** The README describes it as alpha quality, with APIs subject to change.
+
 **Upstream:** [Project source](https://github.com/tdrhq/slite)
 
 **ocicl recipes:** [slite](https://github.com/ocicl/slite/blob/master/README.org)
@@ -49977,6 +53851,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `slot-extra-options`
 
 **Purpose:** Extra options for slots using MOP.
+
+**Why Use It:**
+- **Custom Slot Options**: Build a metaclass that accepts extra options in slot definitions
+- **Inspectable Options**: Options can be easily inspected and custom inheritance can be set up
+- **MOP Based**: Implemented with the Metaobject Protocol through closer-mop
+- **Helper Functions**: Includes convenience functions for processing slot options
+- **Macro Building**: Lets you generate definitions from slots while controlling it in the class definition
+
+**Best For:** Authors who want to drive code generation from extra per-slot options declared in class definitions.
 
 **Upstream:** [Project source](https://github.com/some-mthfka/slot-extra-options)
 
@@ -50006,6 +53889,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** ASDF contrib for SLY.
 
+**Why Use It:**
+- **ASDF Support**: SLY contrib adding support for editing ASDF systems and loading them
+- **Trapped Errors**: Load and compile errors are recorded like other SLY compilation errors instead of dropping into the debugger
+- **Load Command**: Access system loading from the REPL via `, + load-system`
+- **Package-Inferred**: Ported from slime-asdf with support for `package-inferred-system`
+- **MELPA**: Available from MELPA
+
+**Best For:** SLY users who load ASDF systems from the REPL and want errors collected rather than interrupting with the debugger.
+
 **Upstream:** [Project source](https://github.com/mmgeorge/sly-asdf)
 
 **ocicl recipes:** [sly-asdf](https://github.com/ocicl/sly-asdf/blob/master/README.org)
@@ -50020,6 +53912,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp client to interact with the Slynk server.
 
+**Why Use It:**
+- **Slynk Client**: Common Lisp implementation of the client side of the Slynk debugging protocol
+- **Remote Evaluation**: Evaluate expressions on a remote Lisp running a Slynk server
+- **Independent of Emacs**: The protocol is useful without Emacs
+- **Simple API**: Provides `slime-connect`, `slime-close`, `slime-eval` and `slime-eval-async`
+
+**Best For:** Programs that need to send expressions to a remote Lisp running a Slynk server.
+
 **Upstream:** [Project source](https://github.com/Shookakko/slynk-client)
 
 **ocicl recipes:** [slynk-client](https://github.com/ocicl/slynk-client/blob/master/README.org)
@@ -50031,6 +53931,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `smackjack`
 
 **Purpose:** An AJAX library using Parenscript for client code and Hunchentoot for HTTP.
+
+**Why Use It:**
+- **Browser to Lisp**: Lets browser code call Lisp functions via Ajax and get a return value
+- **Parenscript Client**: Uses Parenscript to generate the client-side JavaScript
+- **GET and POST**: Supports Ajax via POST as well as GET
+- **Response Formats**: Responses can be text, XML or JSON
+- **JS Namespaces**: Optional JavaScript namespaces encapsulate the generated functions
+
+**Best For:** Hunchentoot applications that want Ajax calls into Lisp, including ht-simple-ajax users.
+
+**Note:** Currently runs only under Hunchentoot.
 
 **Upstream:** [Project source](https://github.com/aarvid/SmackJack)
 
@@ -50046,6 +53957,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp client library for the Gemini and Gopher protocols.
 
+**Why Use It:**
+- **Gemini Client**: Makes Gemini requests, complying with protocol specification version 0.24.1
+- **Gemtext Parser**: Parses gemtext documents per version 0.24.1 of the specification
+- **Gopher Client**: Makes Gopher requests and parses gophermaps and menus per RFC 1436
+- **Gopher URIs**: Handles Gopher URIs per RFC 4266
+- **TLS Backends**: Uses SChannel on Windows and OpenSSL via CL+SSL elsewhere
+
+**Best For:** Writing Gemini or Gopher clients in Common Lisp.
+
+**Note:** Windows support is described as undertested.
+
 **Upstream:** [Project source](https://git.sr.ht/~nytpu/smallnet)
 
 **ocicl recipes:** [smallnet](https://github.com/ocicl/smallnet/blob/master/README.org)
@@ -50059,6 +53981,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `smoothers`
 
 **Purpose:** Statistical smoothing functions.
+
+**Why Use It:**
+- **Data Smoothers**: Provides data smoothers for Common Lisp as part of Lisp-Stat
+- **Nonparametric Regression**: Targets nonparametric regression, balancing model fit against smoothing
+- **Lisp-Stat Stack**: Built on lla, numerical-utilities, array-operations, alexandria and let-plus
+
+**Best For:** Statistical work in Lisp-Stat that needs smoothing of observed data.
+
+**Note:** Developed and tested with SBCL.
 
 **Upstream:** [Project source](https://github.com/Lisp-Stat/smoothers)
 
@@ -50074,6 +54005,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** SMTP client and MIME message builder with TLS, authentication, connection pooling, and DKIM signing.
 
+**Why Use It:**
+- **TLS Required**: Requires TLS via STARTTLS on 587 or implicit TLS on 465, verifying certificate and host name
+- **Two TLS Backends**: OpenSSL through cl+ssl, or pure-tls with no foreign libraries
+- **Injection Protection**: Validates addresses, headers and commands, and dot-stuffs lines to prevent SMTP smuggling
+- **Authentication**: Supports SASL PLAIN, LOGIN, XOAUTH2 and OAUTHBEARER
+- **MIME Builder**: Builds text, HTML, attachment and inline-image messages with correct encodings
+- **DKIM Signing**: Optional `smtp/dkim` system signs with rsa-sha256 or ed25519-sha256
+
+**Best For:** Sending email from Common Lisp over SMTP with encrypted connections and OAuth 2.0 or password authentication.
+
 **Upstream:** [Project source](https://github.com/lispnik/smtp)
 
 **ocicl recipes:** [smtp](https://github.com/ocicl/smtp/blob/main/README.org)
@@ -50087,6 +54028,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `smug`
 
 **Purpose:** Super Monadic Über Go-into : parser combinators for Common Lisp.
+
+**Why Use It:**
+- **Monadic Parsers**: Parses text using monadic parser combinators
+- **First-Class Parsers**: Parsers are first class values written in basic Lisp
+- **Infinite Look-Ahead**: Supports non-deterministic infinite look-ahead
+- **Extensible Input**: Input protocol is extensible to strings, streams, lists and more
+- **Tutorial**: Comes with an in-depth tutorial requiring no previous experience
+
+**Best For:** Building quick, extensible recursive descent parsers without special syntax or heavy macros.
 
 **Upstream:** [Project source](https://github.com/drewc/smug)
 
@@ -50102,6 +54052,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp implementation of Google's Snappy data compression library.
 
+**Why Use It:**
+- **Snappy Compression**: Common Lisp implementation of Google's Snappy compression library
+- **Octet Vectors**: Compresses and uncompresses vectors of `(unsigned-byte 8)` between given index and limit
+- **Size Queries**: `maximum-compressed-length` and `uncompressed-length` report buffer sizes
+
+**Best For:** Compressing and decompressing octet vectors in the Snappy format from Lisp.
+
 **Upstream:** [Project source](https://github.com/brown/snappy)
 
 **ocicl recipes:** [snappy](https://github.com/ocicl/snappy/blob/master/README.org)
@@ -50115,6 +54072,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Names:** `snark-dpll`, `snark-infix-reader`, `snark-auxiliary-packages`, `snark-implementation`, `snark-loads`, `snark-pkg`
 
 **Purpose:** SNARK - SRI's New Automated Reasoning Kit.
+
+**Why Use It:**
+- **Theorem Prover**: Automated theorem prover aimed at AI and software engineering applications
+- **Inference Rules**: Principal rules are resolution and paramodulation
+- **Special Features**: Supports special unification algorithms, sorts, answer construction for program synthesis and procedural attachment
+- **Extensible**: Can be extended with Lisp code and specialized with strategic controls
+
+**Best For:** Applications needing automated reasoning over large sets of assertions.
 
 **Upstream:** [Project source](https://github.com/nilqed/SNARK)
 
@@ -50130,6 +54095,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Foreign library collection for bodge-sndfile.
 
+**Why Use It:**
+- **Bundled Libraries**: ASDF system containing compiled loadable foreign libraries for the bodge-sndfile wrapper
+- **libsndfile Builds**: Includes x86_64 and i686 versions of libsndfile
+- **Three Platforms**: Covers GNU/Linux, macOS and Windows
+
+**Best For:** Projects using bodge-sndfile that need prebuilt libsndfile binaries.
+
 **Upstream:** [Project source](https://github.com/borodust/sndfile-blob)
 
 **ocicl recipes:** [sndfile-blob](https://github.com/ocicl/sndfile-blob/blob/master/README.org)
@@ -50143,6 +54115,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `snooze`
 
 **Purpose:** Common Lisp RESTful web development.
+
+**Why Use It:**
+- **URL Router**: URL router designed around REST web services
+- **Routes Are Functions**: Routes are plain Lisp functions and HTTP conditions are Lisp conditions
+- **No Route Syntax**: No regular expressions or extra route-defining syntax to learn
+- **Backend Agnostic**: Can work with any web server
+
+**Best For:** Building RESTful web services where routes are defined as ordinary Common Lisp functions.
 
 **Upstream:** [Project source](https://github.com/joaotavora/snooze)
 
@@ -50214,6 +54194,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A natural language understanding system for English.
 
+**Why Use It:**
+- **Information Extraction**: Rule-based language text analysis system for high-precision information extraction
+- **Chart Parser**: Bottom-up, phrase-structure-based chart parser optimized for semantic grammars and partial parsing
+- **Configurable Toolkit**: Parameters select configurations such as TF/IDF tabulator or ontology induction engine
+- **Continuous Operation**: Designed for operation over document sets of arbitrary number and length
+
+**Best For:** Extracting structured information from large volumes of natural-language text.
+
 **Upstream:** [Project source](https://github.com/ddmcdonald/sparser)
 
 **ocicl recipes:** [sparser](https://github.com/ocicl/sparser/blob/master/README.org)
@@ -50227,6 +54215,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `specialization-store`
 
 **Purpose:** Store functions whose behavior depends on the types of objects passed.
+
+**Why Use It:**
+- **Store Functions**: New kind of function whose behavior is selected by the types of its arguments
+- **Types Not Classes**: Dispatch uses types rather than classes, and considers optional, rest and keyword arguments
+- **Compile-Time Dispatch**: Supports compile time optimizations using compiler macros and the CLTL2 environment API
+- **Customizable**: Includes a meta object protocol to change the default implementation
+- **Tested Implementations**: Tested on SBCL, Clozure CL, CMUCL and ECL
+
+**Best For:** Writing functions whose implementations are chosen by argument types, all performing the same task.
 
 **Upstream:** [Project source](https://github.com/markcox80/specialization-store)
 
@@ -50256,6 +54253,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp spelling checker.
 
+**Why Use It:**
+- **Word Lookup**: `english-lookup` returns dictionary entries for a word
+- **Paragraph Checking**: `english-check-paragraph` returns offsets of words that fail dictionary lookup
+- **Corrections**: `english-corrections` suggests replacements for a misspelled word
+- **Bundled Dictionary**: An English dictionary is compiled into a FASL file on first load
+
+**Best For:** Adding English spell checking and correction suggestions to a Lisp program.
+
+**Note:** The first load can take between 3 and 60 seconds while the dictionary is compiled.
+
 **Upstream:** [Project source](https://github.com/robert-strandh/Spell)
 
 **ocicl recipes:** [Spell](https://github.com/ocicl/Spell/blob/master/README.org)
@@ -50269,6 +54276,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `spellcheck`
 
 **Purpose:** Peter Norvig's spell corrector for Common Lisp.
+
+**Why Use It:**
+- **Norvig Corrector**: Packages Peter Norvig's spelling corrector for Common Lisp
+- **Simple API**: Call `spellcheck:initialize` then `spellcheck:correct` on a word
+- **ASDF Installable**: Packaged as an ASDF installable library
+
+**Best For:** Adding simple word-correction to a Lisp program.
 
 **Upstream:** [Project source](https://github.com/RobBlackwell/spellcheck)
 
@@ -50354,6 +54368,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Tiny static site generator that turns `pages/*.lisp` into `build/*.html`, with dynamic routing.
 
+**Why Use It:**
+- **Static Site Generator**: Tiny generator that turns `pages/*.lisp` into `build/*.html`
+- **Dynamic Routing**: Supports dynamic routing
+
+**Best For:** Generating a small static site from Lisp page files.
+
 **Upstream:** [Project source](https://github.com/fwttnnn/sta6)
 
 **ocicl recipes:** [sta6](https://github.com/ocicl/sta6/blob/main/README.org)
@@ -50438,6 +54458,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp test framework in the Stefil family.
 
+**Why Use It:**
+- **Test Timing**: Times tests and warns when they exceed a set elapsed-time threshold
+- **Long-Running Tests**: Mark tests `long-running` and include or exclude them via `stefil+:*long-tests*`
+- **Suite Pre-Check**: `defsuite` accepts an optional `test-pre-check` function that decides whether to run the suite
+- **Retries**: `with-retries` macro retries tests with stochastic failures
+- **Batch Mode**: `run-batch` runs a suite non-interactively and returns true only if all tests pass
+
+**Best For:** Stefil users who need timing, long-test filtering and non-interactive batch runs.
+
 **Upstream:** [Project source](https://github.com/GrammaTech/stefil-)
 
 **ocicl recipes:** [stefil-](https://github.com/ocicl/stefil-/blob/master/README.org)
@@ -50466,6 +54495,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Web scraping library.
 
+**Why Use It:**
+- **Page Parsing**: Parse a page from a URI and collect elements such as divs or links
+- **Filtering**: Collect with `:test` filters, for example by attribute or same domain
+- **Extractors**: Functions for URLs, input names, JS sources and forms
+- **Downloads**: Download files, pages and all images from a page
+- **JSON Lookup**: `ss:jfinder` finds values in JSON by full or partial path
+
+**Best For:** Scraping links, forms and other data from web pages and JSON.
+
 **Upstream:** [Project source](https://github.com/walpurgisnatch/stepster)
 
 **ocicl recipes:** [stepster](https://github.com/ocicl/stepster/blob/master/README.org)
@@ -50479,6 +54517,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `stl`
 
 **Purpose:** Read binary triangle data from STL files.
+
+**Why Use It:**
+- **Binary STL Reader**: Reads triangle data from binary STL files
+- **Area Computation**: Example computes the total triangle area of a model with `stl:stl-area`
+
+**Best For:** Loading triangle data from binary STL 3D model files.
 
 **Upstream:** [Project source](https://github.com/jl2/stl)
 
@@ -50494,6 +54538,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Composable Transactional Memory.
 
+**Why Use It:**
+- **Transactional Memory**: Composable transactional memory for concurrency instead of lock-based programming
+- **Composable Transactions**: Atomic transactions can be combined into larger atomic transactions
+- **Commit And Rollback**: Commits when a transaction returns normally and rolls back if it signals an error
+- **Parallel Safe**: Transactions run in parallel across threads and re-execute on conflicts
+- **Deadlock Freedom**: Memory transactions give freedom from deadlocks and race conditions
+
+**Best For:** Concurrent programs that want atomic, composable memory transactions in place of locks.
+
 **Upstream:** [Project source](https://github.com/cosmos72/stmx)
 
 **ocicl recipes:** [stmx](https://github.com/ocicl/stmx/blob/master/README.org)
@@ -50507,6 +54560,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `stopclock`
 
 **Purpose:** Stopclock is a library for measuring time using (stop)clocks.
+
+**Why Use It:**
+- **Controllable Clocks**: Create a clock, pause it and resume it
+- **Adjustable Speed**: Change a clock's speed and adjust its time at any moment
+- **Reverse Time**: A clock can run backwards, for example at twice the speed of an ordinary clock
+- **Copy Clock**: Includes clock copying, state and time queries
+
+**Best For:** Measuring time with clocks you can pause, rescale and rewind.
 
 **Upstream:** [Project source](https://github.com/Gleefre/stopclock/archive/refs/tags/v1.0.2.tar.gz)
 
@@ -50522,6 +54583,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Utilities for strict function definitions.
 
+**Why Use It:**
+- **Typed Inputs**: `define-strict-function` declares the type of each argument via `:inputs`
+- **Typed Outputs**: Optional `:outputs` declares the types of return values, including multiple values
+- **Full Lambda Lists**: Examples cover optional, rest, keyword and `&aux` parameters
+- **Quux Origin**: Based on strict-functions.lisp from the quux library
+
+**Best For:** Defining functions whose argument and return types are declared in one form.
+
 **Upstream:** [Project source](https://github.com/cxxxr/strict-function)
 
 **ocicl recipes:** [strict-function](https://github.com/ocicl/strict-function/blob/master/README.org)
@@ -50535,6 +54604,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `stripe`
 
 **Purpose:** A client for the Stripe payment API.
+
+**Why Use It:**
+- **Stripe Client**: Client for the Stripe payment API written in Common Lisp
+- **Sessions**: Usage example creates a checkout session
+- **Webhooks**: Handles Stripe webhook events
+- **Install Options**: Available through quicklisp, ocicl or from source
+
+**Best For:** Integrating Stripe payments and webhooks into a Common Lisp web application.
+
+**Note:** Requires a Stripe account with API keys.
 
 **Upstream:** [Project source](https://github.com/boogsbunny/stripe)
 
@@ -50550,6 +54629,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp implementation of the Stripe API.
 
+**Why Use It:**
+- **Stripe API**: Implementation of the Stripe API covering Core Resources, products, prices, shipping, Checkout sessions and webhooks
+- **Parser Choice**: Uses Jonathan for parsing, defaulting to plists, with `*parse-as*` to choose a hash-table
+- **Error Conversion**: API errors are caught and converted
+
+**Best For:** Reference for existing code that uses it, since the author directs new users elsewhere.
+
+**Note:** No longer maintained; the README points to https://github.com/K1D77A/lisp-pay.
+
 **Upstream:** [Project source](https://github.com/K1D77A/stripe-against-the-modern-world)
 
 **ocicl recipes:** [stripe-against-the-modern-world](https://github.com/ocicl/stripe-against-the-modern-world/blob/master/README.org)
@@ -50564,6 +54652,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Make classes like structs.
 
+**Why Use It:**
+- **Struct-Like Classes**: `deftclass` defines a class with slot names as simply as `defstruct`
+- **Generated Functions**: Expands to readers, a `make-NAME` constructor and a `NAME-p` predicate
+- **Struct Options**: Supports `:include`, `:conc` and `:constructor` options and slot defaults and types
+- **Easy Refactoring**: Makes it easier to refactor into structs later
+
+**Best For:** Defining CLOS classes with the brevity of `defstruct`.
+
 **Upstream:** [Project source](https://github.com/cbaggers/structy-defclass)
 
 **ocicl recipes:** [structy-defclass](https://github.com/ocicl/structy-defclass/blob/master/README.org)
@@ -50577,6 +54673,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `stumpwm`
 
 **Purpose:** The Stump Window Manager.
+
+**Why Use It:**
+- **Lisp Window Manager**: Window manager written entirely in Common Lisp
+- **Keyboard Driven**: Relies entirely on the keyboard, with no buttons, icons, title bars or tool bars
+- **Customizable**: Designed to be highly customizable and hackable
+- **Broad Scope**: Described as the Emacs of window managers, not minimalist or narrow in scope
+
+**Best For:** Lisp users who want a keyboard-driven, hackable window manager.
 
 **Upstream:** [Project source](https://github.com/stumpwm/stumpwm)
 
@@ -50605,6 +54709,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `stumpwm-sndioctl`
 
 **Purpose:** Control sndioctl from StumpWM.
+
+**Why Use It:**
+- **Volume Control**: Controls volume from StumpWM using OpenBSD's sndioctl
+- **Status Messages**: Shows messages as you change volume
+- **Key Commands**: Provides `toggle-mute`, `volume-down` and `volume-up` commands for key bindings
+
+**Best For:** StumpWM users on OpenBSD who use sndioctl for audio.
+
+**Note:** Uses OpenBSD's sndioctl.
 
 **Upstream:** [Project source](https://github.com/fagg/stumpwm-sndioctl)
 
@@ -50644,6 +54757,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A minimal pure-Lisp Gherkin engine -- parses gherkin .feature files and runs each Scenario as an ordinary FiveAM test.
 
+**Why Use It:**
+- **Gherkin Engine**: Minimal pure-Lisp Gherkin engine parsing `.feature` files
+- **FiveAM Tests**: Turns each `Scenario` into an ordinary FiveAM test
+- **No External Tools**: No Ruby, wire protocol or subprocess involved
+- **Executable Spec**: The `.feature` file is both the readable spec and what actually runs
+- **Few Dependencies**: Depends only on fiveam and cl-ppcre
+
+**Best For:** Projects that want Gherkin feature files to run directly as FiveAM tests.
+
+**Note:** Not yet published to Quicklisp or Ultralisp.
+
 **Upstream:** [Project source](https://github.com/denzuko/sunny-side)
 
 **ocicl recipes:** [sunny-side](https://github.com/ocicl/sunny-side/blob/main/README.org)
@@ -50658,6 +54782,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A local systems loader for common lisp.
 
+**Why Use It:**
+- **Local Loader**: Local systems loader for Common Lisp
+- **Project-Root Systems**: Lets you keep systems in your project's root directories without extra setup
+- **Nested Paths**: `super-load` accepts a folder hierarchy using "/"
+
+**Best For:** Newcomers who want to load systems stored locally inside their own project folders.
+
 **Upstream:** [Project source](https://github.com/jordan4ibanez/super-loader)
 
 **ocicl recipes:** [super-loader](https://github.com/ocicl/super-loader/blob/master/README.org)
@@ -50669,6 +54800,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `svg-import-export`
 
 **Purpose:** Common lisp package for svg file import/export for music related piano-roll editor like work.
+
+**Why Use It:**
+- **SVG Export**: Lisp classes for an incomplete set of SVG elements and `svg-export` to write them to a file
+- **Inkscape Format**: Writes the Inkscape file format to enable layers
+- **Piano-Roll Use**: Aimed at using Inkscape as a piano-roll editor for music data with Common Music 2
+
+**Best For:** Exporting music-related data to SVG for editing in Inkscape.
+
+**Note:** Deprecated; development moved into Clamps on Codeberg.
 
 **Upstream:** [Project source](https://github.com/ormf/svg-import-export)
 
@@ -50684,6 +54824,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp distributed computation framework implemented using Swank Client.
 
+**Why Use It:**
+- **Distributed Computation**: Framework that evaluates Lisp expressions on remote hosts through Swank Client
+- **Worker Pools**: Farm work from a master machine out to a gang of workers via `connect-workers`
+- **Interactive Debugging**: Worker exceptions pop up a Slime stack trace window on the master
+- **Tested Implementations**: Tested with CLISP, CCL, ECL and SBCL
+
+**Best For:** Developing distributed applications interactively with Emacs and Slime.
+
 **Upstream:** [Project source](https://github.com/brown/swank-crew)
 
 **ocicl recipes:** [swank-crew](https://github.com/ocicl/swank-crew/blob/master/README.org)
@@ -50697,6 +54845,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `swank.live`
 
 **Purpose:** Some helpers for swank in the area of live coding.
+
+**Why Use It:**
+- **Keep REPL Live**: `update-swank` makes swank handle requests from inside your main loop
+- **Quick Inspect**: `peek` is a shortcut for `swank:inspect-in-emacs`
+
+**Best For:** Livecoding games or demos with Slime while a main loop runs.
 
 **Upstream:** [Project source](https://github.com/cbaggers/swank.live)
 
@@ -50712,6 +54866,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Build and compose SXQL queries dynamically.
 
+**Why Use It:**
+- **Dynamic Queries**: Build and compose SXQL queries dynamically with functions instead of macros
+- **Modify Queries**: Modify already existing queries, for example with `order-by=`
+
+**Best For:** Building SXQL queries at runtime where the clauses depend on conditions.
+
 **Upstream:** [Project source](https://github.com/mmontone/sxql-composer)
 
 **ocicl recipes:** [sxql-composer](https://github.com/ocicl/sxql-composer/blob/master/README.org)
@@ -50725,6 +54885,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `sycamore`
 
 **Purpose:** A fast, purely functional data structure library in Common Lisp.
+
+**Why Use It:**
+- **Functional Structures**: Purely functional data structures in Common Lisp
+- **HAMT**: Hash Array Mapped Tries needing hash and test functions rather than a total ordering
+- **Weight-Balanced Trees**: Purely functional WB-trees with simple-vector leaf nodes
+- **Sets And Maps**: Interfaces for tree sets and maps (dictionaries)
+- **Ropes**: Includes ropes
+
+**Best For:** Programs that need persistent sets, maps and ropes with purely functional updates.
 
 **Upstream:** [Project source](https://github.com/ndantam/sycamore)
 
@@ -50740,6 +54909,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A simple symbolic math package for Common Lisp.
 
+**Why Use It:**
+- **Symbolic Simplification**: `simplify` takes an algebraic expression and returns a simplified version
+- **Arrays As Vectors**: 1D arrays are treated as vectors and square 2D arrays as matrices
+- **Large Expressions**: Author uses it on expressions with thousands of terms in CFD code generation
+
+**Best For:** Simplifying algebraic expressions symbolically in Lisp.
+
+**Note:** The README warns it is in beta and results should be tested for validity.
+
 **Upstream:** [Project source](https://github.com/hemml/symath)
 
 **ocicl recipes:** [symath](https://github.com/ocicl/symath/blob/master/README.org)
@@ -50753,6 +54931,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `synonyms`
 
 **Purpose:** Defines synonyms for Common Lisp symbols.
+
+**Why Use It:**
+- **Synonyms Only**: Provides synonyms for existing CL functionality, with no new algorithms or data structures
+- **Readability**: Includes names such as TRUE and FALSE
+- **Functional Style**: Includes helpers such as STRCAT and NON-ZERO-P
+
+**Best For:** Programmers who want alternative, more readable names for common CL operations.
 
 **Upstream:** [Project source](https://github.com/stylewarning/synonyms)
 
@@ -50780,6 +54965,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** The Xerox part-of-speech tagger for Common Lisp.
 
+**Why Use It:**
+- **POS Tagger**: Release 1.2 of the Xerox Part-of-Speech tagger
+- **String Tagging**: `tag-analysis:tag-string` tags the words of a sentence
+- **Ambiguity Classes**: Output tags carry the arity of the ambiguity class from the lexicon
+
+**Best For:** Part-of-speech tagging of English text from Lisp.
+
 **Upstream:** [Project source](https://github.com/g000001/tagger)
 
 **ocicl recipes:** [tagger](https://github.com/ocicl/tagger/blob/master/README.org)
@@ -50793,6 +54985,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `taglib`
 
 **Purpose:** Pure Lisp implementation of reading M4A/MP3 tags.
+
+**Why Use It:**
+- **Audio Tags**: Pure Lisp reader for audio tags and audio information
+- **Formats**: Reads MP3, MP4 and FLAC files
+- **Implementations**: Runs single-threaded under CCL, SBCL, CLISP and ABCL
+
+**Best For:** Reading metadata from MP3, MP4 and FLAC files without foreign libraries.
 
 **Upstream:** [Project source](https://github.com/mv2devnul/taglib)
 
@@ -50845,6 +55044,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A common lisp library that implements the tal template language (a significant branch of arnesi/ucw tal).
 
+**Why Use It:**
+- **TAL Templates**: Implements the TAL template language for Common Lisp, branched from the arnesi / ucw version
+- **Designer Friendly**: Aims to make XML/HTML templates simple for designers and non-lispers to work on
+- **Single Environment**: Templates run in the Common Lisp environment, using runtime binding via progv
+- **Better Errors**: Aims for easier debugging and more helpful error messages than the original TAL
+
+**Best For:** Teams where designers edit HTML or XML templates used by Lisp code.
+
 **Upstream:** [Project source](https://github.com/AccelerationNet/talcl)
 
 **ocicl recipes:** [talcl](https://github.com/ocicl/talcl/blob/master/README.org)
@@ -50858,6 +55065,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `tap-unit-test`
 
 **Purpose:** Test Anything Protocol reporting for Chris Riesbeck's excellent and very simple lisp-unit package.
+
+**Why Use It:**
+- **Simple Unit Tests**: Simple unit testing in Common Lisp
+- **TAP Output**: Reformats lisp-unit reporting for the Test Anything Protocol
+- **Based On lisp-unit**: Built on Chris Riesbeck's MIT-licensed lisp-unit package
+
+**Best For:** Lisp projects that want lisp-unit style tests reporting in TAP format.
 
 **Upstream:** [Project source](https://github.com/jhanley634/tap-unit-test)
 
@@ -50873,6 +55087,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Targa Image Loading for Common Lisp.
 
+**Why Use It:**
+- **TGA Loader**: Truevision TGA image loader for Common Lisp
+- **Raw Pixel Data**: Extracts pixel data into an accessible format without converting for any OS
+- **Disk Or Stream**: `tga-load` reads from disk and `tga-read` from an octet input stream
+
+**Best For:** Loading TGA images to feed into OpenGL textures or conversion to other formats.
+
 **Upstream:** [Project source](https://github.com/massung/targa)
 
 **ocicl recipes:** [targa](https://github.com/ocicl/targa/blob/master/README.org)
@@ -50886,6 +55107,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `tclcs-code`
 
 **Purpose:** Companion code for the book "The Common Lisp Condition System".
+
+**Why Use It:**
+- **Book Companion**: Companion code for the book The Common Lisp Condition System
+- **Per-Topic Folders**: One folder per topic, each file a self-contained single-package snapshot
+- **Quicklisp Loadable**: Load with `(ql:quickload :tclcs-code)`
+
+**Best For:** Readers following along with the book on the Common Lisp condition system.
+
+**Note:** Depends on trivial-custom-debugger.
 
 **Upstream:** [Project source](https://github.com/phoe/tclcs-code)
 
@@ -50901,6 +55131,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A data framework for Common Lisp.
 
+**Why Use It:**
+- **Data Frames**: Common Lisp facilities for working with data frames
+- **Slicing And Joining**: Define data frames, slice them in different ways and join them
+- **Statistics**: Shows statistics about the data
+
+**Best For:** Experimenting with pandas-style tabular data in Lisp.
+
+**Note:** A proof of concept whose API will change.
+
 **Upstream:** [Project source](https://github.com/40ants/teddy)
 
 **ocicl recipes:** [teddy](https://github.com/ocicl/teddy/blob/master/README.org)
@@ -50914,6 +55153,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `teepeedee2`
 
 **Purpose:** Fast webserver for dynamic pages.
+
+**Why Use It:**
+- **Web Framework**: Web application framework for dynamic webpages
+- **Speed Goal**: Its stated goal is to be fast
+- **Quickstart Script**: Run `quickstart.lisp` in SBCL to fetch dependencies
+
+**Best For:** Building dynamic web pages on Linux with SBCL.
+
+**Note:** Works only on Linux; the quickstart disables GPG signature checking when downloading packages.
 
 **Upstream:** [Project source](https://github.com/vii/teepeedee2)
 
@@ -50929,6 +55177,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Telnet client library for Common Lisp.
 
+**Why Use It:**
+- **Telnet Client**: Port of Python's telnetlib to Common Lisp
+- **Scripted Login**: Meant for scripts that log in to a server, run commands and act on the results
+- **Implementations**: Supports SBCL, LispWorks, Allegro CL and CLISP
+
+**Best For:** Automating tasks on servers over telnet.
+
 **Upstream:** [Project source](https://github.com/brianjcj/telnetlib-for-common-lisp)
 
 **ocicl recipes:** [telnetlib-for-common-lisp](https://github.com/ocicl/telnetlib-for-common-lisp/blob/master/README.org)
@@ -50942,6 +55197,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `telos`
 
 **Purpose:** Intent introspection for Common Lisp — make the WHY queryable.
+
+**Why Use It:**
+- **Queryable Intent**: Captures the purpose, goals and failure modes of code and lets you query them at runtime
+- **Feature Declarations**: `deffeature` records a purpose and goals for a feature
+- **Condition Integration**: `define-condition/i` ties conditions to features and the goals each failure violates
+- **Agent Context**: Gives LLM agents the intent behind code rather than leaving them to infer it
+
+**Best For:** Codebases where the reasons behind behavior should live in the code and be queried by people or agents.
 
 **Upstream:** [Project source](https://github.com/quasi/telos)
 
@@ -50957,6 +55220,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Templates and template functions modeled on C++ templates.
 
+**Why Use It:**
+- **Templates**: Templates and template functions, similar to C++ templates
+- **Type Instantiation**: `define-templated-function` plus `instantiate-templated-function` for chosen types
+- **Typed Dispatch**: Instantiated versions are called with a type list such as `'(fixnum)`
+
+**Best For:** Writing one generic function body that is instantiated for specific types.
+
 **Upstream:** [Project source](https://github.com/stylewarning/template)
 
 **ocicl recipes:** [template](https://github.com/ocicl/template/blob/master/README.org)
@@ -50971,6 +55241,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** When code is a function of type.
 
+**Why Use It:**
+- **Type-Specialized Code**: Request an implementation specialized to a set of types
+- **Runtime Selection**: The generated specialization is associated with a template function object and selected automatically
+- **Generality Kept**: Avoids sacrificing generality for performance when working with arrays, sequences and numbers
+
+**Best For:** Algorithms over arrays, sequences or numbers that need type-specialized implementations.
+
 **Upstream:** [Project source](https://github.com/markcox80/template-function)
 
 **ocicl recipes:** [template-function](https://github.com/ocicl/template-function/blob/master/README.org)
@@ -50984,6 +55261,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `temporal-functions`
 
 **Purpose:** Rewrite of the temporal function code from cepl.
+
+**Why Use It:**
+- **Time-Aware Lambda**: `tlambda` is a lambda with an internal concept of time
+- **Expiry**: After its window the function returns `nil` and signals an expired condition; `expiredp` checks it
+- **Sequencing**: `then` chains stages such as several `before` windows
+- **State Machine**: Complex forms expand into a fast state-machine
+
+**Best For:** Code that should act only for a limited time window or run in timed stages.
 
 **Upstream:** [Project source](https://github.com/cbaggers/temporal-functions)
 
@@ -51013,6 +55298,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** The completeness of Djula meets the usability of Eco.
 
+**Why Use It:**
+- **Template System**: Template system that compiles templates to Lisp code, forked from ECO
+- **Two Tag Types**: Only control and output tags
+- **Inheritance**: Supports template inheritance
+- **Dot Syntax**: Dot syntax for accessing template data
+- **Filters**: Convenient syntax for applying filters
+
+**Best For:** Writing templates in full Lisp with inheritance and filters.
+
+**Note:** Configurable syntax delimiters are planned but not done.
+
 **Upstream:** [Project source](https://github.com/mmontone/ten)
 
 **ocicl recipes:** [ten](https://github.com/ocicl/ten/blob/master/README.org)
@@ -51041,6 +55337,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Low level Tesseract C API wrapper for versions 3.05.02, 4.1.1 and 5.0.0.
 
+**Why Use It:**
+- **Tesseract Wrapper**: SWIG-generated C API wrappers for Tesseract
+- **Versions**: Covers Tesseract 3.05.02, 4.1.1 and 5.0.0
+- **Image To Text**: `image-to-text` with `*tessdata-directory*` set to your tessdata path
+
+**Best For:** Running Tesseract OCR from Common Lisp through its C API.
+
 **Upstream:** [Project source](https://github.com/egao1980/tesseract-capi)
 
 **ocicl recipes:** [tesseract-capi](https://github.com/ocicl/tesseract-capi/blob/master/README.org)
@@ -51052,6 +55355,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `testbild`
 
 **Purpose:** Universal test output production and consumption facility.
+
+**Why Use It:**
+- **Test Output Interface**: Common interface for unit testing output
+- **Formats**: Supports TAP versions 12 and 13 and xUnit style output
+- **Framework Integration**: Test frameworks can integrate with it
+
+**Best For:** Test framework authors who want to produce TAP or xUnit output.
+
+**Note:** TAP consumption is only planned; licensed GPLv3+.
 
 **Upstream:** [Project source](https://github.com/outergod/testbild)
 
@@ -51081,6 +55393,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** TEXP is a domain specific language for producing TeX documents with Common Lisp.
 
+**Why Use It:**
+- **TeX DSL**: Domain specific language for producing TeX documents from Common Lisp
+- **Documentation**: Manual and API documentation are available
+
+**Best For:** Generating TeX documents from Lisp code.
+
 **Upstream:** [Project source](https://github.com/eugeneia/texp)
 
 **ocicl recipes:** [texp](https://github.com/ocicl/texp/blob/master/README.org)
@@ -51094,6 +55412,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `textery`
 
 **Purpose:** Lisp tracery implementation.
+
+**Why Use It:**
+- **Tracery In Lisp**: Implementation of tracery in Lisp
+- **Rule Files**: `load-grammar` reads a normal tracery JSON rule file
+- **Expansion**: `expand` expands text such as "#expand# this!"
+- **Multiple Grammars**: `with-grammar` selects which loaded grammar to use
+- **Function Modifiers**: Chain any Lisp function taking a string, for example `#test.string-upcase.reverse#`
+
+**Best For:** Generating text from tracery grammars in Lisp.
 
 **Upstream:** [Project source](https://github.com/compufox/textery)
 
@@ -51123,6 +55450,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Determine the cost of things in Common Lisp.
 
+**Why Use It:**
+- **Benchmarking**: Macros and functions for measuring run time of Common Lisp code
+- **Execution Time**: `benchmark` returns the execution time of an expression in seconds as a double-float
+- **Lightweight Monitoring**: Also provides lightweight monitoring
+- **Predefined Benchmarks**: Measures the cost of certain actions on a given platform and implementation
+
+**Best For:** Measuring how long Lisp expressions take and what basic operations cost on your implementation.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/the-cost-of-nothing)
 
 **ocicl recipes:** [the-cost-of-nothing](https://github.com/ocicl/the-cost-of-nothing/blob/master/README.org)
@@ -51149,6 +55484,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A simple Common Lisp thread pool.
 
+**Why Use It:**
+- **Fixed Thread Count**: Asynchronous computation using only a fixed number of threads
+- **Avoids Thread Churn**: Motivated by thread creation being heavy and too many threads hurting performance
+- **Pool API**: Create with `make-thread-pool` and run with `start-pool`
+
+**Best For:** Running many small asynchronous tasks on a bounded number of threads.
+
 **Upstream:** [Project source](https://github.com/kiuma/thread-pool)
 
 **ocicl recipes:** [thread-pool](https://github.com/ocicl/thread-pool/blob/master/README.org)
@@ -51163,6 +55505,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Rendezvous thread synchronization.
 
+**Why Use It:**
+- **CSP Channels**: CSP style inter-thread communication channel
+- **Call And Accept**: `call-rendezvous` sends a value and `accept-rendezvous` receives it, optionally with a `:reply`
+- **MT-Safe**: All API functions are MT-Safe
+
+**Best For:** Synchronous handoff of values between threads.
+
+**Note:** Currently runs only on SBCL and Clozure CL.
+
 **Upstream:** [Project source](https://github.com/kkazuo/thread.comm.rendezvous)
 
 **ocicl recipes:** [thread.comm.rendezvous](https://github.com/ocicl/thread.comm.rendezvous/blob/master/README.org)
@@ -51176,6 +55527,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `time-interval`
 
 **Purpose:** Representation of periods of time such as 3 years, 4 months and 5 days.
+
+**Why Use It:**
+- **Flexible Intervals**: Encodes time intervals such as "6 months from July 1, 2008"
+- **Calendar Aware**: A length like 6 months cannot be uniquely expressed as days or hours
+- **Exact Times**: Computes an exact time from a starting time and an interval
+- **local-time Based**: Relies on local-time timestamps
+
+**Best For:** Date arithmetic with calendar-dependent spans like months.
 
 **Upstream:** [Project source](https://github.com/slyrus/time-interval)
 
@@ -51203,6 +55562,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A tiny routing library for Common Lisp targeting Clack.
 
+**Why Use It:**
+- **Clack Routing**: Bare-bones routing library targeting Clack
+- **Composable Handlers**: Helpers and macros for composable request handlers and middleware
+- **Dynamic Parameters**: CL-PPCRE matches and binds dynamic URL parameters
+
+**Best For:** Building small Clack applications from composable request handlers.
+
 **Upstream:** [Project source](https://github.com/jeko2000/tiny-routes)
 
 **ocicl recipes:** [tiny-routes](https://github.com/ocicl/tiny-routes/blob/master/README.org)
@@ -51216,6 +55582,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `tls-1.3`
 
 **Purpose:** A Common Lisp implementation of TLS1.3.
+
+**Why Use It:**
+- **Minimal TLS 1.3**: Minimal Common Lisp implementation of the TLS 1.3 specification
+- **Sane Defaults**: Uses sane defaults from the TLS 1.3 RFC
+- **Few Dependencies**: Does not require many external dependencies
+
+**Best For:** Projects wanting a compact TLS 1.3 implementation in Lisp.
+
+**Note:** Deliberately incomplete; scope is limited.
 
 **Upstream:** [Project source](https://github.com/mateuszb/tls1.3)
 
@@ -51255,6 +55630,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A TOML v1.0.0 parser for Common Lisp.
 
+**Why Use It:**
+- **TOML Parser**: TOML v1.0.0 parser for Common Lisp
+- **Test Suite**: Passes all 734 official test suite tests
+- **Minimal Dependencies**: Only depends on cl-ppcre for number validation
+- **JSON-Compatible Output**: Parses into hash-tables and vectors
+- **String Or File**: `parse` takes a string and `parse-file` a file
+
+**Best For:** Reading TOML configuration files into Lisp data.
+
 **Upstream:** [Project source](https://github.com/fukamachi/tomlet)
 
 **ocicl recipes:** [tomlet](https://github.com/ocicl/tomlet/blob/main/README.org)
@@ -51268,6 +55652,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `torta`
 
 **Purpose:** A terminal tool for exploring disk usage.
+
+**Why Use It:**
+- **Disk Usage Chart**: Clones Filelight's way of representing disk usage
+- **SWF Output**: Example writes output to an `.swf` file with `torta:torta`
+
+**Best For:** Visualizing disk usage of a directory.
+
+**Note:** Needs the freeserif.fo file in the right directory when source and binaries are kept separate.
 
 **Upstream:** [Project source](https://github.com/sgarciac/torta)
 
@@ -51309,6 +55701,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Tracing profiler for Common Lisp.
 
+**Why Use It:**
+- **Tracing Profiler**: Records actual call sequences, optionally with input and output arguments
+- **Chrome Viewer**: Output suitable for Chrome's Tracing Viewer at chrome://tracing
+- **Drop-In**: No changes to the profiled project's code are needed
+- **With-Tracing**: `with-tracing` takes a list of functions or package names to trace and a body
+- **All Threads**: Collects traces from all running threads
+
+**Best For:** Profiling the call sequences of an SBCL program and viewing them in Chrome's trace viewer.
+
+**Note:** Works only on SBCL, was tested only on SBCL 1.5.0, and the interface is unstable.
+
 **Upstream:** [Project source](https://github.com/TeMPOraL/tracer)
 
 **ocicl recipes:** [tracer](https://github.com/ocicl/tracer/blob/master/README.org)
@@ -51322,6 +55725,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trainable-object`
 
 **Purpose:** Provides an metaclass and APIs for the trainable funcallable instances. (WIP).
+
+**Why Use It:**
+- **Abstract Class**: Abstract class and CLOS APIs for trainable funcallable instances
+- **Model Interface**: Generic functions `train`, `evaluate` and `predict`
+- **Interface Only**: Contains no actual implementations
+
+**Best For:** Library authors defining a common interface for machine learning models.
+
+**Note:** Almost blank; it provides only the interface.
 
 **Upstream:** [Project source](https://github.com/guicho271828/trainable-object)
 
@@ -51351,6 +55763,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Generate wrapper functions that display the same signature in the SLIME minibuffer as the functions they wrap. Available through Quicklisp.
 
+**Why Use It:**
+- **Signature-Preserving Wrappers**: Generates wrapper functions with the same signature as the wrapped functions
+- **SLIME Arglists**: Keeps the function signature visible in the SLIME minibuffer
+- **Wrapping Foreign Calls**: Example masks float traps around lispbuilder-sdl calls instead of disabling them globally
+
+**Best For:** Wrapping whole packages of functions, such as foreign-call bindings, while keeping their interactive signatures.
+
 **Upstream:** [Project source](https://github.com/DalekBaldwin/transparent-wrap)
 
 **ocicl recipes:** [transparent-wrap](https://github.com/ocicl/transparent-wrap/blob/master/README.org)
@@ -51365,6 +55784,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp bindings for tree-sitter.
 
+**Why Use It:**
+- **tree-sitter Bindings**: Common Lisp bindings for the tree-sitter incremental parsing library
+- **Full FFI**: Full FFI bindings to the tree-sitter C API
+- **CLOS Wrappers**: Wrapper classes with automatic memory management
+- **Queries**: Query support with capture extraction
+- **Dynamic Grammars**: Loads grammars from shared libraries, including Nix-style paths
+
+**Best For:** Parsing source code with tree-sitter grammars from Common Lisp.
+
+**Note:** Requires SBCL (others untested) and the native libtree-sitter library.
+
 **Upstream:** [Project source](https://github.com/lem-project/tree-sitter-cl)
 
 **ocicl recipes:** [tree-sitter-cl](https://github.com/ocicl/tree-sitter-cl/blob/main/README.org)
@@ -51376,6 +55806,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `treedb`
 
 **Purpose:** A hierarchical key-value-database for common lisp.
+
+**Why Use It:**
+- **Hierarchical Keys**: In-memory database whose keys are paths like a file system or registry
+- **Tree Inspection**: Includes tree inspection
+- **Export**: Exports to alists and JSON
+- **Alist Backed**: Implemented in alists
+
+**Best For:** Holding configuration-like values under hierarchical keys in memory.
+
+**Note:** Persistence, serialization and tree queries are only planned.
 
 **Upstream:** [Project source](https://github.com/chfin/treedb)
 
@@ -51489,6 +55929,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Better console behavior for GUI Lisp apps on Windows.
 
+**Why Use It:**
+- **Windows Console Toggle**: Un-hides the console window when the debugger is entered and re-hides it afterwards
+- **Wrap Functions**: `debuggify` applies a function to arguments with the debug wrapper
+- **Wrap Bodies**: `with-debug-console` wraps a series of actions
+- **Normal Errors**: `*debugger-hook*` and regular error handling keep working normally
+
+**Best For:** GUI applications on Windows built with SBCL or CLISP that need a console only when debugging.
+
+**Note:** Works only on Windows.
+
 **Upstream:** [Project source](https://github.com/mtstickney/trivial-debug-console)
 
 **ocicl recipes:** [trivial-debug-console](https://github.com/ocicl/trivial-debug-console/blob/master/README.org)
@@ -51531,6 +55981,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Trivial-dump-core is a small wrapper that provides a common interface between Lisp implementations for the creation of Lisp cores and executables.
 
+**Why Use It:**
+- **Image Dumping**: Common interface for creating Lisp image files across implementations
+- **Three Functions**: `dump-image`, `dump-image-init` and `save-executable`
+- **Implementations**: Supports SBCL, Clozure CL and CLISP
+
+**Best For:** Saving images and executables portably across SBCL, Clozure CL and CLISP.
+
 **Upstream:** [Project source](https://github.com/rolpereira/trivial-dump-core)
 
 **ocicl recipes:** [trivial-dump-core](https://github.com/ocicl/trivial-dump-core/blob/master/README.org)
@@ -51544,6 +56001,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-ed-functions`
 
 **Purpose:** A compatibility layer for ed hook extensions of various Common Lisp implementations.
+
+**Why Use It:**
+- **ED Hook Compatibility**: Compatibility layer for the `ED` hook extensions of various implementations
+- **Hook List**: `*ed-functions*` holds functions called in order by `cl:ed` until one returns non-nil
+- **Feature Flag**: `:ed-functions` is in `*features*` if the implementation supports it
+
+**Best For:** Customizing what `cl:ed` does in a portable way.
 
 **Upstream:** [Project source](https://github.com/yitzchak/trivial-ed-functions)
 
@@ -51559,6 +56023,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** C-style escape directives for Common Lisp.
 
+**Why Use It:**
+- **C-Style Escapes**: Lets strings use escape sequences like `\n` and `\x4E00` through a `#"..."` reader
+- **Four Readtables**: Provides `readtable`, `dq-readtable` and two mixins
+- **Named Readtables**: Enable with `named-readtables:in-readtable trivesc:readtable`
+
+**Best For:** Writing string literals with the escape sequences found in other languages.
+
 **Upstream:** [Project source](https://github.com/williamyaoh/trivial-escapes)
 
 **ocicl recipes:** [trivial-escapes](https://github.com/ocicl/trivial-escapes/blob/master/README.org)
@@ -51573,6 +56044,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Simple framework for making 2D games.
 
+**Why Use It:**
+- **Gamedev Entry**: Library for getting into gamedev with a very simple interface to graphics, audio and input
+- **OpenGL Modes**: Works in OpenGL 3.3 mode by default, with OpenGL 2.1 via `:bodge-gl2`
+- **Platforms**: 64-bit Windows, GNU/Linux or macOS
+
+**Best For:** Beginners making 2D-style games in Common Lisp.
+
+**Note:** Requires x86_64 SBCL or CCL.
+
 **Upstream:** [Project source](https://github.com/borodust/trivial-gamekit)
 
 **ocicl recipes:** [trivial-gamekit](https://github.com/ocicl/trivial-gamekit/blob/master/README.org)
@@ -51584,6 +56064,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-glob`
 
 **Purpose:** Shell-style glob pattern matching and filesystem globbing for Common Lisp.
+
+**Why Use It:**
+- **Shell Globs**: Shell-style glob matching and filesystem globbing
+- **Recursive Search**: Supports `**` recursion
+- **Brace Expansion**: Supports `{a,b}` expansion and character classes
+- **Exclusions**: `glob` takes an `:exclude` pattern
+- **Beyond UIOP**: Meant for richer patterns than the basic wildcards of UIOP
+
+**Best For:** Finding files with patterns like `**/*.lisp` including exclusions.
 
 **Upstream:** [Project source](https://github.com/fukamachi/trivial-glob)
 
@@ -51613,6 +56102,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A portable Common Lisp toolkit for building inspectors.
 
+**Why Use It:**
+- **Inspector Toolkit**: Portable utilities for building inspectors like `inspect` and `describe`
+- **Fields**: `fields` returns index, name, value and optional setter for each property of an object
+- **Description**: `description` is the other main entry point
+- **Implementation Info**: Aims to include implementation-specific information
+
+**Best For:** Building custom object inspectors.
+
 **Upstream:** [Project source](https://github.com/aartaka/trivial-inspect)
 
 **ocicl recipes:** [trivial-inspect](https://github.com/ocicl/trivial-inspect/blob/master/README.org)
@@ -51626,6 +56123,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-inspector-hook`
 
 **Purpose:** A simple compatibility library for the *inspector-hook* of CDR-6.
+
+**Why Use It:**
+- **CDR-6 Hook**: Compatibility library for `*inspector-hook*` of CDR-6
+- **Aliases**: Package nicknames `tih` and `inspector-hook`
+- **Implementations**: Covers ABCL, ACL, CCL, CLASP, ECL, Mezzano and SBCL
+
+**Best For:** Installing an inspector hook portably across implementations.
 
 **Upstream:** [Project source](https://github.com/yitzchak/trivial-inspector-hook)
 
@@ -51655,6 +56159,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A JSON codec for Common Lisp.
 
+**Why Use It:**
+- **Class Hierarchies**: JSON parser able to handle class hierarchies
+- **Lists Versus Arrays**: Lists serialize as `<1,2,3>` and arrays as `[1,2,3]`
+
+**Best For:** Round-tripping CLOS class hierarchies through JSON.
+
+**Note:** Does not fully follow the JSON specification and needs hierarchy classes to have at least one differently named slot.
+
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-json-codec)
 
 **ocicl recipes:** [trivial-json-codec](https://github.com/ocicl/trivial-json-codec/blob/master/README.org)
@@ -51683,6 +56195,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Left-pads strings to a specified width.
 
+**Why Use It:**
+- **left-pad Port**: Common Lisp version of the node.js left-pad package
+- **Similar API**: Designed to have an API similar to node's while remaining idiomatic Lisp
+
+**Best For:** Padding strings on the left as in node's left-pad.
+
+**Note:** Not on Quicklisp; link into local-projects.
+
 **Upstream:** [Project source](https://gitlab.com/mbabich/trivial-left-pad)
 
 **ocicl recipes:** [trivial-left-pad](https://github.com/ocicl/trivial-left-pad/blob/master/README.org)
@@ -51696,6 +56216,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-method-combinations`
 
 **Purpose:** Portability library for accessing method combination objects.
+
+**Why Use It:**
+- **Runtime Introspection**: Inspects method combination objects at runtime through a portable interface
+- **Small API**: Exports `method-combination-name` and `method-combination-arglist`
+- **Multiple Implementations**: Supports SBCL, ECL, CCL, CLISP, ABCL and Clasp
+
+**Best For:** Best for code that needs to query method combination objects portably across Lisp implementations.
+
+**Note:** CCL support requires a specific commit referenced in the README.
 
 **Upstream:** [Project source](https://github.com/phoe/trivial-method-combinations)
 
@@ -51711,6 +56240,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A library providing an easy-to-use API for working with memory-mapped files.
 
+**Why Use It:**
+- **Memory-Mapped Files**: Maps a file into memory with `mmap-file` and releases it with `munmap-file`
+- **Safe Cleanup**: `with-mmap-file` unmaps the file after use
+- **Read Helpers**: `mmap-read-byte` and `mmap-read-char` read from a mapped file
+- **Accessors**: Exposes pointer, size and offset of the mapped file object
+
+**Best For:** Best for Lisp programs that want a high-level API for working with memory-mapped files.
+
 **Upstream:** [Project source](https://github.com/zodmaner/trivial-mmap)
 
 **ocicl recipes:** [trivial-mmap](https://github.com/ocicl/trivial-mmap/blob/master/README.org)
@@ -51724,6 +56261,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-msi`
 
 **Purpose:** Tools for working with Windows Installer files.
+
+**Why Use It:**
+- **Install MSI**: `install` runs a Windows Installer file given its absolute pathname
+- **Uninstall MSI**: `uninstall` removes a package from its MSI file
+- **Install Modes**: `:full`, `:passive` or `:quiet` control how much installer UI is shown
+- **Custom Directory**: `install` takes an optional `directory` keyword for the target location
+
+**Best For:** Best for Lisp programs that need to install or uninstall Windows Installer packages.
 
 **Upstream:** [Project source](https://github.com/roswell/trivial-msi)
 
@@ -51739,6 +56284,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common lisp tools for connecting to and crawling around NNTP servers.
 
+**Why Use It:**
+- **NNTP Client**: Connects to and crawls NNTP servers from Common Lisp
+- **SSL Support**: Handles plain or SSL-encrypted connections using usocket and cl+ssl
+- **Auto Reconnect**: Reconnects and restores the current group if the server closes the connection
+- **Response Checking**: `command` accepts an `:expecting` argument to verify the response code range
+
+**Best For:** Best for scripting access to Usenet servers from Lisp.
+
+**Note:** The README describes it as a minimalistic effort.
+
 **Upstream:** [Project source](https://github.com/stacksmith/trivial-nntp)
 
 **ocicl recipes:** [trivial-nntp](https://github.com/ocicl/trivial-nntp/blob/master/README.org)
@@ -51752,6 +56307,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-object-lock`
 
 **Purpose:** A Common Lisp library that allows locking access to any SYMBOL.
+
+**Why Use It:**
+- **Full Locks**: A full lock blocks any access to a symbol
+- **Partial Locks**: A partial lock blocks one property, such as a slot of a class instance
+- **Concurrent Properties**: Partial locks allow simultaneous access to different properties of the same symbol
+- **Lock Macro**: `with-object-lock-held` runs code while holding a lock on an object or property
+
+**Best For:** Best for multi-threaded code that needs per-object or per-slot locking.
 
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-object-lock)
 
@@ -51767,6 +56330,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp library for octet input and output streams analogous to string streams.
 
+**Why Use It:**
+- **Octet Stream Analogues**: Provides octet counterparts to `make-string-input-stream` and `make-string-output-stream`
+- **Light Footprint**: Avoids pulling in libraries like ironclad or flexi-streams just for in-memory octet streams
+
+**Best For:** Best for code that wants in-memory octet streams without a larger dependency.
+
 **Upstream:** [Project source](https://github.com/sharplispers/trivial-octet-streams)
 
 **ocicl recipes:** [trivial-octet-streams](https://github.com/ocicl/trivial-octet-streams/blob/master/README.org)
@@ -51780,6 +56349,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-openstack`
 
 **Purpose:** A simple OpenStack REST client/library implemented in Common Lisp.
+
+**Why Use It:**
+- **OpenStack REST Client**: Simple client library for the OpenStack REST API
+- **Keystone Auth**: `authenticate` obtains a token and service endpoints
+- **Nova Compute**: Lists, creates and deletes servers and manages floating IPs and default security group rules
+- **Glance Images**: Lists available images and Nova flavors
+
+**Best For:** Best for scripting basic OpenStack administration from Common Lisp.
 
 **Upstream:** [Project source](https://github.com/zodmaner/trivial-openstack)
 
@@ -51795,6 +56372,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp library that provides a multi-threaded DB connection pool.
 
+**Why Use It:**
+- **Connection Pool**: Provides a multi-threaded database connection pool
+- **Hidden Connections**: Once initialized, SQL commands run without handling connections directly
+- **Select Helper**: `select` takes table, columns, where clause, `:order-by` and `:limit`
+
+**Best For:** Best for multi-threaded applications that run SQL through a shared pool of connections.
+
+**Note:** The README says it needs bordeaux-threads features not yet in Quicklisp, so a manual clone is required.
+
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-pooled-database)
 
 **ocicl recipes:** [trivial-pooled-database](https://github.com/ocicl/trivial-pooled-database/blob/master/README.org)
@@ -51808,6 +56394,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-project`
 
 **Purpose:** A simple project skeleton generator with key-value substitution.
+
+**Why Use It:**
+- **Project Generation**: Creates new projects populated with files from a template
+- **Key Substitution**: Replaces `~~KEYNAME~~` markers in text, with multipass substitution
+- **Configurable**: Filename renaming, file-action manifests and the substitution syntax are all configurable
+- **Custom Templates**: `:template-path` selects among your own templates; `.local.tp` stores your name and preferences
+
+**Best For:** Best for developers who regularly scaffold new projects from customizable templates.
 
 **Upstream:** [Project source](https://github.com/stacksmith/trivial-project)
 
@@ -51823,6 +56417,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Trivial portability for raw *nix IO in Common Lisp.
 
+**Why Use It:**
+- **Raw Terminal Input**: `with-raw-io` runs its body with the terminal in non-canonical mode
+- **Restores Settings**: Previous termios settings are restored afterwards
+- **Small API**: Exports `with-raw-io`, `read-char` and `read-line`
+
+**Best For:** Best for reading single keypresses from a POSIX terminal.
+
+**Note:** Tested on SBCL, CCL, CMUCL and CLISP, on Linux only.
+
 **Upstream:** [Project source](https://github.com/kingcons/trivial-raw-io)
 
 **ocicl recipes:** [trivial-raw-io](https://github.com/ocicl/trivial-raw-io/blob/master/README.org)
@@ -51836,6 +56439,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-renamer`
 
 **Purpose:** A library for managing and renaming named objects using rules and regex.
+
+**Why Use It:**
+- **Regex Renaming**: Renames objects using per-category rules of regex and substitution string
+- **Mapping Tables**: Keeps hashtables mapping old names to new ones and exposes them to your application
+- **One-to-One Check**: Results are checked for one-to-one correspondence between old and new names
+- **Configurable**: Rule format and transformation function can both be replaced
+- **Multiple Renamers**: Any number of renamers can be active at once
+
+**Best For:** Best for building file managers, MP3 renamers or FFI generators that need rule-driven renaming with name mappings.
 
 **Upstream:** [Project source](https://github.com/stacksmith/trivial-renamer)
 
@@ -51865,6 +56477,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** UNIX signal handling library for Common Lisp.
 
+**Why Use It:**
+- **Signal Handlers**: Set UNIX signal handlers with `(setf (signal-handler :term) fn)`
+- **Flexible Names**: Signals can be given as keywords like `:term`, `:sigterm`, or by number
+- **Nested Handling**: Supports nested signal handling and multiple threads
+- **Many Signals**: Uses CFFI-grovel to obtain signal numbers, including realtime ones like SIGRTMIN
+
+**Best For:** Best for Common Lisp programs that need to handle UNIX signals such as SIGTERM.
+
 **Upstream:** [Project source](https://github.com/guicho271828/trivial-signal)
 
 **ocicl recipes:** [trivial-signal](https://github.com/ocicl/trivial-signal/blob/master/README.org)
@@ -51878,6 +56498,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-sockets`
 
 **Purpose:** A trivial networking library for undemanding Internet applications.
+
+**Why Use It:**
+- **Client Streams**: `open-stream` connects to a host and port and returns a stream
+- **Server Helper**: `with-server` and `accept-connection` handle incoming connections
+- **Simple Scope**: Aimed at undemanding Internet applications
+
+**Best For:** Best for simple TCP client and server programs that need only basic networking.
 
 **Upstream:** [Project source](https://github.com/usocket/trivial-sockets)
 
@@ -51893,6 +56520,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** An SSH client library for Common Lisp (Built on libssh2).
 
+**Why Use It:**
+- **SSH Connections**: `with-connection` opens an SSH session using password authentication
+- **Remote Commands**: `with-command` gives a stream for reading and writing a remote command
+- **File Transfer**: `download-file` and `upload-file` copy files over SCP
+
+**Best For:** Best for Lisp scripts that run remote commands or copy files over SSH.
+
 **Upstream:** [Project source](https://github.com/eudoxia0/trivial-ssh)
 
 **ocicl recipes:** [trivial-ssh](https://github.com/ocicl/trivial-ssh/blob/master/README.org)
@@ -51906,6 +56540,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-svg`
 
 **Purpose:** Pure Lisp SVG renderer.
+
+**Why Use It:**
+- **SVG to PNG**: Renders SVG images to PNG using Vecto and zpb-ttf
+- **Pure Lisp**: Written purely in Common Lisp with no foreign dependency
+- **Single System**: One ASDF system defined in a single source file
+- **Fast Rendering**: README reports 168 32px icons parsed, rendered and saved in 0.116 seconds on SBCL
+
+**Best For:** Best for rasterizing SVG icons and images to PNG without foreign libraries.
+
+**Note:** README says the Quicklisp zpb-ttf was stale at the time and must be installed manually.
 
 **Upstream:** [Project source](https://github.com/calsys456/trivial-svg)
 
@@ -51947,6 +56591,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Portable timing and benchmarking for CL code.
 
+**Why Use It:**
+- **Portable Timing**: Gets timing stats for a piece of code portably
+- **with-time Macro**: Exposes stats through `with-time` so you can write your own `time`
+- **Benchmark Macro**: `benchmark` supports quick benchmarking of a code fragment
+- **Readable Output**: Prints `time` results in a format the author finds prettier than implementation listings
+
+**Best For:** Best for timing and benchmarking code consistently across Lisp implementations.
+
 **Upstream:** [Project source](https://github.com/aartaka/trivial-time)
 
 **ocicl recipes:** [trivial-time](https://github.com/ocicl/trivial-time/blob/master/README.org)
@@ -51960,6 +56612,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-timer`
 
 **Purpose:** A Common Lisp library that allows for easy scheduling of tasks (functions).
+
+**Why Use It:**
+- **Task Scheduling**: Schedules functions to run after a delay with `register-timer-call`
+- **Tolerance**: Default timing tolerance is +/- 10ms, set by `*ms-tolerance*`
+- **Callback Info**: Callbacks receive the registration time and requested delay
+
+**Best For:** Best for scheduling delayed function calls at millisecond granularity.
 
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-timer)
 
@@ -51975,6 +56634,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp library to portably (un)define REPL toplevel commands.
 
+**Why Use It:**
+- **Portable Commands**: Defines and removes colon-style toplevel commands across implementations
+- **Supported Lisps**: Works on SBCL, CCL, ECL, ABCL, CLISP and Allegro CL
+- **Eval Variant**: `define-toplevel-command/eval` suits CCL, which only accepts evaluated arguments
+
+**Best For:** Best for adding custom REPL commands that work on several Lisp implementations.
+
+**Note:** On SBCL only debugger commands are defined, not REPL commands.
+
 **Upstream:** [Project source](https://github.com/aartaka/trivial-toplevel-commands)
 
 **ocicl recipes:** [trivial-toplevel-commands](https://github.com/ocicl/trivial-toplevel-commands/blob/master/README.org)
@@ -51988,6 +56656,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-toplevel-prompt`
 
 **Purpose:** Portability library to customize CL implementations' REPL prompt.
+
+**Why Use It:**
+- **Custom Prompt**: `set-toplevel-prompt` sets the implementation REPL prompt
+- **Format or Function**: Accepts a format control string or a function that prints the prompt
+- **Status Display**: Can show inspect, debug and stepping status, command number, package and thread
+- **Supported Lisps**: Tested on SBCL, CCL, ECL, ABCL, CLISP and Allegro CL
+
+**Best For:** Best for customizing the REPL prompt portably across Lisp implementations.
+
+**Note:** CMUCL support is untested and incomplete.
 
 **Upstream:** [Project source](https://github.com/aartaka/trivial-toplevel-prompt)
 
@@ -52003,6 +56681,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Easy modification of places with any given function.
 
+**Why Use It:**
+- **Place Updating**: `update` replaces the value at a place by applying a function to it
+- **Extra Arguments**: Additional arguments are passed to the function after the old value
+- **Partial Application**: Partial application lets the old value go in any argument position
+- **Complex Places**: Most useful when the place has complex structure
+
+**Best For:** Best for modifying nested places with a function without writing the place twice.
+
 **Upstream:** [Project source](https://github.com/cbaggers/trivial-update)
 
 **ocicl recipes:** [trivial-update](https://github.com/ocicl/trivial-update/blob/master/README.org)
@@ -52016,6 +56702,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-variable-bindings`
 
 **Purpose:** A Common Lisp library that offers a way to handle associations between a place-holder (aka. variable) and a value.
+
+**Why Use It:**
+- **Place-Holders**: `place-holder` class represents a named variable
+- **Variable Bindings**: `variable-binding` class associates a place-holder with a value
+- **Companion Library**: README points to trivial-filter as an example application
+
+**Best For:** Best for code that needs simple associations between named place-holders and values.
 
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-variable-bindings)
 
@@ -52031,6 +56724,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A wish is a request for a later computation.
 
+**Why Use It:**
+- **Deferred Computation**: Creates wishes as requests for later computation and fulfils them afterwards
+- **Batching**: Lets you gather data and run a batch of computations together later
+- **Custom Fulfil Methods**: Specialize `wish:fulfil` per wish class; different kinds of wishes can be mixed
+- **Quick Definition**: `wish:define` creates a wish class with data slots
+
+**Best For:** Best for delaying or batching computations without keeping track of the data yourself.
+
+**Note:** Not threaded and unrelated to promises.
+
 **Upstream:** [Project source](https://github.com/stacksmith/trivial-wish)
 
 **ocicl recipes:** [trivial-wish](https://github.com/ocicl/trivial-wish/blob/master/README.org)
@@ -52044,6 +56747,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivial-with`
 
 **Purpose:** Replace nested with-xxx invocations with a single with:all form.
+
+**Why Use It:**
+- **Flatten Nesting**: `with:all` collapses many nested `with-` forms into one
+- **Macro Expansion**: Expands into ordinary nested `with-xxx` forms
+- **Captured Values**: `side-effect` stores the return value of a `with-` form in a variable
+
+**Best For:** Best for code with many nested `with-` forms that clutter the layout.
 
 **Upstream:** [Project source](https://github.com/stacksmith/trivial-with)
 
@@ -52059,6 +56769,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common lisp tools for decoding yenc messages.
 
+**Why Use It:**
+- **yEnc Decoding**: Decodes yEnc-encoded files and message parts
+- **Single Entry Point**: `decode-part` takes a binary input stream and an output directory
+- **Header Parsing**: Skips message headers and parses `=ybegin` and `=ypart` lines
+- **Multipart Support**: Decodes multipart binaries such as the bundled joystick.jpg example
+
+**Best For:** Best for decoding yEnc binaries, such as articles fetched from Usenet.
+
 **Upstream:** [Project source](https://github.com/stacksmith/trivial-yenc)
 
 **ocicl recipes:** [trivial-yenc](https://github.com/ocicl/trivial-yenc/blob/master/README.org)
@@ -52072,6 +56790,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `trivialib.bdd`
 
 **Purpose:** Binary and zero-suppressed decision diagrams.
+
+**Why Use It:**
+- **Decision Diagrams**: Implements ordered binary decision diagrams (BDD) and zero-suppressed BDDs (ZDD)
+- **Functional Style**: Functional implementation with pattern matching
+- **GC-Aware**: Uses a weak hash table for moderate memory usage
+- **Structure-Based**: Built on structures and described as moderately fast
+
+**Best For:** Best for experimenting with BDD and ZDD manipulation of boolean functions and sets.
+
+**Note:** The README lists extensions such as ADD and speed improvements as TODOs.
 
 **Upstream:** [Project source](https://github.com/guicho271828/trivialib.bdd)
 
@@ -52087,6 +56815,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Environment protocol for Common Lisp compilers.
 
+**Why Use It:**
+- **Environment Protocol**: CLOS-based protocol for compilers to query and update environments
+- **Native Inspection**: The `trucler-native` interface lets library authors inspect native environments
+- **Introspection Scope**: Supports variables, functions, tags, blocks and optimization policies
+- **Macro-time Use**: Macros can call `describe-variable` on their `&environment` to check local definitions
+
+**Best For:** Compiler authors and macro writers who need to inspect or define Lisp environments.
+
 **Upstream:** [Project source](https://github.com/s-expressionists/Trucler)
 
 **ocicl recipes:** [Trucler](https://github.com/ocicl/Trucler/blob/master/README.org)
@@ -52100,6 +56836,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `truetype-clx`
 
 **Purpose:** Clx-truetype minus the clx, just outputs 2d arrays of alpha values from 0-255.
+
+**Why Use It:**
+- **Alpha Arrays**: Outputs 2D arrays of alpha values with metrics for TrueType text
+- **No CLX**: It is clx-truetype without the CLX dependency
+- **Glyph Output**: `text-pixarray` renders a single character with no padding
+- **Line Output**: `text-line-pixarray` renders strings with line height padding
+
+**Best For:** Best for rasterizing TrueType text into pixel arrays without needing an X11 connection.
 
 **Upstream:** [Project source](https://github.com/JMC-design/truetype-clx)
 
@@ -52115,6 +56859,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Try is an extensible test framework with equal support for interactive and non-interactive workflows.
 
+**Why Use It:**
+- **Tests As Functions**: Tests are functions that record their checks as events
+- **Single Check**: The extensible `is` macro is the one fundamental check
+- **Interactive and Batch**: Equal support for interactive and non-interactive workflows
+- **Rerun and Replay**: Events customize what to debug, print or rerun
+- **Emacs Integration**: Manual covers Emacs setup for working with tests
+
+**Best For:** Best for Common Lisp unit testing that stays close to normal evaluation and works well at the REPL.
+
 **Upstream:** [Project source](https://github.com/melisgl/try)
 
 **ocicl recipes:** [try](https://github.com/ocicl/try/blob/master/README.org)
@@ -52128,6 +56881,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `tsqueue`
 
 **Purpose:** Thread-safe queue for Common Lisp.
+
+**Why Use It:**
+- **Thread-Safe FIFO**: Multiple readers and writers can use one queue at once from any number of threads
+- **Non-Blocking Sides**: Readers never block writers and writers never block readers
+- **Timeouts**: Timeouts limit how long a read blocks
+- **Completion Waiting**: Initiator can wait until processing finishes if readers and writers signal when done
+
+**Best For:** Best for passing work between threads through a shared FIFO queue.
 
 **Upstream:** [Project source](https://github.com/plkrueger/tsqueue)
 
@@ -52143,6 +56904,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A tree transduction language for transforming s-expression trees.
 
+**Why Use It:**
+- **Tree Transduction**: Maps between tree structures expressed as s-expressions
+- **Regex For Trees**: Fills the same role for trees that regex does for strings
+- **Pattern Matching**: Matches single pattern expressions against trees and rewrites them
+- **Maintained Fork**: Maintained primarily for SBCL, with a few added keyword arguments and utilities
+
+**Best For:** Best for pattern-based rewriting of s-expression trees, such as syntactic and semantic processing of language data.
+
 **Upstream:** [Project source](https://github.com/genelkim/ttt)
 
 **ocicl recipes:** [ttt](https://github.com/ocicl/ttt/blob/master/README.org)
@@ -52157,6 +56926,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp toolkit.
 
+**Why Use It:**
+- **Broad Toolkit**: Provides systems for HTTP, JSON, HTML, PostgreSQL, SQLite, OpenSSL, logging, URIs and more
+- **No Dependencies**: Needs only ASDF
+- **Server Foundation**: Developed as the base for server software and related tools
+- **Implementations**: Runs on SBCL or CCL
+
+**Best For:** Best for building server software on one self-contained toolkit.
+
+**Note:** Under development with no stability guarantees, and the author says not to use it in production.
+
 **Upstream:** [Project source](https://github.com/galdor/tungsten)
 
 **ocicl recipes:** [tungsten](https://github.com/ocicl/tungsten/blob/master/README.org)
@@ -52168,6 +56947,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `twfy`
 
 **Purpose:** Common Lisp bindings for the TheyWorkForYou API.
+
+**Why Use It:**
+- **API Bindings**: Wraps the TheyWorkForYou API for UK political data
+- **Function Per Command**: Each API command has an exported function, e.g. `getMP` becomes `get-mp`
+- **Response Decoding**: JS responses can be parsed into Lisp structures with CL-JSON
+- **Output Formats**: `*output-format*` selects js, xml, php or rabx
+
+**Best For:** Best for querying UK parliamentary data from Lisp.
+
+**Note:** The author says it has rough edges and an API key is required.
 
 **Upstream:** [Project source](https://github.com/jamtho/twfy)
 
@@ -52182,6 +56971,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `typo`
 
 **Purpose:** A portable type inference library for Common Lisp.
+
+**Why Use It:**
+- **Type Inference**: Portable type inference library for Common Lisp
+- **Ntypes**: Uses its own type representation, with fast and mostly non-consing conversion from type specifiers
+- **CL Coverage**: Handles almost all functions in the Common Lisp package
+- **Extensible**: Can be extended
+- **Bonus Features**: Includes function specialization and automatic differentiation
+
+**Best For:** Compilers and optimizers that need to reason about Common Lisp types.
 
 **Upstream:** [Project source](https://github.com/marcoheisig/Typo)
 
@@ -52211,6 +57009,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** UCLP is an implementation of Parsing Expression Grammars in Lisp.
 
+**Why Use It:**
+- **PEG Parsing**: Experimental implementation of parsing expression grammars
+- **Native Patterns**: Patterns are plain Lisp data structures, easy to compose in code
+- **Readable Grammars**: Grammars use named rules with `choice`, `sequence` and `range`
+
+**Best For:** Best for recognizing and transforming text with composable PEG patterns instead of regular expressions.
+
+**Note:** Not a packrat parser, so linear time is not guaranteed.
+
 **Upstream:** [Project source](https://github.com/ravi-delia/uclp)
 
 **ocicl recipes:** [uclp](https://github.com/ocicl/uclp/blob/main/README.org)
@@ -52224,6 +57031,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `ucons`
 
 **Purpose:** Unique cons cells for Common Lisp.
+
+**Why Use It:**
+- **Hash Consing**: Reuses existing cons cells instead of allocating new ones
+- **Fast Lookup**: Checking whether a ucons exists is one lookup of its car in the table of its cdr
+- **Immutable**: Immutability is enforced by the defstruct definition
+- **Safe Lists**: Lists of uconses are neither circular nor improper
+
+**Best For:** Best for applications where even one hash table access per cons is too expensive.
+
+**Note:** Uconses are not real conses and lack integration with the standard library.
 
 **Upstream:** [Project source](https://github.com/marcoheisig/ucons)
 
@@ -52253,6 +57070,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** ATORCH UD18 USB/DC power meter over BLE.
 
+**Why Use It:**
+- **BLE Scanning**: Scans for ATORCH UD18 USB/DC power meters over Bluetooth LE
+- **Measurement Decoding**: Decodes the meter's measurement stream
+- **Command-Line Tool**: `ud18 scan` and `ud18 monitor` print readings such as volts, amps, watts and Wh
+- **Documented Protocol**: Separates confirmed from inferred findings about the reverse-engineered protocol
+
+**Best For:** Best for reading live measurements from an ATORCH UD18 power meter from Lisp or the command line.
+
+**Note:** The wire protocol is undocumented and was reverse-engineered from a single unit.
+
 **Upstream:** [Project source](https://github.com/lispnik/ud18/archive/refs/tags/v0.1.0.tar.gz)
 
 **ocicl recipes:** [ud18](https://github.com/ocicl/ud18/blob/main/README.org)
@@ -52281,6 +57108,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Roswell Script Manager.
 
+**Why Use It:**
+- **Script Manager**: Installs Roswell scripts with `ufo install URL`
+- **Schemes**: Mercurial-style scheme extensions such as `gist://`, `file://`, `http://` and `https://`
+- **Addons**: Self-enhancement system; addons must be written as Roswell scripts
+
+**Best For:** Historical reference only, for installing Roswell scripts from URLs.
+
+**Note:** Deprecated; the README says to use `ros install` instead.
+
 **Upstream:** [Project source](https://github.com/tani/UFO)
 
 **ocicl recipes:** [UFO](https://github.com/ocicl/UFO/blob/master/README.org)
@@ -52294,6 +57130,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `ugly-tiny-infix-macro`
 
 **Purpose:** A tiny and simple macro to allow writing of binary operations in infix notation.
+
+**Why Use It:**
+- **Infix Syntax**: `($ 1 + 2)` expands to `(+ 1 2)`
+- **Operator Precedence**: Operators are grouped by precedence, with defaults taken from the C++ standard
+- **Lisp Operands**: A parenthesized operand is treated as an ordinary Lisp form
+- **Customizable**: The operator list and priorities can be changed
+
+**Best For:** Best for writing arithmetic and logical expressions in infix notation inside Lisp code.
 
 **Upstream:** [Project source](https://github.com/peey/ugly-tiny-infix-macro)
 
@@ -52309,6 +57153,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** DRM/GBM backend for Ulubis.
 
+**Why Use It:**
+- **Ulubis Backend**: Backend for the ulubis window compositor
+- **Runs Without X**: Lets ulubis run without an X server
+- **Build Scripts**: Scripts in ulubis's `build` directory download it automatically
+
+**Best For:** Best for running the ulubis compositor directly on DRM/GBM without X.
+
+**Note:** Requires cffi, osicat, cepl.drm-gbm and cl-libinput.
+
 **Upstream:** [Project source](https://github.com/malcolmstill/ulubis-drm-gbm)
 
 **ocicl recipes:** [ulubis-drm-gbm](https://github.com/ocicl/ulubis-drm-gbm/blob/master/README.org)
@@ -52320,6 +57173,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `ulubis-sdl`
 
 **Purpose:** SDL2 backend for ulubis.
+
+**Why Use It:**
+- **Ulubis Backend**: Backend for the ulubis window compositor
+- **Runs On X**: Lets ulubis run on X via SDL
+- **Build Scripts**: Scripts in ulubis's `build` directory download it automatically
+
+**Best For:** Best for running the ulubis compositor as a window under X.
+
+**Note:** Requires cffi and cl-sdl2.
 
 **Upstream:** [Project source](https://github.com/malcolmstill/ulubis-sdl)
 
@@ -52345,6 +57207,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A simple wrapper around CFFI to enable contiguously allocated arrays of structures in Common Lisp.
 
+**Why Use It:**
+- **Contiguous Structs**: Wraps CFFI to allow contiguously allocated arrays of structures
+- **Primitive Definition**: `define-unboxable-primitive` defines a type with typed slots, a constructor and accessors
+
+**Best For:** Best for experimenting with arrays of foreign-style structures in Lisp.
+
+**Note:** Proof of concept; the README recommends cffi-object for something more production quality.
+
 **Upstream:** [Project source](https://github.com/digikar99/unboxables)
 
 **ocicl recipes:** [unboxables](https://github.com/ocicl/unboxables/blob/master/README.org)
@@ -52358,6 +57228,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `uncursed`
 
 **Purpose:** A blessed fixed greased +3 terminal library.
+
+**Why Use It:**
+- **Terminal UIs**: Cross-platform library for writing terminal interfaces with minimal dependencies
+- **Buffered Drawing**: Higher-level buffered drawing abstraction plus low-level utilities
+- **Stateless Color**: Buffer drawing avoids leaky color pairs while optimizing output sequences
+- **Input Timeouts**: Supports input timeouts and thread-safe wakeups to integrate with other event sources
+- **Wide Characters**: Tries to handle wide Unicode characters when drawing
+
+**Best For:** Best for terminal applications that want curses-like features without ncurses.
+
+**Note:** Width calculation is per character, so some combining rules and ambiguous-width characters are missed.
 
 **Upstream:** [Project source](https://github.com/Plisp/uncursed)
 
@@ -52373,6 +57254,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Uneval provides a simple mechanism to do #. printing right and more.
 
+**Why Use It:**
+- **Correct #. Printing**: Prints `#.` notation that reads back correctly
+- **Nested Coalescing**: Avoids unnecessary nested `#.` prefixes
+- **Cross-Library**: Coalescing works across libraries that all use `uneval`
+
+**Best For:** Best for authors who define `#.` printers for their own data types.
+
 **Upstream:** [Project source](https://github.com/kchanqvq/uneval)
 
 **ocicl recipes:** [uneval](https://github.com/ocicl/uneval/blob/main/README.org)
@@ -52387,6 +57275,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp implementation of RFC 4122 -- not unlike UUID.
 
+**Why Use It:**
+- **UUID Generation**: Generates UUIDs as described by RFC 4122
+- **Known Platforms**: README reports it compiling on SBCL, CLISP and LispWorks
+
+**Best For:** Best for generating RFC 4122 UUIDs in Common Lisp.
+
+**Note:** Compatibility notes in the README date from 2011.
+
 **Upstream:** [Project source](https://github.com/mon-key/unicly)
 
 **ocicl recipes:** [unicly](https://github.com/ocicl/unicly/blob/master/README.org)
@@ -52398,6 +57294,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `unit-formulas`
 
 **Purpose:** Common Lisp library for unit conversions and unit verified formulas.
+
+**Why Use It:**
+- **Unit Conversion**: Converts between units described as s-expressions
+- **Consistency Checking**: Formulas get automated unit consistency checking
+- **Unit Data**: Ships many predefined units in `unit-data.lisp`
+- **Composable Units**: Units can be built with `*`, `/`, `expt`, `sqrt` and `formula`
+
+**Best For:** Best for calculations where unit consistency and conversion should be checked automatically.
+
+**Note:** The author says it is not yet well tested, and it is GPLv2.
 
 **Upstream:** [Project source](https://github.com/Ramarren/unit-formula)
 
@@ -52427,6 +57333,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Unix-style command line options parser.
 
+**Why Use It:**
+- **Define Once**: Command line options are defined once and used for parsing and help text
+- **Free Help**: `--help` output is generated from the definitions
+- **No Dependencies**: Depends on nothing else
+- **Restart Control**: Parser behavior is controlled through Common Lisp restarts
+- **Portable**: Works across implementations
+
+**Best For:** Best for command-line programs that want a minimal argparse-style option parser.
+
 **Upstream:** [Project source](https://github.com/libre-man/unix-opts)
 
 **ocicl recipes:** [unix-opts](https://github.com/ocicl/unix-opts/blob/main/README.org)
@@ -52453,6 +57368,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A UTF-8 string input stream over a binary stream for Common Lisp.
 
+**Why Use It:**
+- **UTF-8 Over Binary**: Provides a UTF-8 string input stream on top of a binary stream
+- **Compressed Input**: Example reads lines from a zstd-decompressing stream via `make-utf8-input-stream`
+
+**Best For:** Best for reading text lines from binary streams such as decompressed files.
+
 **Upstream:** [Project source](https://github.com/veer66/utf8-input-stream)
 
 **ocicl recipes:** [utf8-input-stream](https://github.com/ocicl/utf8-input-stream/blob/main/README.org)
@@ -52464,6 +57385,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `utilities.binary-dump`
 
 **Purpose:** Functions for printing binary data (subset of the od(1) UNIX tool).
+
+**Why Use It:**
+- **od-Style Dumps**: Formats binary data in some of the ways supported by the od(1) UNIX program
+- **Base Selection**: `binary-dump` takes a `:base` argument such as 16 for hexadecimal
+- **Octet Vectors**: Dumps octet vectors, as shown with nibbles in the tutorial
+
+**Best For:** Best for printing hex or octal dumps of binary data from Lisp.
 
 **Upstream:** [Project source](https://github.com/scymtym/utilities.binary-dump)
 
@@ -52479,6 +57407,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Yet another personal utility library.
 
+**Why Use It:**
+- **Hash Iteration**: `dohash` iterates over the contents of a hash table
+- **Interval Iteration**: `dobox` iterates over all coordinates bounded by interval forms
+- **Macro-Time Eval**: `etouq` expands into the macro-time evaluation of its body
+- **Small Helpers**: Includes `keywordify` and `floatify`
+
+**Best For:** Best for borrowing the author's personal collection of general-purpose macros and functions.
+
 **Upstream:** [Project source](https://github.com/terminal625/utility)
 
 **ocicl recipes:** [utility](https://github.com/ocicl/utility/blob/master/README.org)
@@ -52493,6 +57429,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp utility to handle command-line arguments.
 
+**Why Use It:**
+- **POSIX and GNU Syntax**: Follows POSIX and GNU argument conventions
+- **Usage Selection**: Automatically selects a suitable usage for operands and options
+- **Flexible Parsing**: Tolerates spaces in option specifications and options after operands
+- **Lambda Lists**: Operands and options bound by a usage are described with lambda lists
+
+**Best For:** Best for command-line programs with several distinct usages that follow POSIX or GNU conventions.
+
+**Note:** It does not auto-generate documentation for operands, options or usages.
+
 **Upstream:** [Project source](https://gitlab.com/fau/utility-arguments)
 
 **ocicl recipes:** [utility-arguments](https://github.com/ocicl/utility-arguments/blob/master/README.org)
@@ -52506,6 +57452,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `utm`
 
 **Purpose:** Lisp library for converting between latitude/longitude and UTM.
+
+**Why Use It:**
+- **Lat/Lon to UTM**: `lat-lon-to-utm` converts latitude and longitude to UTM coordinates
+- **UTM to Lat/Lon**: `utm-to-lat-lon` converts back, with negative zones for the southern hemisphere
+- **Ellipsoid Choice**: Accepts an `:ellipsoid` such as "WGS72"; `ellipsoid-names` lists the options
+
+**Best For:** Best for converting between geographic coordinates and UTM.
 
 **Upstream:** [Project source](https://github.com/jl2/utm)
 
@@ -52533,6 +57486,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** C to Common Lisp compiler.
 
+**Why Use It:**
+- **C Compiler**: Loads C code into a Common Lisp runtime as though it were Lisp code
+- **Same Conventions**: Compiled C uses the regular CL calling convention and numerical representations
+- **Array Memory**: C memory is backed by regular Common Lisp arrays
+- **Portable libc**: Ships a libc implemented in portable Common Lisp
+- **Reader Based**: C is read through a readtable, `vacietis:c-readtable`
+
+**Best For:** Running C source inside a Common Lisp image.
+
 **Upstream:** [Project source](https://github.com/vsedach/Vacietis)
 
 **ocicl recipes:** [Vacietis](https://github.com/ocicl/Vacietis/blob/master/README.org)
@@ -52547,6 +57509,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Check if a list fulfills a specified template.
 
+**Why Use It:**
+- **Template Validation**: Validates the contents of a list against a template of keyword descriptions
+- **Untrusted Data**: Aimed at checking parsed JSON from untrusted sources
+- **Compile Templates**: `compile-template` turns constant templates into compiled functions
+- **Failure Details**: `failed-to-validate` condition reports where validation failed
+- **Test Integration**: `(asdf:test-system :validate-list)` runs the tests
+
+**Best For:** Best for checking the shape of lists parsed from external input.
+
+**Note:** The README says template structure is not checked before validation, for speed.
+
 **Upstream:** [Project source](https://github.com/K1D77A/validate-list)
 
 **ocicl recipes:** [validate-list](https://github.com/ocicl/validate-list/blob/master/README.org)
@@ -52560,6 +57533,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `valtan`
 
 **Purpose:** Common Lisp to JavaScript compiler.
+
+**Why Use It:**
+- **Lisp to JavaScript**: Compiles Common Lisp to JavaScript
+- **Source Maps**: Generates source-maps to aid debugging
+- **JS Integration**: Integrates with other JavaScript libraries
+- **Macros**: Can use Common Lisp macros, including to generate React components
+- **Build Output**: Supports obfuscation and minification after building with webpack
+
+**Best For:** Best for writing browser or React front ends in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/cxxxr/valtan)
 
@@ -52589,6 +57571,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp to GLSL Compiler.
 
+**Why Use It:**
+- **Lisp to GLSL**: Compiler from a Lisp dialect (Vari) to GLSL
+- **No OpenGL Dependency**: Designed to be integrated into other projects, such as CEPL
+- **Macros**: Supports `defmacro`, `macrolet`, `symbol-macrolet` and compiler macros
+- **Shared Structs**: `defstruct` can be used across multiple shaders
+- **Type Checking**: Type checks within and across shader stages
+
+**Best For:** Best for writing GLSL shaders in a Common Lisp-like syntax.
+
+**Note:** Marked BETA; Vari is statically typed, so it differs from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/cbaggers/varjo)
 
 **ocicl recipes:** [varjo](https://github.com/ocicl/varjo/blob/master/README.org)
@@ -52600,6 +57593,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `vas-string-metrics`
 
 **Purpose:** Jaro-Winkler and Levenshtein string distance algorithms for Common Lisp.
+
+**Why Use It:**
+- **Similarity Metrics**: Provides Jaro, Jaro-Winkler, Soerensen-Dice and normalized Levenshtein, scored from 0 to 1
+- **Edit Distance**: `levenshtein-distance` returns the minimum insertions, deletions or substitutions
+- **Short Strings**: Jaro-Winkler is a heuristic suited to shorter strings such as names
+
+**Best For:** Best for fuzzy matching and comparing strings by similarity.
 
 **Upstream:** [Project source](https://github.com/vsedach/vas-string-metrics)
 
@@ -52615,6 +57615,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A small Common Lisp utility that maps symbols to functions.
 
+**Why Use It:**
+- **Function Namespace**: A vault maps symbols to functions, like a separate namespace for functions
+- **No Package Pollution**: Lets you name functions without polluting a package
+- **Extensible Macros**: Handy for macros where users can define named extensions
+
+**Best For:** Best for macro authors who want user-extensible named functions outside normal packages.
+
 **Upstream:** [Project source](https://github.com/HectareaGalbis/vault)
 
 **ocicl recipes:** [vault](https://github.com/ocicl/vault/blob/main/README.org)
@@ -52628,6 +57635,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `vectors`
 
 **Purpose:** Simple list vector utilities.
+
+**Why Use It:**
+- **Constructors**: `vector-of` creates typed vectors and `slice` makes a subvector sharing entries
+- **Destructuring**: `vector-bind` binds vector elements to variables
+- **Mapping**: `mapvec`, `mapv` and `mapvs` map functions over vectors
+- **Vector Math**: Provides addition, subtraction and other math on vectors, with in-place variants like `incv`
+
+**Best For:** Best for small vector utilities and arithmetic in the `vec` package.
 
 **Upstream:** [Project source](https://gitlab.com/porky11/vectors)
 
@@ -52643,6 +57658,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Data Frames for Common Lisp.
 
+**Why Use It:**
+- **Data Frames**: Data frame library for Common Lisp
+- **Interactive Use**: Designed to be easy to learn and use, especially interactively
+- **Column Access**: Refer to columns by name instead of tracking column numbers in vectors of vectors
+- **Format Plugins**: Companion systems add binary, CSV, Postgres and CLIM table support
+
+**Best For:** Best for data processing and analysis in Lisp that would otherwise use vectors of vectors.
+
 **Upstream:** [Project source](https://github.com/sirherrbatka/vellum)
 
 **ocicl recipes:** [vellum](https://github.com/ocicl/vellum/blob/master/README.org)
@@ -52656,6 +57679,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `vellum-binary`
 
 **Purpose:** A custom, binary, file format for VELLUM library.
+
+**Why Use It:**
+- **Binary Format**: Custom binary file format for Vellum data frames
+- **Compression**: Supports `:zlib` and `:gzip`, or custom algorithms via `make-compressing-stream`
+- **Custom Serialization**: `write-elements-callback` and `read-elements-callback` customize per-type serialization
+- **Built-In Types**: Handles booleans, fixnums, floats, strings and bytes, with cl-conspack for the rest
+
+**Best For:** Best for saving and loading Vellum data frames in a compact binary file.
 
 **Upstream:** [Project source](https://github.com/sirherrbatka/vellum-binary)
 
@@ -52671,6 +57702,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** McCLIM integration for Vellum tables.
 
+**Why Use It:**
+- **Table Viewer**: Simple table viewer built on McCLIM
+- **Easy Invocation**: Call `vellum:show` with `:clim` as the first argument
+
+**Best For:** Best for quickly viewing small Vellum tables in a CLIM window.
+
+**Note:** View only with no interactivity, and suitable only for small tables.
+
 **Upstream:** [Project source](https://github.com/sirherrbatka/vellum-clim)
 
 **ocicl recipes:** [vellum-clim](https://github.com/ocicl/vellum-clim/blob/master/README.org)
@@ -52684,6 +57723,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `vellum-csv`
 
 **Purpose:** CSV integration for Vellum tables.
+
+**Why Use It:**
+- **CSV Import**: `vellum:copy-from :csv` reads tables from CSV files, with header and column options
+- **CSV Export**: `vellum:copy-to :csv` writes tables to CSV
+- **Command Input**: Supports `cl-ds.fs:command` input, handy for compressed CSV files
+- **Large Files**: `csv-range` can aggregate files too large for memory, using reservoir sampling or sketches from CL-DS
+
+**Best For:** Best for moving CSV data in and out of Vellum tables.
+
+**Note:** Only numbers and strings are converted by default; other types need `from-string` and `to-string` methods.
 
 **Upstream:** [Project source](https://github.com/sirherrbatka/vellum-csv)
 
@@ -52699,6 +57748,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Postmodern integration for Vellum tables.
 
+**Why Use It:**
+- **Postgres Tables**: Builds Vellum tables from PostgreSQL queries
+- **S-SQL**: Queries can be written in S-SQL syntax
+- **Prepared Statements**: Supports prepared statements with `:prepared t` and `:parameters`
+
+**Best For:** Best for loading PostgreSQL query results into Vellum data frames.
+
 **Upstream:** [Project source](https://github.com/sirherrbatka/vellum-postmodern)
 
 **ocicl recipes:** [vellum-postmodern](https://github.com/ocicl/vellum-postmodern/blob/master/README.org)
@@ -52712,6 +57768,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `verlet`
 
 **Purpose:** A particle-and-spring physics engine based on Verlet integration.
+
+**Why Use It:**
+- **Verlet Physics**: Physics library in the `verlet` package
+- **Particles and Springs**: Includes particles and linear, area and volume springs
+- **Gravity**: Global, mutual and field gravity
+- **Constraints**: Plane, sphere and triangle constraints
+- **Friction**: Global, field and constraint friction
+
+**Best For:** Best for particle and spring simulations using Verlet integration.
+
+**Note:** The README says the project has migrated to Codeberg.
 
 **Upstream:** [Project source](https://gitlab.com/Aksej/verlet)
 
@@ -52739,6 +57806,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Common Lisp web framework.
 
+**Why Use It:**
+- **Web Framework**: Clack-based Common Lisp web framework
+- **Raven Router**: Built on the Raven URL router
+- **Project Generation**: Quickstart guide covers generating a new project
+- **Demo App**: vinland-todo-app shows an example built with Hotwire
+
+**Best For:** Best for building Clack web applications on the Raven router.
+
+**Note:** BETA with possible breaking changes, and not in Quicklisp.
+
 **Upstream:** [Project source](https://github.com/lisplizards/vinland)
 
 **ocicl recipes:** [vinland](https://github.com/ocicl/vinland/blob/master/README.org)
@@ -52750,6 +57827,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `vk`
 
 **Purpose:** Common Lisp/CFFI bindings for the Vulkan API.
+
+**Why Use It:**
+- **Vulkan Bindings**: Autogenerated Common Lisp/CFFI bindings for the Vulkan API
+- **CLOS Wrappers**: Layer of wrappers over the CFFI bindings that removes redundant struct members and output parameters
+- **Lispy Calls**: `vk:enumerate-physical-devices` returns devices in one call instead of the C++ two-step
+
+**Best For:** Best for Vulkan programming that feels Lispy without heavy abstraction.
+
+**Note:** Mostly tested on SBCL.
 
 **Upstream:** [Project source](https://github.com/JolifantoBambla/vk)
 
@@ -52765,6 +57851,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A logger for vom in the style of lambda-log.
 
+**Why Use It:**
+- **JSON Logging**: Outputs vom log messages in JSON format
+- **Searchable Logs**: Makes log data more searchable in environments like AWS insights
+- **Scoped Use**: `with-json-logging` wraps a program body
+- **Global Use**: Can also be enabled globally
+
+**Best For:** Best for programs using vom that need structured JSON logs.
+
 **Upstream:** [Project source](https://github.com/fisxoj/vom-json)
 
 **ocicl recipes:** [vom-json](https://github.com/ocicl/vom-json/blob/master/README.org)
@@ -52778,6 +57872,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `vp-trees`
 
 **Purpose:** Vantage point trees for Common Lisp.
+
+**Why Use It:**
+- **Vantage Point Trees**: Implements the vantage point tree data structure
+- **Near Neighbors**: Fixed-radius near neighbor searches in a metric space
+- **Custom Metric**: `make-vp-tree` takes your points and a distance function
+- **Search Speed**: O(log N) in the best case per the README
+
+**Best For:** Best for radius searches over points in any metric space.
 
 **Upstream:** [Project source](https://github.com/shamazmazum/vp-trees)
 
@@ -52793,6 +57895,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Computes options Greeks using the Black–Scholes model.
 
+**Why Use It:**
+- **Option Greeks**: Computes Greeks of options using the Black-Scholes model
+- **Compute Function**: `compute-greeks` returns delta, gamma, vega, theta and rho as a plist
+- **Readable Output**: `print-greeks` prints the plist to stdout
+
+**Best For:** Best for calculating option Greeks from quoted market data.
+
 **Upstream:** [Project source](https://github.com/nathanvy/wallstreetflets)
 
 **ocicl recipes:** [wallstreetflets](https://github.com/ocicl/wallstreetflets/blob/master/README.org)
@@ -52806,6 +57915,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `wasm-encoder`
 
 **Purpose:** Simple library for generating binary WebAssembly files.
+
+**Why Use It:**
+- **Binary WASM**: Serializes a representation of WebAssembly modules to the binary wasm format
+- **Value Types**: Value types are plain symbols such as `i32`, `i64`, `f32`, `f64`, `funcref`, `externref`
+- **Package Independent**: Type symbols match by name regardless of package
+
+**Best For:** Best for compilers or tools that need to emit WebAssembly binaries from Lisp.
 
 **Upstream:** [Project source](https://github.com/alex-gutev/wasm-encoder)
 
@@ -52821,6 +57937,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** An ES6-compatible class definition for ParenScript.
 
+**Why Use It:**
+- **ES6 Classes**: Provides macros for ES6-compatible class definitions in ParenScript
+- **Class Macros**: `defwclass` and `defwmethod` define classes and methods
+- **React Example**: README shows a React component defined this way and served with Hunchentoot
+
+**Best For:** Best for ParenScript users who want ES6 class syntax, for example to write React components.
+
 **Upstream:** [Project source](https://github.com/handicraftsman/water)
 
 **ocicl recipes:** [water](https://github.com/ocicl/water/blob/master/README.org)
@@ -52835,6 +57958,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** From-scratch Wayland client implementation.
 
+**Why Use It:**
+- **Wayland Protocol**: Re-implementation of the Wayland protocol from scratch, not a libwayland binding
+- **Lispier Interface**: Avoids per-proxy manual memory allocation and toplevel-only C callbacks
+- **libwayland Compatibility**: Mimics libwayland behavior where the Wayland spec is silent
+- **Protocol XML**: Parses Wayland protocol XML documents and exchanges messages with other processes
+
+**Best For:** Best for writing Wayland clients in Common Lisp without libwayland.
+
+**Note:** It is neither a compositor nor a GUI toolkit.
+
 **Upstream:** [Project source](https://git.sr.ht/~shunter/wayflan)
 
 **ocicl recipes:** [wayflan](https://github.com/ocicl/wayflan/blob/master/README.org)
@@ -52848,6 +57981,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `webapi`
 
 **Purpose:** CLOS-based wrapper builder for Web APIs.
+
+**Why Use It:**
+- **Request Classes**: Define each API request as a CLOS class with the `webapi:request-class` metaclass
+- **Generic Hooks**: Specialize `request-path`, `query-parameters` and `parse` per request
+- **Base URI**: A base class sets the API base URI through default initargs
+- **Send Function**: `webapi:send` sends a request instance
+
+**Best For:** Best for building CLOS-style client wrappers around web APIs such as GitHub's.
 
 **Upstream:** [Project source](https://github.com/fukamachi/webapi)
 
@@ -52875,6 +58016,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Example applications for Weblocks framework.
 
+**Why Use It:**
+- **Example Apps**: Example applications for Weblocks, moved out of the Weblocks repository
+- **Basic Demo**: Weblocks Demo has two editable related tables
+- **Database Variants**: CLSQL and Elephant demos use those as the database layer
+
+**Best For:** Best for learning Weblocks by reading and running sample applications.
+
+**Note:** The CLSQL demo needs MySQL credentials and the Elephant demo needs Berkeley DB.
+
 **Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-examples)
 
 **ocicl recipes:** [weblocks-examples](https://github.com/ocicl/weblocks-examples/blob/master/README.org)
@@ -52886,6 +58036,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `weblocks-prototype-js`
 
 **Purpose:** Weblocks JavaScript-backend, connecting it to PrototypeJs library.
+
+**Why Use It:**
+- **Prototype Backend**: Prototype JavaScript backend for Weblocks
+- **Enable Per App**: Select it with `:js-backend :prototype` when defining an application
+
+**Best For:** Best for Weblocks applications that use the Prototype JavaScript backend.
 
 **Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-prototype-js)
 
@@ -52911,6 +58067,12 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A tree widget for Weblocks applications.
 
+**Why Use It:**
+- **Tree Widget**: Tree widget for Weblocks built on the gridedit widget
+- **Data Method**: Override `tree-data` to supply the tree's data
+
+**Best For:** Best for displaying hierarchical data in a Weblocks application.
+
 **Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-tree-widget)
 
 **ocicl recipes:** [weblocks-tree-widget](https://github.com/ocicl/weblocks-tree-widget/blob/master/README.org)
@@ -52923,6 +58085,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Collection of utilities that I use in my weblocks projects.
 
+**Why Use It:**
+- **Database Helpers**: Utilities for working with databases, inspired by Rails ActiveRecord methods
+- **Asset Download**: `require-assets` downloads and serves external files like JavaScript and stylesheets
+- **Generated Docs**: Documentation can be generated with atdoc
+
+**Best For:** Best for Weblocks developers who want ActiveRecord-style database helpers and automatic asset fetching.
+
 **Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-utils)
 
 **ocicl recipes:** [weblocks-utils](https://github.com/ocicl/weblocks-utils/blob/master/README.org)
@@ -52934,6 +58103,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `weft`
 
 **Purpose:** A simple network server framework.
+
+**Why Use It:**
+- **Server Framework**: Handles listening for connections and handing them to workers
+- **Separate Work Management**: Work managers are independent of networking and can use any strategy
+- **Server Class**: `server` class takes `:address`, `:port`, `:handler`, and optional `:manager` and `:max-connections`
+
+**Best For:** Best for building network servers with pluggable work-management strategies.
+
+**Note:** Not an inetd-alike.
 
 **Upstream:** [Project source](https://github.com/mtstickney/weft)
 
@@ -52949,6 +58127,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Generative art in Common Lisp.
 
+**Why Use It:**
+- **Generative Art**: System for creating art with generative algorithms
+- **Vector Math**: 2D/3D vector mathematics via cl-veq
+- **Graph Structure**: Simple undirected graph called `weir`, manipulated directly or via alterations
+
+**Best For:** Best for the author's generative-art workflows.
+
+**Note:** The author says it will probably not be updated, pointing to auxin and cl-grph; it requires a specific cl-veq version.
+
 **Upstream:** [Project source](https://github.com/inconvergent/weird)
 
 **ocicl recipes:** [weird](https://github.com/ocicl/weird/blob/master/README.org)
@@ -52960,6 +58147,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `westbrook`
 
 **Purpose:** Generates RSS feeds.
+
+**Why Use It:**
+- **RSS Generation**: Generates RSS feeds
+- **Feed Objects**: Create a `feed`, add items with `add-feed-item`
+- **Output Options**: `generate` returns a string and `generate-to` writes a file
+
+**Best For:** Best for producing RSS feeds from Lisp code.
 
 **Upstream:** [Project source](https://github.com/xach/westbrook)
 
@@ -52975,6 +58169,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** What3words is a common lisp wrapper for the what3words.com api.
 
+**Why Use It:**
+- **what3words API**: Common Lisp implementation of the what3words v2 API
+- **Position to Words**: `position-to-three-words` converts coordinates to a three-word address
+- **Words to Position**: `three-words-to-position` converts back
+- **Languages**: `get-languages` lists supported languages
+
+**Best For:** Best for geocoding with what3words addresses from Lisp.
+
+**Note:** Needs a what3words API key.
+
 **Upstream:** [Project source](https://github.com/MartinEnders/what3words)
 
 **ocicl recipes:** [what3words](https://github.com/ocicl/what3words/blob/master/README.org)
@@ -52988,6 +58192,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `whirlog`
 
 **Purpose:** A minimal versioned log structured relational DB in Common Lisp.
+
+**Why Use It:**
+- **Embedded Database**: Minimal versioned, log-structured relational database in Common Lisp
+- **Table Macros**: `let-tables` and `with-db` define tables and open a database directory
+- **Record Operations**: `new-record`, `store-record`, `find-record` and `delete-record` manage rows
+- **Contexts**: `do-context` groups record changes
+
+**Best For:** Best for small Lisp applications that want a minimal versioned relational store.
 
 **Upstream:** [Project source](https://github.com/codr7/whirlog)
 
@@ -53030,6 +58242,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** HTML field rendering and input validation utilities written in Common Lisp.
 
+**Why Use It:**
+- **Field Specifiers**: `fieldspec`s define name, label and control properties for a field
+- **Control Types**: Supports `:text`, `:password`, `:select`, `:radio` and `:checkbox`
+- **Form Rendering**: Renders HTML form controls through CL-WHO
+- **Input Validation**: Validates POST and GET parameter values against fieldspecs
+
+**Best For:** Best for CL-WHO based web apps that want form rendering and validation driven by one field definition.
+
 **Upstream:** [Project source](https://github.com/michaeljforster/whofields)
 
 **ocicl recipes:** [whofields](https://github.com/ocicl/whofields/blob/master/README.org)
@@ -53043,6 +58263,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `winlock`
 
 **Purpose:** File locking on Windows for Common Lisp.
+
+**Why Use It:**
+- **Windows File Locking**: Locks a file using Windows system calls
+- **Scoped Locking**: `with-locked-file` takes `:direction` and `:shared` options
+- **Manual Locking**: `lock-file` returns a handle to pass to `unlock-handle`
+
+**Best For:** Best for coordinating file access on Windows from Lisp.
+
+**Note:** The lock is actually taken on a separate file with a `.lock` extension, and locking does not open the file.
 
 **Upstream:** [Project source](https://github.com/ruricolist/winlock)
 
@@ -53058,6 +58287,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** An implementation of macroexpand-time conditionalization.
 
+**Why Use It:**
+- **Macroexpand-Time Branching**: Branches at macroexpansion time in portable Common Lisp
+- **Avoid Closing Over**: Main use is avoiding closing over variables for performance
+- **Serapeum Equivalent**: Available in Serapeum as `with-boolean`, `boolean-if`, `boolean-when` and `boolean-unless`
+
+**Best For:** Best for generating specialized closures that skip runtime checks of flag variables.
+
 **Upstream:** [Project source](https://github.com/phoe/with-branching)
 
 **ocicl recipes:** [with-branching](https://github.com/ocicl/with-branching/blob/master/README.org)
@@ -53071,6 +58307,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `with-c-syntax`
 
 **Purpose:** C language syntax in Common Lisp.
+
+**Why Use It:**
+- **C Syntax in Lisp**: Introduces C language syntax into Common Lisp
+- **ISO C 90**: Has all features of an ISO C 90 freestanding implementation
+- **Preprocessor**: Includes a C preprocessor and C numeric literals
+- **Extensions**: Adds statement expressions and `with-` like macro support
+
+**Best For:** Best for experimenting with writing C-style code inside Lisp.
+
+**Note:** The author describes it as a fun package that is not for practical coding.
 
 **Upstream:** [Project source](https://github.com/y2q-actionman/with-c-syntax)
 
@@ -53100,6 +58346,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Macros for setting a place for the duration of a scope.
 
+**Why Use It:**
+- **Scoped Assignment**: `with-setf` sets a place for the duration of a scope, then restores the original value
+- **Unwind Safe**: Contains an implicit `unwind-protect` so the value is restored on non-local exit
+- **Multiple Places**: `with-setf*` sets several places at once
+
+**Best For:** Best for APIs built around mutating state, such as OpenGL contexts, where you want scope-based changes.
+
 **Upstream:** [Project source](https://github.com/cbaggers/with-setf)
 
 **ocicl recipes:** [with-setf](https://github.com/ocicl/with-setf/blob/master/README.org)
@@ -53113,6 +58366,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `wordnet`
 
 **Purpose:** Common Lisp interface to WordNet - modernized.
+
+**Why Use It:**
+- **WordNet Interface**: Common Lisp interface to the WordNet lexicographic database
+- **Local Data**: Works with the WordNet database files downloaded from Princeton
+
+**Best For:** Best for querying WordNet lexical data from Common Lisp.
+
+**Note:** The WordNet database must be downloaded separately.
 
 **Upstream:** [Project source](https://github.com/phoe/wordnet)
 
@@ -53142,6 +58403,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A WebSocket client for processes that manage multiple concurrent connections.
 
+**Why Use It:**
+- **WebSocket Client**: Thread-safe WebSocket client library for Common Lisp
+- **Long-Running Processes**: Made for processes that continuously connect to and disconnect from multiple sockets
+- **Client Focus**: Written because the author found existing client libraries unsatisfactory for this use case
+
+**Best For:** Best for long-running Lisp processes that manage many WebSocket client connections.
+
 **Upstream:** [Project source](https://github.com/hckiang/wscli)
 
 **ocicl recipes:** [wscli](https://github.com/ocicl/wscli/blob/main/README.org)
@@ -53156,6 +58424,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** WuWei -- effortless Ajax web UIs from Common Lisp.
 
+**Why Use It:**
+- **Ajax Toolkit**: Light-weight toolkit for building Ajax web pages and sites
+- **Continuation UIs**: Continuation-based Ajax user interfaces
+- **Server-Side DOM**: Add or remove elements, visual fades and drag and drop from the server
+- **Accounts**: Login and session management plus an OAuth2 client
+
+**Best For:** Best for maintaining existing WuWei applications.
+
+**Note:** Entirely obsolete per the README, which recommends Way instead.
+
 **Upstream:** [Project source](https://github.com/mtravers/wuwei)
 
 **ocicl recipes:** [wuwei](https://github.com/ocicl/wuwei/blob/master/README.org)
@@ -53167,6 +58445,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `x.let-star`
 
 **Purpose:** Extendible and minimalistic binding and destructuring.
+
+**Why Use It:**
+- **Combined Binding**: Combines `let*`, `destructuring-bind`, `multiple-value-bind`, `with-slots` and `with-accessors`
+- **Slot Projection**: `:slotval` and `:accessorval` bind slot or accessor values to locals to avoid repeated lookup
+- **Nested Destructuring**: Lists, arrays and multiple values can contain nested binders and `_` for don't-care
+- **Array and Complex**: Destructures arrays and complex numbers
+
+**Best For:** Best for code that wants one binding form for let*, destructuring and slot access.
 
 **Upstream:** [Project source](https://github.com/ks/x.let-star)
 
@@ -53182,6 +58468,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** XCAT is a system to avoid overloading a single server when large files are downloaded simultaneously by multiple clients.
 
+**Why Use It:**
+- **Mass Distribution**: Distributes large files to many machines on a LAN at once
+- **Drop-In Change**: Replace `tar xfzv file` with `xcat file | tar xfzv -`
+- **Cooperative Clients**: Clients broadcast a request on UDP port 19023 and an xcatd server connects back over TCP
+- **Avoids Saturation**: Aimed at many machines requesting the same image at the same time
+
+**Best For:** Best for imaging many machines at once without saturating network uplinks.
+
 **Upstream:** [Project source](https://github.com/jesseoff/xcat)
 
 **ocicl recipes:** [xcat](https://github.com/ocicl/xcat/blob/master/README.org)
@@ -53195,6 +58489,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `xecto`
 
 **Purpose:** Vectors and operations on vectors in Common Lisp.
+
+**Why Use It:**
+- **Array Parallelism**: Library for regular array parallelism in Common Lisp
+- **Reshaping**: Arrays are a flat data vector plus shape, so slicing and transposition are nearly free
+- **Bulk Operations**: Provides map, reduce and scan
+- **Typed Arrays**: Arrays are typed, currently only double floats
+
+**Best For:** Experimenting with simple array-parallel computations expressed without hand-written loops.
+
+**Note:** The README is a design sketch and several features are marked as not yet implemented.
 
 **Upstream:** [Project source](https://github.com/pkhuong/Xecto)
 
@@ -53266,6 +58570,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A heap data structure for Common Lisp.
 
+**Why Use It:**
+- **Heap**: `heap` class and `make-heap` constructor
+- **Custom Ordering**: `make-heap` takes a predicate that decides which value pops first
+- **Finger Class**: Provides a `finger` class
+
+**Best For:** Best for priority-queue style heaps ordered by a predicate.
+
 **Upstream:** [Project source](https://gitlab.com/Aksej/yah)
 
 **ocicl recipes:** [yah](https://github.com/ocicl/yah/blob/master/README.org)
@@ -53280,6 +58591,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A fast and complete YAML 1.2 parser for Common Lisp.
 
+**Why Use It:**
+- **YAML Parsing**: Aims to comply with YAML 1.2 for parsing only, with a few incompatibilities
+- **JSON Mode**: Supports fast JSON parsing in a subset mode
+- **Speed**: README reports about 50MB/s for YAML and over 100MB/s for JSON on SBCL
+- **Low Memory**: Optimized to reduce byte consing and GC pressure
+- **Implementations**: Tested on SBCL, CCL, ECL, Clasp and CLISP
+
+**Best For:** Best for fast YAML or JSON parsing, including in real-time applications.
+
+**Note:** Parsing only; there is no serialization.
+
 **Upstream:** [Project source](https://github.com/bohonghuang/yamson)
 
 **ocicl recipes:** [yamson](https://github.com/ocicl/yamson/blob/main/README.org)
@@ -53293,6 +58615,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `youtube`
 
 **Purpose:** Play songs from youtube given a youtube url or a search string.
+
+**Why Use It:**
+- **Play From YouTube**: `play` takes a YouTube URL or a search string
+- **Background Player**: Starts mpv in the background with no video by default
+- **Playback Control**: Pause, rewind, open pages and query position through the API
+
+**Best For:** Best for playing YouTube audio from the REPL.
+
+**Note:** Requires mpv, socat and youtube-dl.
 
 **Upstream:** [Project source](https://github.com/mihaiolteanu/youtube)
 
@@ -53320,6 +58651,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** Amazon Web Service access from Common Lisp.
 
+**Why Use It:**
+- **AWS Interfaces**: Library for writing interfaces to Amazon Web Services
+- **Request Handling**: Creates and authenticates requests and processes responses
+
+**Best For:** Best for building your own AWS service clients in Lisp.
+
+**Note:** The README warns the project is half-baked and recommends waiting.
+
 **Upstream:** [Project source](https://github.com/xach/zaws)
 
 **ocicl recipes:** [zaws](https://github.com/ocicl/zaws/blob/master/README.org)
@@ -53334,6 +58673,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A Common Lisp library for a last.fm music player.
 
+**Why Use It:**
+- **Music Player**: last.fm music player with lyrics and scrobble support
+- **Playback**: Plays songs from YouTube with mpv in the background
+- **Player Foundation**: Can be the base for a more interactive player such as zbucium-stump for StumpWM
+
+**Best For:** Best for building a last.fm driven music player in Lisp.
+
+**Note:** Depends on the lastfm, youtube and lyrics libraries by the same author.
+
 **Upstream:** [Project source](https://github.com/mihaiolteanu/zbucium)
 
 **ocicl recipes:** [zbucium](https://github.com/ocicl/zbucium/blob/master/README.org)
@@ -53345,6 +58693,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `zenekindarl`
 
 **Purpose:** A fast template engine for Common Lisp.
+
+**Why Use It:**
+- **Template Engine**: Template engine with syntax such as `{{var name}}`
+- **Compiled Templates**: `compile-template-string` returns a renderer function
+- **Design Goals**: Described as expected to be fast, flexible, extensible, low memory, async and concurrent
+
+**Best For:** Best for rendering text and HTML from templates in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/KeenS/zenekindarl)
 
@@ -53360,6 +58715,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** An ad hoc Quicklisp distribution.
 
+**Why Use It:**
+- **Ad Hoc Distribution**: Creates a Quicklisp distribution from a list of directories
+- **Testing and Bundles**: Intended for testing and building Quicklisp library bundles
+- **Scoped Use**: `with-distribution` takes `:releases` and yields a distribution to install
+
+**Best For:** Best for testing local systems through a temporary Quicklisp distribution.
+
+**Note:** Requires `tar` in the search path.
+
 **Upstream:** [Project source](https://github.com/yitzchak/ziz)
 
 **ocicl recipes:** [ziz](https://github.com/ocicl/ziz/blob/master/README.org)
@@ -53373,6 +58737,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **System Name:** `zsort`
 
 **Purpose:** Zsort is a collection of portable sorting algorithms in Common Lisp.
+
+**Why Use It:**
+- **Sorting Options**: Portable alternatives to `sort` and `stable-sort`, whose algorithms vary by implementation
+- **Comparison Sorts**: Insertion sort, quicksort, randomized quicksort, merge sort and heapsort
+- **Counting Sort**: One non-comparison algorithm, `counting-sort`
+
+**Best For:** Best for when you want a specific sorting algorithm with identical behavior across implementations.
 
 **Upstream:** [Project source](https://github.com/jorgetavares/zsort)
 

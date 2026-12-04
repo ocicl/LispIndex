@@ -198,6 +198,13 @@
 
 **Purpose:** AMQP 0.9.1 with RabbitMQ extensions in Common Lisp.
 
+**Why Use It:**
+- **AMQP 0.9.1**: Implements AMQP 0.9.1 with RabbitMQ extensions
+- **Frame Encoding**: Encodes method frames to bytes with `frame-encode`
+- **Frame Decoding**: Parses bytes with a callback-driven frame parser from `make-frame-parser`
+
+**Best For:** Talking to RabbitMQ or other AMQP 0.9.1 brokers from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/cl-rabbit/cl-amqp)
 
 **ocicl recipes:** [cl-amqp](https://github.com/ocicl/cl-amqp/blob/master/README.org)
@@ -212,6 +219,15 @@
 **System Name:** `cl-bunny`
 
 **Purpose:** AMQP client library for Common Lisp, compatible with RabbitMQ.
+
+**Why Use It:**
+- **RabbitMQ Client**: AMQP client for RabbitMQ
+- **Inspired By**: Based on IOLib and inspired by Ruby's bunny and Python's pika
+- **Macro API**: `with-connection` and `with-channel` wrap connections and channels, with `queue.declare` and `subscribe`
+
+**Best For:** Talking to RabbitMQ from Common Lisp.
+
+**Note:** Examples assume RabbitMQ on localhost with the `guest` user.
 
 **Upstream:** [Project source](https://github.com/cl-rabbit/cl-bunny)
 
@@ -248,6 +264,15 @@
 
 **Purpose:** RabbitMQ interface to Common Lisp.
 
+**Why Use It:**
+- **RabbitMQ Interface**: CFFI-based interface to the RabbitMQ client libraries
+- **Close to C API**: Interface designed to be fairly close to the native C API
+- **Examples**: `examples.lisp` shows simple usage
+
+**Best For:** Using RabbitMQ from Lisp with an API that mirrors the C client.
+
+**Note:** The underlying C API is in beta, so breaking changes may occur.
+
 **Upstream:** [Project source](https://github.com/lokedhs/cl-rabbit)
 
 **ocicl recipes:** [cl-rabbit](https://github.com/ocicl/cl-rabbit/blob/master/README.org)
@@ -275,6 +300,14 @@
 **System Name:** `zyre`
 
 **Purpose:** Zyre and ZeroMQ for Common Lisp. Zyre is for cluster messaging and LAN service discovery. Available in quicklisp (ql:quickload :zyre).
+
+**Why Use It:**
+- **Zyre Bindings**: Exposes a mostly complete interface to the Zyre clustering and service discovery library
+- **CZMQ Subset**: Also provides a partial interface to the CZMQ functions that Zyre depends on
+- **Fast Peer Detection**: Per the README, nodes join in under a second and crashed or rebooted nodes are detected within about 30 seconds
+- **Sample Application**: Includes a zpinger port in `zyre.lisp` that discovers peers, whispers, and shouts to a group
+
+**Best For:** Applications that need peer discovery plus reliable message passing and broadcasting between nodes on a network.
 
 **Upstream:** [Project source](https://github.com/jesseoff/cl-zyre)
 

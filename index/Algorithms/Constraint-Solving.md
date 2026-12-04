@@ -56,6 +56,13 @@
 
 **Purpose:** A Common Lisp implementation of Knuth's Algorithm X using the dancing links technique.
 
+**Why Use It:**
+- **Algorithm X**: Implements Knuth's Algorithm X using the dancing links technique
+- **Incidence Matrices**: Define the problem with `matrix-from-array` and name columns
+- **Solving**: `solve` finds solutions as lists of row indices
+
+**Best For:** Exact cover problems such as those from Knuth's Dancing Links paper.
+
 **Upstream:** [Project source](https://github.com/ralph-schleicher/rs-dlx)
 
 **ocicl recipes:** [rs-dlx](https://github.com/ocicl/rs-dlx/blob/master/README.org)

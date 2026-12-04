@@ -121,6 +121,14 @@
 
 **Purpose:** Stopclock is a library for measuring time using (stop)clocks.
 
+**Why Use It:**
+- **Controllable Clocks**: Create a clock, pause it and resume it
+- **Adjustable Speed**: Change a clock's speed and adjust its time at any moment
+- **Reverse Time**: A clock can run backwards, for example at twice the speed of an ordinary clock
+- **Copy Clock**: Includes clock copying, state and time queries
+
+**Best For:** Measuring time with clocks you can pause, rescale and rewind.
+
 **Upstream:** [Project source](https://github.com/Gleefre/stopclock/archive/refs/tags/v1.0.2.tar.gz)
 
 **ocicl recipes:** [stopclock](https://github.com/ocicl/stopclock/blob/master/README.org)

@@ -172,6 +172,16 @@
 
 **Purpose:** A cost-bounded Common Expression Language (CEL) compiler and evaluator for Common Lisp.
 
+**Why Use It:**
+- **CEL Evaluator**: Compiler and evaluator for the Common Expression Language
+- **Compile Once**: Compiles expressions once and checks declared variables and function overloads
+- **Cost Limit**: Evaluates against caller-owned bindings with a deterministic cost limit
+- **Built-in Library**: Includes strings, regular expressions, lists, sets, timestamps, durations, IP addresses, CIDRs and semantic versions
+
+**Best For:** Evaluating user-supplied CEL expressions under bounded cost.
+
+**Note:** Depends on cl-re2.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-cel)
 
 **ocicl recipes:** [cl-cel](https://github.com/ocicl/cl-cel/blob/main/README.org)

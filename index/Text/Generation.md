@@ -57,6 +57,15 @@
 
 **Purpose:** Lisp tracery implementation.
 
+**Why Use It:**
+- **Tracery In Lisp**: Implementation of tracery in Lisp
+- **Rule Files**: `load-grammar` reads a normal tracery JSON rule file
+- **Expansion**: `expand` expands text such as "#expand# this!"
+- **Multiple Grammars**: `with-grammar` selects which loaded grammar to use
+- **Function Modifiers**: Chain any Lisp function taking a string, for example `#test.string-upcase.reverse#`
+
+**Best For:** Generating text from tracery grammars in Lisp.
+
 **Upstream:** [Project source](https://github.com/compufox/textery)
 
 **ocicl recipes:** [textery](https://github.com/ocicl/textery/blob/master/README.org)

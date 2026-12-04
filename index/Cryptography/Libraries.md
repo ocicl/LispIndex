@@ -131,6 +131,16 @@
 
 **Purpose:** Common Lisp bindings for bitcoin-core/secp256k1.
 
+**Why Use It:**
+- **secp256k1 Bindings**: CFFI bindings to bitcoin-core/secp256k1 public-key cryptography
+- **Signatures**: Covers signatures and recoverable signatures
+- **Keys**: Public and secret key handling, plus serialization and parsing
+- **Conditions**: README documents error conditions
+
+**Best For:** Using secp256k1 signatures, as in Bitcoin and Ethereum, from Lisp.
+
+**Note:** Not on Quicklisp; some features such as recoverable signatures depend on how the C library was built.
+
 **Upstream:** [Project source](https://github.com/dvush/cl-secp256k1)
 
 **ocicl recipes:** [cl-secp256k1](https://github.com/ocicl/cl-secp256k1/blob/master/README.org)

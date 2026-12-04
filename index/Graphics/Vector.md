@@ -136,6 +136,15 @@
 
 **Purpose:** NanoVG bindings for Common Lisp.
 
+**Why Use It:**
+- **NanoVG Wrapper**: Thin wrapper over NanoVG for hardware-accelerated 2D drawing via OpenGL
+- **Two Packages**: `%nvg` holds all wrapped functions and `nvg` has minimally lispified wrappers and utilities
+- **Runnable Example**: Run the example with `(nanovg.example:run)`
+
+**Best For:** 2D vector drawing on OpenGL from Lisp.
+
+**Note:** Load with `nanovg-blob`; targets x86_64/i686 GNU/Linux, macOS or Windows.
+
 **Upstream:** [Project source](https://github.com/borodust/bodge-nanovg)
 
 **ocicl recipes:** [bodge-nanovg](https://github.com/ocicl/bodge-nanovg/blob/master/README.org)
@@ -150,6 +159,15 @@
 **System Name:** `pixman`
 
 **Purpose:** Common Lisp bindings for Pixman using CFFI.
+
+**Why Use It:**
+- **Pixman Wrapper**: CFFI wrapper for pixman, a low-level pixel manipulation library
+- **SDL2 Alternative**: Written as an alternative to SDL2 blitting
+- **Direct Pointers**: Uses CFFI pointers directly
+
+**Best For:** Low-level pixel operations on images.
+
+**Note:** Only part of the `pixman_image_*` API is implemented; needs the pixman shared object at runtime.
 
 **Upstream:** [Project source](https://github.com/ReinUsesLisp/cl-pixman)
 
@@ -179,6 +197,16 @@
 
 **Purpose:** Common Lisp binding to the RSVG Library for rendering SVGs onto Cairo surfaces (fork of cl-rsvg).
 
+**Why Use It:**
+- **SVG Rendering**: Renders SVG files and data onto Cairo surfaces
+- **High-Level Wrappers**: `draw-svg-file` and `draw-svg-data` are the highest-level wrappers
+- **Broad FFI**: FFI declarations for most non-deprecated librsvg functions, only some tested
+- **Cairo2 Fork**: Fork of cl-rsvg that uses cl-cairo2 instead of cl-cairo
+
+**Best For:** Drawing SVG images onto Cairo surfaces from Lisp.
+
+**Note:** Requires cffi, cl-cairo2, cl-gtk2, trivial-gray-streams and librsvg; tested against librsvg 2.34.1 with SBCL on Ubuntu.
+
 **Upstream:** [Project source](https://github.com/roerd/cl-rsvg2)
 
 **ocicl recipes:** [cl-rsvg2](https://github.com/ocicl/cl-rsvg2/blob/master/README.org)
@@ -192,6 +220,13 @@
 
 **Purpose:** A common lisp library to create flash files programmatically.
 
+**Why Use It:**
+- **Flash Generation**: Generates Flash files programmatically
+- **Flash 7**: Supports a large subset of the Flash 7.0 specification
+- **Demos**: Examples are in `./demos`, and torta is a larger program using it
+
+**Best For:** Producing Flash 7 files from Lisp code.
+
 **Upstream:** [Project source](https://github.com/sgarciac/gordon)
 
 **ocicl recipes:** [gordon](https://github.com/ocicl/gordon/blob/main/README.org)
@@ -204,6 +239,13 @@
 **System Name:** `nanovg-blob`
 
 **Purpose:** Precompiled NanoVG library binaries.
+
+**Why Use It:**
+- **Prebuilt Libraries**: ASDF system containing compiled loadable foreign libraries of nanovg for the `bodge-nanovg` wrapper
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+- **Simple Loading**: Load with `(ql:quickload :nanovg-blob)`
+
+**Best For:** Best for projects using `bodge-nanovg` that need nanovg binaries without compiling them.
 
 **Upstream:** [Project source](https://github.com/borodust/nanovg-blob)
 
@@ -219,6 +261,16 @@
 **System Name:** `trivial-svg`
 
 **Purpose:** Pure Lisp SVG renderer.
+
+**Why Use It:**
+- **SVG to PNG**: Renders SVG images to PNG using Vecto and zpb-ttf
+- **Pure Lisp**: Written purely in Common Lisp with no foreign dependency
+- **Single System**: One ASDF system defined in a single source file
+- **Fast Rendering**: README reports 168 32px icons parsed, rendered and saved in 0.116 seconds on SBCL
+
+**Best For:** Best for rasterizing SVG icons and images to PNG without foreign libraries.
+
+**Note:** README says the Quicklisp zpb-ttf was stale at the time and must be installed manually.
 
 **Upstream:** [Project source](https://github.com/calsys456/trivial-svg)
 

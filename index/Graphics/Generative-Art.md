@@ -79,6 +79,13 @@
 
 **Purpose:** A framework for creative coding, including visual design, interactive graphics, and game prototyping.
 
+**Why Use It:**
+- **Creative Coding**: Environment for electronic art, visual design, game prototyping and computer graphics
+- **Processing-Inspired**: Inspired by the Processing language
+- **Platform Reach**: Should be compatible with the implementations and operating systems cl-sdl2 runs on
+
+**Best For:** Making visual art and graphical prototypes in Common Lisp.
+
 **Upstream:** [Project source](https://github.com/vydd/sketch/archive/refs/tags/2023-11.tar.gz)
 
 **ocicl recipes:** [sketch](https://github.com/ocicl/sketch/blob/master/README.org)
@@ -93,6 +100,15 @@
 **System Name:** `weird`
 
 **Purpose:** Generative art in Common Lisp.
+
+**Why Use It:**
+- **Generative Art**: System for creating art with generative algorithms
+- **Vector Math**: 2D/3D vector mathematics via cl-veq
+- **Graph Structure**: Simple undirected graph called `weir`, manipulated directly or via alterations
+
+**Best For:** Best for the author's generative-art workflows.
+
+**Note:** The author says it will probably not be updated, pointing to auxin and cl-grph; it requires a specific cl-veq version.
 
 **Upstream:** [Project source](https://github.com/inconvergent/weird)
 

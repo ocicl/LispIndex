@@ -57,6 +57,14 @@
 
 **Purpose:** Easy modification of places with any given function.
 
+**Why Use It:**
+- **Place Updating**: `update` replaces the value at a place by applying a function to it
+- **Extra Arguments**: Additional arguments are passed to the function after the old value
+- **Partial Application**: Partial application lets the old value go in any argument position
+- **Complex Places**: Most useful when the place has complex structure
+
+**Best For:** Best for modifying nested places with a function without writing the place twice.
+
 **Upstream:** [Project source](https://github.com/cbaggers/trivial-update)
 
 **ocicl recipes:** [trivial-update](https://github.com/ocicl/trivial-update/blob/master/README.org)
@@ -72,6 +80,13 @@
 
 **Purpose:** A Common Lisp library that offers a way to handle associations between a place-holder (aka. variable) and a value.
 
+**Why Use It:**
+- **Place-Holders**: `place-holder` class represents a named variable
+- **Variable Bindings**: `variable-binding` class associates a place-holder with a value
+- **Companion Library**: README points to trivial-filter as an example application
+
+**Best For:** Best for code that needs simple associations between named place-holders and values.
+
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-variable-bindings)
 
 **ocicl recipes:** [trivial-variable-bindings](https://github.com/ocicl/trivial-variable-bindings/blob/master/README.org)
@@ -86,6 +101,13 @@
 **System Name:** `with-setf`
 
 **Purpose:** Macros for setting a place for the duration of a scope.
+
+**Why Use It:**
+- **Scoped Assignment**: `with-setf` sets a place for the duration of a scope, then restores the original value
+- **Unwind Safe**: Contains an implicit `unwind-protect` so the value is restored on non-local exit
+- **Multiple Places**: `with-setf*` sets several places at once
+
+**Best For:** Best for APIs built around mutating state, such as OpenGL contexts, where you want scope-based changes.
 
 **Upstream:** [Project source](https://github.com/cbaggers/with-setf)
 

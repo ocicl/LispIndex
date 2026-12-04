@@ -48,6 +48,14 @@
 
 **Purpose:** A queryable filesystem built on CL-Fuse.
 
+**Why Use It:**
+- **FUSE Filesystem**: Virtual filesystem implemented using FUSE in Common Lisp
+- **SQL As Directories**: Browse and modify SQL database tables as directories and files
+- **Query DSL**: Define file layouts with `on-read`, `on-write`, `on-remove` and `on-create-file` handlers
+- **Lisp Queries**: Queries can also be written in Common Lisp using forms like `mk-pair-generator`
+
+**Best For:** Exposing SQL database data through a POSIX filesystem interface.
+
 **Upstream:** [Project source](https://github.com/fb08af68/query-fs)
 
 **ocicl recipes:** [query-fs](https://github.com/ocicl/query-fs/blob/master/README.org)

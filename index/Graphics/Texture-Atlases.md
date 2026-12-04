@@ -60,6 +60,14 @@
 
 **Purpose:** Simple rectangle packing code, useful for creating textures for OpenGL.
 
+**Why Use It:**
+- **Rectangle Packing**: Packs a set of rectangles into a target square or rectangle
+- **Placement List**: `pack-rectangles` returns placements of the form `(x y orientation rectangle)`
+- **Tree Output**: `pack-rectangles-tree` returns a tree representation, mostly useful as an intermediate form
+- **Texture Packing**: Written to pack multiple graphics into an OpenGL texture
+
+**Best For:** Packing multiple images or rectangles into a single texture or area.
+
 **Upstream:** [Project source](https://github.com/woudshoo/rectangle-packing)
 
 **ocicl recipes:** [rectangle-packing](https://github.com/ocicl/rectangle-packing/blob/master/README.org)

@@ -79,6 +79,15 @@
 
 **Purpose:** A fast, multithreaded ascii art mandelbrot zoomer in common lisp.
 
+**Why Use It:**
+- **Realtime Zoomer**: A realtime ASCII Mandelbrot zoomer in Common Lisp for SBCL
+- **Multithreaded**: Spawns n threads per frame and joins them
+- **Typed Fast Paths**: README describes selective type declarations for raw speed on SBCL
+
+**Best For:** Exploring the Mandelbrot set in a terminal or studying SBCL performance tuning.
+
+**Note:** Targets SBCL.
+
 **Upstream:** [Project source](https://github.com/bonkzwonil/mandelascii)
 
 **ocicl recipes:** [mandelascii](https://github.com/ocicl/mandelascii/blob/main/README.org)

@@ -35,6 +35,15 @@
 
 **Purpose:** File locking on Windows for Common Lisp.
 
+**Why Use It:**
+- **Windows File Locking**: Locks a file using Windows system calls
+- **Scoped Locking**: `with-locked-file` takes `:direction` and `:shared` options
+- **Manual Locking**: `lock-file` returns a handle to pass to `unlock-handle`
+
+**Best For:** Best for coordinating file access on Windows from Lisp.
+
+**Note:** The lock is actually taken on a separate file with a `.lock` extension, and locking does not open the file.
+
 **Upstream:** [Project source](https://github.com/ruricolist/winlock)
 
 **ocicl recipes:** [winlock](https://github.com/ocicl/winlock/blob/master/README.org)

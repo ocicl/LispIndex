@@ -171,6 +171,14 @@
 
 **Purpose:** The Stump Window Manager.
 
+**Why Use It:**
+- **Lisp Window Manager**: Window manager written entirely in Common Lisp
+- **Keyboard Driven**: Relies entirely on the keyboard, with no buttons, icons, title bars or tool bars
+- **Customizable**: Designed to be highly customizable and hackable
+- **Broad Scope**: Described as the Emacs of window managers, not minimalist or narrow in scope
+
+**Best For:** Lisp users who want a keyboard-driven, hackable window manager.
+
 **Upstream:** [Project source](https://github.com/stumpwm/stumpwm)
 
 **ocicl recipes:** [stumpwm](https://github.com/ocicl/stumpwm/blob/master/README.org)

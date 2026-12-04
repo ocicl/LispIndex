@@ -150,6 +150,16 @@
 
 **Purpose:** CFFI interface to Kyoto Cabinet.
 
+**Why Use It:**
+- **Key-Value Access**: `dbm-put`, `dbm-get` and `dbm-remove` store, fetch and delete records
+- **Iteration**: `iter-open`, `iter-first` and `iter-next` walk over records
+- **Key Types**: Keys can be strings or integers, and values can be octet vectors
+- **Put Modes**: `dbm-put` takes a `:mode` such as `:keep` or `:replace`
+
+**Best For:** Using Kyoto Cabinet database files from Common Lisp.
+
+**Note:** Tests need Kyoto Cabinet, SBCL and Quicklisp; README advises running tests in their own process.
+
 **Upstream:** [Project source](https://github.com/kraison/cl-kyoto-cabinet)
 
 **ocicl recipes:** [cl-kyoto-cabinet](https://github.com/ocicl/cl-kyoto-cabinet/blob/master/README.org)
@@ -162,6 +172,17 @@
 **System Name:** `cl-sophia`
 
 **Purpose:** Common Lisp high-level API for Sophia key-value storage.
+
+**Why Use It:**
+- **Key-Value Access**: `($ key)` reads and `(setf ($ key) value)` writes entries inside `with-database`
+- **Delete by Nil**: Setting a key to `nil` deletes it
+- **Transactions**: `with-transaction` groups writes and rolls back on error
+- **Nested Transactions**: Transactions can be nested
+- **Comparators**: Databases can use options such as `:comparator :u32`
+
+**Best For:** Using the Sophia key-value store from Lisp with a high-level API.
+
+**Note:** libsophia must be built and installed first.
 
 **Upstream:** [Project source](https://github.com/multimethod/cl-sophia)
 
@@ -189,6 +210,13 @@
 
 **Purpose:** A Redis-like key-value database in Common Lisp with multiple storage backends.
 
+**Why Use It:**
+- **Redis-Like Store**: A key-value database with strings, lists, sets, hashes and sorted sets
+- **Pluggable Backends**: A generic core interface with file-based (B+tree) and in-memory backends
+- **Redis-Style Operations**: Functions such as `conskivi-put`, `conskivi-sadd`, `conskivi-hset` and `conskivi-zadd`
+
+**Best For:** Lisp programs wanting an embedded Redis-style key-value database with file or in-memory storage.
+
 **Upstream:** [Project source](https://github.com/turtle-bazon/conskivi)
 
 **ocicl recipes:** [conskivi](https://github.com/ocicl/conskivi/blob/main/README.org)
@@ -204,6 +232,12 @@
 
 **Purpose:** LevelDB bindings for Common Lisp.
 
+**Why Use It:**
+- **LevelDB Bindings**: Bindings to LevelDB for Common Lisp
+- **Dependencies**: Depends on CFFI, Babel and Trivial-Garbage
+
+**Best For:** Using LevelDB as a key-value store from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/death/leveldb)
 
 **ocicl recipes:** [leveldb](https://github.com/ocicl/leveldb/blob/master/README.org)
@@ -216,6 +250,16 @@
 **System Name:** `treedb`
 
 **Purpose:** A hierarchical key-value-database for common lisp.
+
+**Why Use It:**
+- **Hierarchical Keys**: In-memory database whose keys are paths like a file system or registry
+- **Tree Inspection**: Includes tree inspection
+- **Export**: Exports to alists and JSON
+- **Alist Backed**: Implemented in alists
+
+**Best For:** Holding configuration-like values under hierarchical keys in memory.
+
+**Note:** Persistence, serialization and tree queries are only planned.
 
 **Upstream:** [Project source](https://github.com/chfin/treedb)
 

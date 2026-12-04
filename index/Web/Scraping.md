@@ -50,6 +50,12 @@
 
 **Purpose:** The web scraping framework for writing crawlers in Common Lisp.
 
+**Why Use It:**
+- **Scraping Framework**: Web scraping framework for writing crawlers in Common Lisp
+- **Fetch And Parse**: Builds on dexador, plump and lquery for fetching and parsing pages
+
+**Best For:** Writing web crawlers in Common Lisp.
+
 **Upstream:** [Project source](https://github.com/40ants/scrapycl)
 
 **ocicl recipes:** [scrapycl](https://github.com/ocicl/scrapycl/blob/master/README.org)
@@ -64,6 +70,15 @@
 **System Name:** `stepster`
 
 **Purpose:** Web scraping library.
+
+**Why Use It:**
+- **Page Parsing**: Parse a page from a URI and collect elements such as divs or links
+- **Filtering**: Collect with `:test` filters, for example by attribute or same domain
+- **Extractors**: Functions for URLs, input names, JS sources and forms
+- **Downloads**: Download files, pages and all images from a page
+- **JSON Lookup**: `ss:jfinder` finds values in JSON by full or partial path
+
+**Best For:** Scraping links, forms and other data from web pages and JSON.
 
 **Upstream:** [Project source](https://github.com/walpurgisnatch/stepster)
 

@@ -163,6 +163,14 @@
 
 **Purpose:** Common Lisp implementation of RFC 4122 -- not unlike UUID.
 
+**Why Use It:**
+- **UUID Generation**: Generates UUIDs as described by RFC 4122
+- **Known Platforms**: README reports it compiling on SBCL, CLISP and LispWorks
+
+**Best For:** Best for generating RFC 4122 UUIDs in Common Lisp.
+
+**Note:** Compatibility notes in the README date from 2011.
+
 **Upstream:** [Project source](https://github.com/mon-key/unicly)
 
 **ocicl recipes:** [unicly](https://github.com/ocicl/unicly/blob/master/README.org)

@@ -33,6 +33,15 @@
 
 **Purpose:** COSE_Sign1 implementation (Ed25519/ECDSA) for Common Lisp.
 
+**Why Use It:**
+- **COSE_Sign1**: Implements a small subset of COSE: COSE_Sign1 messages with ES256
+- **Verification**: `cose:verify1` returns the embedded or supplied detached payload
+- **JWK Keys**: `cose:p256-jwk->public-key` builds a P-256 key from x and y coordinate bytes
+
+**Best For:** Verifying ES256 COSE_Sign1 messages from Lisp.
+
+**Note:** Depends on cbor and ironclad.
+
 **Upstream:** [Project source](https://github.com/nathanvy/cose-sign1)
 
 **ocicl recipes:** [cose-sign1](https://github.com/ocicl/cose-sign1/blob/main/README.org)

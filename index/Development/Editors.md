@@ -270,6 +270,14 @@
 
 **Purpose:** A library for autoloading similar to Emacs autoload.
 
+**Why Use It:**
+- **Emacs-style Autoload**: Loads ASDF systems on demand, like Emacs autoload
+- **Smaller Deployments**: Optional parts of a large system can be left unloaded, cutting deployment size and compile time
+- **Loaddefs Generation**: ASDF integration can automatically generate loaddefs
+- **Origin**: Factored out of PAX
+
+**Best For:** Large systems with optional parts that should load only when used.
+
 **Upstream:** [Project source](https://github.com/melisgl/autoload)
 
 **ocicl recipes:** [autoload](https://github.com/ocicl/autoload/blob/main/README.org)
@@ -298,6 +306,15 @@
 
 **Purpose:** A generic purpose projectional editor.
 
+**Why Use It:**
+- **Projectional Editor**: General purpose projectional editor for presenting and editing arbitrary domains such as word processing, spreadsheets, programming languages and graphs
+- **Domain Data Structures**: Edited data is kept in natural, domain-specific data structures rather than a flat string of characters
+- **Multiple Projections**: The same data can have several simultaneous notations, textual or graphical, potentially all editable
+
+**Best For:** Best for studying the original Common Lisp implementation of a projectional editor.
+
+**Note:** Archived and no longer maintained; this is the original implementation kept for historical reference.
+
 **Upstream:** [Project source](https://github.com/projectured/projectured)
 
 **ocicl recipes:** [projectured](https://github.com/ocicl/projectured/blob/master/README.org)
@@ -310,6 +327,13 @@
 **System Name:** `trivial-ed-functions`
 
 **Purpose:** A compatibility layer for ed hook extensions of various Common Lisp implementations.
+
+**Why Use It:**
+- **ED Hook Compatibility**: Compatibility layer for the `ED` hook extensions of various implementations
+- **Hook List**: `*ed-functions*` holds functions called in order by `cl:ed` until one returns non-nil
+- **Feature Flag**: `:ed-functions` is in `*features*` if the implementation supports it
+
+**Best For:** Customizing what `cl:ed` does in a portable way.
 
 **Upstream:** [Project source](https://github.com/yitzchak/trivial-ed-functions)
 

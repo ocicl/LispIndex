@@ -170,6 +170,15 @@
 
 **Purpose:** Server Side Events (SSE) support/demo in Common Lisp.
 
+**Why Use It:**
+- **Server Push**: `server.lisp` sends events according to the SSE protocol
+- **Client Receive**: `client.lisp` lets Lisp services receive SSE pushes
+- **Browser Demo**: Small demo you can try with a browser
+
+**Best For:** Sending or receiving Server-Sent Events from Common Lisp services.
+
+**Note:** Partial implementation of the protocol; the server module requires an event name that the spec treats as optional.
+
 **Upstream:** [Project source](https://github.com/dtenny/cl-sse)
 
 **ocicl recipes:** [cl-sse](https://github.com/ocicl/cl-sse/blob/master/README.org)

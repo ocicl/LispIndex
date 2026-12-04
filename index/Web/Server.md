@@ -212,6 +212,15 @@
 
 **Purpose:** AllegroServe, a web server written in Common Lisp.
 
+**Why Use It:**
+- **AllegroServe Port**: Provides the functionality of Franz's AllegroServe web server on other Lisp implementations
+- **Compatibility Layer**: Includes `acl-compat`, a partial implementation of Allegro CL sockets, multiprocessing and extended packages, loadable separately
+- **SBCL Build**: The fork was corrected so that it builds on SBCL
+
+**Best For:** Running or porting AllegroServe-based code on non-Allegro implementations.
+
+**Note:** The maintainer says not all tests pass and serious bugs remain.
+
 **Upstream:** [Project source](https://github.com/sharplispers/portableaserve)
 
 **ocicl recipes:** [aserve](https://github.com/ocicl/aserve/blob/master/README.org)
@@ -225,6 +234,15 @@
 
 **Purpose:** A Generic Version of SB-FastCGI, runs on mostly Common Lisp implementations.
 
+**Why Use It:**
+- **FastCGI Server**: Generic version of SB-FastCGI with the same API
+- **Implementations**: Supports SBCL, CMUCL, CLISP, Clozure CL, LispWorks and ECL
+- **Dependencies**: Depends on cffi and usocket
+
+**Best For:** Serving FastCGI applications from non-SBCL implementations.
+
+**Note:** No unix-domain socket or multithreaded server; the README recommends SB-FastCGI on SBCL.
+
 **Upstream:** [Project source](https://github.com/KDr2/cl-fastcgi)
 
 **ocicl recipes:** [cl-fastcgi](https://github.com/ocicl/cl-fastcgi/blob/master/README.org)
@@ -237,6 +255,13 @@
 **System Names:** `hunchentoot-recycling-taskmaster`, `hunchentoot-atomic-op-taskmaster`
 
 **Purpose:** Improved multithreading taskmasters for Hunchentoot that recycle threads.
+
+**Why Use It:**
+- **Thread Pooling**: A Hunchentoot taskmaster that uses thread pooling to improve connection establishment efficiency
+- **Flexible Thread Count**: Supports flexible thread count adjustment
+- **Non-Keep-Alive Workloads**: README says it may be useful if your workload does not use keep-alive connections
+
+**Best For:** Hunchentoot servers handling many short connections without keep-alive.
 
 **Upstream:** [Project source](https://github.com/y2q-actionman/hunchentoot-recycling-taskmaster)
 
@@ -266,6 +291,15 @@
 
 **Purpose:** A Common Lisp HTTP Server.
 
+**Why Use It:**
+- **Minimal Server**: Minimal standalone HTTP server
+- **Handler Plugins**: Configured with plugins or handlers, including a builtin status handler
+- **Bundled Handlers**: Comes with static resource, favicon and redirect handlers
+- **Custom Handlers**: You can write and install your own handlers
+- **HTTPS**: Supports HTTPS on LispWorks
+
+**Best For:** Embedding a small HTTP server in a Lisp program.
+
 **Upstream:** [Project source](https://github.com/svenvc/s-http-server)
 
 **ocicl recipes:** [s-http-server](https://github.com/ocicl/s-http-server/blob/master/README.org)
@@ -281,6 +315,14 @@
 
 **Purpose:** FastCGI low-level API and WSGI-Style API for SBCL.
 
+**Why Use It:**
+- **FastCGI Toolkit**: FastCGI API toolkit for SBCL
+- **Layered API**: Low-level APIs like the C FastCGI API, fcgi-server implementations, and a high-level WSGI-style interface
+
+**Best For:** Serving SBCL web applications through FastCGI.
+
+**Note:** Requires SBCL and libfcgi shared object; CL-FastCGI is suggested for other implementations.
+
 **Upstream:** [Project source](https://github.com/KDr2/sb-fastcgi)
 
 **ocicl recipes:** [sb-fastcgi](https://github.com/ocicl/sb-fastcgi/blob/master/README.org)
@@ -295,6 +337,15 @@
 **System Name:** `teepeedee2`
 
 **Purpose:** Fast webserver for dynamic pages.
+
+**Why Use It:**
+- **Web Framework**: Web application framework for dynamic webpages
+- **Speed Goal**: Its stated goal is to be fast
+- **Quickstart Script**: Run `quickstart.lisp` in SBCL to fetch dependencies
+
+**Best For:** Building dynamic web pages on Linux with SBCL.
+
+**Note:** Works only on Linux; the quickstart disables GPG signature checking when downloading packages.
 
 **Upstream:** [Project source](https://github.com/vii/teepeedee2)
 

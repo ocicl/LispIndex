@@ -83,6 +83,16 @@
 
 **Purpose:** A Common Lisp library for running search queries against s-expressions.
 
+**Why Use It:**
+- **S-Expression Queries**: Runs search queries against s-expressions to match the parts you need
+- **Finds All Matches**: Finds all instances of a match, as XPath does
+- **XML-Agnostic**: Works independently of the XML generation system in use
+- **Lazy Lists**: Uses the Heresy lazy list library
+
+**Best For:** Digging through nested s-expression or XML-like structures without writing nests of list operations.
+
+**Note:** README says it lacks the full expressive power of XPath.
+
 **Upstream:** [Project source](https://github.com/svetlyak40wt/cl-spath)
 
 **ocicl recipes:** [cl-spath](https://github.com/ocicl/cl-spath/blob/master/README.org)
@@ -95,6 +105,14 @@
 **System Name:** `safe-read`
 
 **Purpose:** A variant of READ secure against internbombing, excessive input and macro characters.
+
+**Why Use It:**
+- **Untrusted Input**: Wraps the standard Lisp reader so it can read input from untrusted sources such as sockets
+- **Internbomb Protection**: Secure against internbombing, where READ interns every unknown symbol
+- **Size Limits**: Protects against excessive input that causes out of memory errors
+- **Macro Characters**: Protects against reader macro characters
+
+**Best For:** Reading S-expressions from network peers, such as in an S-expression based protocol.
 
 **Upstream:** [Project source](https://github.com/phoe/safe-read)
 

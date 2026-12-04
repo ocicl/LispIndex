@@ -110,6 +110,15 @@
 
 **Purpose:** Unix domain sockets for Common Lisp.
 
+**Why Use It:**
+- **Unix Domain Sockets**: FFI-based Unix socket support for implementations without built-in support
+- **Stability First**: Prioritizes stability over performance
+- **Interruptible IO**: Interruptible IO is currently supported only on LispWorks, using its native socket stack
+
+**Best For:** Communicating over Unix domain sockets from Lisp.
+
+**Note:** `stream-read-sequence` is not implemented.
+
 **Upstream:** [Project source](https://github.com/tdrhq/cl-unix-sockets)
 
 **ocicl recipes:** [cl-unix-sockets](https://github.com/ocicl/cl-unix-sockets/blob/master/README.org)
@@ -124,6 +133,13 @@
 **System Name:** `trivial-sockets`
 
 **Purpose:** A trivial networking library for undemanding Internet applications.
+
+**Why Use It:**
+- **Client Streams**: `open-stream` connects to a host and port and returns a stream
+- **Server Helper**: `with-server` and `accept-connection` handle incoming connections
+- **Simple Scope**: Aimed at undemanding Internet applications
+
+**Best For:** Best for simple TCP client and server programs that need only basic networking.
 
 **Upstream:** [Project source](https://github.com/usocket/trivial-sockets)
 

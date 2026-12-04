@@ -73,6 +73,14 @@
 
 **Purpose:** Vantage point trees for Common Lisp.
 
+**Why Use It:**
+- **Vantage Point Trees**: Implements the vantage point tree data structure
+- **Near Neighbors**: Fixed-radius near neighbor searches in a metric space
+- **Custom Metric**: `make-vp-tree` takes your points and a distance function
+- **Search Speed**: O(log N) in the best case per the README
+
+**Best For:** Best for radius searches over points in any metric space.
+
 **Upstream:** [Project source](https://github.com/shamazmazum/vp-trees)
 
 **ocicl recipes:** [vp-trees](https://github.com/ocicl/vp-trees/blob/master/README.org)

@@ -272,6 +272,14 @@
 
 **Purpose:** .NET interop library for Common Lisp.
 
+**Why Use It:**
+- **.NET Core Interop**: Reborn RDNZL on .NET Core without any C++ code
+- **Cross-platform**: Documents a status table for Windows, Linux and macOS across SBCL, CCL and ECL
+
+**Best For:** Calling .NET libraries from Common Lisp.
+
+**Note:** Support varies by implementation and platform; see the README status table.
+
 **Upstream:** [Project source](https://github.com/Lovesan/bike)
 
 **ocicl recipes:** [bike](https://github.com/ocicl/bike/blob/master/README.org)
@@ -300,6 +308,14 @@
 
 **Purpose:** Essential libc bindings for Common Lisp.
 
+**Why Use It:**
+- **libc Bindings**: Bindings to a number of frequently used libc functions
+- **Single Package**: All wrapped functions are in the `%libc.es` package
+
+**Best For:** Calling common libc functions from bodge libraries.
+
+**Note:** Targets x86_64/i686 GNU/Linux, macOS or Windows.
+
 **Upstream:** [Project source](https://github.com/borodust/bodge-libc-essentials)
 
 **ocicl recipes:** [bodge-libc-essentials](https://github.com/ocicl/bodge-libc-essentials/blob/master/README.org)
@@ -314,6 +330,16 @@
 **System Names:** `cl-win32-types`, `cl-win32-types/benchmarks`
 
 **Purpose:** Common Lisp definitions for Win32 types.
+
+**Why Use It:**
+- **Type Definitions**: 45 CFFI type definitions for the Windows C API such as `DWORD`, `HANDLE` and `BOOL`
+- **Lisp Naming**: Lowercase names, with a `win-` prefix where they clash with CL symbols, such as `win-char`
+- **Platform Checks**: Compile-time checks for 32-bit and 64-bit pointer-sized types
+- **Tests and Benchmarks**: FiveAM unit tests and benchmark suite as separate systems
+
+**Best For:** Writing CFFI code against the Windows API with shared type definitions.
+
+**Note:** Built for SBCL on Windows.
 
 **Upstream:** [Project source](https://github.com/ItsMeForLua/cl-win32-types)
 

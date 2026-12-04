@@ -85,6 +85,16 @@
 
 **Purpose:** Monadic parser combinator library.
 
+**Why Use It:**
+- **Monadic Combinators**: Monadic parser combinator library where small parsers compose together
+- **Simple Interface**: Designed as a simple interface for public consumption, avoiding heavy macro use
+- **Error Recovery**: Targets user-facing compilers and interpreters that recover from or give insight about parser errors
+- **Single Dependency**: Depends only on Alexandria
+
+**Best For:** Best for parsing character-based languages in compilers or interpreters where good parser errors matter.
+
+**Note:** Does not target performance-intensive or byte-based decoders.
+
 **Upstream:** [Project source](https://git.sr.ht/~shunter/parsnip)
 
 **ocicl recipes:** [parsnip](https://github.com/ocicl/parsnip/blob/master/README.org)
@@ -147,6 +157,16 @@
 
 **Purpose:** Simple parser combinators for Common Lisp.
 
+**Why Use It:**
+- **Parser Combinators**: Concise parser combinator library in the style of Haskell's `parsec` and Rust's `nom`
+- **Format Subsystems**: Includes independent subsystems `parcom/json`, `parcom/toml`, `parcom/xml`, `parcom/datetime` and `parcom/email`
+- **No Dependencies**: `parcom` and its child systems have no dependencies
+- **Zero Copy**: Extracted substrings of the original input are not reallocated
+
+**Best For:** Best for writing string parsers in Common Lisp or reading JSON, TOML, XML, datetime and email formats.
+
+**Note:** Operates strictly on strings, not streamed byte data.
+
 **Upstream:** [Project source](https://github.com/fosskers/parcom)
 
 **ocicl recipes:** [parcom](https://github.com/ocicl/parcom/blob/master/README.org)
@@ -161,6 +181,13 @@
 **System Name:** `parse`
 
 **Purpose:** Monadic parsing for Common Lisp.
+
+**Why Use It:**
+- **Parsec-Inspired**: Token parsing library based on Haskell's Parsec, using macros to be more accessible to Lisp
+- **Parsing Style**: Top-down, recursive-descent, backtracking LL(k), combinatory and monadic
+- **Token Function Input**: `parse` takes a zero-arity next-token function returning a token class and optional value
+
+**Best For:** Best for building parsers over a stream of tokens with Parsec-style combinators.
 
 **Upstream:** [Project source](https://github.com/massung/parse)
 
@@ -177,6 +204,16 @@
 
 **Purpose:** A monadic parser combinator library for Common Lisp.
 
+**Why Use It:**
+- **Parser Combinators**: Parser combinator library for Common Lisp inspired by SMUG
+- **Do-Style Syntax**: `parser` and `defparser` forms give syntax familiar to users of Haskell's do notation
+- **Extensible Input**: `next` is defined for lists and strings by default and can be extended to other inputs
+- **No Monad Knowledge Needed**: You only need to know what parsers are, how to combine them, and the `parser` syntax
+
+**Best For:** Best for writing monadic-style parsers in Common Lisp.
+
+**Note:** Parsers return a list of `parser-pair` structs, each pairing a parse with the remaining input.
+
 **Upstream:** [Project source](https://github.com/VincentToups/parseltongue)
 
 **ocicl recipes:** [parseltongue](https://github.com/ocicl/parseltongue/blob/master/README.org)
@@ -192,6 +229,16 @@
 
 **Purpose:** A parser combinator framework for Common Lisp with an optimizing compiler that compiles parsers into efficient Lisp functions.
 
+**Why Use It:**
+- **Optimizing Compiler**: Parser combinator framework that compiles parser definitions to Lisp code specialized for the input type
+- **Compile-Time Analysis**: Automatic inlining, CSE optimization and Trie jump table generation
+- **Flexible Rules**: Supports context-sensitive rules, right-recursion, higher-order parsers and runtime parser selection
+- **Worked Examples**: Example parsers include a JSON parser in roughly 100 lines and a YAML 1.2 parser
+
+**Best For:** Best for building efficient parsers in Common Lisp using combinators.
+
+**Note:** Developed mainly for the author's own projects, with no guarantee of API or implementation stability.
+
 **Upstream:** [Project source](https://github.com/bohonghuang/parsonic)
 
 **ocicl recipes:** [parsonic](https://github.com/ocicl/parsonic/blob/main/README.org)
@@ -206,6 +253,15 @@
 **System Name:** `smug`
 
 **Purpose:** Super Monadic Über Go-into : parser combinators for Common Lisp.
+
+**Why Use It:**
+- **Monadic Parsers**: Parses text using monadic parser combinators
+- **First-Class Parsers**: Parsers are first class values written in basic Lisp
+- **Infinite Look-Ahead**: Supports non-deterministic infinite look-ahead
+- **Extensible Input**: Input protocol is extensible to strings, streams, lists and more
+- **Tutorial**: Comes with an in-depth tutorial requiring no previous experience
+
+**Best For:** Building quick, extensible recursive descent parsers without special syntax or heavy macros.
 
 **Upstream:** [Project source](https://github.com/drewc/smug)
 

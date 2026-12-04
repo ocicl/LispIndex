@@ -99,6 +99,17 @@
 
 **Purpose:** A Common Lisp library to interact with Chrome using the Developer Tools Protocol.
 
+**Why Use It:**
+- **Chrome DevTools Protocol**: Client for CDP, auto-generated from the official protocol specification
+- **Full Coverage**: Covers all 54 CDP domains
+- **Sync and Async**: Commands can be sent synchronously or asynchronously
+- **Events**: `add-event-handler`, `wait-for-event` and `collecting-events` handle browser events
+- **Lisp Names**: `Page.navigate` becomes `cdp/page:navigate`
+
+**Best For:** Driving Chrome from Lisp for automation and inspection.
+
+**Note:** Early alpha; the WebSocket transport needs `websocket-driver` or an equivalent chosen at load time.
+
 **Upstream:** [Project source](https://github.com/SkyWriter/cl-cdp)
 
 **ocicl recipes:** [cl-cdp](https://github.com/ocicl/cl-cdp/blob/main/README.org)
@@ -113,6 +124,13 @@
 **System Name:** `cl-webview`
 
 **Purpose:** A set of CFFI bindings for webview.
+
+**Why Use It:**
+- **webview Bindings**: CFFI bindings to the tiny cross-platform webview library
+- **Native Window**: `with-webview` opens a window you can fill with HTML via `webview-set-html`
+- **CLOG Example**: README shows combining it with CLOG
+
+**Best For:** Building desktop GUIs that display web content from Lisp.
 
 **Upstream:** [Project source](https://github.com/li-yiyang/cl-webview)
 

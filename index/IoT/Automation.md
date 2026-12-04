@@ -84,6 +84,16 @@
 
 **Purpose:** A Common Lisp library for interfacing with PJLink enabled devices.
 
+**Why Use It:**
+- **PJLink Support**: Interfaces with PJLink standard compliant projectors over TCP/IP, implementing class 1 and class 2
+- **Projector Control**: Query and set power, input, audio-video mute, and query error status and lamp information
+- **Class 2 Features**: LAN projector discovery, status notifications, resolution query, microphone and speaker control, and freeze control
+- **Simple Calls**: Functions such as `get-power-status` take the projector IP address
+
+**Best For:** Best for controlling and monitoring network projectors from Common Lisp.
+
+**Note:** Depends on alexandria, bordeaux-threads, ip-interfaces, md5, split-sequence and trivial-garbage.
+
 **Upstream:** [Project source](https://github.com/Zulu-Inuoe/pjlink)
 
 **ocicl recipes:** [pjlink](https://github.com/ocicl/pjlink/blob/master/README.org)

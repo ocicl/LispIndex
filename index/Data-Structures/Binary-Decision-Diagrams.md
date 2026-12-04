@@ -34,6 +34,16 @@
 
 **Purpose:** Binary and zero-suppressed decision diagrams.
 
+**Why Use It:**
+- **Decision Diagrams**: Implements ordered binary decision diagrams (BDD) and zero-suppressed BDDs (ZDD)
+- **Functional Style**: Functional implementation with pattern matching
+- **GC-Aware**: Uses a weak hash table for moderate memory usage
+- **Structure-Based**: Built on structures and described as moderately fast
+
+**Best For:** Best for experimenting with BDD and ZDD manipulation of boolean functions and sets.
+
+**Note:** The README lists extensions such as ADD and speed improvements as TODOs.
+
 **Upstream:** [Project source](https://github.com/guicho271828/trivialib.bdd)
 
 **ocicl recipes:** [trivialib.bdd](https://github.com/ocicl/trivialib.bdd/blob/master/README.org)

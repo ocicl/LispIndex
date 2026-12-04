@@ -82,6 +82,15 @@
 
 **Purpose:** OpenAL audio bindings for Common Lisp.
 
+**Why Use It:**
+- **OpenAL Wrapper**: Thin wrapper over the OpenAL cross-platform 3D audio API
+- **Packages**: Wrapped functions are in the `%alc` and `%al` packages
+- **Runnable Example**: Run the example with `(openal.example:run)`
+
+**Best For:** 3D audio output in the bodge ecosystem.
+
+**Note:** Load with `openal-blob`; targets x86_64/i686 GNU/Linux, macOS or Windows.
+
 **Upstream:** [Project source](https://github.com/borodust/bodge-openal)
 
 **ocicl recipes:** [bodge-openal](https://github.com/ocicl/bodge-openal/blob/master/README.org)
@@ -94,6 +103,15 @@
 **System Name:** `bodge-sndfile`
 
 **Purpose:** Libsndfile bindings for Common Lisp audio file I/O.
+
+**Why Use It:**
+- **libsndfile Wrapper**: Thin wrapper over libsndfile for reading and writing sampled sound files
+- **Two Packages**: `%sf` holds wrapped functions and `sf` has more lispified functionality
+- **Examples**: Examples print metadata and decode samples from an .ogg file
+
+**Best For:** Reading and writing audio files from Lisp through libsndfile.
+
+**Note:** Load with `sndfile-blob`; targets x86_64/i686 GNU/Linux, macOS or Windows.
 
 **Upstream:** [Project source](https://github.com/borodust/bodge-sndfile)
 
@@ -108,6 +126,15 @@
 
 **Purpose:** Common Lisp bindings to portaudio library.
 
+**Why Use It:**
+- **PortAudio Bindings**: Bindings to the free, cross-platform PortAudio audio I/O library
+- **Tested Platforms**: Tested on Linux, Windows and Mac OS X with SBCL
+- **Echo Test**: Includes a read-write echo test
+
+**Best For:** Audio input and output from Lisp.
+
+**Note:** Depends on cffi and ffa.
+
 **Upstream:** [Project source](https://github.com/filonenko-mikhail/cl-portaudio)
 
 **ocicl recipes:** [cl-portaudio](https://github.com/ocicl/cl-portaudio/blob/master/README.org)
@@ -121,6 +148,13 @@
 
 **Purpose:** Foreign library collection for bodge-openal.
 
+**Why Use It:**
+- **Prebuilt Libraries**: ASDF system containing compiled loadable foreign libraries of OpenAL Soft for the `bodge-openal` wrapper
+- **Platforms**: Includes `x86_64` and `i686` builds for GNU/Linux, macOS and Windows
+- **Simple Loading**: Load with `(ql:quickload :openal-blob)`
+
+**Best For:** Best for projects using `bodge-openal` that need OpenAL Soft binaries without compiling them.
+
 **Upstream:** [Project source](https://github.com/borodust/openal-blob)
 
 **ocicl recipes:** [openal-blob](https://github.com/ocicl/openal-blob/blob/master/README.org)
@@ -133,6 +167,13 @@
 **System Name:** `sndfile-blob`
 
 **Purpose:** Foreign library collection for bodge-sndfile.
+
+**Why Use It:**
+- **Bundled Libraries**: ASDF system containing compiled loadable foreign libraries for the bodge-sndfile wrapper
+- **libsndfile Builds**: Includes x86_64 and i686 versions of libsndfile
+- **Three Platforms**: Covers GNU/Linux, macOS and Windows
+
+**Best For:** Projects using bodge-sndfile that need prebuilt libsndfile binaries.
 
 **Upstream:** [Project source](https://github.com/borodust/sndfile-blob)
 

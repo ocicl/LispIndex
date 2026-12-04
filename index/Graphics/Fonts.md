@@ -234,6 +234,15 @@
 
 **Purpose:** OpenType font shaping for Indic scripts, with GSUB and GPOS table parsing and positioned glyph output.
 
+**Why Use It:**
+- **Indic Shaping**: Shapes Devanagari, Bengali, Tamil, Telugu and Gujarati text
+- **GSUB and GPOS**: Includes a reader for the OpenType GSUB and GPOS tables
+- **Positioned Glyphs**: `shape` returns glyph ids with cluster, advance and offset in font units
+- **HarfBuzz Reference**: Its test suite checks output against HarfBuzz glyph for glyph and position for position
+- **Font File Only**: A Lisp program needs only the font file to set these scripts
+
+**Best For:** Lisp programs that render Indic scripts and need correct glyph selection and positioning.
+
 **Upstream:** [Project source](https://github.com/genworks/akshara)
 
 **ocicl recipes:** [akshara](https://github.com/ocicl/akshara/blob/main/README.org)
@@ -249,6 +258,14 @@
 
 **Purpose:** SDL2_ttf font rendering integration for CEPL.
 
+**Why Use It:**
+- **Text to Texture**: `text-to-tex` renders a string with a font and color into a CEPL texture
+- **Font Scope**: `with-font` opens a font for the scope of its body
+- **Safe Init**: `init` initializes sdl2-ttf only if needed and checks that CEPL is initialized
+- **Safe Quit**: `quit` shuts sdl2-ttf down only if it was initialized
+
+**Best For:** Drawing text into CEPL textures with sdl2-ttf.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.sdl2-ttf)
 
 **ocicl recipes:** [cepl.sdl2-ttf](https://github.com/ocicl/cepl.sdl2-ttf/blob/master/README.org)
@@ -261,6 +278,14 @@
 **System Name:** `truetype-clx`
 
 **Purpose:** Clx-truetype minus the clx, just outputs 2d arrays of alpha values from 0-255.
+
+**Why Use It:**
+- **Alpha Arrays**: Outputs 2D arrays of alpha values with metrics for TrueType text
+- **No CLX**: It is clx-truetype without the CLX dependency
+- **Glyph Output**: `text-pixarray` renders a single character with no padding
+- **Line Output**: `text-line-pixarray` renders strings with line height padding
+
+**Best For:** Best for rasterizing TrueType text into pixel arrays without needing an X11 connection.
 
 **Upstream:** [Project source](https://github.com/JMC-design/truetype-clx)
 

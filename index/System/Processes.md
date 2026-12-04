@@ -226,6 +226,15 @@
 
 **Purpose:** Running external programs from Common Lisp.
 
+**Why Use It:**
+- **Forking Control**: Sub-programs launch in a separate shell, avoiding forking the Lisp image
+- **Output Handling**: Stream, filter or collect output, with stdout and stderr distinguishable
+- **Exit Codes**: Returns the exit code of the program
+- **Graceful Interruption**: After an interrupt you can `:continue` the program or `:q` to terminate it
+- **Multithreading**: Can safely launch multiple programs from multiple threads
+
+**Best For:** Running external programs from Lisp, especially in large-memory or multithreaded images.
+
 **Upstream:** [Project source](https://github.com/jaredcdavis/shellpool)
 
 **ocicl recipes:** [shellpool](https://github.com/ocicl/shellpool/blob/master/README.org)
@@ -240,6 +249,13 @@
 **System Name:** `trivial-dump-core`
 
 **Purpose:** Trivial-dump-core is a small wrapper that provides a common interface between Lisp implementations for the creation of Lisp cores and executables.
+
+**Why Use It:**
+- **Image Dumping**: Common interface for creating Lisp image files across implementations
+- **Three Functions**: `dump-image`, `dump-image-init` and `save-executable`
+- **Implementations**: Supports SBCL, Clozure CL and CLISP
+
+**Best For:** Saving images and executables portably across SBCL, Clozure CL and CLISP.
 
 **Upstream:** [Project source](https://github.com/rolpereira/trivial-dump-core)
 

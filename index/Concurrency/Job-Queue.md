@@ -58,6 +58,15 @@
 
 **Purpose:** Keyed, lane-limited background work queues for Common Lisp.
 
+**Why Use It:**
+- **Keyed Lanes**: Each lane has its own concurrency limit, so a stalled lane does not block unrelated lanes
+- **Job Coalescing**: A second submission for an active key joins the existing job and all waiters get the same value or condition
+- **Safe Callbacks**: Completion callbacks run outside queue locks and a failing callback does not kill a worker
+- **Orderly Shutdown**: Stopping refuses new work, fails unstarted jobs, and lets callers wait for running workers
+- **Retry Backoff**: Per-key exponential retry backoff with configurable initial delay and maximum
+
+**Best For:** Applications that run keyed background jobs and need per-key concurrency isolation and duplicate-work coalescing.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-work-queue)
 
 **ocicl recipes:** [cl-work-queue](https://github.com/ocicl/cl-work-queue/blob/main/README.org)
@@ -73,6 +82,14 @@
 
 **Purpose:** A Common Lisp durable workflow engine.
 
+**Why Use It:**
+- **Crash Survival**: Workflows survive process crashes and resume where they left off via deterministic replay
+- **Activity Retries**: Activities declare a retry policy with max attempts, initial interval and backoff coefficient, plus timeouts
+- **Declarative Definitions**: `defactivity` defines side effects and `defworkflow` defines deterministic orchestration
+- **Signals**: Running workflows can be sent signals with payloads via `signal-workflow`
+
+**Best For:** Long-running multi-step computations such as agentic AI workflows and business process orchestration.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-workflow)
 
 **ocicl recipes:** [cl-workflow](https://github.com/ocicl/cl-workflow/blob/main/README.org)
@@ -85,6 +102,16 @@
 **System Name:** `psychiq`
 
 **Purpose:** Background job processing for Common Lisp.
+
+**Why Use It:**
+- **Background Jobs**: Background job processing for Common Lisp applications, inspired by Ruby's Sidekiq
+- **Worker Classes**: Define workers as subclasses of `psy:worker` with a `perform` method
+- **Enqueueing Options**: `enqueue`, `enqueue-in-sec` for delayed jobs, and `enqueue-bulk` for many jobs at once
+- **Redis Connection**: Connects to a server with `connect-toplevel`, using host and port 6379 in the example
+
+**Best For:** Best for running asynchronous background jobs from a Common Lisp web application.
+
+**Note:** Alpha quality; APIs are likely to change.
 
 **Upstream:** [Project source](https://github.com/fukamachi/psychiq)
 

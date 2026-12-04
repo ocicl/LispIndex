@@ -109,6 +109,12 @@
 
 **Purpose:** Tiny static site generator that turns `pages/*.lisp` into `build/*.html`, with dynamic routing.
 
+**Why Use It:**
+- **Static Site Generator**: Tiny generator that turns `pages/*.lisp` into `build/*.html`
+- **Dynamic Routing**: Supports dynamic routing
+
+**Best For:** Generating a small static site from Lisp page files.
+
 **Upstream:** [Project source](https://github.com/fwttnnn/sta6)
 
 **ocicl recipes:** [sta6](https://github.com/ocicl/sta6/blob/main/README.org)

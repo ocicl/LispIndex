@@ -83,6 +83,16 @@
 
 **Purpose:** Parsing of sequences such as strings and lists using parsing expression grammars.
 
+**Why Use It:**
+- **Sequence Parsing**: Parses strings, vectors such as binary data, and lists, including nested structures like trees
+- **PEG Based**: Uses parsing expression grammars with useful extensions, defined through a simple interface similar to Esrap
+- **Packrat Option**: Packrat parsing can be enabled for individual PEG rules
+- **Context-Aware Rules**: Rules can be parameterised, share data, and transform the parse tree
+
+**Best For:** Best for parsing text, binary vectors or nested list structures with PEG grammars.
+
+**Note:** Still under development; some features are not implemented and the interface may change.
+
 **Upstream:** [Project source](https://github.com/mrossini-ethz/parseq)
 
 **ocicl recipes:** [parseq](https://github.com/ocicl/parseq/blob/master/README.org)
@@ -99,6 +109,16 @@
 **System Name:** `cl-squirrel`
 
 **Purpose:** A packrat parser with left recursion, bounded error recovery, and customizable syntax trees.
+
+**Why Use It:**
+- **Left Recursion**: Handles direct and indirect left recursion
+- **Error Recovery**: Two-phase parsing with bounded error recovery
+- **PEG Grammars**: Parses Parsing Expression Grammars with memoization
+- **Custom Trees**: Build abstract or concrete syntax trees with factory functions
+
+**Best For:** Parsing PEG-style grammars that need left recursion and error recovery.
+
+**Note:** Transpiled from the Python Squirrel Parser under supervision of OpenCode.
 
 **Upstream:** [Project source](https://github.com/amb007/cl-squirrel)
 

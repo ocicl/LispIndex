@@ -188,6 +188,14 @@
 
 **Purpose:** A pure Common Lisp implementation of Lawrence Philips’ Double Metaphone phonetic encoding algorithm.
 
+**Why Use It:**
+- **Phonetic Keys**: Encodes words by how they sound and returns primary and secondary keys
+- **Reference Compatible**: Aims for complete compatibility with the reference C version, tested with over a hundred English homophone pairs
+- **No Dependencies**: Needs only ANSI Common Lisp
+- **Use Cases**: README lists fuzzy matching, deduplication, record linkage and genealogy research
+
+**Best For:** Fuzzy matching of English names and words by pronunciation.
+
 **Upstream:** [Project source](https://github.com/dancamper/cl-double-metaphone)
 
 **ocicl recipes:** [cl-double-metaphone](https://github.com/ocicl/cl-double-metaphone/blob/master/README.org)
@@ -203,6 +211,16 @@
 
 **Purpose:** Common Lisp NLP toolset.
 
+**Why Use It:**
+- **NLP Pipelines**: Aims to support constructing arbitrary NLP pipelines
+- **Utility Layer**: Tools for preparing text and corpora, basic language modelling and machine learning training algorithms
+- **Treebank Access**: Provides easy access to treebanks
+- **Teaching Goal**: Intended as a framework for teaching NLP concepts
+
+**Best For:** Contributors and researchers experimenting with NLP in Common Lisp.
+
+**Note:** Not production-ready; the README warns to expect bleeding-edge instability.
+
 **Upstream:** [Project source](https://github.com/vseloved/cl-nlp)
 
 **ocicl recipes:** [cl-nlp](https://github.com/ocicl/cl-nlp/blob/master/README.org)
@@ -215,6 +233,14 @@
 **System Name:** `sparser`
 
 **Purpose:** A natural language understanding system for English.
+
+**Why Use It:**
+- **Information Extraction**: Rule-based language text analysis system for high-precision information extraction
+- **Chart Parser**: Bottom-up, phrase-structure-based chart parser optimized for semantic grammars and partial parsing
+- **Configurable Toolkit**: Parameters select configurations such as TF/IDF tabulator or ontology induction engine
+- **Continuous Operation**: Designed for operation over document sets of arbitrary number and length
+
+**Best For:** Extracting structured information from large volumes of natural-language text.
 
 **Upstream:** [Project source](https://github.com/ddmcdonald/sparser)
 
@@ -246,6 +272,13 @@
 
 **Purpose:** The Xerox part-of-speech tagger for Common Lisp.
 
+**Why Use It:**
+- **POS Tagger**: Release 1.2 of the Xerox Part-of-Speech tagger
+- **String Tagging**: `tag-analysis:tag-string` tags the words of a sentence
+- **Ambiguity Classes**: Output tags carry the arity of the ambiguity class from the lexicon
+
+**Best For:** Part-of-speech tagging of English text from Lisp.
+
 **Upstream:** [Project source](https://github.com/g000001/tagger)
 
 **ocicl recipes:** [tagger](https://github.com/ocicl/tagger/blob/master/README.org)
@@ -261,6 +294,14 @@
 
 **Purpose:** A tree transduction language for transforming s-expression trees.
 
+**Why Use It:**
+- **Tree Transduction**: Maps between tree structures expressed as s-expressions
+- **Regex For Trees**: Fills the same role for trees that regex does for strings
+- **Pattern Matching**: Matches single pattern expressions against trees and rewrites them
+- **Maintained Fork**: Maintained primarily for SBCL, with a few added keyword arguments and utilities
+
+**Best For:** Best for pattern-based rewriting of s-expression trees, such as syntactic and semantic processing of language data.
+
 **Upstream:** [Project source](https://github.com/genelkim/ttt)
 
 **ocicl recipes:** [ttt](https://github.com/ocicl/ttt/blob/master/README.org)
@@ -275,6 +316,14 @@
 **System Name:** `wordnet`
 
 **Purpose:** Common Lisp interface to WordNet - modernized.
+
+**Why Use It:**
+- **WordNet Interface**: Common Lisp interface to the WordNet lexicographic database
+- **Local Data**: Works with the WordNet database files downloaded from Princeton
+
+**Best For:** Best for querying WordNet lexical data from Common Lisp.
+
+**Note:** The WordNet database must be downloaded separately.
 
 **Upstream:** [Project source](https://github.com/phoe/wordnet)
 

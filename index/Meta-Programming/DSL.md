@@ -79,6 +79,13 @@
 
 **Purpose:** Quotation forms for controlling nested DSL expansion and resolving names across DSLs.
 
+**Why Use It:**
+- **Expansion Preservation**: Preserves expressions at the current DSL level so a later DSL layer can expand them
+- **Quote Family**: `dq`, `dqq` and `dc` mirror `quote`, `quasiquote` and `comma` but accept multiple values
+- **Scoped DSLs**: `with-dsl` and `with-local-dsl` define DSL code transformations
+
+**Best For:** Authors of multi-layer DSLs where adjacent layers have conflicting expansion timing.
+
 **Upstream:** [Project source](https://github.com/cppnb2023/dsl-quote)
 
 **ocicl recipes:** [dsl-quote](https://github.com/ocicl/dsl-quote/blob/main/README.org)

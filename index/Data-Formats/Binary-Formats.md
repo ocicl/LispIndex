@@ -244,6 +244,16 @@
 
 **Purpose:** A minimal-dependency parser for Apple binary property lists (bplist00), with an NSKeyedArchiver unarchiver, a Safari .webarchive resource extractor, and a human-readable structure dumper.
 
+**Why Use It:**
+- **bplist00 Parser**: Parses Apple binary property lists as made by `CFBinaryPlist` and `plutil -convert binary1`
+- **NSKeyedArchiver**: Includes an unarchiver for `NSKeyedArchiver` data
+- **Webarchive Extractor**: Extracts resources from Safari `.webarchive` files
+- **Hostile Input**: Bounds-checks lengths, caps nesting depth and budgets, detects cycles, and signals only `plist-error`
+- **Dump Tool**: Provides a structure dumper and a standalone `bplist-dump` command-line tool
+- **Few Dependencies**: Depends only on `babel`, plus `ieee-floats` on non-SBCL implementations
+
+**Best For:** Reading Apple binary plists, including ones from untrusted sources.
+
 **Upstream:** [Project source](https://github.com/lispnik/apple-binary-plist)
 
 **ocicl recipes:** [apple-binary-plist](https://github.com/ocicl/apple-binary-plist/blob/main/README.org)
@@ -259,6 +269,16 @@
 
 **Purpose:** A zero-dependency Common Lisp implementation of Apache Arrow (columnar format + IPC).
 
+**Why Use It:**
+- **Zero Dependencies**: Depends only on ANSI Common Lisp, not even a test framework
+- **Arrow Format**: Implements the Apache Arrow columnar format and IPC serialization
+- **Type System**: Covers integer and float widths, strings, dates, timestamps, decimals, lists, structs, maps, unions and dictionaries
+- **pyarrow Interop**: Round-trips with pyarrow in both directions, though pyarrow is never a dependency
+- **Streaming**: Incremental stream writing via `open-stream-writer` and `stream-write-batch`
+- **Bundle Loading**: `make bundle` makes a single source file for bare Lisps; verified on SBCL, ECL and ABCL
+
+**Best For:** Reading and writing Arrow data and IPC streams from Lisp without foreign dependencies.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-arrow/archive/refs/tags/v0.1.0.tar.gz)
 
 **ocicl recipes:** [cl-arrow](https://github.com/ocicl/cl-arrow/blob/main/README.org)
@@ -271,6 +291,13 @@
 **System Name:** `cl-nbt`
 
 **Purpose:** A library to generate Minecraft bedrock NBT files.
+
+**Why Use It:**
+- **Tag Types**: Provides tags for bytes, shorts, integers, longs, floats, doubles, strings, lists and compounds
+- **Serialization**: `serialize-tags` writes a tag tree to a file
+- **Bedrock Format**: Targets Minecraft Bedrock NBT files
+
+**Best For:** Generating Minecraft Bedrock NBT files from Lisp.
 
 **Upstream:** [Project source](https://github.com/myonX/cl-nbt)
 
@@ -285,7 +312,16 @@
 
 **System Name:** `cl-uf2`
 
-**Purpose:** A Common Lisp library for parsing UF2 files.
+**Purpose:** Common Lisp command line converter between UF2 and raw binary (BIN) formats.
+
+**Why Use It:**
+- **UF2 Converter**: Command-line converter between Microsoft UF2 and raw BIN formats
+- **Subcommands**: `pack` wraps BIN into UF2 blocks, `dump` unwraps it and `info` shows header details
+- **Built With ASDF**: `make build` produces a `uf2` executable
+
+**Best For:** Converting firmware files between UF2 and BIN from the command line.
+
+**Note:** Building requires SBCL with Quicklisp.
 
 **Upstream:** [Project source](https://github.com/turtle-bazon/cl-uf2)
 
@@ -302,6 +338,14 @@
 
 **Purpose:** A library for reading game roms.
 
+**Why Use It:**
+- **ROM Parsing**: Extensible reader of ROM formats in portable CL
+- **Simple Loading**: `load-rom` parses a ROM in a supported format
+- **New Formats**: `defreader` teaches it to parse a new format
+- **Rom Accessors**: Access ROM contents with `rom-metadata` and `rom-binary`
+
+**Best For:** Reading metadata and binary data from game ROM files.
+
 **Upstream:** [Project source](https://github.com/kingcons/romreader)
 
 **ocicl recipes:** [romreader](https://github.com/ocicl/romreader/blob/master/README.org)
@@ -317,6 +361,14 @@
 
 **Purpose:** A custom, binary, file format for VELLUM library.
 
+**Why Use It:**
+- **Binary Format**: Custom binary file format for Vellum data frames
+- **Compression**: Supports `:zlib` and `:gzip`, or custom algorithms via `make-compressing-stream`
+- **Custom Serialization**: `write-elements-callback` and `read-elements-callback` customize per-type serialization
+- **Built-In Types**: Handles booleans, fixnums, floats, strings and bytes, with cl-conspack for the rest
+
+**Best For:** Best for saving and loading Vellum data frames in a compact binary file.
+
 **Upstream:** [Project source](https://github.com/sirherrbatka/vellum-binary)
 
 **ocicl recipes:** [vellum-binary](https://github.com/ocicl/vellum-binary/blob/master/README.org)
@@ -331,6 +383,13 @@
 **System Name:** `wasm-encoder`
 
 **Purpose:** Simple library for generating binary WebAssembly files.
+
+**Why Use It:**
+- **Binary WASM**: Serializes a representation of WebAssembly modules to the binary wasm format
+- **Value Types**: Value types are plain symbols such as `i32`, `i64`, `f32`, `f64`, `funcref`, `externref`
+- **Package Independent**: Type symbols match by name regardless of package
+
+**Best For:** Best for compilers or tools that need to emit WebAssembly binaries from Lisp.
 
 **Upstream:** [Project source](https://github.com/alex-gutev/wasm-encoder)
 

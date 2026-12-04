@@ -54,6 +54,13 @@
 
 **Purpose:** Generates RSS feeds.
 
+**Why Use It:**
+- **RSS Generation**: Generates RSS feeds
+- **Feed Objects**: Create a `feed`, add items with `add-feed-item`
+- **Output Options**: `generate` returns a string and `generate-to` writes a file
+
+**Best For:** Best for producing RSS feeds from Lisp code.
+
 **Upstream:** [Project source](https://github.com/xach/westbrook)
 
 **ocicl recipes:** [westbrook](https://github.com/ocicl/westbrook/blob/master/README.org)

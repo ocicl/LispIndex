@@ -35,6 +35,16 @@
 
 **Purpose:** Aubio bindings for Common Lisp.
 
+**Why Use It:**
+- **aubio Bindings**: C bindings for the aubio audio library
+- **Lispy Package**: `aubio` (nickname `cl-aubio`) has Lisp-style translations and utility wrappers
+- **Raw Package**: `aubio/bindings` has the raw bindings for functions without a lispy wrapper
+- **Optional Backends**: aubio can be built with libsndfile or FFTW
+
+**Best For:** Audio analysis through aubio from Common Lisp.
+
+**Note:** Requires `libaubio` to be installed.
+
 **Upstream:** [Project source](https://github.com/Lautaro-Garcia/cl-aubio)
 
 **ocicl recipes:** [cl-aubio](https://github.com/ocicl/cl-aubio/blob/master/README.org)

@@ -200,6 +200,13 @@
 
 **Purpose:** Lp-hash-table provides pretty fast insertion-ordered linear-probing hash tables and sets.
 
+**Why Use It:**
+- **Linear Probing**: Insertion-ordered linear-probing hash tables and sets
+- **Large Tables**: Aims at high throughput when keys or values are Lisp objects and the table is much larger than the last level cache
+- **Benchmarked**: README reports 1.4x-1.8x faster than a stock `equal` hash table on 4-element fixnum list keys with a custom hash function
+
+**Best For:** Very large hash tables where insertion order and throughput matter and you can supply a good hash function.
+
 **Upstream:** [Project source](https://github.com/kchanqvq/lp-hash-table)
 
 **ocicl recipes:** [lp-hash-table](https://github.com/ocicl/lp-hash-table/blob/main/README.org)
@@ -214,6 +221,13 @@
 **System Name:** `persistent-tables`
 
 **Purpose:** Persistent, functional hash tables for Common Lisp.
+
+**Why Use It:**
+- **Functional Hash Tables**: Persistent hash tables where `ptbl-set` returns a new table and leaves the previous one unmodified
+- **SRFI-101 Basis**: Built on a port of persistent random-access lists from SRFI-101
+- **Quick Construction**: `{}` creates a new table or derives an updated one from an existing table
+
+**Best For:** Best for code that needs immutable key-value tables with functional updates.
 
 **Upstream:** [Project source](https://github.com/VincentToups/persistent-tables)
 

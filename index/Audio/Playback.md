@@ -82,6 +82,16 @@
 
 **Purpose:** A music player based on search and tagging, with a terminal UI, for Linux, written in Common Lisp.
 
+**Why Use It:**
+- **Terminal Player**: Text-mode music player for Linux, written in Common Lisp
+- **Search And Tagging**: Oriented around searching for songs and tagging, then playing them
+- **Search Syntax**: Searches are performed by typing `/` followed by the search string
+- **Format Support**: Flac and Ogg support need libflac-dev and libvorbis-dev, via mixalot packages
+
+**Best For:** Playing a music collection from a Linux terminal.
+
+**Note:** Linux only.
+
 **Upstream:** [Project source](https://github.com/ahefner/shuffletron)
 
 **ocicl recipes:** [shuffletron](https://github.com/ocicl/shuffletron/blob/master/README.org)
@@ -96,6 +106,15 @@
 **System Name:** `youtube`
 
 **Purpose:** Play songs from youtube given a youtube url or a search string.
+
+**Why Use It:**
+- **Play From YouTube**: `play` takes a YouTube URL or a search string
+- **Background Player**: Starts mpv in the background with no video by default
+- **Playback Control**: Pause, rewind, open pages and query position through the API
+
+**Best For:** Best for playing YouTube audio from the REPL.
+
+**Note:** Requires mpv, socat and youtube-dl.
 
 **Upstream:** [Project source](https://github.com/mihaiolteanu/youtube)
 

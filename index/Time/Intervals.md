@@ -37,6 +37,14 @@
 
 **Purpose:** Representation of periods of time such as 3 years, 4 months and 5 days.
 
+**Why Use It:**
+- **Flexible Intervals**: Encodes time intervals such as "6 months from July 1, 2008"
+- **Calendar Aware**: A length like 6 months cannot be uniquely expressed as days or hours
+- **Exact Times**: Computes an exact time from a starting time and an interval
+- **local-time Based**: Relies on local-time timestamps
+
+**Best For:** Date arithmetic with calendar-dependent spans like months.
+
 **Upstream:** [Project source](https://github.com/slyrus/time-interval)
 
 **ocicl recipes:** [time-interval](https://github.com/ocicl/time-interval/blob/master/README.org)

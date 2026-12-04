@@ -217,6 +217,14 @@
 
 **Purpose:** Dyna is an AWS DynamoDB ORM for Common Lisp.
 
+**Why Use It:**
+- **DynamoDB ORM**: An AWS DynamoDB ORM for Common Lisp
+- **CLOS Tables**: Tables are CLOS classes using the `<dyna-table-class>` metaclass with hash and range key slots
+- **Simple Operations**: `save-dyna` and `find-dyna` store and fetch instances
+- **Low-Level API**: Also exposes low-level calls such as `put-item` and `get-item`
+
+**Best For:** Storing and fetching CLOS objects in AWS DynamoDB.
+
 **Upstream:** [Project source](https://github.com/Rudolph-Miller/dyna)
 
 **ocicl recipes:** [dyna](https://github.com/ocicl/dyna/blob/master/README.org)
@@ -229,6 +237,14 @@
 **System Name:** `zaws`
 
 **Purpose:** Amazon Web Service access from Common Lisp.
+
+**Why Use It:**
+- **AWS Interfaces**: Library for writing interfaces to Amazon Web Services
+- **Request Handling**: Creates and authenticates requests and processes responses
+
+**Best For:** Best for building your own AWS service clients in Lisp.
+
+**Note:** The README warns the project is half-baked and recommends waiting.
 
 **Upstream:** [Project source](https://github.com/xach/zaws)
 

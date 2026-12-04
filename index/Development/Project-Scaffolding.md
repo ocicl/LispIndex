@@ -107,6 +107,15 @@
 
 **Purpose:** Boost your development!
 
+**Why Use It:**
+- **Interactive Generator**: An interactive project generator and manager with a menu, launched with `eazy-project` or `!` at the REPL
+- **Template Projects**: Creates projects from templates, as shown in its tutorial
+- **Saved State**: `!!` restores the saved Lisp state
+
+**Best For:** Generating and managing Common Lisp projects interactively from the shell or REPL.
+
+**Note:** Originally forked from cl-project but almost entirely rewritten.
+
 **Upstream:** [Project source](https://github.com/guicho271828/eazy-project)
 
 **ocicl recipes:** [eazy-project](https://github.com/ocicl/eazy-project/blob/master/README.org)
@@ -120,6 +129,14 @@
 
 **Purpose:** Create projects from a skeleton directory.
 
+**Why Use It:**
+- **Project Scaffolding**: Creates projects from a skeleton directory
+- **Dependencies**: Uses conf, cl-fad and cl-ppcre
+
+**Best For:** Generating new projects from a template directory.
+
+**Note:** Author tested only on Linux with SBCL.
+
 **Upstream:** [Project source](https://github.com/noloop/skeleton-creator)
 
 **ocicl recipes:** [skeleton-creator](https://github.com/ocicl/skeleton-creator/blob/master/README.org)
@@ -132,6 +149,14 @@
 **System Name:** `trivial-project`
 
 **Purpose:** A simple project skeleton generator with key-value substitution.
+
+**Why Use It:**
+- **Project Generation**: Creates new projects populated with files from a template
+- **Key Substitution**: Replaces `~~KEYNAME~~` markers in text, with multipass substitution
+- **Configurable**: Filename renaming, file-action manifests and the substitution syntax are all configurable
+- **Custom Templates**: `:template-path` selects among your own templates; `.local.tp` stores your name and preferences
+
+**Best For:** Best for developers who regularly scaffold new projects from customizable templates.
 
 **Upstream:** [Project source](https://github.com/stacksmith/trivial-project)
 

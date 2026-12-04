@@ -319,6 +319,14 @@
 
 **Purpose:** Practically Lenient and Unimpressive DOM Element Construction Kit.
 
+**Why Use It:**
+- **Plump DOM Builder**: Friendly interface for creating a Plump DOM
+- **Macro Names**: Exported macros all start with `<`, with element-like names such as `<?xml` and `<!--`
+- **Nested Syntax**: Documents are written as nested `<>` forms with attributes and text content
+- **Small Dependencies**: Depends only on Plump
+
+**Best For:** Best for building XML or HTML documents as Plump DOM trees in Lisp code.
+
 **Upstream:** [Project source](https://github.com/jorams/pludeck)
 
 **ocicl recipes:** [pludeck](https://github.com/ocicl/pludeck/blob/master/README.org)

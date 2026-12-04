@@ -271,6 +271,15 @@
 
 **Purpose:** A portable type inference library for Common Lisp.
 
+**Why Use It:**
+- **Type Inference**: Portable type inference library for Common Lisp
+- **Ntypes**: Uses its own type representation, with fast and mostly non-consing conversion from type specifiers
+- **CL Coverage**: Handles almost all functions in the Common Lisp package
+- **Extensible**: Can be extended
+- **Bonus Features**: Includes function specialization and automatic differentiation
+
+**Best For:** Compilers and optimizers that need to reason about Common Lisp types.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/Typo)
 
 **ocicl recipes:** [Typo](https://github.com/ocicl/Typo/blob/master/README.org)

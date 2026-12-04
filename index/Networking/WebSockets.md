@@ -155,6 +155,15 @@
 
 **Purpose:** Websocket support for Reblocks framework.
 
+**Why Use It:**
+- **Bidirectional Communication**: Adds websocket communication between the backend and Reblocks widgets
+- **Server Push**: Server can initiate widget state updates on the client
+- **Long-Running Status**: Suited to showing the status of a long running server process to the user
+
+**Best For:** Reblocks apps where the server needs to push updates to the browser.
+
+**Note:** Depends on websocket-driver; Woo users may need a particular fork of it.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-websocket)
 
 **ocicl recipes:** [reblocks-websocket](https://github.com/ocicl/reblocks-websocket/blob/master/README.org)
@@ -169,6 +178,13 @@
 **System Name:** `wscli`
 
 **Purpose:** A WebSocket client for processes that manage multiple concurrent connections.
+
+**Why Use It:**
+- **WebSocket Client**: Thread-safe WebSocket client library for Common Lisp
+- **Long-Running Processes**: Made for processes that continuously connect to and disconnect from multiple sockets
+- **Client Focus**: Written because the author found existing client libraries unsatisfactory for this use case
+
+**Best For:** Best for long-running Lisp processes that manage many WebSocket client connections.
 
 **Upstream:** [Project source](https://github.com/hckiang/wscli)
 

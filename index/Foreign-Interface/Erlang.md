@@ -84,6 +84,13 @@
 
 **Purpose:** Common Lisp Erlang Interface - implementation of the Erlang distribution protocol.
 
+**Why Use It:**
+- **Erlang Distribution**: Implements the Erlang distribution protocol so Lisp can talk to Erlang nodes
+- **Comparable Tools**: Described as comparable to `erl_interface` and `jinterface`
+- **Quicklisp Install**: Loads with `(ql:quickload :cleric)`, pulling in its dependencies automatically
+
+**Best For:** Lisp programs that need to interoperate with Erlang nodes.
+
 **Upstream:** [Project source](https://github.com/flambard/CLERIC)
 
 **ocicl recipes:** [CLERIC](https://github.com/ocicl/CLERIC/blob/main/README.org)

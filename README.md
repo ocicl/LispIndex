@@ -82,7 +82,7 @@ Browse by category, then drill down to specific subcategories:
 ### [Data-Formats](index/Data-Formats/README.md) (156 libraries)
 
 - [Binary-Formats](index/Data-Formats/Binary-Formats.md) - 17 libraries
-- [Binary-Structures](index/Data-Formats/Binary-Structures.md) - 16 libraries
+- [Binary-Structures](index/Data-Formats/Binary-Structures.md) - 17 libraries
 - [Binary-to-Text](index/Data-Formats/Binary-to-Text.md) - 10 libraries
 - [CSV-Tabular](index/Data-Formats/CSV-Tabular.md) - 13 libraries
 - [Config-Files](index/Data-Formats/Config-Files.md) - 16 libraries
@@ -90,7 +90,7 @@ Browse by category, then drill down to specific subcategories:
 - [JSON](index/Data-Formats/JSON.md) - 25 libraries
 - [MIME](index/Data-Formats/MIME.md) - 6 libraries
 - [RDF](index/Data-Formats/RDF.md) - 2 libraries
-- [Serialization](index/Data-Formats/Serialization.md) - 22 libraries
+- [Serialization](index/Data-Formats/Serialization.md) - 21 libraries
 - [Spreadsheets](index/Data-Formats/Spreadsheets.md) - 3 libraries
 - [XML](index/Data-Formats/XML.md) - 18 libraries
 - [YAML](index/Data-Formats/YAML.md) - 5 libraries
@@ -192,8 +192,8 @@ Browse by category, then drill down to specific subcategories:
 ### [Game-Dev](index/Game-Dev/README.md) (47 libraries)
 
 - [ECS](index/Game-Dev/ECS.md) - 2 libraries
-- [Examples](index/Game-Dev/Examples.md) - 7 libraries
-- [Frameworks](index/Game-Dev/Frameworks.md) - 14 libraries
+- [Examples](index/Game-Dev/Examples.md) - 6 libraries
+- [Frameworks](index/Game-Dev/Frameworks.md) - 15 libraries
 - [Input](index/Game-Dev/Input.md) - 2 libraries
 - [Physics](index/Game-Dev/Physics.md) - 7 libraries
 - [Platform-Integration](index/Game-Dev/Platform-Integration.md) - 3 libraries
@@ -237,11 +237,11 @@ Browse by category, then drill down to specific subcategories:
 
 - [Automation](index/IoT/Automation.md) - 4 libraries
 
-### [Languages](index/Languages/README.md) (28 libraries)
+### [Languages](index/Languages/README.md) (27 libraries)
 
 - [Compilers-Transpilers](index/Languages/Compilers-Transpilers.md) - 8 libraries
 - [Embedded-Languages](index/Languages/Embedded-Languages.md) - 8 libraries
-- [Lisp-Dialects](index/Languages/Lisp-Dialects.md) - 6 libraries
+- [Lisp-Dialects](index/Languages/Lisp-Dialects.md) - 5 libraries
 - [Logic-Programming](index/Languages/Logic-Programming.md) - 6 libraries
 
 ### [Meta-Programming](index/Meta-Programming/README.md) (260 libraries)
@@ -376,7 +376,7 @@ Browse by category, then drill down to specific subcategories:
 - [Reporting](index/Testing/Reporting.md) - 2 libraries
 - [Test-Data](index/Testing/Test-Data.md) - 4 libraries
 
-### [Text](index/Text/README.md) (130 libraries)
+### [Text](index/Text/README.md) (131 libraries)
 
 - [CJK](index/Text/CJK.md) - 4 libraries
 - [Case-Conversion](index/Text/Case-Conversion.md) - 4 libraries
@@ -392,7 +392,7 @@ Browse by category, then drill down to specific subcategories:
 - [Regex](index/Text/Regex.md) - 11 libraries
 - [Spell-Checking](index/Text/Spell-Checking.md) - 3 libraries
 - [Strings](index/Text/Strings.md) - 15 libraries
-- [Templating](index/Text/Templating.md) - 17 libraries
+- [Templating](index/Text/Templating.md) - 18 libraries
 - [Unicode](index/Text/Unicode.md) - 7 libraries
 
 ### [Time](index/Time/README.md) (24 libraries)

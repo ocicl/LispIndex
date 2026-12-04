@@ -77,6 +77,16 @@
 
 **Purpose:** MPI bindings for Common Lisp with many useful extras.
 
+**Why Use It:**
+- **MPI Bindings**: Convenient CFFI bindings for the Message Passing Interface
+- **No Raw Pointers**: Spares the programmer raw memory pointers and mandatory C arguments
+- **Tested MPI Variants**: Tested with MPICH, MPICH2, IntelMPI and Open MPI
+- **Static Binaries**: README describes deploying applications as statically linked binaries
+
+**Best For:** Writing parallel high-performance computing programs in Lisp that communicate between MPI ranks.
+
+**Note:** Programs must be launched with `mpirun` or `mpiexec`.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/cl-mpi)
 
 **ocicl recipes:** [cl-mpi](https://github.com/ocicl/cl-mpi/blob/master/README.org)
@@ -104,6 +114,15 @@
 **System Names:** `petalisp`, `petalisp.utilities`
 
 **Purpose:** Elegant High Performance Computing.
+
+**Why Use It:**
+- **JIT Compilation**: Generates code for parallel computers by JIT-compiling array definitions
+- **Lazy Evaluation**: Adds parallelism and lazy evaluation to Common Lisp
+- **Lazy Array Operations**: Provides `lazy-reshape`, `lazy` and `lazy-reduce` for things like matrix transposition and multiplication
+
+**Best For:** Array and numerical programs that should run in parallel from Common Lisp.
+
+**Note:** The README says it is still under development.
 
 **Upstream:** [Project source](https://github.com/marcoheisig/Petalisp)
 

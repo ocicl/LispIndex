@@ -81,6 +81,16 @@
 
 **Purpose:** Timezone-correct cron expression parsing and scheduling (next/most-recent) for Common Lisp.
 
+**Why Use It:**
+- **Cron Parsing**: Parses five-field expressions with lists, ranges, steps, and month and weekday names
+- **Macros**: Supports `@yearly`, `@monthly`, `@weekly`, `@daily`, `@hourly` and `@every`
+- **Next and Previous**: Finds the next or the most recent matching instant
+- **Time Zones**: Reads named zones from TZif v1/v2/v3 files, including recurring POSIX rules
+- **RFC 3339**: Formats times with the correct offset at a given instant
+- **Input Errors**: Signals a dedicated `invalid-cron-schedule` condition
+
+**Best For:** Scheduling code that must handle daylight-saving transitions and missed runs correctly.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-cronexpr)
 
 **ocicl recipes:** [cl-cronexpr](https://github.com/ocicl/cl-cronexpr/blob/main/README.org)
@@ -96,6 +106,16 @@
 
 **Purpose:** A periodic thread scheduling library.
 
+**Why Use It:**
+- **Periodic Scheduling**: Library for scheduling periodic threads
+- **RTEMS-Inspired API**: API inspired by the RTEMS Rate Monotonic Manager
+- **Period Statistics**: `period-statistics` reports count, missed periods, and min, average and max times
+- **Timer Periods**: `rm:period` waits for the next period, such as every 500 milliseconds
+
+**Best For:** Running threads at fixed periods while tracking missed deadlines.
+
+**Note:** GPL licensed.
+
 **Upstream:** [Project source](https://github.com/npatrick04/rate-monotonic)
 
 **ocicl recipes:** [rate-monotonic](https://github.com/ocicl/rate-monotonic/blob/master/README.org)
@@ -110,6 +130,13 @@
 **System Name:** `scheduler`
 
 **Purpose:** Extensible Scheduler written in Common Lisp.
+
+**Why Use It:**
+- **Cron-Style Entries**: Tasks are specified in a format similar to cron tables with minute, hour, day, month and weekday fields
+- **Lisp Forms**: Each entry ends with a Lisp form evaluated at the given time
+- **Field Operators**: Operators such as `*` and `M-N` specify multiple values per field
+
+**Best For:** Running regular or date-specific Lisp tasks such as report generation or cleanups.
 
 **Upstream:** [Project source](https://github.com/endsec/scheduler)
 
@@ -140,6 +167,13 @@
 **System Name:** `trivial-timer`
 
 **Purpose:** A Common Lisp library that allows for easy scheduling of tasks (functions).
+
+**Why Use It:**
+- **Task Scheduling**: Schedules functions to run after a delay with `register-timer-call`
+- **Tolerance**: Default timing tolerance is +/- 10ms, set by `*ms-tolerance*`
+- **Callback Info**: Callbacks receive the registration time and requested delay
+
+**Best For:** Best for scheduling delayed function calls at millisecond granularity.
 
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-timer)
 

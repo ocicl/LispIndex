@@ -266,6 +266,14 @@
 
 **Purpose:** Lisp declarative configuration management system.
 
+**Why Use It:**
+- **Declarative Config**: Declarative configuration management in Common Lisp for hosts, services, containers, OS installs and disc images
+- **Lisp Image Deployment**: Applies configuration by transparently starting another Lisp image on the target machine
+- **POSIX Properties**: A restricted `:POSIX` property language works over just SSH or serial where Lisp cannot be installed
+- **Chained Connections**: Connection methods can be chained, e.g. SSH, sudo, start Lisp, then enter a Linux container
+
+**Best For:** Administrators who want declarative host and service configuration with the full power of Common Lisp.
+
 **Upstream:** [Project source](https://github.com/spwhitton/consfigurator)
 
 **ocicl recipes:** [consfigurator](https://github.com/ocicl/consfigurator/blob/master/README.org)
@@ -280,6 +288,15 @@
 **System Name:** `piggyback-parameters`
 
 **Purpose:** This is a Common Lisp configuration system that supports local file and database based parameter storage.
+
+**Why Use It:**
+- **Layered Storage**: Parameter system supporting local file and database parameter storage
+- **Read Strategies**: `get-value` accepts a strategy such as `:local-only`, `:file-only` or `:file-first` to choose the source
+- **Database Table**: Parameters are stored in a `_OPTIONS_` table with parameter and value columns
+
+**Best For:** Best for applications that keep configuration parameters in a config file backed by a database table.
+
+**Note:** Requires `trivial-pooled-database` to be initialized before reading parameters from the database.
 
 **Upstream:** [Project source](https://gitlab.com/ediethelm/piggyback-parameters)
 
