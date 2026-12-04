@@ -1,6 +1,6 @@
 # Database: ORM
 
-11 libraries
+10 libraries
 
 ---
 
@@ -237,28 +237,5 @@
 **ocicl recipes:** [orizuru-orm](https://github.com/ocicl/orizuru-orm/blob/master/README.org)
 
 **ocicl registry names:** `orizuru-orm`
-
----
-
-
-## orm-utils
-
-**System Name:** `orm-utils`
-
-**Purpose:** Utilities for personal work by Orm Finnendahl.
-
-**Why Use It:**
-- **File Utilities**: cl-fad for file operations
-- **Pattern Matching**: cl-ppcre for regex
-- **MOP Utilities**: closer-mop for metaobject protocol
-- **Universal Copy**: Universal copy functionality
-- **Collection Utilities**: org.tfeb.hax.collecting for collections
-- **Personal Tools**: Curated set of utilities
-
-**Best For:** General Lisp development with file operations, pattern matching, and MOP-based programming.
-
-**ocicl recipes:** [orm-utils](https://github.com/ocicl/orm-utils/blob/master/README.org)
-
-**ocicl registry names:** `orm-utils`
 
 ---

@@ -1,6 +1,6 @@
 # Web: Social-Media
 
-5 libraries
+4 libraries
 
 ---
 
@@ -53,50 +53,27 @@
 ---
 
 
-## oxenfurt
+## chirp
 
-**System Name:** (Not found in ocicl)
+**System Name:** `chirp`
 
-**Purpose:** Library not found in ocicl distribution.
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Mastodon Client**: May be social media API library
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
-
-**ocicl recipes:** [oxenfurt](https://github.com/ocicl/oxenfurt/blob/master/README.org)
-
-**Additional ASDF systems:** `oxenfurt`
-
-**ocicl registry names:** `oxenfurt`
-
----
-
-
-## toot
-
-**System Name:** `toot`
-
-**Purpose:** A minimal web server originally built by stripping down Edi Weitz's Hunchentoot.
+**Purpose:** Twitter API client library for Common Lisp with OAuth authentication and streaming support.
 
 **Why Use It:**
-- **Web Server**: Minimal HTTP server
-- **Hunchentoot Based**: Proven codebase
-- **SSL Support**: HTTPS via CL+SSL
-- **Cookies**: Cookie handling
-- **Threading**: Bordeaux-threads support
-- **RFC 2388**: Multipart form data
-- **BSD License**: Permissive license
+- **Complete API Coverage**: Access to Twitter REST and Streaming APIs
+- **OAuth Flow**: Built-in PIN-based and other authentication methods
+- **Streaming Support**: Real-time timeline and user streams
+- **Helper Functions**: Convenience methods for common operations
+- **Entity Handling**: Functions for URLs, mentions, hashtags expansion
+- **Rate Limiting**: Query and respect API rate limits
 
-**Best For:** Projects needing a minimal, lightweight HTTP server without the full feature set of Hunchentoot.
+**Best For:** Twitter bots, social media monitoring, sentiment analysis, or building Twitter clients.
 
-**ocicl recipes:** [toot](https://github.com/ocicl/toot/blob/master/README.org)
+**Note:** DEPRECATED: Library will nag on load and may be intentionally broken. Twitter (X) has become problematic. Consider alternatives. API keys should be kept secret. Example keys provided for testing only.
 
-**ocicl registry names:** `toot`
+**ocicl recipes:** [chirp](https://github.com/ocicl/chirp/blob/master/README.org)
+
+**ocicl registry names:** `chirp`
 
 ---
 

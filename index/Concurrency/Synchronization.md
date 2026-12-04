@@ -1,6 +1,6 @@
 # Concurrency: Synchronization
 
-5 libraries
+6 libraries
 
 ---
 
@@ -24,6 +24,29 @@
 **ocicl recipes:** [bt-semaphore](https://github.com/ocicl/bt-semaphore/blob/master/README.org)
 
 **ocicl registry names:** `bt-semaphore`
+
+---
+
+
+## clj-con
+
+**System Name:** `clj-con`
+
+**Purpose:** Clojure-style concurrency operations (future, promise, atom, etc.) for Common Lisp.
+
+**Why Use It:**
+- **Clojure Concurrency**: future, promise, deref, deliver, atom operations
+- **Cross-Platform**: Works with bordeaux-threads on multiple implementations
+- **Compare-and-Swap**: Uses atomics package when available
+- **Well-Tested**: Comprehensive test suite across SBCL, CCL, ABCL
+
+**Best For:** Concurrent programming, async operations, thread coordination.
+
+**Note:** Implements Clojure concurrency model on top of bordeaux-threads.
+
+**ocicl recipes:** [clj-con](https://github.com/ocicl/clj-con/blob/master/README.org)
+
+**ocicl registry names:** `clj-con`
 
 ---
 

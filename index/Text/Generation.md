@@ -1,6 +1,6 @@
 # Text: Generation
 
-2 libraries
+3 libraries
 
 ---
 
@@ -47,5 +47,20 @@
 **ocicl recipes:** [lorem-ipsum](https://github.com/ocicl/lorem-ipsum/blob/master/README.org)
 
 **ocicl registry names:** `lorem-ipsum`
+
+---
+
+
+## textery
+
+**System Name:** `textery`
+
+**Purpose:** Lisp tracery implementation.
+
+**Upstream:** [Project source](https://github.com/compufox/textery)
+
+**ocicl recipes:** [textery](https://github.com/ocicl/textery/blob/master/README.org)
+
+**ocicl registry names:** `textery`
 
 ---

@@ -1,6 +1,6 @@
 # Compression: Archives
 
-7 libraries
+8 libraries
 
 ---
 
@@ -73,6 +73,29 @@
 **ocicl recipes:** [cl-tar-file](https://github.com/ocicl/cl-tar-file/blob/master/README.org)
 
 **ocicl registry names:** `tar-file`
+
+---
+
+
+## trivial-compress
+
+**System Name:** `trivial-compress`
+
+**Purpose:** Compress a directory.
+
+**Why Use It:**
+- **Directory Compression**: Compress entire directories
+- **Archive**: Archive library support
+- **ZIP**: Zip format support
+- **Native Tools**: Falls back to system tools
+- **Alexandria**: Utility support
+- **MIT License**: Permissive license
+
+**Best For:** Applications needing to create compressed archives of directories for distribution or backup.
+
+**ocicl recipes:** [trivial-compress](https://github.com/ocicl/trivial-compress/blob/master/README.org)
+
+**ocicl registry names:** `trivial-compress`
 
 ---
 

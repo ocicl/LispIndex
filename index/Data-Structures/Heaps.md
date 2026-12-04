@@ -1,6 +1,6 @@
 # Data-Structures: Heaps
 
-5 libraries
+6 libraries
 
 ---
 
@@ -71,6 +71,31 @@
 **ocicl recipes:** [minheap](https://github.com/ocicl/minheap/blob/master/README.org)
 
 **ocicl registry names:** `minheap`
+
+---
+
+
+## pileup
+
+**System Name:** `pileup`
+
+**Purpose:** A portable, performant, and thread-safe binary heap / priority queue.
+
+**Why Use It:**
+- **Priority Queue**: Efficient priority queue implementation
+- **Binary Heap**: Classic binary heap data structure
+- **Thread-Safe**: Concurrent access support
+- **Performance**: Optimized for speed
+- **Portable**: Works on multiple implementations
+- **Bordeaux Threads**: Thread safety via bordeaux-threads (non-SBCL)
+- **MIT License**: Permissive license
+- **Simple API**: Easy to use priority queue
+
+**Best For:** Applications requiring priority queues, task scheduling, or any use case needing efficient min/max heap operations with thread safety.
+
+**ocicl recipes:** [pileup](https://github.com/ocicl/pileup/blob/master/README.org)
+
+**ocicl registry names:** `pileup`
 
 ---
 

@@ -1,6 +1,6 @@
 # Numeric: Computer-Algebra
 
-3 libraries
+5 libraries
 
 ---
 
@@ -25,6 +25,56 @@
 **ocicl recipes:** [cl-buchberger](https://github.com/ocicl/cl-buchberger/blob/master/README.org)
 
 **ocicl registry names:** `cl-buchberger`
+
+---
+
+
+## horner
+
+**System Name:** `horner`
+
+**Purpose:** Macro for efficient polynomial evaluation using Horner's rule with compile-time optimization.
+
+**Why Use It:**
+- **Optimal Evaluation**: Horner's rule minimizes multiplications for polynomial computation
+- **Compile-Time Inlining**: Constants are inlined for zero memory access overhead
+- **Preconditioning**: For polynomials degree 4+, precalculates intermediate values for fewer operations than Horner's rule
+- **Complex Support**: Goertzel's rule for complex variables
+- **Special Functions**: Foundation for implementing error functions, approximations, and other special functions
+- **Type Inference**: Works with compiler type inference for optimized machine code
+
+**Best For:** Numerical computing, special function implementations, polynomial approximations, scientific computing.
+
+**Note:** Inspired by Julia's @evalpoly. MIT license.
+
+**ocicl recipes:** [horner](https://github.com/ocicl/horner/blob/master/README.org)
+
+**ocicl registry names:** `horner`
+
+---
+
+
+## kenzo
+
+**System Name:** `kenzo`
+
+**Purpose:** Symbolic software for effective homology computation in algebraic topology.
+
+**Why Use It:**
+- **Algebraic Topology**: Compute homology groups and algebraic topology structures
+- **Symbolic Computation**: Exact symbolic calculations, not numeric approximations
+- **Research Tool**: Used by students and researchers in topology
+- **Multiple Implementations**: Works with CCL, ECL, SBCL, and other Lisp compilers
+- **Regression Tests**: FiveAM-based test suite
+- **Jupyter Integration**: Examples runnable from cl-jupyter
+
+**Best For:** Algebraic topology research, homology computation, mathematical software, topology students.
+
+**Note:** GPLv3 license. Comprehensive documentation via Kenzo Handbook.
+
+**ocicl recipes:** [kenzo](https://github.com/ocicl/kenzo/blob/master/README.org)
+
+**ocicl registry names:** `kenzo`
 
 ---
 

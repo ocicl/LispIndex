@@ -1,6 +1,6 @@
 # System: Packages
 
-10 libraries
+9 libraries
 
 ---
 
@@ -168,53 +168,6 @@
 ---
 
 
-## lem-extension-manager-20250802-cb19321
-
-**System Name:** `lem-extension-manager`
-
-**Purpose:** Configuration library for managing Lem packages.
-
-**Why Use It:**
-- **Package Management**: Manage Lem extensions
-- **Configuration**: Extension configuration system
-- **Integration**: Works with Lem editor
-- **Modular**: Clean extension architecture
-
-**Best For:** Lem editor customization, extension development.
-
-**Note:** Licensed under MIT. Part of Lem ecosystem.
-
-**ocicl recipes:** [lem-extension-manager](https://github.com/ocicl/lem-extension-manager/blob/master/README.org)
-
-**ocicl registry names:** `lem-extension-manager`
-
----
-
-
-## null-package
-
-**System Name:** `null-package`
-
-**Purpose:** Safe and robust S-Expression reader for unfaithful streams/sockets.
-
-**Why Use It:**
-- **Safe Reading**: Read S-expressions from untrusted sources safely
-- **Stream Protection**: Handle unreliable streams and sockets robustly
-- **read-as-string**: Uses read-as-string for controlled reading
-- **Readtable Management**: Named-readtables integration
-- **Core Reader**: Stream-oriented reading utilities
-- **Alexandria Integration**: Public domain utilities included
-- **Error Handling**: Gracefully handle malformed input
-
-**Best For:** Reading S-expressions from network sockets, user input, or any unreliable data source where safety is paramount.
-
-**ocicl recipes:** [null-package](https://github.com/ocicl/null-package/blob/master/README.org)
-
-**ocicl registry names:** `null-package`
-
----
-
-
 ## trivial-package-locks
 
 **System Name:** `trivial-package-locks`
@@ -233,5 +186,20 @@
 **ocicl recipes:** [trivial-package-locks](https://github.com/ocicl/trivial-package-locks/blob/master/README.org)
 
 **ocicl registry names:** `trivial-package-locks`
+
+---
+
+
+## package-renaming
+
+**System Name:** `package-renaming`
+
+**Purpose:** This library allows you to locally rename CL packages.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/frideau/package-renaming)
+
+**ocicl recipes:** [package-renaming](https://github.com/ocicl/package-renaming/blob/master/README.org)
+
+**ocicl registry names:** `package-renaming`
 
 ---

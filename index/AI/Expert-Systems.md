@@ -28,7 +28,7 @@
 ---
 
 
-## lisa-20250118-b42048f
+## lisa
 
 **System Name:** `lisa`
 

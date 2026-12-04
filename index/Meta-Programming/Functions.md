@@ -1,8 +1,33 @@
 # Meta-Programming: Functions
 
-9 libraries
+10 libraries
 
 ---
+
+## cl-advice
+
+**System Name:** `cl-advice`
+
+**Purpose:** Lightweight function advising system for Common Lisp.
+
+**Why Use It:**
+- **Before/After/Around Advice**: All three advice types
+- **Portable**: Works across implementations
+- **Named Advice**: Add/remove advice by name
+- **Advisable Functions**: Convert regular functions to advisable
+- **Compatible Arguments**: Advice must match function signature
+- **Function Wrapping**: Non-destructive function modification
+
+**Best For:** AOP (Aspect-Oriented Programming), debugging, instrumentation.
+
+**Note:** Similar to Emacs Lisp's advice system.
+
+**ocicl recipes:** [cl-advice](https://github.com/ocicl/cl-advice/blob/master/README.org)
+
+**ocicl registry names:** `cl-advice`
+
+---
+
 
 ## named-closure
 
@@ -130,16 +155,16 @@
 ---
 
 
-## with-setf
+## transparent-wrap
 
-**System Name:** `with-setf`
+**System Name:** `transparent-wrap`
 
-**Purpose:** Macros for setting a place for the duration of a scope.
+**Purpose:** Generate wrapper functions that display the same signature in the SLIME minibuffer as the functions they wrap. Available through Quicklisp.
 
-**Upstream:** [Project source](https://github.com/cbaggers/with-setf)
+**Upstream:** [Project source](https://github.com/DalekBaldwin/transparent-wrap)
 
-**ocicl recipes:** [with-setf](https://github.com/ocicl/with-setf/blob/master/README.org)
+**ocicl recipes:** [transparent-wrap](https://github.com/ocicl/transparent-wrap/blob/master/README.org)
 
-**ocicl registry names:** `with-setf`
+**ocicl registry names:** `transparent-wrap`
 
 ---

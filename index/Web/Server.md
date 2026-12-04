@@ -1,6 +1,6 @@
 # Web: Server
 
-12 libraries
+15 libraries
 
 ---
 
@@ -86,6 +86,29 @@
 ---
 
 
+## claxy
+
+**System Name:** `claxy`
+
+**Purpose:** Simple proxy middleware for Clack web applications.
+
+**Why Use It:**
+- **URL Rewriting**: Proxy requests to different backends based on path prefixes
+- **Multiple Backends**: Route different paths to different services
+- **Clack Integration**: Simple Lack middleware component
+- **Pattern Matching**: Match and replace URL path segments at root level
+
+**Best For:** Microservices architectures, development proxies, API gateways, and routing requests to multiple backend services from single frontend.
+
+**Note:** Apache License 2.0. Simple and unambitious design. Works with Lack middleware system. No complex routing or transformation features.
+
+**ocicl recipes:** [claxy](https://github.com/ocicl/claxy/blob/master/README.org)
+
+**ocicl registry names:** `claxy`
+
+---
+
+
 ## cl-yxorp
 
 **System Name:** `yxorp`
@@ -106,6 +129,54 @@
 **ocicl recipes:** [cl-yxorp](https://github.com/ocicl/cl-yxorp/blob/master/README.org)
 
 **ocicl registry names:** `yxorp`
+
+---
+
+
+## myweb
+
+**System Name:** `myweb`
+
+**Purpose:** Simple web server written in Common Lisp for educational reasons.
+
+**Why Use It:**
+- **Educational**: Learn web server implementation
+- **Simple Server**: Basic HTTP server
+- **Socket Communication**: Uses usocket
+- **Threaded**: Uses bordeaux-threads
+- **Logging**: Integrated cl-log logging
+- **UTF-8 Support**: Uses trivial-utf-8
+- **Request Handling**: Basic HTTP request/response
+
+**Best For:** Learning how web servers work or simple applications needing a lightweight HTTP server.
+
+**ocicl recipes:** [myweb](https://github.com/ocicl/myweb/blob/master/README.org)
+
+**ocicl registry names:** `myweb`
+
+---
+
+
+## toot
+
+**System Name:** `toot`
+
+**Purpose:** A minimal web server originally built by stripping down Edi Weitz's Hunchentoot.
+
+**Why Use It:**
+- **Web Server**: Minimal HTTP server
+- **Hunchentoot Based**: Proven codebase
+- **SSL Support**: HTTPS via CL+SSL
+- **Cookies**: Cookie handling
+- **Threading**: Bordeaux-threads support
+- **RFC 2388**: Multipart form data
+- **BSD License**: Permissive license
+
+**Best For:** Projects needing a minimal, lightweight HTTP server without the full feature set of Hunchentoot.
+
+**ocicl recipes:** [toot](https://github.com/ocicl/toot/blob/master/README.org)
+
+**ocicl registry names:** `toot`
 
 ---
 

@@ -1,6 +1,6 @@
 # System: Condition-System
 
-10 libraries
+9 libraries
 
 ---
 
@@ -46,30 +46,6 @@
 **ocicl recipes:** [more-conditions](https://github.com/ocicl/more-conditions/blob/master/README.org)
 
 **ocicl registry names:** `more-conditions`
-
----
-
-
-## policy-cond
-
-**System Name:** `policy-cond`
-
-**Purpose:** Tools to insert code based on compiler policy.
-
-**Why Use It:**
-- **Policy-Based Compilation**: Execute code conditionally based on OPTIMIZE declarations
-- **Expectations**: Contract-like dynamic checking that respects compiler policy
-- **Performance Tuning**: Enable/disable checks based on speed vs safety settings
-- **Portable**: Works across SBCL, LispWorks, CMUCL, CCL, Allegro, and others
-- **Macro-based**: Compile-time decisions for zero runtime overhead
-- **Debug-Friendly**: Automatically include/exclude debugging code based on policy
-- **BSD License**: Permissive 3-clause BSD license
-
-**Best For:** Library authors who want to provide debug-friendly code in development that compiles away in production, or applications with performance-critical sections.
-
-**ocicl recipes:** [policy-cond](https://github.com/ocicl/policy-cond/blob/master/README.org)
-
-**ocicl registry names:** `policy-cond`
 
 ---
 

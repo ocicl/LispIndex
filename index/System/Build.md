@@ -396,6 +396,54 @@
 ---
 
 
+## kiln
+
+**System Name:** `kiln`
+
+**Purpose:** Practical scripting infrastructure for Common Lisp.
+
+**Why Use It:**
+- **Scripting Support**: Write single-file Lisp scripts with minimal overhead
+- **Hidden Binary**: Manages multicall binary for efficient script execution
+- **Shebang Scripts**: Classic Unix-style #!/usr/bin/env kiln scripts
+- **Package Scripts**: Write scripts as package-inferred systems
+- **Hot Reloading**: Rapid edit-run-edit cycle without explicit compilation
+- **Built-in Tools**: Includes format, grep, loop, math, REPL and more subcommands
+
+**Best For:** Shell scripting, command-line tools, small utilities, Lisp scripting workflows.
+
+**Note:** Currently alpha status. SBCL on Linux only. MIT license.
+
+**ocicl recipes:** [kiln](https://github.com/ocicl/kiln/blob/master/README.org)
+
+**ocicl registry names:** `kiln`
+
+---
+
+
+## lake
+
+**System Name:** `lake`
+
+**Purpose:** GNU Make-like build automation tool for Common Lisp.
+
+**Why Use It:**
+- **Build Automation**: Define build tasks and dependencies
+- **Make-like Syntax**: Familiar syntax for those coming from Make
+- **Dependency Tracking**: Automatic dependency resolution
+- **Lisp Integration**: Native Lisp code in build tasks
+
+**Best For:** Build automation, project compilation, task runners.
+
+**Note:** Alternative to Make for Lisp projects.
+
+**ocicl recipes:** [lake](https://github.com/ocicl/lake/blob/master/README.org)
+
+**ocicl registry names:** `lake`
+
+---
+
+
 ## asdf-release-ops
 
 **System Name:** `asdf-release-ops`
@@ -448,21 +496,19 @@
 
 **System Name:** `evol`
 
-**Purpose:** Multi-purpose build system (entrenched virtues of lisp / love reversed).
+**Purpose:** evol - entrenched virtues of lisp / love reversed. Multi-purpose build system.
 
 **Why Use It:**
-- **Build Automation**: Comprehensive build system for complex projects
-- **Dependency Management**: Track and manage build dependencies
-- **Shell Integration**: Execute shell commands with environment handling
-- **Parallel Builds**: Multi-threaded build support via bordeaux-threads
+- **Build System**: Multi-purpose build and dependency management system
+- **Shell Integration**: Execute shell commands with shell abstraction
+- **External Programs**: Run external programs via external-program
+- **Dependency Tracking**: Track and manage build dependencies
+- **File System**: File operations with cl-fad
+- **Pattern Matching**: Uses cl-ppcre for file patterns
+- **Parallel Builds**: Uses bordeaux-threads for parallel execution
+- **Command Line**: Unix-options for command-line parsing
 
-**Best For:** Complex build processes, project automation, compilation pipelines.
-
-**Note:** Licensed under GPLv3+. Author: Alexander Kahl. Version 0.0.1.
-
-**ocicl recipes:** [evol](https://github.com/ocicl/evol/blob/master/README.org)
-
-**ocicl registry names:** `evol`
+**Best For:** Projects requiring a sophisticated build system with dependency tracking, shell integration, and parallel build capabilities.
 
 ---
 
@@ -501,26 +547,6 @@
 **Best For:** Building IOLib, configuration management.
 
 **Note:** Licensed under MIT. Author: Stelian Ionescu. Part of IOLib.
-
----
-
-## evol
-
-**System Name:** `evol`
-
-**Purpose:** evol - entrenched virtues of lisp / love reversed. Multi-purpose build system.
-
-**Why Use It:**
-- **Build System**: Multi-purpose build and dependency management system
-- **Shell Integration**: Execute shell commands with shell abstraction
-- **External Programs**: Run external programs via external-program
-- **Dependency Tracking**: Track and manage build dependencies
-- **File System**: File operations with cl-fad
-- **Pattern Matching**: Uses cl-ppcre for file patterns
-- **Parallel Builds**: Uses bordeaux-threads for parallel execution
-- **Command Line**: Unix-options for command-line parsing
-
-**Best For:** Projects requiring a sophisticated build system with dependency tracking, shell integration, and parallel build capabilities.
 
 ---
 
@@ -587,30 +613,6 @@
 **ocicl recipes:** [quickapp](https://github.com/ocicl/quickapp/blob/master/README.org)
 
 **ocicl registry names:** `quickapp`
-
----
-
-
-## quickproject
-
-**System Name:** `quickproject`
-
-**Purpose:** Creates the skeleton of a new Common Lisp project.
-
-**Why Use It:**
-- **Project Templates**: Standard project structure generation
-- **ASDF Integration**: Creates proper .asd system definitions
-- **Template System**: Uses html-template for customization
-- **Quick Start**: Get new projects up and running fast
-- **Best Practices**: Follows Common Lisp project conventions
-- **Maintained**: By Zach Beane, Quicklisp creator
-- **MIT License**: Permissive licensing
-
-**Best For:** Starting new Common Lisp projects, creating library skeletons, or developers wanting standardized project structures.
-
-**ocicl recipes:** [quickproject](https://github.com/ocicl/quickproject/blob/master/README.org)
-
-**ocicl registry names:** `quickproject`
 
 ---
 

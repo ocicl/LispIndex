@@ -4,6 +4,35 @@
 
 ---
 
+## mgl-pax
+
+**System Name:** `mgl-pax`
+
+**Purpose:** Documentation system that lives in the code with literate programming features.
+
+**Why Use It:**
+- **defsection**: Define documentation sections with references
+- **Literate Programming**: Documentation and code together
+- **Markdown Support**: Docstrings use markdown
+- **M-. Navigation**: Emacs integration for browsing
+- **Live Docs**: Browse documentation interactively
+- **Auto-Links**: Automatic cross-referencing
+- **Transcripts**: Executable code examples with verification
+- **Multiple Outputs**: HTML, PDF, markdown, plain text
+
+**Best For:** Library documentation, literate programming, interactive development.
+
+**Note:** PAX = "Programmable API eXplorer". Very comprehensive documentation system.
+
+**ocicl recipes:** [mgl-pax](https://github.com/ocicl/mgl-pax/blob/master/README.org)
+
+**Additional ASDF systems:** `mgl-pax.asdf`, `mgl-pax-bootstrap`
+
+**ocicl registry names:** `mgl-pax`, `mgl-pax-bootstrap`, `mgl-pax.asdf`
+
+---
+
+
 ## clweb
 
 **System Name:** `clweb`
@@ -46,29 +75,6 @@
 **ocicl recipes:** [papyrus](https://github.com/ocicl/papyrus/blob/master/README.org)
 
 **ocicl registry names:** `papyrus`
-
----
-
-
-## erudite
-
-**System Name:** `erudite`
-
-**Purpose:** Literate Programming System for Common Lisp.
-
-**Why Use It:**
-- **Multiple Formats**: Support for LaTeX, Sphinx, Markdown, and Org-mode output
-- **Documentation Generation**: Generate documentation from literate source files
-- **SWANK Integration**: Works with SWANK for interactive development
-- **Extensible Syntax**: Support for various literate programming syntaxes
-
-**Best For:** Literate programming, generating documentation from annotated source code.
-
-**Note:** Licensed under MIT. Author: Mariano Montone.
-
-**ocicl recipes:** [erudite](https://github.com/ocicl/erudite/blob/master/README.org)
-
-**ocicl registry names:** `erudite`
 
 ---
 

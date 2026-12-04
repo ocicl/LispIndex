@@ -1,6 +1,6 @@
 # Graphics: 3D-Math
 
-13 libraries
+16 libraries
 
 ---
 
@@ -207,6 +207,56 @@
 ---
 
 
+## cl-tuples
+
+**System Name:** `cl-tuples`
+
+**Purpose:** Fast, type-specialized tuple operations via code generation macros.
+
+**Why Use It:**
+- **Optimized Math**: Auto-generated fast vector/tuple operations
+- **Type Specialization**: Specialized for element types (float, double, etc.)
+- **Reader Syntax**: #[vector2d 1.0 2.0] literals
+- **Value Returns**: Both array and multiple-value representations
+- **Zero Overhead**: Compiled to efficient native code
+- **Vector Math**: Generated arithmetic, dot, cross, etc.
+
+**Best For:** Game math, 3D graphics, physics, high-performance numerics.
+
+**Note:** Macro-based tuple type generation. Creates optimized struct and function suites.
+
+**ocicl recipes:** [cl-tuples](https://github.com/ocicl/cl-tuples/blob/master/README.org)
+
+**ocicl registry names:** `cl-tuples`
+
+---
+
+
+## origin
+
+**System Name:** `origin`
+
+**Purpose:** Native Lisp graphics math library with emphasis on performance and correctness.
+
+**Why Use It:**
+- **Vector Math**: Vec2, Vec3, Vec4 operations (single and double precision)
+- **Matrix Math**: Mat2, Mat3, Mat4 operations (single and double precision)
+- **Quaternions**: Quaternion math for rotations
+- **Geometric Primitives**: Points, lines, circles, spheres, planes, triangles, AABBs, OBBs
+- **Collision Detection**: Intersection testing and raycasting
+- **Shaping Functions**: Easing and interpolation
+- **Performance**: Optimized for graphics applications
+- **Correctness**: Emphasis on mathematical correctness
+
+**Best For:** Game development, 3D graphics, physics simulations, and any application requiring fast, correct geometric math.
+
+**ocicl recipes:** [origin](https://github.com/ocicl/origin/blob/master/README.org)
+
+**ocicl registry names:** `origin`
+
+---
+
+
 ## sb-cga
 
 **System Name:** `sb-cga`
@@ -226,6 +276,29 @@
 **ocicl recipes:** [sb-cga](https://github.com/ocicl/sb-cga/blob/master/README.org)
 
 **ocicl registry names:** `sb-cga`
+
+---
+
+
+## vector
+
+**System Name:** `com.elbeno.vector`
+
+**Purpose:** A simple package to do 2D vector math.
+
+**Why Use It:**
+- **2D Vectors**: Two-dimensional vector operations
+- **Vector Math**: Addition, subtraction, scaling, dot product
+- **Game Development**: Useful for 2D games
+- **Graphics**: 2D graphics calculations
+- **Simple API**: Straightforward vector operations
+- **GPLv3 License**: Free software licensing
+
+**Best For:** 2D games, graphics applications, physics simulations requiring 2D vector mathematics.
+
+**ocicl recipes:** [vector](https://github.com/ocicl/vector/blob/master/README.org)
+
+**ocicl registry names:** `com.elbeno.vector`
 
 ---
 

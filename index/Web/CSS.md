@@ -96,7 +96,7 @@
 ---
 
 
-## lass-flexbox-20240503-f83cc14
+## lass-flexbox
 
 **System Name:** `lass-flexbox`
 

@@ -1,6 +1,6 @@
 # Game-Dev: ECS
 
-3 libraries
+2 libraries
 
 ---
 
@@ -22,29 +22,6 @@
 **ocicl recipes:** [cl-fast-ecs](https://github.com/ocicl/cl-fast-ecs/blob/master/README.org)
 
 **ocicl registry names:** `cl-fast-ecs`
-
----
-
-
-## escalator
-
-**System Name:** `escalator`
-
-**Purpose:** An experimental object system for high-performance games.
-
-**Why Use It:**
-- **Entity System**: Component-based entity system architecture
-- **Game Performance**: Designed for high-performance game development
-- **Minimal Overhead**: Optimized for speed and efficiency
-- **Flexible Components**: Modular component-based design
-
-**Best For:** Game development, entity-component-system architectures.
-
-**Note:** Licensed under MIT. Author: Elliott Slaughter.
-
-**ocicl recipes:** [escalator](https://github.com/ocicl/escalator/blob/master/README.org)
-
-**ocicl registry names:** `escalator`
 
 ---
 

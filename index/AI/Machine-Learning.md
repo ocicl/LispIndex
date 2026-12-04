@@ -1,6 +1,6 @@
 # AI: Machine-Learning
 
-10 libraries
+12 libraries
 
 ---
 
@@ -24,6 +24,55 @@
 **Additional ASDF systems:** `fork-future`, `future`, `clml.association-rule`, `clml.blas`, `f2cl-lib`, `clml.classifiers`, `clml.clustering`, `clml.data`, `clml.data.r-datasets`, `clml.decision-tree`, `clml.graph`, `clml.hjs`, `clml.lapack`, `clml.nearest-search`, `clml.nonparametric`, `clml.numeric`, `clml.pca`, `clml.som`, `clml.statistics`, `clml.statistics.rand`, `clml.svm`, `clml.text`, `clml.time-series`, `clml.utility`
 
 **ocicl registry names:** `clml`, `clml.association-rule`, `clml.blas`, `clml.classifiers`, `clml.clustering`, `clml.data`, `clml.data.r-datasets`, `clml.decision-tree`, `clml.graph`, `clml.hjs`, `clml.lapack`, `clml.nearest-search`, `clml.nonparametric`, `clml.numeric`, `clml.pca`, `clml.som`, `clml.statistics`, `clml.statistics.rand`, `clml.svm`, `clml.text`, `clml.time-series`, `clml.utility`, `f2cl-lib`, `fork-future`, `future`
+
+---
+
+
+## cl-association-rules
+
+**System Name:** `cl-association-rules`
+
+**Purpose:** Implementation of the Apriori algorithm for mining association rules from transaction datasets.
+
+**Why Use It:**
+- **Apriori Algorithm**: Classic association rule mining with configurable support and confidence
+- **Simple API**: Single function takes dataset and returns mined rules
+- **Customizable Equality**: Use any equality operator (default equalp) for comparing items
+- **Rule Structures**: Returns rules with pretuple, posttuple, support, and confidence fields
+- **Portable**: Works on SBCL, ECL, CCL, ABCL, and CLISP
+
+**Best For:** Market basket analysis, recommendation systems, pattern discovery in transaction data, and data mining applications.
+
+**Note:** MIT license. Depends only on standard CL. Test framework uses prove. Future plans include FP-Growth algorithm.
+
+**ocicl recipes:** [cl-association-rules](https://github.com/ocicl/cl-association-rules/blob/master/README.org)
+
+**ocicl registry names:** `cl-association-rules`
+
+---
+
+
+## cl-bayesnet
+
+**System Name:** `cl-bayesnet`
+
+**Purpose:** Bayesian Network inference engine with join-tree and arithmetic circuit compilation.
+
+**Why Use It:**
+- **Two Compilation Methods**: Join-tree for quick compile or arithmetic circuit for fast execution
+- **Extreme Performance**: Arithmetic circuits 70x faster than message passing when interpreted, 20x faster when compiled to C
+- **C Code Generation**: Compile to standalone embeddable C functions with minimal footprint
+- **Multiple Formats**: Load from DNE, ACE, and XMLBIF formats
+- **No Dependencies**: Generated C code has zero library dependencies
+- **Simple Query API**: Easy probability calculation given evidence
+
+**Best For:** Embedded systems needing probabilistic reasoning, high-performance inference engines, and deploying Bayesian networks with minimal footprint.
+
+**Note:** LLGPL license. Compilation to C/Java/pure Lisp possible. Depends on S-XML, trivial-shell, and CFFI (optional). Slower compilation but much faster execution than alternatives.
+
+**ocicl recipes:** [cl-bayesnet](https://github.com/ocicl/cl-bayesnet/blob/master/README.org)
+
+**ocicl registry names:** `cl-bayesnet`
 
 ---
 

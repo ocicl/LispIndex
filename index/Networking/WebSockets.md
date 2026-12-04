@@ -1,6 +1,6 @@
 # Networking: WebSockets
 
-6 libraries
+8 libraries
 
 ---
 
@@ -74,6 +74,54 @@
 **ocicl recipes:** [clws](https://github.com/ocicl/clws/blob/master/README.org)
 
 **ocicl registry names:** `clws`
+
+---
+
+
+## hunchensocket
+
+**System Name:** `hunchensocket`
+
+**Purpose:** WebSockets for Hunchentoot.
+
+**Why Use It:**
+- **WebSocket Support**: Add WebSocket support to Hunchentoot applications
+- **Real-time Communication**: Enable real-time bidirectional communication
+- **Protocol Handling**: Full WebSocket protocol implementation
+- **Message Framing**: Handle WebSocket frame encoding/decoding
+- **Connection Management**: Manage WebSocket connections lifecycle
+- **Threading**: Uses bordeaux-threads for concurrent connections
+- **Error Handling**: Includes trivial-backtrace for debugging
+
+**Best For:** Adding WebSocket support to Hunchentoot web applications for real-time features like chat, notifications, or live updates.
+
+**ocicl recipes:** [hunchensocket](https://github.com/ocicl/hunchensocket/blob/master/README.org)
+
+**ocicl registry names:** `hunchensocket`
+
+---
+
+
+## portal
+
+**System Name:** `portal`
+
+**Purpose:** Portable websockets.
+
+**Why Use It:**
+- **WebSocket Support**: Full WebSocket protocol implementation
+- **Portable**: Works across different CL implementations
+- **usocket-based**: Built on usocket-server for reliability
+- **Binary Support**: Handles both text and binary WebSocket frames
+- **Cryptography**: Uses ironclad for WebSocket handshake
+- **Base64 Encoding**: Includes cl-base64 for protocol encoding
+- **LLGPL License**: Liberal licensing
+
+**Best For:** Web applications requiring real-time bidirectional communication, live updates, chat applications, or any project needing WebSocket support.
+
+**ocicl recipes:** [portal](https://github.com/ocicl/portal/blob/master/README.org)
+
+**ocicl registry names:** `portal`
 
 ---
 

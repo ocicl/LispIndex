@@ -1,27 +1,23 @@
 # Data-Structures Libraries
 
-This category contains 21 subcategories with 127 total libraries.
+This category contains 17 subcategories with 131 total libraries.
 
 ## Subcategories
 
-- [Arrays](Arrays.md) (13 libraries)
+- [Arrays](Arrays.md) (12 libraries)
 - [Binary-Decision-Diagrams](Binary-Decision-Diagrams.md) (2 libraries)
-- [Buffers](Buffers.md) (1 library)
-- [Data-Frames](Data-Frames.md) (7 libraries)
-- [Functional](Functional.md) (15 libraries)
+- [Buffers](Buffers.md) (2 libraries)
+- [Data-Frames](Data-Frames.md) (8 libraries)
+- [Functional](Functional.md) (17 libraries)
 - [General](General.md) (6 libraries)
 - [Graphs](Graphs.md) (8 libraries)
-- [Grids](Grids.md) (1 library)
-- [Hash-Tables](Hash-Tables.md) (7 libraries)
-- [Heaps](Heaps.md) (5 libraries)
-- [Lattices](Lattices.md) (1 library)
+- [Hash-Tables](Hash-Tables.md) (10 libraries)
+- [Heaps](Heaps.md) (6 libraries)
 - [Lists](Lists.md) (7 libraries)
-- [Persistent](Persistent.md) (1 library)
 - [Probabilistic](Probabilistic.md) (2 libraries)
 - [Queues](Queues.md) (11 libraries)
-- [Sequences](Sequences.md) (9 libraries)
+- [Sequences](Sequences.md) (10 libraries)
 - [Sets](Sets.md) (5 libraries)
-- [Spatial-Indexing](Spatial-Indexing.md) (3 libraries)
-- [Tables](Tables.md) (3 libraries)
-- [Text-Buffers](Text-Buffers.md) (1 library)
+- [Spatial](Spatial.md) (4 libraries)
+- [Tables](Tables.md) (2 libraries)
 - [Trees](Trees.md) (19 libraries)

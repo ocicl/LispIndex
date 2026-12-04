@@ -1,6 +1,6 @@
 # Graphics: Texture-Atlases
 
-2 libraries
+4 libraries
 
 ---
 
@@ -37,5 +37,33 @@
 **Upstream:** [Project source](https://github.com/cbaggers/dirt)
 
 **ocicl recipes:** [dirt](https://github.com/ocicl/dirt/blob/master/README.org)
+
+---
+
+
+## patchwork
+
+**System Name:** `patchwork`
+
+**Purpose:** Mirror of https://git.mfiano.net/mfiano/patchwork.
+
+**Upstream:** [Project source](https://github.com/mfiano/patchwork)
+
+**ocicl recipes:** [patchwork](https://github.com/ocicl/patchwork/blob/master/README.org)
+
+---
+
+
+## rectangle-packing
+
+**System Name:** `rectangle-packing`
+
+**Purpose:** Simple rectangle packing code, useful for creating textures for OpenGL.
+
+**Upstream:** [Project source](https://github.com/woudshoo/rectangle-packing)
+
+**ocicl recipes:** [rectangle-packing](https://github.com/ocicl/rectangle-packing/blob/master/README.org)
+
+**ocicl registry names:** `rectangle-packing`
 
 ---

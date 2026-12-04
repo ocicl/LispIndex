@@ -1,6 +1,6 @@
 # Utilities: Caching
 
-7 libraries
+8 libraries
 
 ---
 
@@ -170,5 +170,29 @@
 **ocicl recipes:** [lru-cache](https://github.com/ocicl/lru-cache/blob/master/README.org)
 
 **ocicl registry names:** `lru-cache`
+
+---
+
+
+## defmemo
+
+**System Name:** `defmemo`
+
+**Purpose:** Memoizing defun.
+
+**Why Use It:**
+- **Automatic Memoization**: Cache function results automatically
+- **Performance**: Speed up repeated function calls with same arguments
+- **Garbage Collection**: Weak references via trivial-garbage
+- **Simple API**: Drop-in replacement for defun
+- **Alexandria Integration**: Built on solid utilities
+
+**Best For:** Optimizing pure functions with expensive computations.
+
+**Note:** Licensed under Unlicense (Public Domain). Author: Orivej Desh.
+
+**ocicl recipes:** [defmemo](https://github.com/ocicl/defmemo/blob/master/README.org)
+
+**ocicl registry names:** `defmemo`
 
 ---

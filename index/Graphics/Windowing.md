@@ -1,6 +1,6 @@
 # Graphics: Windowing
 
-12 libraries
+15 libraries
 
 ---
 
@@ -23,6 +23,31 @@
 **ocicl recipes:** [cl-glfw3](https://github.com/ocicl/cl-glfw3/blob/master/README.org)
 
 **ocicl registry names:** `cl-glfw3`
+
+---
+
+
+## clx
+
+**System Name:** `clx`
+
+**Purpose:** X11 client library for Common Lisp.
+
+**Why Use It:**
+- **X11 Integration**: Create X11 GUI applications
+- **Extensions**: SHAPE, XFREE86-VIDMODE, RENDER extension support
+- **SSH Forwarding**: X authority support with SSH
+- **Manual**: Documentation in texinfo format
+- **Broad Support**: Works on CCL, CLISP, CMUCL, ECL, SBCL
+- **Demos**: Includes demo applications
+
+**Best For:** X11 window system GUI applications on Unix/Linux.
+
+**Note:** Allegro CL users should use Franz's fork.
+
+**ocicl recipes:** [clx](https://github.com/ocicl/clx/blob/master/README.org)
+
+**ocicl registry names:** `clx`
 
 ---
 
@@ -108,6 +133,52 @@
 ---
 
 
+## cl-drm
+
+**System Name:** `cl-drm`
+
+**Purpose:** Common Lisp wrapper for LibDRM (Direct Rendering Manager).
+
+**Why Use It:**
+- **Mode Setting**: Direct access to DRM mode setting API
+- **Linux Graphics**: Low-level Linux graphics interface
+- **No X Required**: Graphics without X Window System
+- **Display Control**: Direct display hardware access
+
+**Best For:** Wayland compositors, embedded graphics, custom display managers.
+
+**Note:** Developed for ulubis Wayland compositor. Linux only.
+
+**ocicl recipes:** [cl-drm](https://github.com/ocicl/cl-drm/blob/master/README.org)
+
+**ocicl registry names:** `cl-drm`
+
+---
+
+
+## cl-gbm
+
+**System Name:** `cl-gbm`
+
+**Purpose:** Common Lisp wrapper for LibGBM (Generic Buffer Manager).
+
+**Why Use It:**
+- **Buffer Management**: Linux GBM for GPU buffers
+- **EGL Integration**: Works with EGL and DRM
+- **OpenGL Buffers**: Allocate buffers for OpenGL rendering
+- **Wayland Support**: Essential for Wayland compositors
+
+**Best For:** Wayland compositors, OpenGL on Linux, direct rendering.
+
+**Note:** Developed for ulubis Wayland compositor. Linux only.
+
+**ocicl recipes:** [cl-gbm](https://github.com/ocicl/cl-gbm/blob/master/README.org)
+
+**ocicl registry names:** `cl-gbm`
+
+---
+
+
 ## cl-wayland
 
 **System Name:** `cl-wayland`
@@ -170,32 +241,32 @@
 ---
 
 
-## stumpwm
+## clx-xembed
 
-**System Name:** `stumpwm`
+**System Name:** `xembed`
 
-**Purpose:** The Stump Window Manager.
+**Purpose:** Cl(x) xembed protocol implementation.
 
-**Upstream:** [Project source](https://github.com/stumpwm/stumpwm)
+**Upstream:** [Project source](https://github.com/laynor/clx-xembed)
 
-**ocicl recipes:** [stumpwm](https://github.com/ocicl/stumpwm/blob/master/README.org)
+**ocicl recipes:** [clx-xembed](https://github.com/ocicl/clx-xembed/blob/master/README.org)
 
-**ocicl registry names:** `stumpwm`
+**ocicl registry names:** `xembed`
 
 ---
 
 
-## stumpwm-dynamic-float
+## clx-xkeyboard
 
-**System Name:** `stumpwm-dynamic-float`
+**System Name:** `xkeyboard`
 
-**Purpose:** An extension to StumpWM providing floating windows with dynamic tiling.
+**Purpose:** X11 XKeyboard extension for common lisp x client (clx).
 
-**Upstream:** [Project source](https://github.com/jcguu95/stumpwm-dynamic-float)
+**Upstream:** [Project source](https://github.com/filonenko-mikhail/clx-xkeyboard)
 
-**ocicl recipes:** [stumpwm-dynamic-float](https://github.com/ocicl/stumpwm-dynamic-float/blob/master/README.org)
+**ocicl recipes:** [clx-xkeyboard](https://github.com/ocicl/clx-xkeyboard/blob/master/README.org)
 
-**ocicl registry names:** `stumpwm-dynamic-float`
+**ocicl registry names:** `xkeyboard`
 
 ---
 

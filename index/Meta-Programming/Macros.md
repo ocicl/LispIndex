@@ -1,8 +1,29 @@
 # Meta-Programming: Macros
 
-45 libraries
+37 libraries
 
 ---
+
+## agutil
+
+**System Name:** `agutil`
+
+**Purpose:** Utility functions and macros not found in other utility packages.
+
+**Why Use It:**
+- **Gensyms Helper**: `gensyms` function for generating multiple unique symbols
+- **Package Merging**: Merge multiple packages' exports into a new package
+- **Symbol Shadowing**: Automatic symbol shadowing when merging packages
+- **Macro Writing**: Utilities specifically for writing macros
+
+**Best For:** Projects needing specific utilities for macro writing and package management.
+
+**ocicl recipes:** [agutil](https://github.com/ocicl/agutil/blob/main/README.org)
+
+**ocicl registry names:** `agutil`
+
+---
+
 
 ## anaphora
 
@@ -23,74 +44,6 @@
 **ocicl recipes:** [anaphora](https://github.com/ocicl/anaphora/blob/master/README.org)
 
 **ocicl registry names:** `anaphora`
-
----
-
-
-## arrow-macros
-
-**System Name:** `arrow-macros`
-
-**Purpose:** Clojure-like threading macros (`->`, `->>`) and swiss-arrows diamond wands.
-
-**Why Use It:**
-- **Threading**: Chain function calls with `->`and `->>`
-- **Diamond Wands**: Swiss-arrows style `<>` placeholder threading
-- **Readable Pipelines**: Make data transformation pipelines more readable
-- **Clojure Style**: Familiar to Clojure programmers
-
-**Best For:** Code with deep nesting or long chains of transformations that benefit from threading syntax.
-
-**ocicl recipes:** [arrow-macros](https://github.com/ocicl/arrow-macros/blob/master/README.org)
-
-**ocicl registry names:** `arrow-macros`
-
----
-
-
-## arrows
-
-**System Name:** `arrows`
-
-**Purpose:** Threading macros inspired by Clojure and swiss-arrows.
-
-**Why Use It:**
-- **Comprehensive**: `->`, `->>`, `-<>`, `-<>>`, `as->`, `some->`, `some->>`, `cond->`, `cond->>`, and more
-- **Maybe Threading**: `some->` and `some->>` stop on nil
-- **Conditional Threading**: `cond->` and `cond->>` for conditional transformations
-- **Nesting Support**: `->*` and `as->*` for nested threading
-- **Well Maintained**: Active development and maintenance
-
-**Best For:** Functional pipelines and data transformation chains, especially complex ones requiring conditional or nested threading.
-
-**ocicl recipes:** [arrows](https://github.com/ocicl/arrows/blob/main/README.org)
-
-**ocicl registry names:** `arrows`
-
----
-
-
-## binding-arrows
-
-**System Name:** `binding-arrows`
-
-**Purpose:** Threading macros based on binding anonymous variables (fork of arrows with different semantics).
-
-**Why Use It:**
-- **Binding Semantics**: Expands to `let*` form, preserving intermediate bindings
-- **Debugger-Friendly**: Preserves intermediate steps for debugging
-- **Thread and Diamond**: `->`, `->>`, `-<>`, `-<>>` threading macros
-- **Short-Circuiting**: `some->`, `some->>`, `some-<>`, `some-<>>` variants
-- **Conditional**: `cond->` and `cond->>` for conditional threading
-- **Evaluation**: Actually evaluates intermediate forms (unlike purely syntactic threading)
-
-**Best For:** Data transformation pipelines where you want intermediate bindings preserved for debugging.
-
-**Note:** Different semantics from classical Clojure threading macros - evaluates intermediate forms.
-
-**ocicl recipes:** [binding-arrows](https://github.com/ocicl/binding-arrows/blob/main/README.org)
-
-**ocicl registry names:** `binding-arrows`
 
 ---
 
@@ -285,6 +238,28 @@
 ---
 
 
+## lambda-fiddle
+
+**System Name:** `lambda-fiddle`
+
+**Purpose:** Lambda list argument destructuring library (moved to Codeberg).
+
+**Why Use It:**
+- **Lambda Destructuring**: Advanced lambda list parsing
+- **Shinmera Library**: By Shinmera
+- **Moved to Codeberg**: No longer on GitHub (August 2025)
+
+**Best For:** Lambda list manipulation, macro writing tools.
+
+**Note:** Check Shinmera's projects page on Codeberg for current version.
+
+**ocicl recipes:** [lambda-fiddle](https://github.com/ocicl/lambda-fiddle/blob/master/README.org)
+
+**ocicl registry names:** `lambda-fiddle`
+
+---
+
+
 ## misc-extensions
 
 **System Name:** `misc-extensions`
@@ -306,6 +281,31 @@
 **ocicl recipes:** [devel](https://github.com/ocicl/devel/blob/master/README.org), [misc-extensions](https://github.com/ocicl/misc-extensions/blob/master/README.org)
 
 **ocicl registry names:** `misc-extensions`
+
+---
+
+
+## check-bnf
+
+**System Name:** `check-bnf`
+
+**Purpose:** BNF-like syntax checker for macro arguments providing documentation and validation.
+
+**Why Use It:**
+- **Macro Documentation**: BNF syntax serves as executable documentation
+- **Compile-Time Validation**: Catch macro argument errors early with clear messages
+- **Self-Documenting**: BNF included in docstrings via DOC macro
+- **Global Definitions**: DEFBNF for reusable BNF patterns across macros
+- **Error Messages**: Detailed failure reporting with BNF context
+- **Multiple Implementations**: Tested on SBCL, CCL, CLISP, CMUCL, ECL, Allegro, ABCL
+
+**Best For:** Macro authors who want better documentation and validation, DSL implementations, or complex macro systems requiring clear syntax specifications.
+
+**Note:** MIT license. Some pretty-printing quirks on CLISP/ABCL/Allegro. Provides <LAMBDA-LIST>, <FUNCTION-TYPE>, <DECLARATION> patterns.
+
+**ocicl recipes:** [check-bnf](https://github.com/ocicl/check-bnf/blob/master/README.org)
+
+**ocicl registry names:** `check-bnf`
 
 ---
 
@@ -356,29 +356,6 @@
 ---
 
 
-## clj-arrows
-
-**System Name:** `clj-arrows`
-
-**Purpose:** Clojure-compatible threading and arrow macros for Common Lisp.
-
-**Why Use It:**
-- **Full Compatibility**: Exact Clojure behavior for -> ->> as-> cond-> etc
-- **Diamond Wands**: -<> -<>> with multiple <> substitutions
-- **Documented**: Comprehensive docstrings with examples
-- **Multi-Implementation**: Tested on SBCL, ABCL, ACL, CCL
-
-**Best For:** Data pipeline transformation, functional composition, Clojure code porting.
-
-**Note:** Provides exact Clojure semantics, unlike some other arrow macro packages.
-
-**ocicl recipes:** [clj-arrows](https://github.com/ocicl/clj-arrows/blob/master/README.org)
-
-**ocicl registry names:** `clj-arrows`
-
----
-
-
 ## cl-punch
 
 **System Name:** `cl-punch`
@@ -402,6 +379,7 @@
 **ocicl registry names:** `cl-punch`
 
 ---
+
 
 ## cl-with
 
@@ -445,6 +423,50 @@
 **ocicl recipes:** [defrec](https://github.com/ocicl/defrec/blob/master/README.org)
 
 **ocicl registry names:** `defrec`
+
+---
+
+
+## destructuring-bind-star
+
+**System Name:** `destructuring-bind-star`
+
+**Purpose:** Enhanced destructuring-bind with better error handling.
+
+**Why Use It:**
+- **Better Errors**: Custom DESTRUCTURING-ERROR condition
+- **Error Inspection**: Readers for expression, lambda-list, and reason
+- **Drop-In Replacement**: Can replace standard destructuring-bind
+- **Debuggability**: Easier to catch and handle destructuring failures
+
+**Best For:** Debugging destructuring, error handling, macro development.
+
+**Note:** Signals specific error type instead of generic ERROR condition.
+
+**ocicl recipes:** [destructuring-bind-star](https://github.com/ocicl/destructuring-bind-star/blob/master/README.org)
+
+**ocicl registry names:** `destructuring-bind-star`
+
+---
+
+
+## easy-bind
+
+**System Name:** `easy-bind`
+
+**Purpose:** Easy local binding for Common Lisp with paren-free syntax.
+
+**Why Use It:**
+- **Paren-Free Syntax**: Uses LOOP-style equational syntax for bindings
+- **Clean Code**: Reduces parentheses clutter in LET-style forms
+- **Extensible**: Easy facility for defining new binding forms
+- **Pattern Matching**: LETMATCH for destructuring with patterns
+- **No Dependencies**: Pure Common Lisp with no external dependencies
+- **Portable**: Works with SBCL, CMUCL, ECL, and Clisp
+
+**Best For:** Projects preferring less-nested syntax, developers coming from other languages, reducing visual clutter.
+
+**Note:** MIT license. By Marius Gaarde. Makes local variable binding more convenient with cleaner syntax.
 
 ---
 
@@ -494,48 +516,24 @@
 ---
 
 
-## Easy-bind
+## new-op
 
-**System Name:** `easy-bind`
+**System Name:** `new-op`
 
-**Purpose:** Easy local binding facilities for Common Lisp.
-
-**Why Use It:**
-- **Simplified Binding**: Easier syntax for local variable binding
-- **Pattern Matching**: Includes letmatch for pattern-based binding
-- **Cleaner Code**: Reduces boilerplate in binding forms
-- **Lightweight**: Minimal dependencies and simple implementation
-
-**Best For:** Simplifying local variable binding and pattern matching in code.
-
-**Note:** Licensed under MIT. Author: Marius Gaarde.
-
-**ocicl recipes:** [Easy-bind](https://github.com/ocicl/Easy-bind/blob/master/README.org)
-
-**ocicl registry names:** `easy-bind`
-
----
-
-
-## curly
-
-**System Name:** `curly`
-
-**Purpose:** Reader macros for easy function currying and composition.
+**Purpose:** NEW operator that subsumes all Common Lisp make-* functions and methods.
 
 **Why Use It:**
-- **Function Currying**: Convenient syntax for partial application
-- **Function Composition**: Easy-to-read function composition operators
-- **Reader Macros**: Extends Lisp syntax for functional programming
-- **Concise Code**: More compact functional code
+- **Unified Constructor**: Single NEW operator replaces make-instance, make-array, make-hash-table, etc.
+- **Type-Based Dispatch**: Automatically calls appropriate make-* function based on type
+- **Cleaner Syntax**: Consistent constructor syntax across all types
 
-**Best For:** Functional programming with convenient currying and composition syntax.
+**Best For:** Code consistency, unified object creation, cleaner APIs.
 
-**Note:** Licensed under BSD sans advertising clause. Author: Maciej Pasternacki.
+**Note:** BSD licensed by Marco Antoniotti. Provides a uniform constructor interface for Common Lisp.
 
-**ocicl recipes:** [curly](https://github.com/ocicl/curly/blob/master/README.org)
+**ocicl recipes:** [new-op](https://github.com/ocicl/new-op/blob/master/README.org)
 
-**ocicl registry names:** `curly`
+**ocicl registry names:** `new-op`
 
 ---
 
@@ -634,7 +632,7 @@
 ---
 
 
-## letrec-20240503-da8643a
+## letrec
 
 **System Name:** `letrec`
 
@@ -657,7 +655,7 @@
 ---
 
 
-## letv-20241231-d958810
+## letv
 
 **System Name:** `letv`
 
@@ -680,7 +678,7 @@
 ---
 
 
-## lineva-20240503-156a759
+## lineva
 
 **System Name:** `lineva`
 
@@ -699,62 +697,6 @@
 **ocicl recipes:** [lineva](https://github.com/ocicl/lineva/blob/master/README.org)
 
 **ocicl registry names:** `lineva`
-
----
-
-
-## expanders
-
-**System Name:** `expanders`
-
-**Purpose:** Tool for defining expanders.
-
-**Why Use It:**
-- **Code Generation**: Framework for defining code expanders
-- **Macro Utilities**: Build sophisticated macro systems with expander patterns
-- **Alexandria Integration**: Uses alexandria utilities
-- **Composable**: Create composable code transformation pipelines
-- **Extensible**: Easy to define new expander types
-
-**Best For:** Developers building sophisticated macro systems or code generation tools that need composable expanders.
-
----
-
-
-## f-underscore
-
-**System Name:** `f-underscore`
-
-**Purpose:** A tiny library of functional programming utils placed into the public domain.
-
-**Why Use It:**
-- **Functional Utilities**: Collection of functional programming helper functions
-- **Concise Code**: Make functional programs shorter and easier to read
-- **Public Domain**: Completely free to use without restrictions
-- **No Syntax**: Achieves brevity without resorting to reader syntax
-- **Lightweight**: Single-file library with no dependencies
-
-**Best For:** Functional programming in Common Lisp with utilities for composition, partial application, and common functional patterns.
-
----
-
-
-## hu.dwim.def
-
-**System Name:** `hu.dwim.def`
-
-**Purpose:** General purpose, homogenous, extensible definer macro.
-
-**Why Use It:**
-- **Unified Definitions**: Single DEF macro for defining various constructs
-- **Extensible**: Add new definition types easily
-- **Namespace Support**: Thread-safe namespace (global hashtable) management
-- **Iterator Definitions**: Define iterators with DEF
-- **WITH-MACRO Support**: Define WITH- style macros
-- **Extended Packages**: Enhanced package definition capabilities
-- **Metaprogramming**: Foundation for sophisticated code generation
-
-**Best For:** Projects wanting a unified, extensible definition system, or building domain-specific languages with custom definition types.
 
 ---
 
@@ -848,29 +790,6 @@
 ---
 
 
-## wu-sugar
-
-**System Name:** `wu-sugar`
-
-**Purpose:** A minimal utility library of string, file, and date functions.
-
-**Why Use It:**
-- **String Utilities**: String concatenation and manipulation
-- **File Operations**: File handling utilities
-- **Date Functions**: Date and time utilities
-- **Minimal**: Small, focused library
-- **STR Function**: Convenient string concatenation
-- **BSD License**: Permissive licensing
-
-**Best For:** Projects wanting a lightweight utility library with essential string, file, and date functions.
-
-**ocicl recipes:** [wu-sugar](https://github.com/ocicl/wu-sugar/blob/master/README.org)
-
-**ocicl registry names:** `wu-sugar`
-
----
-
-
 ## cl-splicing-macro
 
 **System Name:** `cl-splicing-macro`
@@ -895,66 +814,6 @@
 **ocicl recipes:** [defenum](https://github.com/ocicl/defenum/blob/master/README.org)
 
 **ocicl registry names:** `defenum`
-
----
-
-
-## paren-jquery
-
-**System Name:** `paren-jquery`
-
-**Purpose:** Parenscript macros for jQuery.
-
-**Upstream:** [Project source](https://github.com/Junker/paren-jquery/archive/refs/tags/0.2.3.tar.gz)
-
-**ocicl recipes:** [paren-jquery](https://github.com/ocicl/paren-jquery/blob/master/README.org)
-
-**ocicl registry names:** `paren-jquery`
-
----
-
-
-## poler
-
-**System Name:** `poler`
-
-**Purpose:** An infix notation macro generator for Common Lisp.
-
-**Upstream:** [Project source](https://github.com/carrotflakes/poler)
-
-**ocicl recipes:** [poler](https://github.com/ocicl/poler/blob/master/README.org)
-
-**ocicl registry names:** `poler`
-
----
-
-
-## trivial-lazy
-
-**System Name:** `trivial-lazy`
-
-**Purpose:** Trivial lazy macros and functions for Common Lisp.
-
-**Upstream:** [Project source](https://github.com/dsorokin/trivial-lazy)
-
-**ocicl recipes:** [trivial-lazy](https://github.com/ocicl/trivial-lazy/blob/master/README.org)
-
-**ocicl registry names:** `trivial-lazy`
-
----
-
-
-## ugly-tiny-infix-macro
-
-**System Name:** `ugly-tiny-infix-macro`
-
-**Purpose:** A tiny and simple macro to allow writing of binary operations in infix notation.
-
-**Upstream:** [Project source](https://github.com/peey/ugly-tiny-infix-macro)
-
-**ocicl recipes:** [ugly-tiny-infix-macro](https://github.com/ocicl/ugly-tiny-infix-macro/blob/master/README.org)
-
-**ocicl registry names:** `ugly-tiny-infix-macro`
 
 ---
 

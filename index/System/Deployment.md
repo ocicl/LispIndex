@@ -26,7 +26,7 @@
 ---
 
 
-## linux-packaging-20240503-b2f5fc7
+## linux-packaging
 
 **System Name:** `linux-packaging`
 
@@ -49,7 +49,7 @@
 ---
 
 
-## lisp-executable-20240503-989b68e
+## lisp-executable
 
 **System Name:** `lisp-executable`
 
@@ -71,6 +71,7 @@
 **ocicl registry names:** `lisp-executable`
 
 ---
+
 
 ## trivial-exe
 

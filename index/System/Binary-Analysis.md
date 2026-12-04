@@ -1,31 +1,8 @@
 # System: Binary-Analysis
 
-7 libraries
+6 libraries
 
 ---
-
-## elf
-
-**System Name:** `elf`
-
-**Purpose:** Common Lisp library for manipulation of ELF files.
-
-**Why Use It:**
-- **Binary Parsing**: Read and manipulate ELF executable format files
-- **ARM Support**: Includes ARM-specific ELF handling
-- **Disassembly**: Integrated disassembly capabilities for binaries
-- **Low-Level Access**: Direct access to ELF structures and sections
-
-**Best For:** Binary analysis, reverse engineering, compiler tooling.
-
-**Note:** Author: Eric Schulte. Version 0.1.
-
-**ocicl recipes:** [elf](https://github.com/ocicl/elf/blob/master/README.org)
-
-**ocicl registry names:** `elf`
-
----
-
 
 ## elf
 

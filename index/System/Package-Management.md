@@ -1,6 +1,6 @@
 # System: Package-Management
 
-19 libraries
+18 libraries
 
 ---
 
@@ -213,6 +213,30 @@
 ---
 
 
+## quicklisp-https
+
+**System Name:** `quicklisp-https`
+
+**Purpose:** Patch for Quicklisp client to enable HTTPS access using Dexador.
+
+**Why Use It:**
+- **HTTPS Support**: Adds HTTPS capability to Quicklisp
+- **Secure Downloads**: Download packages over encrypted connections
+- **Dexador Backend**: Uses modern Dexador HTTP client
+- **Security Enhancement**: Protect against man-in-the-middle attacks
+- **Drop-in Replacement**: Works as a Quicklisp client enhancement
+
+**Best For:** Users wanting secure HTTPS downloads for Quicklisp packages.
+
+**Note:** Enhances Quicklisp with modern HTTPS support via Dexador.
+
+**ocicl recipes:** [quicklisp-https](https://github.com/ocicl/quicklisp-https/blob/master/README.org)
+
+**ocicl registry names:** `quicklisp-https`
+
+---
+
+
 ## quicklisp-stats
 
 **System Name:** `quicklisp-stats`
@@ -224,21 +248,6 @@
 **ocicl recipes:** [quicklisp-stats](https://github.com/ocicl/quicklisp-stats/blob/master/README.org)
 
 **ocicl registry names:** `quicklisp-stats`
-
----
-
-
-## quickutil
-
-**System Name:** `quickutil`
-
-**Purpose:** The solution to the Utility Library problem.
-
-**Upstream:** [Project source](https://github.com/stylewarning/quickutil)
-
-**ocicl recipes:** [quickutil](https://github.com/ocicl/quickutil/blob/master/README.org)
-
-**ocicl registry names:** `quickutil`
 
 ---
 
@@ -267,21 +276,6 @@
 **Upstream:** [Project source](https://github.com/jordan4ibanez/super-loader)
 
 **ocicl recipes:** [super-loader](https://github.com/ocicl/super-loader/blob/master/README.org)
-
----
-
-
-## transparent-wrap
-
-**System Name:** `transparent-wrap`
-
-**Purpose:** Generate wrapper functions that display the same signature in the SLIME minibuffer as the functions they wrap. Available through Quicklisp.
-
-**Upstream:** [Project source](https://github.com/DalekBaldwin/transparent-wrap)
-
-**ocicl recipes:** [transparent-wrap](https://github.com/ocicl/transparent-wrap/blob/master/README.org)
-
-**ocicl registry names:** `transparent-wrap`
 
 ---
 

@@ -1,8 +1,80 @@
 # System: Streams
 
-19 libraries
+24 libraries
 
 ---
+
+## core-reader
+
+**System Name:** `core-reader`
+
+**Purpose:** Utilities for stream-oriented character-level reading.
+
+**Why Use It:**
+- **Character-Oriented**: Character-level stream operations
+- **Simple**: Focused utility set
+- **Portable**: Tested on SBCL, CCL, CLISP, ECL, ACL, CMUCL, ABCL
+- **Alternative**: Different from line/s-exp oriented UIOP/stream
+
+**Best For:** Low-level character stream reading operations.
+
+**ocicl recipes:** [core-reader](https://github.com/ocicl/core-reader/blob/master/README.org)
+
+**ocicl registry names:** `core-reader`
+
+---
+
+
+## fast-io
+
+**System Name:** `fast-io`
+
+**Purpose:** High-performance I/O for octet vectors and streams.
+
+**Why Use It:**
+- **Extremely Fast**: 8-10x faster than vector-push-extend
+- **Low Allocation**: Minimal memory consing
+- **Static Vectors**: Support for static-vectors
+- **Simple API**: `with-fast-output`, `with-fast-input`
+- **Streaming**: Works with both vectors and streams
+- **Byte and Sequence**: Read/write bytes or sequences
+
+**Best For:** Performance-critical I/O to octet vectors or streams.
+
+**Note:** Includes comprehensive benchmarks. Major performance improvement.
+
+**ocicl recipes:** [fast-io](https://github.com/ocicl/fast-io/blob/master/README.org)
+
+**ocicl registry names:** `fast-io`
+
+---
+
+
+## flexi-streams
+
+**System Name:** `flexi-streams`
+
+**Purpose:** Flexible bivalent streams with on-the-fly encoding changes.
+
+**Why Use It:**
+- **Virtual Streams**: Layer atop real binary/bivalent streams
+- **Multiple Encodings**: Various single/multi-octet encodings
+- **Dynamic Encoding**: Change encoding on the fly
+- **In-Memory Streams**: Binary string-like streams
+- **Character I/O**: Read/write character data
+- **Well-Documented**: Comprehensive documentation
+- **Standard Library**: Very widely used
+
+**Best For:** Character I/O with encoding flexibility and in-memory binary streams.
+
+**Note:** Essential library for text encoding handling.
+
+**ocicl recipes:** [flexi-streams](https://github.com/ocicl/flexi-streams/blob/main/README.org)
+
+**ocicl registry names:** `flexi-streams`
+
+---
+
 
 ## trivial-gray-streams
 
@@ -103,7 +175,6 @@
 ---
 
 
-
 ## cl-bus
 
 **System Name:** `cl-bus`
@@ -122,6 +193,54 @@
 **ocicl recipes:** [cl-bus](https://github.com/ocicl/cl-bus/blob/master/README.org)
 
 **ocicl registry names:** `cl-bus`
+
+---
+
+
+## cl-octet-streams
+
+**System Name:** `cl-octet-streams`
+
+**Purpose:** In-memory octet streams for Common Lisp.
+
+**Why Use It:**
+- **Binary Streams**: Work with binary data in memory
+- **Input/Output Streams**: Both input and output octet streams
+- **Pipes**: Bidirectional byte pipes
+- **Connected Streams**: Pair of streams connected to each other
+- **Pattern Search**: Boyer-Moore algorithm for finding patterns in streams
+- **Gray Streams**: Based on trivial-gray-streams
+
+**Best For:** Binary protocol implementations, in-memory data processing, testing stream code.
+
+**Note:** MIT License.
+
+**ocicl recipes:** [cl-octet-streams](https://github.com/ocicl/cl-octet-streams/blob/master/README.org)
+
+**ocicl registry names:** `cl-octet-streams`
+
+---
+
+
+## cl-plumbing
+
+**System Name:** `cl-plumbing`
+
+**Purpose:** Stream manipulation facilities including pipes and stream connections.
+
+**Why Use It:**
+- **Pipes**: Create shell-like pipe streams
+- **Stream Connection**: Connect input to output streams
+- **Two-Way Streams**: Bidirectional data flow
+- **Gray Streams**: Based on Common Lisp streams
+
+**Best For:** Stream processing, data pipelines, IPC, testing.
+
+**Note:** Standard license. Potential future ZeroMQ integration.
+
+**ocicl recipes:** [cl-plumbing](https://github.com/ocicl/cl-plumbing/blob/master/README.org)
+
+**ocicl registry names:** `cl-plumbing`
 
 ---
 
@@ -151,6 +270,29 @@
 ---
 
 
+## deoxybyte-io
+
+**System Name:** `deoxybyte-io`
+
+**Purpose:** I/O utilities for Common Lisp.
+
+**Why Use It:**
+- **I/O Utilities**: Collection of I/O helper functions
+- **File Operations**: Enhanced file handling capabilities
+- **Stream Support**: Gray streams utilities
+- **Deoxybyte Suite**: Part of deoxybyte library collection
+
+**Best For:** File I/O, stream processing, I/O utilities.
+
+**Note:** GPL v3. By Keith James. Part of deoxybyte systems suite.
+
+**ocicl recipes:** [deoxybyte-io](https://github.com/ocicl/deoxybyte-io/blob/master/README.org)
+
+**ocicl registry names:** `deoxybyte-io`
+
+---
+
+
 ## everblocking-stream
 
 **System Name:** `everblocking-stream`
@@ -170,25 +312,6 @@
 **ocicl recipes:** [everblocking-stream](https://github.com/ocicl/everblocking-stream/blob/master/README.org)
 
 **ocicl registry names:** `everblocking-stream`
-
----
-
-
-## everblocking-stream
-
-**System Name:** `everblocking-stream`
-
-**Purpose:** A stream that always blocks and never has data available.
-
-**Why Use It:**
-- **Testing**: Useful for testing blocking stream behavior
-- **Gray Streams**: Implements trivial-gray-streams interface
-- **Stream Simulation**: Simulate blocking stream conditions
-- **Public Domain**: Completely free to use
-- **Minimal**: Single-file implementation
-- **Stream Abstraction**: Test code that handles blocking streams
-
-**Best For:** Testing and debugging code that handles blocking streams, or simulating special stream conditions.
 
 ---
 

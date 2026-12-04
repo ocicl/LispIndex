@@ -62,52 +62,6 @@
 **Purpose:** A computer-readable representation of all versions of the OpenGL Shader Language specifications.
 
 **Why Use It:**
-- **GLSL Reference**: Complete GLSL specification data
-- **Version Coverage**: All GLSL versions represented
-- **Programmatic Access**: Query GLSL features and syntax
-- **No Dependencies**: Pure data library
-
-**Best For:** GLSL tools development, shader validation, OpenGL tooling.
-
-**Note:** Licensed under MIT. Author: Michael Fiano.
-
-**ocicl recipes:** [glsl-metadata](https://github.com/ocicl/glsl-metadata/blob/master/README.org)
-
-**ocicl registry names:** `glsl-metadata`
-
----
-
-
-## glsl-packing
-
-**System Name:** `glsl-packing`
-
-**Purpose:** Calculate std140/std430 layout for a GLSL UBO/SSBO.
-
-**Why Use It:**
-- **Memory Layout**: Compute GLSL buffer memory layouts
-- **UBO/SSBO Support**: Handle both uniform and storage buffers
-- **Alignment Calculation**: Automatic alignment and padding computation
-- **OpenGL Integration**: Essential for OpenGL buffer management
-
-**Best For:** OpenGL development, shader buffer management, graphics programming.
-
-**Note:** Licensed under MIT. Author: Bart Botta.
-
-**ocicl recipes:** [glsl-packing](https://github.com/ocicl/glsl-packing/blob/master/README.org)
-
-**ocicl registry names:** `glsl-packing`
-
----
-
-
-## glsl-metadata
-
-**System Name:** `glsl-metadata`
-
-**Purpose:** A computer-readable representation of all versions of the OpenGL Shader Language specifications.
-
-**Why Use It:**
 - **GLSL Reference**: Computer-readable GLSL specification data
 - **All Versions**: Covers all versions of OpenGL Shader Language
 - **Shader Development**: Reference for GLSL syntax and features by version
@@ -161,6 +115,32 @@
 **Upstream:** [Project source](https://github.com/JolifantoBambla/shadercl)
 
 **ocicl recipes:** [shadercl](https://github.com/ocicl/shadercl/blob/master/README.org)
+
+---
+
+
+## shadow
+
+**System Name:** `shadow`
+
+**Purpose:** Mirror of https://git.mfiano.net/mfiano/shadow.
+
+**Upstream:** [Project source](https://github.com/mfiano/shadow)
+
+**ocicl recipes:** [shadow](https://github.com/ocicl/shadow/blob/master/README.org)
+
+---
+
+
+## umbra
+
+**System Name:** `umbra`
+
+**Purpose:** Mirror of https://git.mfiano.net/mfiano/umbra.
+
+**Upstream:** [Project source](https://github.com/mfiano/umbra)
+
+**ocicl recipes:** [umbra](https://github.com/ocicl/umbra/blob/master/README.org)
 
 ---
 

@@ -1,6 +1,6 @@
 # Parsing: Combinators
 
-10 libraries
+11 libraries
 
 ---
 
@@ -79,26 +79,19 @@
 ---
 
 
-## parseq
+## parsnip
 
-**System Name:** (Not found in ocicl)
+**System Name:** `parsnip`
 
-**Purpose:** Library not found in ocicl distribution.
+**Purpose:** Monadic parser combinator library.
 
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Parser Library**: Name suggests sequence parsing
-- **Verification Needed**: Check alternative package sources
+**Upstream:** [Project source](https://git.sr.ht/~shunter/parsnip)
 
-**Best For:** Unknown - library not documented.
+**ocicl recipes:** [parsnip](https://github.com/ocicl/parsnip/blob/master/README.org)
 
-**Note:** Not found in ocicl distribution.
+**Additional ASDF systems:** `parsnip`
 
-**ocicl recipes:** [parseq](https://github.com/ocicl/parseq/blob/master/README.org)
-
-**Additional ASDF systems:** `parseq`
-
-**ocicl registry names:** `parseq`
+**ocicl registry names:** `parsnip`
 
 ---
 
@@ -120,6 +113,30 @@
 **Best For:** Language implementation, protocol parsing, data format parsers, DSLs.
 
 **Note:** BSD-style by Jakub Higersberger. Version 0. Depends on iterate, alexandria.
+
+---
+
+
+## proc-parse
+
+**System Name:** `proc-parse`
+
+**Purpose:** Procedural vector parser.
+
+**Why Use It:**
+- **Vector Parsing**: Efficient parsing of byte vectors
+- **Procedural Style**: Imperative parsing approach for clarity
+- **Fast**: Optimized for performance on vector data
+- **Low-Level**: Direct control over parsing operations
+- **Babel Integration**: Character encoding support
+- **Zero-Copy**: Efficient parsing without unnecessary copying
+- **BSD License**: 2-Clause BSD license
+
+**Best For:** Network protocol parsers, binary file format readers, or any application requiring fast procedural parsing of byte vectors.
+
+**ocicl recipes:** [proc-parse](https://github.com/ocicl/proc-parse/blob/master/README.org)
+
+**ocicl registry names:** `proc-parse`
 
 ---
 

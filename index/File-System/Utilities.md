@@ -1,8 +1,100 @@
 # File-System: Utilities
 
-7 libraries
+12 libraries
 
 ---
+
+## depot
+
+**System Name:** `depot`
+
+**Purpose:** File storage abstraction layer.
+
+**Why Use It:**
+- **Storage Abstraction**: Abstract over file storage backends
+- **Multiple Backends**: Support for different storage systems
+
+**Best For:** Applications needing flexible file storage backends.
+
+**Note:** Repository moved to Codeberg.
+
+**ocicl recipes:** [depot](https://github.com/ocicl/depot/blob/master/README.org)
+
+**Additional ASDF systems:** `depot-zip`
+
+**ocicl registry names:** `depot`
+
+---
+
+
+## file-types
+
+**System Name:** `file-types`
+
+**Purpose:** Classify file types hierarchically with MIME type support.
+
+**Why Use It:**
+- **Hierarchical**: Classify files in a hierarchy
+- **MIME Types**: Associate and query MIME types
+- **Simple Scheme**: Easy classification system
+
+**Best For:** Applications needing file type classification.
+
+**Note:** See manual at http://mr.gy/software/file-types/
+
+**ocicl recipes:** [file-types](https://github.com/ocicl/file-types/blob/master/README.org)
+
+**ocicl registry names:** `file-types`
+
+---
+
+
+## file-attributes
+
+**System Name:** `file-attributes`
+
+**Purpose:** Cross-platform file attribute access.
+
+**Why Use It:**
+- **File Metadata**: Access extended file attributes
+- **Repository Moved**: Now on Codeberg (shinmera.com/projects/file-attributes)
+- **Shinmera Project**: Part of Shinmera's ecosystem
+
+**Best For:** File system operations, metadata access.
+
+**Note:** Repository moved from GitHub to Codeberg in August 2025.
+
+**ocicl recipes:** [file-attributes](https://github.com/ocicl/file-attributes/blob/master/README.org)
+
+**ocicl registry names:** `file-attributes`
+
+---
+
+
+## file-finder
+
+**System Name:** `file-finder`
+
+**Purpose:** Rapid file search, inspection and manipulation.
+
+**Why Use It:**
+- **Fast Search**: Enable rapid file searching
+- **File Inspection**: Inspect file attributes
+- **File Manipulation**: Manipulate files programmatically
+- **Dependencies**: Uses named-readtables, alexandria, serapeum, local-time, file-attributes, str
+- **GPL3+ License**: Open source
+- **Maintained**: Active maintenance by lisp-maintainers
+
+**Best For:** File system operations, file searching, file management tools.
+
+**Note:** Useful for building file management utilities in Common Lisp.
+
+**ocicl recipes:** [file-finder](https://github.com/ocicl/file-finder/blob/master/README.org)
+
+**ocicl registry names:** `file-finder`
+
+---
+
 
 ## filesystem-utils
 
@@ -23,6 +115,32 @@
 **ocicl recipes:** [filesystem-utils](https://github.com/ocicl/filesystem-utils/blob/master/README.org)
 
 **ocicl registry names:** `filesystem-utils`
+
+---
+
+
+## fof
+
+**System Name:** `fof`
+
+**Purpose:** File-Object Finder for rapid file search, inspection and manipulation.
+
+**Why Use It:**
+- **File Search**: Rapid file finding
+- **Object-Oriented**: File-object abstraction
+- **Inspection**: Inspect file properties
+- **Manipulation**: Manipulate files programmatically
+- **Media Files**: `fof/mf` supports media metadata via ffprobe
+- **Package-Inferred**: Modern ASDF 3.1+ system
+- **GPL3+**: Open source
+
+**Best For:** File management, search tools, media file processing.
+
+**Note:** Requires ASDF 3.1+. Media support uses FFmpeg's ffprobe.
+
+**ocicl recipes:** [fof](https://github.com/ocicl/fof/blob/master/README.org)
+
+**ocicl registry names:** `fof`
 
 ---
 

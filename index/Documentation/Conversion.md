@@ -1,6 +1,6 @@
 # Documentation: Conversion
 
-4 libraries
+6 libraries
 
 ---
 
@@ -78,5 +78,31 @@
 **ocicl recipes:** [cl-docx](https://github.com/ocicl/cl-docx/blob/main/README.org)
 
 **ocicl registry names:** `cl-docx`
+
+---
+
+
+## pdfparse
+
+**System Name:** `pdfparse`
+
+**Purpose:** Port of Python's pdfminer to Lisp.
+
+**Upstream:** [Project source](https://github.com/jasom/pdfparse)
+
+**ocicl recipes:** [pdfparse](https://github.com/ocicl/pdfparse/blob/master/README.org)
+
+---
+
+
+## pdfreader
+
+**System Name:** `pdfreader`
+
+**Purpose:** Reading and rendering PDF files in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/splittist/pdfreader)
+
+**ocicl recipes:** [pdfreader](https://github.com/ocicl/pdfreader/blob/master/README.org)
 
 ---

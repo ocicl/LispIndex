@@ -220,7 +220,7 @@
 ---
 
 
-## lev-20240503-b43e700
+## lev
 
 **System Name:** `lev`
 
@@ -266,30 +266,6 @@
 ---
 
 
-## ptc
-
-**System Name:** `ptc`
-
-**Purpose:** Proper Tail Calls for CL.
-
-**Why Use It:**
-- **Tail Call Optimization**: Portable tail call optimization across implementations
-- **No Dependencies**: Zero dependencies for simplicity
-- **Recursive Algorithms**: Enable deeply recursive algorithms without stack overflow
-- **Portable**: Works on implementations without native TCO
-- **Macro-based**: Compile-time transformation
-- **Minimal**: Single file, focused implementation
-- **MIT License**: Permissive licensing
-
-**Best For:** Functional programming patterns, recursive algorithms, or porting code from Scheme and other languages with guaranteed tail call optimization.
-
-**ocicl recipes:** [ptc](https://github.com/ocicl/ptc/blob/master/README.org)
-
-**ocicl registry names:** `ptc`
-
----
-
-
 ## bike
 
 **System Name:** `bike`
@@ -329,6 +305,21 @@
 **ocicl recipes:** [bodge-libc-essentials](https://github.com/ocicl/bodge-libc-essentials/blob/master/README.org)
 
 **ocicl registry names:** `bodge-libc-essentials`
+
+---
+
+
+## cl-win32-types
+
+**System Names:** `cl-win32-types`, `cl-win32-types/benchmarks`
+
+**Purpose:** Common Lisp definitions for Win32 types.
+
+**Upstream:** [Project source](https://github.com/ItsMeForLua/cl-win32-types)
+
+**ocicl recipes:** [cl-win32-types](https://github.com/ocicl/cl-win32-types/blob/main/README.org)
+
+**ocicl registry names:** `cl-win32-types`, `cl-win32-types/benchmarks`
 
 ---
 

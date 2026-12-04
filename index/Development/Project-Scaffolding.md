@@ -1,8 +1,34 @@
 # Development: Project-Scaffolding
 
-4 libraries
+7 libraries
 
 ---
+
+## cl-project
+
+**System Name:** `cl-project`
+
+**Purpose:** Generate modern Common Lisp project skeletons with best practices.
+
+**Why Use It:**
+- **Flexible Templates**: CL-EMB-based templates with extensive parameters
+- **Modern Style**: One package per file, following CL style guide
+- **Unit Testing**: Generates test system automatically (Rove framework)
+- **Complete Generation**: .gitignore, README, .asd files, src/, t/ directories
+- **Extensive Parameters**: :author, :email, :license, :depends-on, :export, :code, etc.
+- **Immediate Compilation**: :load-system t to compile/load after generation
+- **Import/Export Control**: :use, :import-from, :export for package definition
+
+**Best For:** Starting new projects, project scaffolding, maintaining consistent project structure.
+
+**Note:** MIT license. By Eitaro Fukamachi.
+
+**ocicl recipes:** [cl-project](https://github.com/ocicl/cl-project/blob/master/README.org)
+
+**ocicl registry names:** `cl-project`
+
+---
+
 
 ## cl-atelier
 
@@ -25,6 +51,52 @@
 **Additional ASDF systems:** `org.melusina.atelier`
 
 **ocicl registry names:** `org.melusina.atelier`
+
+---
+
+
+## mystic
+
+**System Name:** `mystic`
+
+**Purpose:** A project skeleton generator.
+
+**Why Use It:**
+- **Project Templates**: Generate project skeletons
+- **Mustache Templates**: Uses cl-mustache for templating
+- **Configuration**: Uses ubiquitous for settings
+- **Time Support**: Uses local-time
+- **String Utilities**: Uses split-sequence and anaphora
+
+**Best For:** Creating new Common Lisp projects from customizable templates.
+
+**ocicl recipes:** [mystic](https://github.com/ocicl/mystic/blob/master/README.org)
+
+**ocicl registry names:** `mystic`
+
+---
+
+
+## quickproject
+
+**System Name:** `quickproject`
+
+**Purpose:** Creates the skeleton of a new Common Lisp project.
+
+**Why Use It:**
+- **Project Templates**: Standard project structure generation
+- **ASDF Integration**: Creates proper .asd system definitions
+- **Template System**: Uses html-template for customization
+- **Quick Start**: Get new projects up and running fast
+- **Best Practices**: Follows Common Lisp project conventions
+- **Maintained**: By Zach Beane, Quicklisp creator
+- **MIT License**: Permissive licensing
+
+**Best For:** Starting new Common Lisp projects, creating library skeletons, or developers wanting standardized project structures.
+
+**ocicl recipes:** [quickproject](https://github.com/ocicl/quickproject/blob/master/README.org)
+
+**ocicl registry names:** `quickproject`
 
 ---
 

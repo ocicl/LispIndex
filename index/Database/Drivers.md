@@ -1,49 +1,8 @@
 # Database: Drivers
 
-8 libraries
+5 libraries
 
 ---
-
-## cl-postgres-datetime
-
-**System Name:** `cl-postgres-datetime`
-
-**Purpose:** Date/time integration for cl-postgres.
-
-**Why Use It:**
-- **Proper Types**: local-time for timestamptz, simple-date for timestamp/date/time
-- **PostgreSQL**: Better PostgreSQL date/time handling
-- **Type Safety**: Use appropriate types for timezone vs non-timezone types
-- **Integration**: Updates cl-postgres SQL readtable
-
-**Best For:** PostgreSQL applications needing proper date/time handling.
-
-**ocicl recipes:** [cl-postgres-datetime](https://github.com/ocicl/cl-postgres-datetime/blob/master/README.org)
-
-**ocicl registry names:** `cl-postgres-datetime`
-
----
-
-
-## cl-postgres-plus-uuid
-
-**System Name:** `cl-postgres-plus-uuid`
-
-**Purpose:** PostgreSQL UUID type reader for cl-postgres.
-
-**Why Use It:**
-- **UUID Support**: Read PostgreSQL UUID types as CL UUID objects
-- **Simple Integration**: Easy SQL reader setup
-- **Type Safety**: Proper UUID type handling
-
-**Best For:** PostgreSQL applications using UUIDs.
-
-**ocicl recipes:** [cl-postgres-plus-uuid](https://github.com/ocicl/cl-postgres-plus-uuid/blob/master/README.org)
-
-**ocicl registry names:** `cl-postgres-plus-uuid`
-
----
-
 
 ## cl-mssql
 
@@ -132,20 +91,5 @@
 **ocicl recipes:** [qmynd](https://github.com/ocicl/qmynd/blob/master/README.org)
 
 **ocicl registry names:** `qmynd`
-
----
-
-
-## whirlog
-
-**System Name:** `whirlog`
-
-**Purpose:** A minimal versioned log structured relational DB in Common Lisp.
-
-**Upstream:** [Project source](https://github.com/codr7/whirlog)
-
-**ocicl recipes:** [whirlog](https://github.com/ocicl/whirlog/blob/master/README.org)
-
-**ocicl registry names:** `whirlog`
 
 ---

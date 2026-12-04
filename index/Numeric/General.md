@@ -1,8 +1,76 @@
 # Numeric: General
 
-11 libraries
+14 libraries
 
 ---
+
+## cl-forward-diff
+
+**System Name:** `cl-forward-diff`
+
+**Purpose:** Automatic differentiation system using forward mode.
+
+**Why Use It:**
+- **Auto Differentiation**: Compute derivatives automatically
+- **Forward Mode**: Efficient for functions with few inputs
+- **Compiler Integration**: Uses SBCL compiler optimizations when available
+
+**Best For:** Numerical optimization, machine learning gradients, scientific computing.
+
+**Note:** 2-clause BSD by Vasily Postnicov.
+
+**ocicl recipes:** [cl-forward-diff](https://github.com/ocicl/cl-forward-diff/blob/master/README.org)
+
+**ocicl registry names:** `cl-forward-diff`
+
+---
+
+
+## cl-iterative
+
+**System Name:** `cl-iterative`
+
+**Purpose:** Framework for iterative algorithms with refined control over iteration process.
+
+**Why Use It:**
+- **Control Structures**: Manage convergence, limits, logging, value bounds
+- **Functional Approach**: Solve x=f(x) iterative equations
+- **Extensible Controls**: Add custom iteration controls
+- **Progress Tracking**: Log and monitor computation progress
+
+**Best For:** Numerical algorithms, optimization, iterative solvers, convergence testing.
+
+**Note:** LGPL licensed. Tested on SBCL and ECL.
+
+**ocicl recipes:** [cl-iterative](https://github.com/ocicl/cl-iterative/blob/master/README.org)
+
+**ocicl registry names:** `cl-iterative`
+
+---
+
+
+## math
+
+**System Name:** `math`
+
+**Purpose:** Comprehensive math library with linear algebra, statistics, and interpolation.
+
+**Why Use It:**
+- **Linear Algebra**: Matrix operations and solvers
+- **Statistics**: Statistical functions and analysis
+- **Interpolation**: Linear and bilinear interpolation
+- **Polynomial Approximation**: Fitting and approximation
+
+**Best For:** Scientific computing, numerical analysis, mathematical operations.
+
+**Note:** GPL-3.0 license.
+
+**ocicl recipes:** [math](https://github.com/ocicl/math/blob/master/README.org)
+
+**ocicl registry names:** `math`
+
+---
+
 
 ## L-MATH
 

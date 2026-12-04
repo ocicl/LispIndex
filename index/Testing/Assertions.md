@@ -1,8 +1,29 @@
 # Testing: Assertions
 
-3 libraries
+4 libraries
 
 ---
+
+## assertion-error
+
+**System Name:** `assertion-error`
+
+**Purpose:** Error pattern library for assertion-based testing libraries.
+
+**Why Use It:**
+- **Testing Infrastructure**: Foundation for building assertion libraries
+- **Stack Traces**: Integration with dissect for stack trace capture
+- **Error Patterns**: Standardized error patterns for assertions
+- **Library Building**: For authors creating testing frameworks
+
+**Best For:** Building custom testing and assertion libraries with proper error reporting.
+
+**ocicl recipes:** [assertion-error](https://github.com/ocicl/assertion-error/blob/main/README.org)
+
+**ocicl registry names:** `assertion-error`
+
+---
+
 
 ## fiveam-matchers
 

@@ -1,31 +1,8 @@
 # Audio: Applications
 
-9 libraries
+8 libraries
 
 ---
-
-## ernestine
-
-**System Name:** `ernestine`
-
-**Purpose:** Music Organizer.
-
-**Why Use It:**
-- **Music Database**: Organize music by artists and albums
-- **Persistence**: Uses cl-prevalence for data storage
-- **Multiple Frontends**: Support for web, curses and other frontends
-- **Cover Art**: Integrated album cover art handling
-
-**Best For:** Music library management, building music organization applications.
-
-**Note:** Licensed under Lisp Lesser GNU General Public License. Author: Nicolas Lamirault.
-
-**ocicl recipes:** [ernestine](https://github.com/ocicl/ernestine/blob/master/README.org)
-
-**ocicl registry names:** `ernestine`
-
----
-
 
 ## ernestine
 

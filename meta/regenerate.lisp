@@ -23,13 +23,26 @@
                             (gethash lib map) :test #'equal)))))
     map))
 
+(defvar *problems* nil
+  "Data problems found while reading the sources; any of them aborts the run.")
+
+(defun problem (fmt &rest args)
+  (push (apply #'format nil fmt args) *problems*))
+
 (defun parse-library-content (filepath mapping)
   (let ((cat-subcat-libs (make-hash-table :test 'equal))
-        (indexed-libs (make-hash-table :test 'equal)))
+        (indexed-libs (make-hash-table :test 'equal))
+        (seen-libs (make-hash-table :test 'equalp)))
     (with-open-file (in filepath)
       (let ((current-lib nil) (current-content nil))
         (flet ((store-entry ()
                  (when current-lib
+                   (when (gethash current-lib seen-libs)
+                     (problem "Duplicate entry in ~A: ~A (also ~A)"
+                              filepath current-lib (gethash current-lib seen-libs)))
+                   (setf (gethash current-lib seen-libs) current-lib)
+                   (unless (gethash current-lib mapping)
+                     (problem "No category for ~A in library-categories.txt" current-lib))
                    (let ((entry (cons current-lib (reverse current-content))))
                      (dolist (key (gethash current-lib mapping))
                        (setf (gethash current-lib indexed-libs) t)
@@ -44,6 +57,12 @@
                      ((search "**Progress:**" line) nil)
                      (current-lib (push line current-content))))
           (store-entry))))
+    (maphash (lambda (lib keys)
+               (declare (ignore keys))
+               (unless (gethash lib seen-libs)
+                 (problem "library-categories.txt names ~A, which has no entry in ~A"
+                          lib filepath)))
+             mapping)
     (values cat-subcat-libs (hash-table-count indexed-libs))))
 
 (defun write-subcategory-files (cat-subcat-libs output-dir)
@@ -56,8 +75,9 @@
                (ensure-directories-exist filepath)
                (with-open-file (out filepath :direction :output
                                    :if-exists :supersede :if-does-not-exist :create)
-                 (format out "# ~A: ~A~%~%~A libraries~%~%---~%~%"
-                         category subcategory (length libs))
+                 (format out "# ~A: ~A~%~%~A ~A~%~%---~%~%"
+                         category subcategory (length libs)
+                         (if (= 1 (length libs)) "library" "libraries"))
                  (loop for (lib . remaining) on (reverse libs)
                        for content = (cdr lib)
                        do (dolist (line (if remaining
@@ -130,8 +150,16 @@
 (let ((mapping (read-category-mapping #P"meta/library-categories.txt")))
   (multiple-value-bind (cat-subcat-libs total-libs)
       (parse-library-content #P"meta/lisp-libraries.md" mapping)
+    (when *problems*
+      (format *error-output* "~{~A~%~}~A problem~:P; nothing written.~%"
+              (reverse *problems*) (length *problems*))
+      (sb-ext:exit :code 1))
     (let ((stats (get-stats cat-subcat-libs)))
       (format t "Processing ~A libraries...~%~%" total-libs)
+      ;; Everything under index/ is generated: start clean so pages for
+      ;; removed or renamed subcategories don't linger.
+      (when (probe-file #P"index/")
+        (sb-ext:delete-directory #P"index/" :recursive t))
       (write-subcategory-files cat-subcat-libs #P"index/")
       (terpri)
       (update-readmes stats #P"index/")

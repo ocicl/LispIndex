@@ -1,8 +1,31 @@
 # Meta-Programming: Symbols
 
-2 libraries
+4 libraries
 
 ---
+
+## nsymbols
+
+**System Name:** `nsymbols`
+
+**Purpose:** A set of convenience functions to list class, variable, function, and other symbols.
+
+**Why Use It:**
+- **Symbol Introspection**: List symbols by type
+- **Class Symbols**: Find all classes
+- **Function Symbols**: Find all functions
+- **Variable Symbols**: Find all variables
+- **Star Variant**: Enhanced version with better results
+- **Atlas Engineer**: Part of Atlas Engineer ecosystem
+
+**Best For:** Development tools, REPLs, and introspection utilities needing to query and categorize symbols in packages.
+
+**ocicl recipes:** [nsymbols](https://github.com/ocicl/nsymbols/blob/master/README.org)
+
+**ocicl registry names:** `nsymbols`
+
+---
+
 
 ## symbol-munger
 
@@ -38,5 +61,20 @@
 **ocicl recipes:** [synonyms](https://github.com/ocicl/synonyms/blob/master/README.org)
 
 **ocicl registry names:** `synonyms`
+
+---
+
+
+## vault
+
+**System Names:** `-depends-on`, `vault`, `vault/docs`
+
+**Purpose:** A small Common Lisp utility that maps symbols to functions.
+
+**Upstream:** [Project source](https://github.com/HectareaGalbis/vault)
+
+**ocicl recipes:** [vault](https://github.com/ocicl/vault/blob/main/README.org)
+
+**ocicl registry names:** `-depends-on`, `vault`, `vault/docs`
 
 ---

@@ -1,8 +1,23 @@
 # Graphics: Animation
 
-2 libraries
+3 libraries
 
 ---
+
+## flare
+
+**System Name:** `flare`
+
+**Purpose:** Easy particle systems with fine grained control.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/flare)
+
+**ocicl recipes:** [flare](https://github.com/ocicl/flare/blob/master/README.org)
+
+**ocicl registry names:** `flare`
+
+---
+
 
 ## easing
 

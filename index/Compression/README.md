@@ -1,9 +1,8 @@
 # Compression Libraries
 
-This category contains 3 subcategories with 27 total libraries.
+This category contains 2 subcategories with 25 total libraries.
 
 ## Subcategories
 
-- [Archives](Archives.md) (7 libraries)
-- [Compression](Compression.md) (13 libraries)
-- [Decompression](Decompression.md) (7 libraries)
+- [Archives](Archives.md) (8 libraries)
+- [Codecs](Codecs.md) (17 libraries)

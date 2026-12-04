@@ -1,8 +1,55 @@
 # Development: Version-Control
 
-2 libraries
+4 libraries
 
 ---
+
+## git-file-history
+
+**System Name:** `git-file-history`
+
+**Purpose:** Retrieve a file's commit history in Git repositories.
+
+**Why Use It:**
+- **Commit History**: Get list of commits that modified a file
+- **Commit Details**: View commit metadata (author, timestamp, message)
+- **Simple API**: commits and view-commit functions
+- **Git Integration**: Works with local Git repositories
+- **Timestamps**: Parsed timestamp objects
+- **MIT Licensed**: Permissive licensing
+
+**Best For:** Code archaeology, file tracking, documentation tools, blame alternatives.
+
+**Note:** Created by Fernando Borretti.
+
+**ocicl recipes:** [git-file-history](https://github.com/ocicl/git-file-history/blob/master/README.org)
+
+**ocicl registry names:** `git-file-history`
+
+---
+
+
+## legit
+
+**System Name:** `legit`
+
+**Purpose:** Git interface library (moved to Codeberg).
+
+**Why Use It:**
+- **Git Interface**: Common Lisp interface to Git
+- **Shinmera Library**: By Shinmera
+- **Moved to Codeberg**: No longer on GitHub (August 2025)
+
+**Best For:** Git operations from Lisp, version control automation.
+
+**Note:** Check Shinmera's projects page on Codeberg for current version.
+
+**ocicl recipes:** [legit](https://github.com/ocicl/legit/blob/master/README.org)
+
+**ocicl registry names:** `legit`
+
+---
+
 
 ## cl-git
 

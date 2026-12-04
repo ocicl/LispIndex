@@ -1,6 +1,6 @@
 # Meta-Programming: CLOS
 
-35 libraries
+32 libraries
 
 ---
 
@@ -112,6 +112,35 @@
 **ocicl recipes:** [dynamic-mixins](https://github.com/ocicl/dynamic-mixins/blob/master/README.org)
 
 **ocicl registry names:** `dynamic-mixins`
+
+---
+
+
+## generic-cl
+
+**System Name:** `generic-cl`
+
+**Purpose:** Generic function wrapper over Common Lisp standard functions.
+
+**Why Use It:**
+- **Unified Equality**: Single `=` for all types (not `eq`, `equal`, `equalp`, etc.)
+- **Extensible**: Add methods for user-defined types
+- **Comparison**: Generic `<`, `>`, `<=`, `>=`
+- **Copying**: Generic `copy`
+- **Iteration**: Generic iteration interface
+- **Sequences**: Generic sequence operations
+- **Hash Tables**: Hash tables supporting user-defined keys
+- **Consistent API**: Standardized interface across types
+
+**Best For:** Projects wanting consistent, extensible standard operations.
+
+**Note:** Makes CL feel more modern and consistent.
+
+**ocicl recipes:** [generic-cl](https://github.com/ocicl/generic-cl/blob/master/README.org)
+
+**Additional ASDF systems:** `generic-cl.container`, `generic-cl.lazy-seq`, `generic-cl.map`, `generic-cl.util`, `generic-cl.comparison`, `generic-cl.sequence`, `generic-cl.math`, `generic-cl.iterator`, `generic-cl.set`, `generic-cl.collector`, `generic-cl.arithmetic`
+
+**ocicl registry names:** `generic-cl`, `generic-cl.arithmetic`, `generic-cl.collector`, `generic-cl.comparison`, `generic-cl.container`, `generic-cl.iterator`, `generic-cl.lazy-seq`, `generic-cl.map`, `generic-cl.math`, `generic-cl.sequence`, `generic-cl.set`, `generic-cl.util`
 
 ---
 
@@ -475,25 +504,6 @@
 ---
 
 
-## hu.dwim.defclass-star
-
-**System Name:** `hu.dwim.defclass-star`
-
-**Purpose:** Simplify class like definitions with defclass* and friends.
-
-**Why Use It:**
-- **DEFCLASS***: Enhanced class definition with less boilerplate
-- **Slot Shortcuts**: Simplified slot specification syntax
-- **Accessor Generation**: Automatic accessor generation
-- **Initargs**: Automatic :initarg generation
-- **Reader/Writer**: Simplified reader and writer specification
-- **Less Verbose**: Significantly reduces class definition boilerplate
-
-**Best For:** Projects with many class definitions that want to reduce boilerplate and improve readability.
-
----
-
-
 ## mop-utils
 
 **System Name:** `mop-utils`
@@ -703,29 +713,6 @@
 ---
 
 
-## xml-mop
-
-**System Name:** `xml-mop`
-
-**Purpose:** Allows representing parts of XML documents as CLOS objects.
-
-**Why Use It:**
-- **XML to CLOS**: Map XML to CLOS objects
-- **MOP Integration**: CLOS metaobject protocol
-- **S-XML**: Uses S-XML parser
-- **Object Mapping**: Automatic XML/object conversion
-- **Closer-MOP**: Portable MOP access
-- **MIT License**: Permissive licensing
-
-**Best For:** Applications needing to work with XML as CLOS objects rather than tree structures.
-
-**ocicl recipes:** [xml-mop](https://github.com/ocicl/xml-mop/blob/master/README.org)
-
-**ocicl registry names:** `xml-mop`
-
----
-
-
 ## serializable-object
 
 **System Name:** `serializable-object`
@@ -752,35 +739,5 @@
 **ocicl recipes:** [structy-defclass](https://github.com/ocicl/structy-defclass/blob/master/README.org)
 
 **ocicl registry names:** `structy-defclass`
-
----
-
-
-## water
-
-**System Name:** `water`
-
-**Purpose:** An ES6-compatible class definition for ParenScript.
-
-**Upstream:** [Project source](https://github.com/handicraftsman/water)
-
-**ocicl recipes:** [water](https://github.com/ocicl/water/blob/master/README.org)
-
-**ocicl registry names:** `water`
-
----
-
-
-## webapi
-
-**System Name:** `webapi`
-
-**Purpose:** CLOS-based wrapper builder for Web APIs.
-
-**Upstream:** [Project source](https://github.com/fukamachi/webapi)
-
-**ocicl recipes:** [webapi](https://github.com/ocicl/webapi/blob/master/README.org)
-
-**ocicl registry names:** `webapi`
 
 ---

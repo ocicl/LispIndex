@@ -1,10 +1,10 @@
 # Concurrency: Actors
 
-6 libraries
+5 libraries
 
 ---
 
-## cl-gserver (Sento)
+## cl-gserver
 
 **System Name:** `cl-gserver` (also known as **Sento**)
 
@@ -21,30 +21,6 @@
 - **Production Ready**: Used in real projects
 
 **Best For:** Building reactive, parallel, event-driven systems with actor-based concurrency.
-
----
-
-
-## cl-gserver
-
-**System Name:** `cl-gserver`
-
-**Purpose:** Actor model and asynchronous agent framework.
-
-**Why Use It:**
-- **Actor Model**: Implement concurrent systems with actors
-- **Message Passing**: Asynchronous message-based communication
-- **Fault Tolerance**: Supervisor trees and error handling
-
-**Best For:** Concurrent applications, distributed systems, reactive programming.
-
-**Note:** Version 3.4.2, Erlang-inspired actor framework.
-
-**ocicl recipes:** [cl-gserver](https://github.com/ocicl/cl-gserver/blob/main/README.org)
-
-**Additional ASDF systems:** `sento`
-
-**ocicl registry names:** `sento`
 
 ---
 

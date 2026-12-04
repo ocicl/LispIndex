@@ -142,6 +142,29 @@
 ---
 
 
+## compression-cache
+
+**System Name:** `compression-cache`
+
+**Purpose:** Simple protocol for caching compressed files for web servers.
+
+**Why Use It:**
+- **Static File Compression**: Automatically compress and cache static files
+- **Gzip Support**: Built-in gzip compression algorithm
+- **Simple API**: Two-function interface for initialization and retrieval
+- **Web Server Optimization**: Reduce bandwidth and improve response times
+
+**Best For:** Web servers serving static files, content delivery optimization, bandwidth reduction.
+
+**Note:** Simple cache initialization with ensure-path-to-compressed-file function.
+
+**ocicl recipes:** [compression-cache](https://github.com/ocicl/compression-cache/blob/master/README.org)
+
+**ocicl registry names:** `compression-cache`
+
+---
+
+
 ## lack-compression-cache
 
 **System Name:** `lack-compression-cache`
@@ -184,7 +207,7 @@
 ---
 
 
-## lack-rerouter-20241012-4a802bf
+## lack-rerouter
 
 **System Name:** `lack-rerouter`
 
@@ -224,20 +247,5 @@
 **ocicl recipes:** [hunchentoot-errors](https://github.com/ocicl/hunchentoot-errors/blob/master/README.org)
 
 **ocicl registry names:** `hunchentoot-errors`
-
----
-
-
-## lack-rerouter
-
-**System Name:** `lack-rerouter`
-
-**Purpose:** Lack middleware to reroute URIs of requests.
-
-**Upstream:** [Project source](https://github.com/daninus14/lack-rerouter)
-
-**ocicl recipes:** [lack-rerouter](https://github.com/ocicl/lack-rerouter/blob/master/README.org)
-
-**ocicl registry names:** `lack-rerouter`
 
 ---

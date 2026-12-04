@@ -28,28 +28,6 @@
 ---
 
 
-## flare
-
-**System Name:** `flare`
-
-**Purpose:** Graphics/game library (specifics unclear from brief description).
-
-**Why Use It:**
-- **Repository Moved**: Now on Codeberg (shinmera.com/projects/flare)
-- **Shinmera Project**: Part of Shinmera's ecosystem
-- **Graphics**: Likely graphics/game-related functionality
-
-**Best For:** See documentation at shinmera.com/projects/flare
-
-**Note:** Repository moved from GitHub to Codeberg in August 2025.
-
-**ocicl recipes:** [flare](https://github.com/ocicl/flare/blob/master/README.org)
-
-**ocicl registry names:** `flare`
-
----
-
-
 ## glaw
 
 **System Name:** `glaw`
@@ -73,6 +51,28 @@
 **ocicl recipes:** [glaw](https://github.com/ocicl/glaw/blob/master/README.org)
 
 **ocicl registry names:** `glaw`
+
+---
+
+
+## cl-liballegro
+
+**System Name:** `cl-liballegro`
+
+**Purpose:** Common Lisp bindings to Allegro 5 game programming library.
+
+**Why Use It:**
+- **Game Development**: Complete 2D game library
+- **Graphics**: Rendering, sprites, animations
+- **Input/Audio**: Keyboard, mouse, joystick, sound
+
+**Best For:** 2D game development, multimedia applications, interactive graphics.
+
+**Note:** Bindings to Allegro 5 via CFFI.
+
+**ocicl recipes:** [cl-liballegro](https://github.com/ocicl/cl-liballegro/blob/master/README.org)
+
+**ocicl registry names:** `cl-liballegro`
 
 ---
 

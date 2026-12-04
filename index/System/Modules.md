@@ -1,6 +1,6 @@
 # System: Modules
 
-3 libraries
+4 libraries
 
 ---
 
@@ -67,5 +67,20 @@
 **ocicl recipes:** [modularize-interfaces](https://github.com/ocicl/modularize-interfaces/blob/master/README.org)
 
 **ocicl registry names:** `modularize-interfaces`
+
+---
+
+
+## deferred
+
+**System Name:** `deferred`
+
+**Purpose:** A simple library allowing you to write code using deferred libraries.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/deferred)
+
+**ocicl recipes:** [deferred](https://github.com/ocicl/deferred/blob/master/README.org)
+
+**ocicl registry names:** `deferred`
 
 ---

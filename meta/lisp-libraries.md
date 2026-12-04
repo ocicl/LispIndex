@@ -412,7 +412,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## Acclimation
+## acclimation
 
 **System Name:** `acclimation`
 
@@ -627,14 +627,9 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `agnostic-lizard`
 
-**Purpose:** Portable graphics library abstraction.
+**Purpose:** An almost correct portable code walker for Common Lisp.
 
-**Why Use It:**
-- **Graphics Abstraction**: Abstract interface over different graphics libraries
-- **Portability**: Write graphics code once, run on different backends
-- **Backend Independence**: Switch graphics backends without code changes
-
-**Best For:** Cross-platform graphics applications requiring backend flexibility.
+**Upstream:** [Project source](https://gitlab.common-lisp.net/mraskin/agnostic-lizard)
 
 **ocicl recipes:** [agnostic-lizard](https://github.com/ocicl/agnostic-lizard/blob/master/README.org)
 
@@ -1216,7 +1211,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## ArriVAL
+## arrival
 
 **System Name:** `arrival`
 
@@ -2904,7 +2899,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## cl-gserver (Sento)
+## cl-gserver
 
 **System Name:** `cl-gserver` (also known as **Sento**)
 
@@ -7676,27 +7671,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## cl-str (str)
-
-**System Name:** `str` (nickname for `cl-str`)
-
-**Purpose:** Modern and consistent string manipulation library.
-
-**Why Use It:**
-- **Modern API**: `(str:trim s)` instead of verbose standard functions
-- **Consistent**: `s` always last argument (pipe-friendly)
-- **Fixes Surprises**: `(str:downcase nil)` => `nil`, not `"nil"`
-- **Discoverable**: Single library for string operations
-- **Rich Functions**: trim, concat, split, join, contains, lines, words, etc.
-- **Only Dependency**: cl-ppcre
-- **Well-Documented**: Comprehensive README with examples
-
-**Best For:** All string manipulation in Common Lisp projects.
-
-**Note:** De facto modern standard for string handling.
-
----
-
 ## plump
 
 **System Name:** `plump`
@@ -9435,17 +9409,9 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `factory-alien`
 
-**Purpose:** Common Lisp library (specific functionality unclear from brief description).
+**Purpose:** A library for generating fixtures quickly and flexibly, modeled on factory_bot.
 
-**Why Use It:**
-- **Well-Documented**: Has comprehensive documentation site
-- **Tested**: Travis CI and Coveralls integration
-- **Code of Conduct**: Contributor Covenant adopted
-- **Active Development**: GitHub repository maintained
-
-**Best For:** See documentation at fisxoj.github.io/factory-alien/
-
-**Note:** "Probably awesome" per author; check docs for details.
+**Upstream:** [Project source](https://github.com/fisxoj/factory-alien)
 
 **ocicl recipes:** [factory-alien](https://github.com/ocicl/factory-alien/blob/master/README.org)
 
@@ -9969,16 +9935,9 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `flare`
 
-**Purpose:** Graphics/game library (specifics unclear from brief description).
+**Purpose:** Easy particle systems with fine grained control.
 
-**Why Use It:**
-- **Repository Moved**: Now on Codeberg (shinmera.com/projects/flare)
-- **Shinmera Project**: Part of Shinmera's ecosystem
-- **Graphics**: Likely graphics/game-related functionality
-
-**Best For:** See documentation at shinmera.com/projects/flare
-
-**Note:** Repository moved from GitHub to Codeberg in August 2025.
+**Upstream:** [Project source](https://codeberg.org/shinmera/flare)
 
 **ocicl recipes:** [flare](https://github.com/ocicl/flare/blob/master/README.org)
 
@@ -10083,17 +10042,9 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `flow`
 
-**Purpose:** Flow control and continuation library.
+**Purpose:** Tools for the representation of graphs and flowcharts.
 
-**Why Use It:**
-- **Flow Control**: Advanced control flow abstractions
-- **Repository Moved**: Now on Codeberg (shinmera.com/projects/flow)
-- **Shinmera Project**: Part of Shinmera's ecosystem
-- **Continuations**: Continuation support
-
-**Best For:** Control flow, continuations, flow-based programming.
-
-**Note:** Repository moved from GitHub to Codeberg in August 2025.
+**Upstream:** [Project source](https://codeberg.org/shinmera/flow)
 
 **ocicl recipes:** [flow](https://github.com/ocicl/flow/blob/master/README.org)
 
@@ -11796,16 +11747,9 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `inkwell`
 
-**Purpose:** Ink rendering library (moved to Codeberg).
+**Purpose:** A client API for the Nintendo Splatoon SplatNet service.
 
-**Why Use It:**
-- **Ink Rendering**: Vector ink/drawing system
-- **Shinmera Library**: By Shinmera
-- **Moved to Codeberg**: No longer on GitHub
-
-**Best For:** Vector drawing, ink effects.
-
-**Note:** Repository moved to Codeberg in August 2025. Check Shinmera's projects page.
+**Upstream:** [Project source](https://codeberg.org/shinmera/inkwell)
 
 **ocicl recipes:** [inkwell](https://github.com/ocicl/inkwell/blob/master/README.org)
 
@@ -12783,23 +12727,27 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## routes (40ants-routes)
+## routes
 
 **System Name:** `40ants-routes`
 
-**Purpose:** Django-inspired URL routing library with namespace support and breadcrumb generation.
+**Purpose:** Framework agnostic URL routing library.
 
 **Why Use It:**
-- **Framework Agnostic**: Works with any web framework
-- **Namespace Support**: Organize routes hierarchically with defroutes
-- **URL Generation**: genurl function for reverse URL generation
-- **Breadcrumbs**: Automatic breadcrumb generation for navigation
-- **Route Parameters**: <type:name> syntax for typed URL parameters (string, integer, etc.)
-- **Method Routing**: get, post, put, delete macros for HTTP methods
+- **URL Routing**: Flexible URL pattern matching and generation
+- **Framework Agnostic**: Use with any web framework
+- **Breadcrumbs**: Built-in breadcrumb support
+- **URL Generation**: Generate URLs from route names
+- **Nested Routes**: Support for included/nested route definitions
+- **Pattern Matching**: Powerful URL patterns via cl-ppcre
+- **40ants Ecosystem**: Part of modern 40ants tooling
+- **Unlicense**: Public domain dedication
 
-**Best For:** Web applications needing organized routing, sites requiring breadcrumbs, RESTful APIs.
+**Best For:** Web applications requiring sophisticated URL routing, REST APIs, or projects wanting framework-independent routing.
 
-**Note:** Inspired by Django's URL routing system.
+**ocicl recipes:** [routes](https://github.com/ocicl/routes/blob/master/README.org)
+
+**ocicl registry names:** `40ants-routes`, `routes`
 
 ---
 
@@ -13268,24 +13216,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## acclimation
-
-**System Name:** `acclimation`
-
-**Purpose:** Internationalization (i18n) library for condition reporting and messages.
-
-**Why Use It:**
-- **Multilingual Support**: Provide condition messages in multiple languages
-- **Locale-Based**: Automatically select message language based on user locale
-- **Condition Integration**: Works seamlessly with Common Lisp condition system
-- **Template System**: Define message templates with parameters for dynamic content
-
-**Best For:** International applications, multilingual error reporting, localized user interfaces.
-
-**Note:** Part of the SICL project. Focused on internationalizing condition messages.
-
----
-
 ## affinity
 
 **System Name:** `affinity`
@@ -13391,28 +13321,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Best For:** Document formatting, pagination, historical data, educational tools.
 
 **Note:** Simple focused library for Roman numeral conversion.
-
----
-
-## arrival
-
-**System Name:** `arrival`
-
-**Purpose:** Time and date handling library with a focus on simplicity.
-
-**Why Use It:**
-- **Simple API**: Straightforward interface for common date/time operations
-- **Parsing**: Parse date and time strings in various formats
-- **Formatting**: Format dates and times for display
-- **Arithmetic**: Add/subtract time periods, calculate differences
-
-**Best For:** Date/time handling, scheduling, timestamps, time calculations.
-
-**Note:** Alternative to local-time with simpler interface.
-
-**ocicl recipes:** [ArriVAL](https://github.com/ocicl/ArriVAL/blob/master/README.org)
-
-**ocicl registry names:** `arrival`
 
 ---
 
@@ -14926,7 +14834,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl registry names:** `circular-streams`
 
 ---
-
 
 ## city-hash
 
@@ -17849,29 +17756,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## cl-gserver
-
-**System Name:** `cl-gserver`
-
-**Purpose:** Actor model and asynchronous agent framework.
-
-**Why Use It:**
-- **Actor Model**: Implement concurrent systems with actors
-- **Message Passing**: Asynchronous message-based communication
-- **Fault Tolerance**: Supervisor trees and error handling
-
-**Best For:** Concurrent applications, distributed systems, reactive programming.
-
-**Note:** Version 3.4.2, Erlang-inspired actor framework.
-
-**ocicl recipes:** [cl-gserver](https://github.com/ocicl/cl-gserver/blob/main/README.org)
-
-**Additional ASDF systems:** `sento`
-
-**ocicl registry names:** `sento`
-
----
-
 ## cl-gtk4
 
 **System Name:** `cl-gtk4`
@@ -19637,7 +19521,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl registry names:** `clingon`
 
 ---
-
 
 ## cl-inotify
 
@@ -22209,78 +22092,19 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## cl-smtlib
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library appears to be missing or duplicate of cl-smt-lib.
-
-**Why Use It:**
-- **Note**: This library was not found in the ocicl directory
-- **Possible Duplicate**: May be alternate name for cl-smt-lib
-- **Verification Needed**: Check if this is a distinct library
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
-
----
-
 ## cl-soil
 
-**System Name:** (Not found in ocicl)
+**System Name:** `cl-soil`
 
-**Purpose:** Library appears to be missing from ocicl.
+**Purpose:** Bindings to the SOIL image loading library.
 
-**Why Use It:**
-- **Note**: This library was not found in the ocicl directory
-- **Possible SOIL Binding**: May be bindings to Simple OpenGL Image Library
-- **Verification Needed**: Check alternative sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
+**Upstream:** [Project source](https://github.com/cbaggers/cl-soil)
 
 **ocicl recipes:** [cl-soil](https://github.com/ocicl/cl-soil/blob/master/README.org)
 
 **Additional ASDF systems:** `cl-soil`
 
 **ocicl registry names:** `cl-soil`
-
----
-
-## cl-solr
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library appears to be missing from ocicl.
-
-**Why Use It:**
-- **Note**: This library was not found in the ocicl directory
-- **Possible Solr Client**: Likely Apache Solr search client
-- **Verification Needed**: Check alternative sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
-
----
-
-## cl-ソート
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library appears to be missing from ocicl.
-
-**Why Use It:**
-- **Note**: This library was not found in the ocicl directory
-- **Japanese Name**: "ソート" means "sort" in Japanese
-- **Possible Sorting Library**: May be a sorting algorithm library
-- **Verification Needed**: Check alternative sources or Unicode variations
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
 
 ---
 
@@ -23018,6 +22842,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl registry names:** `cl-punch`
 
 ---
+
 ## cl-python
 
 **System Name:** `clpython`
@@ -24446,16 +24271,9 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `com-on`
 
-**Purpose:** Component system library (repository moved to Codeberg).
+**Purpose:** Utilities for dealing with COM-style interfaces, specifically under Windows.
 
-**Why Use It:**
-- **Component-Based Architecture**: Organize code into reusable components
-- **Flexible Design**: Support for component composition and dependencies
-- **Modern Development**: Active development on Codeberg platform
-
-**Best For:** Component-based system design, modular application architecture.
-
-**Note:** Repository moved from GitHub to Codeberg as of August 2025. Zlib licensed.
+**Upstream:** [Project source](https://codeberg.org/shinmera/com-on)
 
 **ocicl recipes:** [com-on](https://github.com/ocicl/com-on/blob/master/README.org)
 
@@ -25209,19 +25027,11 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ## cl-utils
 
-**System Name:** `sb-texinfo`
+**System Name:** `gt`
 
-**Purpose:** Docstring extractor for SBCL creating Texinfo documentation from packages.
+**Purpose:** GrammaTech Common Lisp utilities.
 
-**Why Use It:**
-- **Automatic Documentation**: Extracts docstrings from symbols
-- **Texinfo Format**: Integration with GNU documentation system
-- **SBCL Integration**: Uses sb-introspect for metadata
-- **Package-level**: Documents entire packages at once
-
-**Best For:** SBCL documentation generation, manual creation, API documentation.
-
-**Note:** Public domain. Part of SBCL ecosystem.
+**Upstream:** [Project source](https://github.com/grammatech/cl-utils)
 
 **ocicl recipes:** [cl-utils](https://github.com/ocicl/cl-utils/blob/master/README.org)
 
@@ -27086,6 +26896,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Note:** MIT license. By Marius Gaarde. Makes local variable binding more convenient with cleaner syntax.
 
 ---
+
 ## gooptest
 
 **System Name:** `gooptest`
@@ -29094,19 +28905,26 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ## mcclim
 
-**System Name:** `clim`
+**System Name:** `mcclim`
 
-**Purpose:** McCLIM - implementation of Common Lisp Interface Manager (CLIM II).
+**Purpose:** Free implementation of the Common Lisp Interface Manager (CLIM) specification.
 
 **Why Use It:**
-- **CLIM Standard**: Full CLIM II specification implementation
-- **Presentation Model**: Powerful semantic UI model
-- **Cross-Platform**: Works on multiple Lisp implementations
-- **Rich Features**: Formatted output, graphics, windowing, commands
+- **CLIM Implementation**: Complete implementation of CLIM 2 specification
+- **Cross-Platform GUI**: Build portable graphical applications
+- **Rich Widgets**: Extensive set of UI components and gadgets
+- **Presentation System**: Powerful command and presentation framework
+- **Multiple Backends**: Support for various graphics backends
 
-**Best For:** Professional GUI applications, complex user interfaces, Lisp GUIs.
+**Best For:** Building sophisticated cross-platform GUI applications in Common Lisp.
 
-**Note:** LGPL license. Portable high-level UI toolkit.
+**Note:** Licensed under LGPL. Large collaborative project with many contributors.
+
+**ocicl recipes:** [McCLIM](https://github.com/ocicl/McCLIM/blob/master/README.org)
+
+**Additional ASDF systems:** `clim-lisp`
+
+**ocicl registry names:** `clim-lisp`, `mcclim`
 
 ---
 
@@ -30033,7 +29851,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-
 ## mnas-package
 
 **System Name:** `mnas-package`
@@ -30843,74 +30660,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## obarray
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library not found in ocicl distribution.
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Alternative**: May be an Emacs-style symbol table implementation
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
-
----
-
-## objective-cl
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library not found in ocicl distribution.
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Objective-C Bridge**: Likely Objective-C/Cocoa bindings
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
-
----
-
-## oepub3
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library not found in ocicl distribution.
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible EPUB Support**: Likely EPUB 3 ebook format library
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
-
----
-
-## okra
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library not found in ocicl distribution.
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Verification Needed**: Check alternative package sources
-- **Unknown Purpose**: No information available
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
-
----
-
 ## omglib
 
 **System Name:** `omg`
@@ -30951,23 +30700,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl recipes:** [oook](https://github.com/ocicl/oook/blob/master/README.org)
 
 **ocicl registry names:** `oook`
-
----
-
-## open-api-server
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library not found in ocicl distribution.
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible OpenAPI Implementation**: Likely OpenAPI/Swagger server generator
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
 
 ---
 
@@ -31035,18 +30767,11 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ## oxenfurt
 
-**System Name:** (Not found in ocicl)
+**System Name:** `oxenfurt`
 
-**Purpose:** Library not found in ocicl distribution.
+**Purpose:** Client library for the Oxford dictionary API.
 
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Mastodon Client**: May be social media API library
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
+**Upstream:** [Project source](https://codeberg.org/shinmera/oxenfurt)
 
 **ocicl recipes:** [oxenfurt](https://github.com/ocicl/oxenfurt/blob/master/README.org)
 
@@ -31102,41 +30827,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ## parachute
 
-**System Name:** (Not found in ocicl)
+**System Name:** `parachute`
 
-**Purpose:** Library not found in ocicl distribution.
+**Purpose:** An extensible and cross-compatible testing framework.
 
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Test Framework**: Likely a testing library by Yukari Hafner
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
+**Upstream:** [Project source](https://codeberg.org/shinmera/parachute)
 
 **ocicl recipes:** [parachute](https://github.com/ocicl/parachute/blob/master/README.org)
 
 **Additional ASDF systems:** `parachute`
 
 **ocicl registry names:** `parachute`
-
----
-
-## parallel
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library not found in ocicl distribution (see cl-parallel, lparallel).
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Alternatives Available**: Use lparallel or cl-parallel instead
-- **Verification Needed**: May be aliased to another library
-
-**Best For:** Unknown - library not documented. Consider lparallel for parallel processing.
-
-**Note:** Not found in ocicl distribution. See lparallel or cl-parallel.
 
 ---
 
@@ -31163,37 +30864,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## parenscript-classic
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library not found in ocicl distribution.
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Legacy Version**: May be older Parenscript version
-- **Verification Needed**: Use modern parenscript instead
-
-**Best For:** Unknown - library not documented. Use parenscript.
-
-**Note:** Not found in ocicl distribution.
-
----
-
 ## paren6
 
-**System Name:** (Not found in ocicl)
+**System Name:** `paren6`
 
-**Purpose:** Library not found in ocicl distribution.
+**Purpose:** ES6 macros for Parenscript.
 
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Unknown Purpose**: No information available
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
+**Upstream:** [Project source](https://github.com/BnMcGn/paren6)
 
 **ocicl recipes:** [paren6](https://github.com/ocicl/paren6/blob/master/README.org)
 
@@ -31205,18 +30882,11 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ## parsnip
 
-**System Name:** (Not found in ocicl)
+**System Name:** `parsnip`
 
-**Purpose:** Library not found in ocicl distribution.
+**Purpose:** Monadic parser combinator library.
 
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Parser Library**: Name suggests parsing utility
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
+**Upstream:** [Project source](https://git.sr.ht/~shunter/parsnip)
 
 **ocicl recipes:** [parsnip](https://github.com/ocicl/parsnip/blob/master/README.org)
 
@@ -31253,18 +30923,11 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ## parseq
 
-**System Name:** (Not found in ocicl)
+**System Name:** `parseq`
 
-**Purpose:** Library not found in ocicl distribution.
+**Purpose:** Parsing of sequences such as strings and lists using parsing expression grammars.
 
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Parser Library**: Name suggests sequence parsing
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
+**Upstream:** [Project source](https://github.com/mrossini-ethz/parseq)
 
 **ocicl recipes:** [parseq](https://github.com/ocicl/parseq/blob/master/README.org)
 
@@ -31291,23 +30954,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Best For:** Language implementation, protocol parsing, data format parsers, DSLs.
 
 **Note:** BSD-style by Jakub Higersberger. Version 0. Depends on iterate, alexandria.
-
----
-
-## parser-packrat
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library not found in ocicl distribution.
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Packrat Parser**: Likely memoizing parser implementation
-- **Verification Needed**: Check alternative package sources or use parser-combinators
-
-**Best For:** Unknown - library not documented. Consider parser-combinators.
-
-**Note:** Not found in ocicl distribution.
 
 ---
 
@@ -31484,28 +31130,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl recipes:** [Deflate](https://github.com/ocicl/Deflate/blob/master/README.org)
 
 **ocicl registry names:** `deflate`
-
----
-
-## Easy-bind
-
-**System Name:** `easy-bind`
-
-**Purpose:** Easy local binding facilities for Common Lisp.
-
-**Why Use It:**
-- **Simplified Binding**: Easier syntax for local variable binding
-- **Pattern Matching**: Includes letmatch for pattern-based binding
-- **Cleaner Code**: Reduces boilerplate in binding forms
-- **Lightweight**: Minimal dependencies and simple implementation
-
-**Best For:** Simplifying local variable binding and pattern matching in code.
-
-**Note:** Licensed under MIT. Author: Marius Gaarde.
-
-**ocicl recipes:** [Easy-bind](https://github.com/ocicl/Easy-bind/blob/master/README.org)
-
-**ocicl registry names:** `easy-bind`
 
 ---
 
@@ -31712,31 +31336,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## McCLIM
-
-**System Name:** `mcclim`
-
-**Purpose:** Free implementation of the Common Lisp Interface Manager (CLIM) specification.
-
-**Why Use It:**
-- **CLIM Implementation**: Complete implementation of CLIM 2 specification
-- **Cross-Platform GUI**: Build portable graphical applications
-- **Rich Widgets**: Extensive set of UI components and gadgets
-- **Presentation System**: Powerful command and presentation framework
-- **Multiple Backends**: Support for various graphics backends
-
-**Best For:** Building sophisticated cross-platform GUI applications in Common Lisp.
-
-**Note:** Licensed under LGPL. Large collaborative project with many contributors.
-
-**ocicl recipes:** [McCLIM](https://github.com/ocicl/McCLIM/blob/master/README.org)
-
-**Additional ASDF systems:** `clim-lisp`
-
-**ocicl registry names:** `clim-lisp`, `mcclim`
-
----
-
 ## Napa-FFT3
 
 **System Name:** `napa-fft3`
@@ -31757,29 +31356,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl recipes:** [Napa-FFT3](https://github.com/ocicl/Napa-FFT3/blob/master/README.org)
 
 **ocicl registry names:** `napa-fft3`
-
----
-
-## OMGlib
-
-**System Name:** `omg`
-
-**Purpose:** Build fully dynamic web interfaces with Common Lisp.
-
-**Why Use It:**
-- **Dynamic Web UIs**: Create interactive web interfaces from Lisp
-- **WebSocket Support**: Real-time bidirectional communication
-- **Image Handling**: Built-in support for PNG, GIF, and JPEG
-- **Widget System**: Pre-built widgets for common UI components
-- **JSCL Integration**: Compile Lisp to JavaScript for client-side code
-
-**Best For:** Building dynamic, interactive web applications entirely in Common Lisp.
-
-**Note:** Licensed under GPLv3. Author: Pavel Kaygorodov.
-
-**ocicl recipes:** [OMGlib](https://github.com/ocicl/OMGlib/blob/master/README.org)
-
-**ocicl registry names:** `omg`
 
 ---
 
@@ -32904,15 +32480,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Purpose:** A simple library allowing you to write code using deferred libraries.
 
-**Why Use It:**
-- **Deferred Loading**: Postpone evaluation until values are needed
-- **Reader Syntax**: Named readtable support for deferred expressions
-- **Lazy Evaluation**: Implement lazy computation patterns
-- **Simple API**: Minimal interface for deferred operations
-
-**Best For:** Implementing lazy evaluation and deferred computation patterns.
-
-**Note:** Licensed under zlib. Author: Yukari Hafner.
+**Upstream:** [Project source](https://codeberg.org/shinmera/deferred)
 
 **ocicl recipes:** [deferred](https://github.com/ocicl/deferred/blob/master/README.org)
 
@@ -33130,18 +32698,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** ELB log manager for Common Lisp.
 
 **Why Use It:**
-- **Log Parsing**: Parse and analyze AWS Elastic Load Balancer logs
-- **S3 Integration**: Direct integration with S3 via ZS3 for log retrieval
-- **Time Handling**: Built-in support for timestamps using local-time
-- **Structured Data**: Convert log entries into structured data
+- **AWS Integration**: Download and parse AWS Elastic Load Balancer logs from S3 using zs3
+- **Log Parsing**: Parse ELB log format with cl-ppcre regex support
+- **Timestamp Handling**: Uses local-time for log timestamp parsing
+- **Structured Data**: Provides struct-based representation of log entries
+- **Syntax Extensions**: Leverages cl-syntax for cleaner code with interpolation and annotations
+- **Testing**: Includes cl-annot-prove for integrated testing
 
-**Best For:** AWS infrastructure monitoring, ELB log analysis and processing.
-
-**Note:** Licensed under MIT. Author: Rudolph Miller.
-
-**ocicl recipes:** [elb-log](https://github.com/ocicl/elb-log/blob/master/README.org)
-
-**ocicl registry names:** `elb-log`
+**Best For:** Applications that need to analyze AWS Elastic Load Balancer access logs programmatically.
 
 ---
 
@@ -33152,18 +32716,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** Download, extract, and run Electron binaries.
 
 **Why Use It:**
-- **Binary Management**: Automated download and extraction of Electron binaries
-- **Cross-Platform**: Works across different operating systems
-- **Executable Support**: Launch Electron applications from Common Lisp
-- **Build Tool**: Part of the Ceramic framework for desktop applications
+- **Automated Downloads**: Automatically download Electron binaries using trivial-download
+- **Archive Extraction**: Extract downloaded Electron archives with trivial-extract
+- **Cross-Platform**: Works on Windows, macOS, and Linux with platform-specific handling
+- **File Permissions**: Uses osicat on Unix systems for setting executable permissions
+- **Process Launching**: Launch Electron apps with trivial-exe
+- **Desktop Apps**: Foundation for building desktop applications with Common Lisp and Electron
 
-**Best For:** Building desktop applications with Common Lisp and Electron.
-
-**Note:** Licensed under MIT. Author: Fernando Borretti.
-
-**ocicl recipes:** [electron-tools](https://github.com/ocicl/electron-tools/blob/master/README.org)
-
-**ocicl registry names:** `electron-tools`
+**Best For:** Developers building desktop applications using Common Lisp with Electron as the GUI framework (used by Ceramic).
 
 ---
 
@@ -33174,18 +32734,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** Common Lisp library for manipulation of ELF files.
 
 **Why Use It:**
-- **Binary Parsing**: Read and manipulate ELF executable format files
-- **ARM Support**: Includes ARM-specific ELF handling
-- **Disassembly**: Integrated disassembly capabilities for binaries
-- **Low-Level Access**: Direct access to ELF structures and sections
+- **Binary Analysis**: Parse and manipulate ELF (Executable and Linkable Format) binary files
+- **Disassembly**: Includes disassembler support for analyzing machine code
+- **ARM Support**: Special handling for ARM architecture binaries
+- **Binary I/O**: Uses com.gigamonkeys.binary-data for structured binary reading/writing
+- **External Tools**: Integrates with external disassemblers via trivial-shell
+- **Pattern Matching**: Uses metabang-bind for elegant destructuring
 
-**Best For:** Binary analysis, reverse engineering, compiler tooling.
-
-**Note:** Author: Eric Schulte. Version 0.1.
-
-**ocicl recipes:** [elf](https://github.com/ocicl/elf/blob/master/README.org)
-
-**ocicl registry names:** `elf`
+**Best For:** Reverse engineering, binary analysis, program instrumentation, and security research involving ELF executables.
 
 ---
 
@@ -33218,18 +32774,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** A library for representing and processing graphs (nodes and edges).
 
 **Why Use It:**
-- **Graph Structures**: Represent and manipulate graph data structures
-- **Simple API**: Straightforward interface for graph operations
-- **Edge Lists**: Support for simple edge list graph representation
-- **Extensible**: Modular design for custom graph types
+- **Graph Data Structures**: Core abstractions for representing graphs as nodes and edges
+- **Edge List Representation**: Includes simple-edge-list-graph implementation
+- **Graph Algorithms**: Foundation for implementing graph algorithms
+- **Testing**: Integrated with FiveAM for test coverage
+- **Utilities**: Includes graph manipulation utilities
+- **Extensible**: Designed for subclassing and extension
 
-**Best For:** Graph algorithms, network analysis, data structure implementation.
-
-**Note:** Licensed under BSD. Author: Cyrus Harmon. Version 0.0.2.
-
-**ocicl recipes:** [epigraph](https://github.com/ocicl/epigraph/blob/master/README.org)
-
-**ocicl registry names:** `epigraph`
+**Best For:** Applications requiring graph data structures and algorithms, including network analysis, routing, dependency graphs, and social networks.
 
 ---
 
@@ -33237,21 +32789,19 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `erjoalgo-webutil`
 
-**Purpose:** Framework for defining OAuth HTTP API client and server.
+**Purpose:** Framework for defining [oauth] http api client & server.
 
 **Why Use It:**
-- **OAuth Support**: Built-in OAuth authentication framework
-- **API Tools**: Define both API clients and servers
-- **JSON Handling**: Integrated JSON processing with cl-json
-- **Web Server**: Hunchentoot-based server infrastructure
+- **API Client Framework**: Build HTTP API clients with OAuth support
+- **Server Endpoints**: Define server endpoints with defendpoint macro
+- **OAuth Integration**: Full OAuth authentication support
+- **JSON Handling**: JSON parsing and generation with cl-json
+- **HTTP Client**: Uses drakma for HTTP requests
+- **Compression**: Gzip compression support via gzip-stream
+- **Logging**: Integrated logging with vom
+- **Site Integrations**: Pre-built integrations for common web services
 
-**Best For:** Building OAuth-enabled web services and API clients.
-
-**Note:** Licensed under GPLv3. Author: Ernesto Alfonso.
-
-**ocicl recipes:** [erjoalgo-webutil](https://github.com/ocicl/erjoalgo-webutil/blob/master/README.org)
-
-**ocicl registry names:** `erjoalgo-webutil`
+**Best For:** Building OAuth-authenticated HTTP API clients or servers, especially for integrating with third-party web services.
 
 ---
 
@@ -33262,18 +32812,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** Music Organizer.
 
 **Why Use It:**
-- **Music Database**: Organize music by artists and albums
-- **Persistence**: Uses cl-prevalence for data storage
-- **Multiple Frontends**: Support for web, curses and other frontends
-- **Cover Art**: Integrated album cover art handling
+- **Music Database**: Organizes music by artists and albums using cl-prevalence
+- **Multiple Frontends**: Supports different frontends (web, curses, etc.)
+- **Album Covers**: Includes cover art downloading functionality
+- **Metadata Extraction**: Parse music file metadata
+- **HTTP Support**: Uses drakma for downloading cover art
+- **Persistence**: Uses cl-prevalence for database backend
+- **Regex Support**: Uses cl-ppcre for pattern matching
 
-**Best For:** Music library management, building music organization applications.
-
-**Note:** Licensed under Lisp Lesser GNU General Public License. Author: Nicolas Lamirault.
-
-**ocicl recipes:** [ernestine](https://github.com/ocicl/ernestine/blob/master/README.org)
-
-**ocicl registry names:** `ernestine`
+**Best For:** Building music library management applications with database-backed organization and multiple user interfaces.
 
 ---
 
@@ -33284,18 +32831,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** Literate Programming System for Common Lisp.
 
 **Why Use It:**
-- **Multiple Formats**: Support for LaTeX, Sphinx, Markdown, and Org-mode output
-- **Documentation Generation**: Generate documentation from literate source files
-- **SWANK Integration**: Works with SWANK for interactive development
-- **Extensible Syntax**: Support for various literate programming syntaxes
+- **Literate Programming**: Write code and documentation together in literate programming style
+- **Multiple Output Formats**: Supports LaTeX, Sphinx, Markdown, and Org-mode output
+- **Extensible Syntax**: Multiple syntax styles for different documentation needs
+- **Template Support**: Uses cl-template for output generation
+- **Interactive Development**: Integrates with Swank for live documentation generation
+- **Command System**: Extensible command system for documentation directives
+- **Logging**: Uses log4cl for tracking generation process
 
-**Best For:** Literate programming, generating documentation from annotated source code.
-
-**Note:** Licensed under MIT. Author: Mariano Montone.
-
-**ocicl recipes:** [erudite](https://github.com/ocicl/erudite/blob/master/README.org)
-
-**ocicl registry names:** `erudite`
+**Best For:** Developers who want to write well-documented code using literate programming techniques with flexible output formats.
 
 ---
 
@@ -33306,18 +32850,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** An experimental object system for high-performance games.
 
 **Why Use It:**
-- **Entity System**: Component-based entity system architecture
-- **Game Performance**: Designed for high-performance game development
-- **Minimal Overhead**: Optimized for speed and efficiency
-- **Flexible Components**: Modular component-based design
+- **Entity-Component System**: Entity system architecture for game development
+- **Performance**: Designed specifically for high-performance game scenarios
+- **Iteration**: Uses iterate for efficient looping
+- **Game Architecture**: Alternative to CLOS for game entity management
+- **Cache Friendly**: Optimized memory layout for better cache performance
+- **Lightweight**: Minimal overhead for game loop performance
 
-**Best For:** Game development, entity-component-system architectures.
-
-**Note:** Licensed under MIT. Author: Elliott Slaughter.
-
-**ocicl recipes:** [escalator](https://github.com/ocicl/escalator/blob/master/README.org)
-
-**ocicl registry names:** `escalator`
+**Best For:** Game developers needing a high-performance entity-component system as an alternative to traditional CLOS for game objects.
 
 ---
 
@@ -33328,18 +32868,14 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** IOLib based eventfd bindings.
 
 **Why Use It:**
-- **Linux Integration**: Access to Linux eventfd system calls
-- **Event Notification**: Efficient event notification mechanism
-- **IOLib Compatible**: Integrates with IOLib's I/O framework
-- **Low-Level Access**: CFFI bindings to eventfd functionality
+- **Linux Integration**: Bindings to Linux eventfd system calls
+- **Asynchronous I/O**: Support for event notification in async I/O scenarios
+- **IOLib Integration**: Works with IOLib's event system
+- **Thread Communication**: Use eventfd for efficient thread-to-thread signaling
+- **C Integration**: CFFI-based bindings via cffi-grovel
+- **Low Overhead**: Minimal overhead for event notification
 
-**Best For:** Linux system programming, event-driven I/O applications.
-
-**Note:** Licensed under MIT. Author: Ilya Khaprov. Version 0.3.
-
-**ocicl recipes:** [eventfd](https://github.com/ocicl/eventfd/blob/master/README.org)
-
-**ocicl registry names:** `eventfd`
+**Best For:** Linux applications requiring efficient event notification mechanisms, especially for async I/O and thread synchronization.
 
 ---
 
@@ -33369,21 +32905,19 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `evol`
 
-**Purpose:** Multi-purpose build system (entrenched virtues of lisp / love reversed).
+**Purpose:** evol - entrenched virtues of lisp / love reversed. Multi-purpose build system.
 
 **Why Use It:**
-- **Build Automation**: Comprehensive build system for complex projects
-- **Dependency Management**: Track and manage build dependencies
-- **Shell Integration**: Execute shell commands with environment handling
-- **Parallel Builds**: Multi-threaded build support via bordeaux-threads
+- **Build System**: Multi-purpose build and dependency management system
+- **Shell Integration**: Execute shell commands with shell abstraction
+- **External Programs**: Run external programs via external-program
+- **Dependency Tracking**: Track and manage build dependencies
+- **File System**: File operations with cl-fad
+- **Pattern Matching**: Uses cl-ppcre for file patterns
+- **Parallel Builds**: Uses bordeaux-threads for parallel execution
+- **Command Line**: Unix-options for command-line parsing
 
-**Best For:** Complex build processes, project automation, compilation pipelines.
-
-**Note:** Licensed under GPLv3+. Author: Alexander Kahl. Version 0.0.1.
-
-**ocicl recipes:** [evol](https://github.com/ocicl/evol/blob/master/README.org)
-
-**ocicl registry names:** `evol`
+**Best For:** Projects requiring a sophisticated build system with dependency tracking, shell integration, and parallel build capabilities.
 
 ---
 
@@ -33460,18 +32994,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** A BLOG engine which supports custom theme.
 
 **Why Use It:**
-- **Customizable Themes**: Full theme customization support
-- **RESTAS-based**: Built on the RESTAS web framework
-- **XML-RPC**: Support for MetaWeblog API
+- **Blog Platform**: Full-featured blog engine built on RESTAS framework
+- **Custom Themes**: Support for customizable themes
+- **Template Engine**: Uses Closure Template for HTML generation
 - **Persistence**: Uses cl-store for data storage
+- **XML-RPC API**: Includes XML-RPC support for external blog clients
+- **Comments**: Built-in comment system
+- **File Publishing**: Uses restas.file-publisher for static files
+- **Verification**: Image-based verification codes with kl-verify
+- **RSS Feeds**: RSS feed generation support
 
-**Best For:** Building blog platforms, content management systems.
-
-**Note:** Author: Kevin Lynx. Version 0.9.1.
-
-**ocicl recipes:** [ext-blog](https://github.com/ocicl/ext-blog/blob/master/README.org)
-
-**ocicl registry names:** `ext-blog`
+**Best For:** Building blog platforms or content management systems with theme support and multiple publishing interfaces.
 
 ---
 
@@ -33501,23 +33034,18 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `extensible-compound-types`
 
-**Purpose:** User-defined compound-types like (array &optional element-type dimension-spec).
+**Purpose:** EXTENSIBLE-COMPOUND-TYPES for user-defined compound-types like (array &optional element-type dimension-spec).
 
 **Why Use It:**
-- **Type Extensions**: Define custom compound type specifiers
-- **SUBTYPEP Support**: Full subtypep functionality for custom types
-- **TYPEP Support**: Runtime type checking for extended types
-- **Environment Integration**: Works with compiler environment introspection
+- **Type System Extension**: Define custom compound type specifiers
+- **Type Inference**: Support for type inference and checking with user-defined types
+- **TYPEP/SUBTYPEP**: Extended TYPEP and SUBTYPEP for custom types
+- **Compiler Integration**: Integrates with compiler type system via compiler-macro-notes
+- **Environment Introspection**: Uses introspect-environment and cl-environments
+- **Pattern Matching**: Optima integration for pattern matching on types
+- **Class Specializers**: Support for specializing on custom type specifiers
 
-**Best For:** Advanced type systems, custom type checking, compiler extensions.
-
-**Note:** Licensed under MIT. Author: Shubhamkar B. Ayare (digikar). Version 0.0.0 (alpha).
-
-**ocicl recipes:** [extensible-compound-types](https://github.com/ocicl/extensible-compound-types/blob/master/README.org)
-
-**Additional ASDF systems:** `extensible-compound-types-cl`
-
-**ocicl registry names:** `extensible-compound-types`, `extensible-compound-types-cl`
+**Best For:** Advanced type system programming, creating domain-specific type systems, and improving type safety in complex applications.
 
 ---
 
@@ -33573,19 +33101,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **Why Use It:**
 - **Fortran Translation**: Convert Fortran code to Common Lisp
-- **Legacy Code**: Port Fortran libraries to Lisp
-- **Mathematical Libraries**: Access Fortran numerical libraries
-- **Source-to-Source**: Direct translation preserving algorithms
+- **Scientific Computing**: Port Fortran numerical libraries to Lisp
+- **Runtime Library**: Includes f2cl-lib runtime support for converted code
+- **Legacy Code**: Modernize legacy Fortran codebases
+- **LAPACK/BLAS**: Foundation for porting mathematical libraries
+- **ASDF Integration**: Uses f2cl-asdf for building converted Fortran
 
-**Best For:** Porting Fortran numerical libraries, accessing legacy scientific code.
-
-**Note:** Fortran to Common Lisp translator.
-
-**ocicl recipes:** [f2cl](https://github.com/ocicl/f2cl/blob/master/README.org)
-
-**Additional ASDF systems:** `f2cl-asdf`
-
-**ocicl registry names:** `f2cl`, `f2cl-asdf`
+**Best For:** Porting Fortran numerical libraries to Common Lisp, accessing legacy Fortran code, or building scientific computing applications.
 
 ---
 
@@ -33618,18 +33140,13 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** A computer-readable representation of all versions of the OpenGL Shader Language specifications.
 
 **Why Use It:**
-- **GLSL Reference**: Complete GLSL specification data
-- **Version Coverage**: All GLSL versions represented
-- **Programmatic Access**: Query GLSL features and syntax
-- **No Dependencies**: Pure data library
+- **GLSL Reference**: Computer-readable GLSL specification data
+- **All Versions**: Covers all versions of OpenGL Shader Language
+- **Shader Development**: Reference for GLSL syntax and features by version
+- **Tool Building**: Foundation for building GLSL tools, validators, or code generators
+- **No Dependencies**: Pure data, no external dependencies
 
-**Best For:** GLSL tools development, shader validation, OpenGL tooling.
-
-**Note:** Licensed under MIT. Author: Michael Fiano.
-
-**ocicl recipes:** [glsl-metadata](https://github.com/ocicl/glsl-metadata/blob/master/README.org)
-
-**ocicl registry names:** `glsl-metadata`
+**Best For:** Building GLSL development tools, shader validators, code generators, or any application needing GLSL specification data.
 
 ---
 
@@ -33637,21 +33154,16 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `glsl-packing`
 
-**Purpose:** Calculate std140/std430 layout for a GLSL UBO/SSBO.
+**Purpose:** calculate std140/std430 layout for a glsl UBO/SSBO.
 
 **Why Use It:**
-- **Memory Layout**: Compute GLSL buffer memory layouts
-- **UBO/SSBO Support**: Handle both uniform and storage buffers
-- **Alignment Calculation**: Automatic alignment and padding computation
-- **OpenGL Integration**: Essential for OpenGL buffer management
+- **Memory Layout**: Calculate proper memory layout for GLSL uniform buffer objects (UBO) and shader storage buffer objects (SSBO)
+- **std140/std430**: Support for both std140 and std430 layout rules
+- **GPU Interop**: Ensure correct data alignment when passing data to GPU shaders
+- **OpenGL Development**: Essential for modern OpenGL rendering with uniform buffers
+- **Alignment Rules**: Automatically handle complex alignment and padding requirements
 
-**Best For:** OpenGL development, shader buffer management, graphics programming.
-
-**Note:** Licensed under MIT. Author: Bart Botta.
-
-**ocicl recipes:** [glsl-packing](https://github.com/ocicl/glsl-packing/blob/master/README.org)
-
-**ocicl registry names:** `glsl-packing`
+**Best For:** OpenGL/Vulkan graphics programming where you need to pack data for uniform buffers or shader storage buffers.
 
 ---
 
@@ -33662,18 +33174,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** A Graphical Terminal For Lisp.
 
 **Why Use It:**
-- **Web-based Terminal**: Browser-based Lisp interaction
-- **Visualization**: HTML-based pretty printing and tree drawing
-- **Interactive**: Built on Hunchentoot with AJAX support
-- **Expandable Elements**: Interactive UI elements for complex data
+- **Visual REPL**: Web-based graphical interface for interactive Lisp development
+- **HTML Output**: Rich HTML rendering of Lisp objects and results
+- **Tree Visualization**: Visualize tree structures in the browser
+- **Pretty Printing**: HTML-based pretty printing of Lisp forms
+- **Web Interface**: Uses Hunchentoot and cl-who for web serving
+- **AJAX Support**: Interactive features via ht-simple-ajax
+- **Expandable Elements**: Collapsible tree views for complex data
 
-**Best For:** Interactive Lisp development, debugging visualizations, web-based REPLs.
-
-**Note:** Licensed under BSD-style. Author: Martin Loetzsch. Version 0.1.3.
-
-**ocicl recipes:** [gtfl](https://github.com/ocicl/gtfl/blob/master/README.org)
-
-**ocicl registry names:** `gtfl`
+**Best For:** Developers wanting a rich graphical interface for interactive Lisp development, especially for visualizing complex data structures.
 
 ---
 
@@ -33681,21 +33190,17 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 **System Name:** `gzip-stream`
 
-**Purpose:** Gzip compression and decompression streams.
+**Purpose:** Read and write gzip-compressed streams.
 
 **Why Use It:**
-- **Stream Interface**: Transparent gzip compression/decompression
-- **Gray Streams**: Standard stream protocol implementation
-- **Inflate Support**: Full gzip decompression support
-- **Memory Efficient**: Stream-based processing for large files
+- **Transparent Compression**: Read/write gzip data as regular streams
+- **Gray Streams**: Implements standard stream interface via trivial-gray-streams
+- **Both Directions**: Support for both compression and decompression
+- **Salza2 Integration**: Uses salza2 for compression
+- **Flexi-streams**: Character encoding support via flexi-streams
+- **Memory Efficient**: Stream-based processing without loading entire files
 
-**Best For:** File compression, HTTP gzip handling, data archiving.
-
-**Note:** Version 0.2.8.
-
-**ocicl recipes:** [gzip-stream](https://github.com/ocicl/gzip-stream/blob/master/README.org)
-
-**ocicl registry names:** `gzip-stream`
+**Best For:** Applications needing transparent gzip compression/decompression for network protocols, file I/O, or data storage.
 
 ---
 
@@ -33706,18 +33211,15 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Purpose:** An extended Common Lisp package to the general needs of other hu.dwim systems.
 
 **Why Use It:**
-- **Extended Utilities**: Common utilities for hu.dwim projects
-- **MOP Integration**: Uses closer-mop for metaobject protocol
-- **Iteration Support**: Includes iterate for advanced looping
-- **Binding Forms**: Metabang-bind for pattern matching and destructuring
+- **Extended Utilities**: Common utilities used across hu.dwim projects
+- **MOP Integration**: Uses closer-mop for metaobject protocol features
+- **Anaphoric Macros**: Includes anaphora for anaphoric constructs
+- **Iteration**: Uses iterate for sophisticated looping
+- **Binding**: Uses metabang-bind for destructuring
+- **Foundation Layer**: Base layer for other hu.dwim libraries
+- **Alexandria**: Includes alexandria utilities
 
-**Best For:** Building applications with hu.dwim libraries, extended Common Lisp functionality.
-
-**Note:** Part of the hu.dwim library collection.
-
-**ocicl recipes:** [hu.dwim.common](https://github.com/ocicl/hu.dwim.common/blob/master/README.org)
-
-**ocicl registry names:** `hu.dwim.common`
+**Best For:** Projects using the hu.dwim ecosystem or needing a comprehensive utility library with MOP and iteration support.
 
 ---
 
@@ -33835,24 +33337,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## imago-20240505-5a43352
-
-**System Name:** `imago`
-
-**Purpose:** Image manipulation library.
-
-**Why Use It:**
-- **Format Support**: PNG, JPEG, PNM, TGA file formats
-- **Image Operations**: Drawing, rotation, scaling, morphology operations
-- **Color Management**: Comprehensive color handling
-- **Compositing**: Alpha blending and image composition
-
-**Best For:** Image processing, graphics applications, format conversion.
-
-**Note:** Licensed under LLGPL. Author: Matthieu Villeneuve. Version 0.11.0.
-
----
-
 ## iolib.asdf
 
 **System Name:** `iolib.asdf`
@@ -33924,7 +33408,8 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **Note:** Licensed under MIT. Author: Stelian Ionescu. Part of IOLib.
 
 ---
-## jose-20250217-345d8cf
+
+## jose
 
 **System Name:** `jose`
 
@@ -33946,7 +33431,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## journal-20250530-dcada2a
+## journal
 
 **System Name:** `journal`
 
@@ -33968,7 +33453,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## jp-numeral-20240503-60cce7a
+## jp-numeral
 
 **System Name:** `jp-numeral`
 
@@ -33990,7 +33475,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## jpeg-turbo-20250921-75d1d3f
+## jpeg-turbo
 
 **System Name:** `jpeg-turbo`
 
@@ -34034,7 +33519,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## js-20240701-f1ff112
+## js
 
 **System Name:** `cl-js`
 
@@ -34056,7 +33541,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## json-lib-20240503-b3c9aaa
+## json-lib
 
 **System Name:** `json-lib`
 
@@ -34078,27 +33563,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## kons-9-20240503-08770e7
-
-**System Name:** `kons-9`
-
-**Purpose:** Common Lisp 3D Graphics System.
-
-**Why Use It:**
-- **3D Graphics**: Complete 3D graphics framework
-- **OpenGL**: OpenGL and GLFW3 integration
-- **Procedural**: L-systems, fractals, particle systems
-- **File Formats**: USD, OBJ, STL support
-- **Animation**: Motion and animation systems
-- **Plugins**: Extensive plugin architecture
-
-**Best For:** 3D graphics programming, generative art, procedural modeling, visualization.
-
-**Note:** Licensed under MIT. Author: Kaveh Kardan. SBCL Linux/macOS support by Joel Boehland and mikel evins.
-
----
-
-## l-system-20240503-02a60cb
+## l-system
 
 **System Name:** `l-system`
 
@@ -34120,7 +33585,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lack-rerouter-20241012-4a802bf
+## lack-rerouter
 
 **System Name:** `lack-rerouter`
 
@@ -34138,7 +33603,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lass-flexbox-20240503-f83cc14
+## lass-flexbox
 
 **System Name:** `lass-flexbox`
 
@@ -34160,7 +33625,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lassie-20240503-209b343
+## lassie
 
 **System Name:** `lassie`
 
@@ -34182,7 +33647,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## latter-day-paypal-20240503-3c23545
+## latter-day-paypal
 
 **System Name:** `latter-day-paypal`
 
@@ -34204,7 +33669,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lazy-20240503-fa6ec5f
+## lazy
 
 **System Name:** `lazy`
 
@@ -34226,7 +33691,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## legion-20240503-281dba5
+## legion
 
 **System Name:** `legion`
 
@@ -34248,7 +33713,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lem-20250810-bbe1ed3b
+## lem
 
 **System Name:** `lem/core`, `lem`
 
@@ -34273,7 +33738,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lem-extension-manager-20250802-cb19321
+## lem-extension-manager
 
 **System Name:** `lem-extension-manager`
 
@@ -34295,7 +33760,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lem-mailbox-20240503-12d6295
+## lem-mailbox
 
 **System Name:** `lem-mailbox`
 
@@ -34317,7 +33782,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lense-20240503-d932036
+## lense
 
 **System Name:** `lense`
 
@@ -34339,7 +33804,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lesspass-cl-20251004-5ed06b1
+## lesspass-cl
 
 **System Name:** `lesspass`
 
@@ -34357,7 +33822,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## letrec-20240503-da8643a
+## letrec
 
 **System Name:** `letrec`
 
@@ -34379,7 +33844,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## letv-20241231-d958810
+## letv
 
 **System Name:** `letv`
 
@@ -34401,7 +33866,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lev-20240503-b43e700
+## lev
 
 **System Name:** `lev`
 
@@ -34423,7 +33888,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lfarm-20240503-f7ba49f
+## lfarm
 
 **System Name:** `lfarm-client`
 
@@ -34441,7 +33906,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lftp-wrapper-20241129-f35ef8e
+## lftp-wrapper
 
 **System Name:** `lftp-wrapper`
 
@@ -34463,7 +33928,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lhstats-20240503-6d42dfe
+## lhstats
 
 **System Name:** `lhstats`
 
@@ -34485,7 +33950,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lichat-protocol-20250821-4863bc6
+## lichat-protocol
 
 **System Name:** `lichat-protocol`
 
@@ -34507,7 +33972,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lichat-ws-server-20250821-ca5abb4
+## lichat-ws-server
 
 **System Name:** `lichat-ws-server`
 
@@ -34529,7 +33994,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lift-20240503-a794184
+## lift
 
 **System Name:** `lift`
 
@@ -34552,7 +34017,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lil-20230808-52a9c13
+## lil
 
 **System Name:** `lil`
 
@@ -34575,7 +34040,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lila-20240503-39c14d0
+## lila
 
 **System Name:** `lila`
 
@@ -34597,7 +34062,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lime-20240503-fe97b95
+## lime
 
 **System Name:** `lime`
 
@@ -34619,7 +34084,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## linear-algebra-20230818-8c919bc
+## linear-algebra
 
 **System Name:** `linear-algebra`
 
@@ -34642,7 +34107,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lineva-20240503-156a759
+## lineva
 
 **System Name:** `lineva`
 
@@ -34664,7 +34129,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## linewise-template-20240503-eef8d32
+## linewise-template
 
 **System Name:** `linewise-template`
 
@@ -34686,7 +34151,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## linux-packaging-20240503-b2f5fc7
+## linux-packaging
 
 **System Name:** `linux-packaging`
 
@@ -34708,7 +34173,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lisa-20250118-b42048f
+## lisa
 
 **System Name:** `lisa`
 
@@ -34731,7 +34196,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lisp-chat-20250802-db1cc1c
+## lisp-chat
 
 **System Name:** `lisp-chat`, `lisp-chat/server`, `lisp-chat/client`
 
@@ -34754,7 +34219,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lisp-critic-20240717-42b7dec
+## lisp-critic
 
 **System Name:** `lisp-critic`
 
@@ -34776,7 +34241,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lisp-executable-20240503-989b68e
+## lisp-executable
 
 **System Name:** `lisp-executable`
 
@@ -34798,6 +34263,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl registry names:** `lisp-executable`
 
 ---
+
 ## hunchentoot-cgi
 
 **System Name:** `hunchentoot-cgi`
@@ -35171,26 +34637,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl recipes:** [immutable-struct](https://github.com/ocicl/immutable-struct/blob/master/README.org)
 
 **ocicl registry names:** `immutable-struct`
-
----
-
-## in-nomine
-
-**System Name:** `in-nomine`
-
-**Purpose:** Utilities for extensible namespaces in Common Lisp.
-
-**Why Use It:**
-- **Namespace System**: Define custom namespaces
-- **Extensible**: Add new namespace types
-- **Documentation**: Integrated documentation support
-- **MOP Integration**: Closer-MOP based
-- **Clean API**: Simple namespace definition
-- **Beyond Functions/Variables**: Extend CL's namespace system
-
-**Best For:** Language extensions, namespace management, symbol organization.
-
-**Note:** Licensed under LLGPL. Authors: Masataro Asai, Michał "phoe" Herda. Requires ASDF 3.1+.
 
 ---
 
@@ -35745,567 +35191,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl recipes:** [jingoh](https://github.com/ocicl/jingoh/blob/master/README.org)
 
 **ocicl registry names:** `jingoh`
-
----
-## ec2-price-finder
-
-**System Name:** `ec2-price-finder`
-
-**Purpose:** Quickly find the cheapest EC2 instance that you need across regions.
-
-**Why Use It:**
-- **Price Comparison**: Compare AWS EC2 instance prices across different regions
-- **Web Interface**: Built with Hunchentoot, Spinneret and easy-routes for an intuitive web-based search
-- **CSV Data Loading**: Parses EC2 pricing CSV data with read-csv
-- **Price Formatting**: Uses wu-decimal for precise decimal price calculations
-- **Temporal Support**: Integrates local-time for timestamp handling
-- **Styling**: Uses Lass for CSS generation
-
-**Best For:** AWS users who need to find the most cost-effective EC2 instances for their requirements across different AWS regions.
-
----
-
-## elb-log
-
-**System Name:** `elb-log`
-
-**Purpose:** ELB log manager for Common Lisp.
-
-**Why Use It:**
-- **AWS Integration**: Download and parse AWS Elastic Load Balancer logs from S3 using zs3
-- **Log Parsing**: Parse ELB log format with cl-ppcre regex support
-- **Timestamp Handling**: Uses local-time for log timestamp parsing
-- **Structured Data**: Provides struct-based representation of log entries
-- **Syntax Extensions**: Leverages cl-syntax for cleaner code with interpolation and annotations
-- **Testing**: Includes cl-annot-prove for integrated testing
-
-**Best For:** Applications that need to analyze AWS Elastic Load Balancer access logs programmatically.
-
----
-
-## electron-tools
-
-**System Name:** `electron-tools`
-
-**Purpose:** Download, extract, and run Electron binaries.
-
-**Why Use It:**
-- **Automated Downloads**: Automatically download Electron binaries using trivial-download
-- **Archive Extraction**: Extract downloaded Electron archives with trivial-extract
-- **Cross-Platform**: Works on Windows, macOS, and Linux with platform-specific handling
-- **File Permissions**: Uses osicat on Unix systems for setting executable permissions
-- **Process Launching**: Launch Electron apps with trivial-exe
-- **Desktop Apps**: Foundation for building desktop applications with Common Lisp and Electron
-
-**Best For:** Developers building desktop applications using Common Lisp with Electron as the GUI framework (used by Ceramic).
-
----
-
-## elf
-
-**System Name:** `elf`
-
-**Purpose:** Common Lisp library for manipulation of ELF files.
-
-**Why Use It:**
-- **Binary Analysis**: Parse and manipulate ELF (Executable and Linkable Format) binary files
-- **Disassembly**: Includes disassembler support for analyzing machine code
-- **ARM Support**: Special handling for ARM architecture binaries
-- **Binary I/O**: Uses com.gigamonkeys.binary-data for structured binary reading/writing
-- **External Tools**: Integrates with external disassemblers via trivial-shell
-- **Pattern Matching**: Uses metabang-bind for elegant destructuring
-
-**Best For:** Reverse engineering, binary analysis, program instrumentation, and security research involving ELF executables.
-
----
-
-## enhanced-unwind-protect
-
-**System Name:** `enhanced-unwind-protect`
-
-**Purpose:** Provides an enhanced UNWIND-PROTECT that makes it easy to detect whether the protected form performed a non-local exit or returned normally.
-
-**Why Use It:**
-- **Exit Detection**: Distinguish between normal returns and non-local exits (exceptions, throws, etc.)
-- **Zero Dependencies**: Pure Common Lisp with no external dependencies
-- **Resource Cleanup**: Write more intelligent cleanup code that behaves differently based on exit type
-- **Public Domain**: Unlicense - completely free to use
-- **Lightweight**: Simple, focused utility for improved error handling
-
-**Best For:** Applications requiring sophisticated resource cleanup that needs to distinguish between normal and exceptional execution paths.
-
----
-
-## epigraph
-
-**System Name:** `epigraph`
-
-**Purpose:** A library for representing and processing graphs (nodes and edges).
-
-**Why Use It:**
-- **Graph Data Structures**: Core abstractions for representing graphs as nodes and edges
-- **Edge List Representation**: Includes simple-edge-list-graph implementation
-- **Graph Algorithms**: Foundation for implementing graph algorithms
-- **Testing**: Integrated with FiveAM for test coverage
-- **Utilities**: Includes graph manipulation utilities
-- **Extensible**: Designed for subclassing and extension
-
-**Best For:** Applications requiring graph data structures and algorithms, including network analysis, routing, dependency graphs, and social networks.
-
----
-
-## erjoalgo-webutil
-
-**System Name:** `erjoalgo-webutil`
-
-**Purpose:** Framework for defining [oauth] http api client & server.
-
-**Why Use It:**
-- **API Client Framework**: Build HTTP API clients with OAuth support
-- **Server Endpoints**: Define server endpoints with defendpoint macro
-- **OAuth Integration**: Full OAuth authentication support
-- **JSON Handling**: JSON parsing and generation with cl-json
-- **HTTP Client**: Uses drakma for HTTP requests
-- **Compression**: Gzip compression support via gzip-stream
-- **Logging**: Integrated logging with vom
-- **Site Integrations**: Pre-built integrations for common web services
-
-**Best For:** Building OAuth-authenticated HTTP API clients or servers, especially for integrating with third-party web services.
-
----
-
-## ernestine
-
-**System Name:** `ernestine`
-
-**Purpose:** Music Organizer.
-
-**Why Use It:**
-- **Music Database**: Organizes music by artists and albums using cl-prevalence
-- **Multiple Frontends**: Supports different frontends (web, curses, etc.)
-- **Album Covers**: Includes cover art downloading functionality
-- **Metadata Extraction**: Parse music file metadata
-- **HTTP Support**: Uses drakma for downloading cover art
-- **Persistence**: Uses cl-prevalence for database backend
-- **Regex Support**: Uses cl-ppcre for pattern matching
-
-**Best For:** Building music library management applications with database-backed organization and multiple user interfaces.
-
----
-
-## erudite
-
-**System Name:** `erudite`
-
-**Purpose:** Literate Programming System for Common Lisp.
-
-**Why Use It:**
-- **Literate Programming**: Write code and documentation together in literate programming style
-- **Multiple Output Formats**: Supports LaTeX, Sphinx, Markdown, and Org-mode output
-- **Extensible Syntax**: Multiple syntax styles for different documentation needs
-- **Template Support**: Uses cl-template for output generation
-- **Interactive Development**: Integrates with Swank for live documentation generation
-- **Command System**: Extensible command system for documentation directives
-- **Logging**: Uses log4cl for tracking generation process
-
-**Best For:** Developers who want to write well-documented code using literate programming techniques with flexible output formats.
-
----
-
-## escalator
-
-**System Name:** `escalator`
-
-**Purpose:** An experimental object system for high-performance games.
-
-**Why Use It:**
-- **Entity-Component System**: Entity system architecture for game development
-- **Performance**: Designed specifically for high-performance game scenarios
-- **Iteration**: Uses iterate for efficient looping
-- **Game Architecture**: Alternative to CLOS for game entity management
-- **Cache Friendly**: Optimized memory layout for better cache performance
-- **Lightweight**: Minimal overhead for game loop performance
-
-**Best For:** Game developers needing a high-performance entity-component system as an alternative to traditional CLOS for game objects.
-
----
-
-## eventfd
-
-**System Name:** `eventfd`
-
-**Purpose:** IOLib based eventfd bindings.
-
-**Why Use It:**
-- **Linux Integration**: Bindings to Linux eventfd system calls
-- **Asynchronous I/O**: Support for event notification in async I/O scenarios
-- **IOLib Integration**: Works with IOLib's event system
-- **Thread Communication**: Use eventfd for efficient thread-to-thread signaling
-- **C Integration**: CFFI-based bindings via cffi-grovel
-- **Low Overhead**: Minimal overhead for event notification
-
-**Best For:** Linux applications requiring efficient event notification mechanisms, especially for async I/O and thread synchronization.
-
----
-
-## everblocking-stream
-
-**System Name:** `everblocking-stream`
-
-**Purpose:** A stream that always blocks and never has data available.
-
-**Why Use It:**
-- **Testing**: Useful for testing blocking stream behavior
-- **Gray Streams**: Implements trivial-gray-streams interface
-- **Stream Simulation**: Simulate blocking stream conditions
-- **Public Domain**: Completely free to use
-- **Minimal**: Single-file implementation
-- **Stream Abstraction**: Test code that handles blocking streams
-
-**Best For:** Testing and debugging code that handles blocking streams, or simulating special stream conditions.
-
----
-
-## evol
-
-**System Name:** `evol`
-
-**Purpose:** evol - entrenched virtues of lisp / love reversed. Multi-purpose build system.
-
-**Why Use It:**
-- **Build System**: Multi-purpose build and dependency management system
-- **Shell Integration**: Execute shell commands with shell abstraction
-- **External Programs**: Run external programs via external-program
-- **Dependency Tracking**: Track and manage build dependencies
-- **File System**: File operations with cl-fad
-- **Pattern Matching**: Uses cl-ppcre for file patterns
-- **Parallel Builds**: Uses bordeaux-threads for parallel execution
-- **Command Line**: Unix-options for command-line parsing
-
-**Best For:** Projects requiring a sophisticated build system with dependency tracking, shell integration, and parallel build capabilities.
-
----
-
-## exit-hooks
-
-**System Name:** `exit-hooks`
-
-**Purpose:** Call registered function when Common Lisp Exits.
-
-**Why Use It:**
-- **Cleanup Hooks**: Register functions to be called on program exit
-- **Resource Cleanup**: Ensure proper cleanup of resources when the Lisp image exits
-- **Simple API**: Straightforward interface for registering exit hooks
-- **Portable**: Works across different Common Lisp implementations
-- **No Dependencies**: Pure Common Lisp implementation
-
-**Best For:** Applications that need to perform cleanup actions (closing files, network connections, etc.) when the program terminates.
-
----
-
-## expanders
-
-**System Name:** `expanders`
-
-**Purpose:** Tool for defining expanders.
-
-**Why Use It:**
-- **Code Generation**: Framework for defining code expanders
-- **Macro Utilities**: Build sophisticated macro systems with expander patterns
-- **Alexandria Integration**: Uses alexandria utilities
-- **Composable**: Create composable code transformation pipelines
-- **Extensible**: Easy to define new expander types
-
-**Best For:** Developers building sophisticated macro systems or code generation tools that need composable expanders.
-
----
-
-## exponential-backoff
-
-**System Name:** `exponential-backoff`
-
-**Purpose:** An implementation of the exponential backoff algorithm.
-
-**Why Use It:**
-- **Retry Logic**: Implement exponential backoff for retrying failed operations
-- **No Dependencies**: Pure Common Lisp implementation
-- **Rate Limiting**: Prevent overwhelming services with retry requests
-- **Network Resilience**: Handle transient network failures gracefully
-- **Simple**: Straightforward algorithm implementation
-
-**Best For:** Network applications, API clients, and any code that needs to retry operations with progressively increasing delays.
-
----
-
-## ext-blog
-
-**System Name:** `ext-blog`
-
-**Purpose:** A BLOG engine which supports custom theme.
-
-**Why Use It:**
-- **Blog Platform**: Full-featured blog engine built on RESTAS framework
-- **Custom Themes**: Support for customizable themes
-- **Template Engine**: Uses Closure Template for HTML generation
-- **Persistence**: Uses cl-store for data storage
-- **XML-RPC API**: Includes XML-RPC support for external blog clients
-- **Comments**: Built-in comment system
-- **File Publishing**: Uses restas.file-publisher for static files
-- **Verification**: Image-based verification codes with kl-verify
-- **RSS Feeds**: RSS feed generation support
-
-**Best For:** Building blog platforms or content management systems with theme support and multiple publishing interfaces.
-
----
-
-## extended-reals
-
-**System Name:** `extended-reals`
-
-**Purpose:** Extended real numbers for Common Lisp.
-
-**Why Use It:**
-- **Infinity Support**: Represent positive and negative infinity in calculations
-- **Mathematical Completeness**: Work with the extended real number line
-- **Interval Arithmetic**: Support for interval computations including unbounded intervals
-- **Optimization**: Useful for optimization algorithms that need infinite bounds
-- **Clean API**: Simple interface for working with extended reals
-- **Testing**: Includes LIFT-based test suite
-
-**Best For:** Mathematical computations, optimization algorithms, and numerical analysis requiring representation of infinity.
-
----
-
-## extensible-compound-types
-
-**System Name:** `extensible-compound-types`
-
-**Purpose:** EXTENSIBLE-COMPOUND-TYPES for user-defined compound-types like (array &optional element-type dimension-spec).
-
-**Why Use It:**
-- **Type System Extension**: Define custom compound type specifiers
-- **Type Inference**: Support for type inference and checking with user-defined types
-- **TYPEP/SUBTYPEP**: Extended TYPEP and SUBTYPEP for custom types
-- **Compiler Integration**: Integrates with compiler type system via compiler-macro-notes
-- **Environment Introspection**: Uses introspect-environment and cl-environments
-- **Pattern Matching**: Optima integration for pattern matching on types
-- **Class Specializers**: Support for specializing on custom type specifiers
-
-**Best For:** Advanced type system programming, creating domain-specific type systems, and improving type safety in complex applications.
-
----
-
-## extensible-optimizing-coerce
-
-**System Name:** `extensible-optimizing-coerce`
-
-**Purpose:** `extensible-optimizing-coerce` primarily provides a `extensible-optimizing-coerce:coerce` function intended as an extensible alternative to `cl:coerce`.
-
-**Why Use It:**
-- **Extensible Coercion**: Define custom type coercion rules beyond CL:COERCE
-- **Type System Integration**: Works with extensible-compound-types
-- **Optimization**: Optimized coercion paths for better performance
-- **MOP Integration**: Uses closer-mop for class-based coercions
-- **Pattern Matching**: Uses optima for matching coercion patterns
-- **Table-Based**: Efficient table-based dispatch for coercions
-
-**Best For:** Applications with custom types requiring specialized coercion rules, or projects needing more control over type conversions.
-
----
-
-## external-symbol-not-found
-
-**System Name:** `external-symbol-not-found`
-
-**Purpose:** Portability library for detecting reader errors coming from reading non-existing or non-external symbols in packages.
-
-**Why Use It:**
-- **Portable Error Detection**: Handle reader errors for non-existent symbols portably across implementations
-- **Package Safety**: Detect attempts to read symbols that don't exist or aren't exported
-- **Public Domain**: Unlicense - completely free to use
-- **Testing**: Includes Parachute test suite
-- **Error Recovery**: Build robust code that handles package/symbol errors gracefully
-
-**Best For:** Applications that read and evaluate user input, implement DSLs, or need portable handling of symbol resolution errors.
-
----
-
-## f-underscore
-
-**System Name:** `f-underscore`
-
-**Purpose:** A tiny library of functional programming utils placed into the public domain.
-
-**Why Use It:**
-- **Functional Utilities**: Collection of functional programming helper functions
-- **Concise Code**: Make functional programs shorter and easier to read
-- **Public Domain**: Completely free to use without restrictions
-- **No Syntax**: Achieves brevity without resorting to reader syntax
-- **Lightweight**: Single-file library with no dependencies
-
-**Best For:** Functional programming in Common Lisp with utilities for composition, partial application, and common functional patterns.
-
----
-
-## f2cl
-
-**System Name:** `f2cl`
-
-**Purpose:** F2CL: Fortran to Lisp converter.
-
-**Why Use It:**
-- **Fortran Translation**: Convert Fortran code to Common Lisp
-- **Scientific Computing**: Port Fortran numerical libraries to Lisp
-- **Runtime Library**: Includes f2cl-lib runtime support for converted code
-- **Legacy Code**: Modernize legacy Fortran codebases
-- **LAPACK/BLAS**: Foundation for porting mathematical libraries
-- **ASDF Integration**: Uses f2cl-asdf for building converted Fortran
-
-**Best For:** Porting Fortran numerical libraries to Common Lisp, accessing legacy Fortran code, or building scientific computing applications.
-
----
-
-## glsl-metadata
-
-**System Name:** `glsl-metadata`
-
-**Purpose:** A computer-readable representation of all versions of the OpenGL Shader Language specifications.
-
-**Why Use It:**
-- **GLSL Reference**: Computer-readable GLSL specification data
-- **All Versions**: Covers all versions of OpenGL Shader Language
-- **Shader Development**: Reference for GLSL syntax and features by version
-- **Tool Building**: Foundation for building GLSL tools, validators, or code generators
-- **No Dependencies**: Pure data, no external dependencies
-
-**Best For:** Building GLSL development tools, shader validators, code generators, or any application needing GLSL specification data.
-
----
-
-## glsl-packing
-
-**System Name:** `glsl-packing`
-
-**Purpose:** calculate std140/std430 layout for a glsl UBO/SSBO.
-
-**Why Use It:**
-- **Memory Layout**: Calculate proper memory layout for GLSL uniform buffer objects (UBO) and shader storage buffer objects (SSBO)
-- **std140/std430**: Support for both std140 and std430 layout rules
-- **GPU Interop**: Ensure correct data alignment when passing data to GPU shaders
-- **OpenGL Development**: Essential for modern OpenGL rendering with uniform buffers
-- **Alignment Rules**: Automatically handle complex alignment and padding requirements
-
-**Best For:** OpenGL/Vulkan graphics programming where you need to pack data for uniform buffers or shader storage buffers.
-
----
-
-## gtfl
-
-**System Name:** `gtfl`
-
-**Purpose:** A Graphical Terminal For Lisp.
-
-**Why Use It:**
-- **Visual REPL**: Web-based graphical interface for interactive Lisp development
-- **HTML Output**: Rich HTML rendering of Lisp objects and results
-- **Tree Visualization**: Visualize tree structures in the browser
-- **Pretty Printing**: HTML-based pretty printing of Lisp forms
-- **Web Interface**: Uses Hunchentoot and cl-who for web serving
-- **AJAX Support**: Interactive features via ht-simple-ajax
-- **Expandable Elements**: Collapsible tree views for complex data
-
-**Best For:** Developers wanting a rich graphical interface for interactive Lisp development, especially for visualizing complex data structures.
-
----
-
-## gzip-stream
-
-**System Name:** `gzip-stream`
-
-**Purpose:** Read and write gzip-compressed streams.
-
-**Why Use It:**
-- **Transparent Compression**: Read/write gzip data as regular streams
-- **Gray Streams**: Implements standard stream interface via trivial-gray-streams
-- **Both Directions**: Support for both compression and decompression
-- **Salza2 Integration**: Uses salza2 for compression
-- **Flexi-streams**: Character encoding support via flexi-streams
-- **Memory Efficient**: Stream-based processing without loading entire files
-
-**Best For:** Applications needing transparent gzip compression/decompression for network protocols, file I/O, or data storage.
-
----
-
-## hu.dwim.common
-
-**System Name:** `hu.dwim.common`
-
-**Purpose:** An extended Common Lisp package to the general needs of other hu.dwim systems.
-
-**Why Use It:**
-- **Extended Utilities**: Common utilities used across hu.dwim projects
-- **MOP Integration**: Uses closer-mop for metaobject protocol features
-- **Anaphoric Macros**: Includes anaphora for anaphoric constructs
-- **Iteration**: Uses iterate for sophisticated looping
-- **Binding**: Uses metabang-bind for destructuring
-- **Foundation Layer**: Base layer for other hu.dwim libraries
-- **Alexandria**: Includes alexandria utilities
-
-**Best For:** Projects using the hu.dwim ecosystem or needing a comprehensive utility library with MOP and iteration support.
-
----
-
-## hu.dwim.common-lisp
-
-**System Name:** `hu.dwim.common-lisp`
-
-**Purpose:** A redefinition of the standard Common Lisp package that includes a number of renames and shadows.
-
-**Why Use It:**
-- **Enhanced CL Package**: Modified Common Lisp package with improvements
-- **Symbol Renames**: More consistent naming conventions
-- **Shadows**: Improved versions of standard functions
-- **Foundation**: Base package for hu.dwim projects
-- **Cleaner API**: More intuitive names for common operations
-
-**Best For:** Projects preferring the hu.dwim naming conventions and enhancements over standard Common Lisp names.
-
----
-
-## hu.dwim.def
-
-**System Name:** `hu.dwim.def`
-
-**Purpose:** General purpose, homogenous, extensible definer macro.
-
-**Why Use It:**
-- **Unified Definitions**: Single DEF macro for defining various constructs
-- **Extensible**: Add new definition types easily
-- **Namespace Support**: Thread-safe namespace (global hashtable) management
-- **Iterator Definitions**: Define iterators with DEF
-- **WITH-MACRO Support**: Define WITH- style macros
-- **Extended Packages**: Enhanced package definition capabilities
-- **Metaprogramming**: Foundation for sophisticated code generation
-
-**Best For:** Projects wanting a unified, extensible definition system, or building domain-specific languages with custom definition types.
-
----
-
-## hu.dwim.defclass-star
-
-**System Name:** `hu.dwim.defclass-star`
-
-**Purpose:** Simplify class like definitions with defclass* and friends.
-
-**Why Use It:**
-- **DEFCLASS***: Enhanced class definition with less boilerplate
-- **Slot Shortcuts**: Simplified slot specification syntax
-- **Accessor Generation**: Automatic accessor generation
-- **Initargs**: Automatic :initarg generation
-- **Reader/Writer**: Simplified reader and writer specification
-- **Less Verbose**: Significantly reduces class definition boilerplate
-
-**Best For:** Projects with many class definitions that want to reduce boilerplate and improve readability.
 
 ---
 
@@ -37347,6 +36232,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl registry names:** `nsymbols`
 
 ---
+
 ## lisp-sentry
 
 **System Name:** `lisp-sentry`
@@ -39189,6 +38075,7 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl registry names:** `pileup`
 
 ---
+
 ## tailrec
 
 **System Name:** `tailrec`
@@ -40988,29 +39875,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## routes
-
-**System Name:** `40ants-routes`
-
-**Purpose:** Framework agnostic URL routing library.
-
-**Why Use It:**
-- **URL Routing**: Flexible URL pattern matching and generation
-- **Framework Agnostic**: Use with any web framework
-- **Breadcrumbs**: Built-in breadcrumb support
-- **URL Generation**: Generate URLs from route names
-- **Nested Routes**: Support for included/nested route definitions
-- **Pattern Matching**: Powerful URL patterns via cl-ppcre
-- **40ants Ecosystem**: Part of modern 40ants tooling
-- **Unlicense**: Public domain dedication
-
-**Best For:** Web applications requiring sophisticated URL routing, REST APIs, or projects wanting framework-independent routing.
-
-**ocicl recipes:** [routes](https://github.com/ocicl/routes/blob/master/README.org)
-
-**ocicl registry names:** `40ants-routes`, `routes`
-
----
 ## rt
 
 **System Name:** `rt`
@@ -41908,23 +40772,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl recipes:** [trivial-system-loader](https://github.com/ocicl/trivial-system-loader/blob/master/README.org)
 
 **ocicl registry names:** `trivial-system-loader`
-
----
-
-## trivial-utf-8
-
-**System Name:** `trivial-utf-8`
-
-**Purpose:** Simple UTF-8 encoding and decoding utilities.
-
-**Why Use It:**
-- **UTF-8 Handling**: Basic UTF-8 encoding/decoding
-- **Lightweight**: Minimal dependencies
-- **Simple API**: Straightforward interface
-- **Portable**: Works across implementations
-- **Text Processing**: Essential UTF-8 operations
-
-**Best For:** Applications requiring basic UTF-8 text handling without heavyweight dependencies.
 
 ---
 
@@ -47329,20 +46176,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
-## lack-rerouter
-
-**System Name:** `lack-rerouter`
-
-**Purpose:** Lack middleware to reroute URIs of requests.
-
-**Upstream:** [Project source](https://github.com/daninus14/lack-rerouter)
-
-**ocicl recipes:** [lack-rerouter](https://github.com/ocicl/lack-rerouter/blob/master/README.org)
-
-**ocicl registry names:** `lack-rerouter`
-
----
-
 ## lastfm
 
 **System Name:** `lastfm`
@@ -47394,20 +46227,6 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 **ocicl recipes:** [lemmy-api](https://github.com/ocicl/lemmy-api/blob/master/README.org)
 
 **ocicl registry names:** `lemmy-api`, `lemmy-api_slash_base`
-
----
-
-## lesspass-cl
-
-**System Name:** `lesspass`
-
-**Purpose:** Lesspass v2 implementation in Common Lisp.
-
-**Upstream:** [Project source](https://github.com/echawk/lesspass-cl)
-
-**ocicl recipes:** [lesspass-cl](https://github.com/ocicl/lesspass-cl/blob/master/README.org)
-
-**ocicl registry names:** `lesspass`
 
 ---
 

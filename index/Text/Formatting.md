@@ -1,29 +1,8 @@
 # Text: Formatting
 
-11 libraries
+9 libraries
 
 ---
-
-## cl-wadler-pprint
-
-**System Name:** `cl-wadler-pprint`
-
-**Purpose:** Implementation of Philip Wadler's "A Prettier Printer" algorithm.
-
-**Why Use It:**
-- **Pretty Printing**: Intelligent pretty printing with width-awareness
-- **Object Printing**: Define custom pretty printers for CLOS objects
-- **Layout Algorithm**: Based on academic research
-- **Width-Adaptive**: Adjusts output based on available width
-
-**Best For:** Applications needing intelligent pretty printing of complex data structures.
-
-**ocicl recipes:** [cl-wadler-pprint](https://github.com/ocicl/cl-wadler-pprint/blob/master/README.org)
-
-**ocicl registry names:** `cl-wadler-pprint`
-
----
-
 
 ## fmt
 
@@ -188,34 +167,6 @@
 **Best For:** DSL creation, custom formatting, domain-specific output formatting.
 
 **Note:** BSD licensed by Didier Verna. FoCus wraps FORMAT to provide customizable format directive tables.
-
----
-
-
-## inravina
-
-**System Name:** `inravina`
-
-**Purpose:** Portable and extensible Common Lisp pretty printer.
-
-**Why Use It:**
-- **Pretty Printing**: Alternative pretty printer implementation
-- **Portable**: Works across implementations
-- **Extensible**: Customize print dispatch
-- **Gray Streams**: Nontrivial-gray-streams based
-- **Form Printers**: Special handling for forms
-- **List Printers**: Smart list printing
-- **Object Printers**: Extensible object printing
-
-**Best For:** Code formatting, custom pretty printing, portable printing.
-
-**Note:** Licensed under MIT. Author: Tarn W. Burton. Part of S-Expressionists project.
-
-**ocicl recipes:** [inravina](https://github.com/ocicl/inravina/blob/master/README.org)
-
-**Additional ASDF systems:** `inravina-shim`, `inravina-native`, `inravina-extrinsic`, `inravina-examples`, `inravina-extension-intrinsic`, `inravina-extension-extrinsic`
-
-**ocicl registry names:** `inravina`, `inravina-examples`, `inravina-extrinsic`, `inravina-native`, `inravina-shim`
 
 ---
 
