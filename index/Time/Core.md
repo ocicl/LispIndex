@@ -1,6 +1,6 @@
 # Time: Core
 
-7 libraries
+6 libraries
 
 ---
 
@@ -49,29 +49,6 @@
 **ocicl recipes:** [simple-date-time](https://github.com/ocicl/simple-date-time/blob/master/README.org)
 
 **ocicl registry names:** `simple-date-time`
-
----
-
-
-## arrival
-
-**System Name:** `arrival`
-
-**Purpose:** Time and date handling library with a focus on simplicity.
-
-**Why Use It:**
-- **Simple API**: Straightforward interface for common date/time operations
-- **Parsing**: Parse date and time strings in various formats
-- **Formatting**: Format dates and times for display
-- **Arithmetic**: Add/subtract time periods, calculate differences
-
-**Best For:** Date/time handling, scheduling, timestamps, time calculations.
-
-**Note:** Alternative to local-time with simpler interface.
-
-**ocicl recipes:** [ArriVAL](https://github.com/ocicl/ArriVAL/blob/master/README.org)
-
-**ocicl registry names:** `arrival`
 
 ---
 

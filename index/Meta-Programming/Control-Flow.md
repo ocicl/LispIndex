@@ -4,29 +4,6 @@
 
 ---
 
-## flow
-
-**System Name:** `flow`
-
-**Purpose:** Flow control and continuation library.
-
-**Why Use It:**
-- **Flow Control**: Advanced control flow abstractions
-- **Repository Moved**: Now on Codeberg (shinmera.com/projects/flow)
-- **Shinmera Project**: Part of Shinmera's ecosystem
-- **Continuations**: Continuation support
-
-**Best For:** Control flow, continuations, flow-based programming.
-
-**Note:** Repository moved from GitHub to Codeberg in August 2025.
-
-**ocicl recipes:** [flow](https://github.com/ocicl/flow/blob/master/README.org)
-
-**ocicl registry names:** `flow`
-
----
-
-
 ## matrix-case
 
 **System Name:** `matrix-case`
@@ -73,20 +50,48 @@
 ---
 
 
-## enhanced-unwind-protect
+## ptc
 
-**System Name:** `enhanced-unwind-protect`
+**System Name:** `ptc`
 
-**Purpose:** Provides an enhanced UNWIND-PROTECT that makes it easy to detect whether the protected form performed a non-local exit or returned normally.
+**Purpose:** Proper Tail Calls for CL.
 
 **Why Use It:**
-- **Exit Detection**: Distinguish between normal returns and non-local exits (exceptions, throws, etc.)
-- **Zero Dependencies**: Pure Common Lisp with no external dependencies
-- **Resource Cleanup**: Write more intelligent cleanup code that behaves differently based on exit type
-- **Public Domain**: Unlicense - completely free to use
-- **Lightweight**: Simple, focused utility for improved error handling
+- **Tail Call Optimization**: Portable tail call optimization across implementations
+- **No Dependencies**: Zero dependencies for simplicity
+- **Recursive Algorithms**: Enable deeply recursive algorithms without stack overflow
+- **Portable**: Works on implementations without native TCO
+- **Macro-based**: Compile-time transformation
+- **Minimal**: Single file, focused implementation
+- **MIT License**: Permissive licensing
 
-**Best For:** Applications requiring sophisticated resource cleanup that needs to distinguish between normal and exceptional execution paths.
+**Best For:** Functional programming patterns, recursive algorithms, or porting code from Scheme and other languages with guaranteed tail call optimization.
+
+**ocicl recipes:** [ptc](https://github.com/ocicl/ptc/blob/master/README.org)
+
+**ocicl registry names:** `ptc`
+
+---
+
+
+## string-case
+
+**System Name:** `string-case`
+
+**Purpose:** Macro that generates specialized decision trees to dispatch on string equality.
+
+**Why Use It:**
+- **Optimized Dispatch**: Efficient string-based dispatch
+- **Decision Trees**: Generates optimal decision trees
+- **Performance**: Faster than naive string comparison chains
+- **Compile-Time**: Optimization happens at compile time
+- **3-clause BSD**: Permissive licensing
+
+**Best For:** Applications with many string-based dispatch cases (parsers, command processors) where performance matters.
+
+**ocicl recipes:** [string-case](https://github.com/ocicl/string-case/blob/master/README.org)
+
+**ocicl registry names:** `string-case`
 
 ---
 

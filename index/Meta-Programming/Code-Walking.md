@@ -1,8 +1,23 @@
 # Meta-Programming: Code-Walking
 
-1 libraries
+2 libraries
 
 ---
+
+## agnostic-lizard
+
+**System Name:** `agnostic-lizard`
+
+**Purpose:** An almost correct portable code walker for Common Lisp.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/mraskin/agnostic-lizard)
+
+**ocicl recipes:** [agnostic-lizard](https://github.com/ocicl/agnostic-lizard/blob/master/README.org)
+
+**ocicl registry names:** `agnostic-lizard`
+
+---
+
 
 ## hu.dwim.walker
 

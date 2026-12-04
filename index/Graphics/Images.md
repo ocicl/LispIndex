@@ -1,6 +1,6 @@
 # Graphics: Images
 
-37 libraries
+36 libraries
 
 ---
 
@@ -272,18 +272,11 @@
 
 ## cl-soil
 
-**System Name:** (Not found in ocicl)
+**System Name:** `cl-soil`
 
-**Purpose:** Library appears to be missing from ocicl.
+**Purpose:** Bindings to the SOIL image loading library.
 
-**Why Use It:**
-- **Note**: This library was not found in the ocicl directory
-- **Possible SOIL Binding**: May be bindings to Simple OpenGL Image Library
-- **Verification Needed**: Check alternative sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
+**Upstream:** [Project source](https://github.com/cbaggers/cl-soil)
 
 **ocicl recipes:** [cl-soil](https://github.com/ocicl/cl-soil/blob/master/README.org)
 
@@ -363,26 +356,7 @@
 ---
 
 
-## imago-20240505-5a43352
-
-**System Name:** `imago`
-
-**Purpose:** Image manipulation library.
-
-**Why Use It:**
-- **Format Support**: PNG, JPEG, PNM, TGA file formats
-- **Image Operations**: Drawing, rotation, scaling, morphology operations
-- **Color Management**: Comprehensive color handling
-- **Compositing**: Alpha blending and image composition
-
-**Best For:** Image processing, graphics applications, format conversion.
-
-**Note:** Licensed under LLGPL. Author: Matthieu Villeneuve. Version 0.11.0.
-
----
-
-
-## jpeg-turbo-20250921-75d1d3f
+## jpeg-turbo
 
 **System Name:** `jpeg-turbo`
 
@@ -401,27 +375,6 @@
 **ocicl recipes:** [jpeg-turbo](https://github.com/ocicl/jpeg-turbo/blob/master/README.org)
 
 **ocicl registry names:** `jpeg-turbo`
-
----
-
-
-## mtif
-
-**System Name:** `mtif`
-
-**Purpose:** An interface to the MacOS MultiTouch framework.
-
-**Why Use It:**
-- **MultiTouch Support**: Access MacOS multitouch events
-- **FFI Bindings**: CFFI bindings to MultiTouch framework
-- **MacOS Specific**: Native MacOS trackpad support
-- **Touch Events**: Handle complex touch gestures
-
-**Best For:** MacOS applications needing access to trackpad multitouch gestures and events.
-
-**ocicl recipes:** [mtif](https://github.com/ocicl/mtif/blob/master/README.org)
-
-**ocicl registry names:** `mtif`
 
 ---
 
@@ -599,6 +552,19 @@
 **Upstream:** [Project source](https://github.com/GOFAI/cl-tesseract)
 
 **ocicl recipes:** [cl-tesseract](https://github.com/ocicl/cl-tesseract/blob/master/README.org)
+
+---
+
+
+## halftone
+
+**System Name:** `halftone`
+
+**Purpose:** A simple image viewer in Common Lisp.
+
+**Upstream:** [Project source](https://codeberg.org/Shinmera/halftone)
+
+**ocicl recipes:** [halftone](https://github.com/ocicl/halftone/blob/master/README.org)
 
 ---
 

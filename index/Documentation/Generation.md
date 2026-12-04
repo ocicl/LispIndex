@@ -1,6 +1,6 @@
 # Documentation: Generation
 
-34 libraries
+36 libraries
 
 ---
 
@@ -22,6 +22,49 @@
 **ocicl recipes:** [adp](https://github.com/ocicl/adp/blob/master/README.org)
 
 **ocicl registry names:** `adp`
+
+---
+
+
+## adp-github
+
+**System Name:** `adp-github`
+
+**Purpose:** GitHub Flavored Markdown exporter for ADP (Add Documentation, Please).
+
+**Why Use It:**
+- **GitHub Markdown**: Generate GitHub-compatible markdown documentation
+- **ADP Integration**: Works with the ADP documentation system
+- **Rich Formatting**: Titles, lists, code blocks, tables, and more
+- **Cross-References**: Automatic cross-referencing and table of contents
+- **Scribble to Markdown**: Convert Scribble source to markdown
+
+**Best For:** Projects using ADP that want to generate GitHub README files and documentation.
+
+**ocicl recipes:** [adp-github](https://github.com/ocicl/adp-github/blob/master/README.org)
+
+**ocicl registry names:** `adp-github`
+
+---
+
+
+## adp-plain
+
+**System Name:** `adp-plain`
+
+**Purpose:** Plain text exporter for ADP with customizable output.
+
+**Why Use It:**
+- **Custom Output**: Control output file format and location
+- **Extensible**: Define your own ADP functions for custom formatting
+- **Plain Text**: Generate simple text documentation
+- **Flexible**: Not limited to specific output format like HTML or Markdown
+
+**Best For:** Projects needing custom documentation output formats not provided by other ADP exporters.
+
+**ocicl recipes:** [adp-plain](https://github.com/ocicl/adp-plain/blob/master/README.org)
+
+**ocicl registry names:** `adp-plain`
 
 ---
 
@@ -218,6 +261,30 @@
 ---
 
 
+## common-doc
+
+**System Name:** `common-doc`
+
+**Purpose:** Framework for representing documents as CLOS objects.
+
+**Why Use It:**
+- **Document Model**: Rich CLOS-based document representation
+- **Manipulation**: Transform and process documents as objects
+- **Extensible**: Define custom document node types
+- **Ecosystem**: Works with CommonHTML, VerTeX, Codex, ParenML, Thorn
+- **Cross-Format**: Convert between different document formats
+
+**Best For:** Documentation systems, document transformation, markup processing, publishing tools.
+
+**Note:** MIT License. By Fernando Borretti. Core of CommonDoc ecosystem. See docs at commondoc.github.io.
+
+**ocicl recipes:** [common-doc](https://github.com/ocicl/common-doc/blob/master/README.org)
+
+**ocicl registry names:** `common-doc`
+
+---
+
+
 ## cl-typesetting
 
 **System Name:** `cl-typesetting`
@@ -237,31 +304,6 @@
 **ocicl recipes:** [cl-typesetting](https://github.com/ocicl/cl-typesetting/blob/master/README.org)
 
 **ocicl registry names:** `cl-typesetting`
-
----
-
-
-## cl-utils
-
-**System Name:** `sb-texinfo`
-
-**Purpose:** Docstring extractor for SBCL creating Texinfo documentation from packages.
-
-**Why Use It:**
-- **Automatic Documentation**: Extracts docstrings from symbols
-- **Texinfo Format**: Integration with GNU documentation system
-- **SBCL Integration**: Uses sb-introspect for metadata
-- **Package-level**: Documents entire packages at once
-
-**Best For:** SBCL documentation generation, manual creation, API documentation.
-
-**Note:** Public domain. Part of SBCL ecosystem.
-
-**ocicl recipes:** [cl-utils](https://github.com/ocicl/cl-utils/blob/master/README.org)
-
-**Additional ASDF systems:** `gt`
-
-**ocicl registry names:** `gt`
 
 ---
 

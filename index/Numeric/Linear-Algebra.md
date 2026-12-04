@@ -1,6 +1,6 @@
 # Numeric: Linear-Algebra
 
-8 libraries
+11 libraries
 
 ---
 
@@ -23,6 +23,34 @@
 **ocicl recipes:** [fsvd](https://github.com/ocicl/fsvd/blob/master/README.org)
 
 **ocicl registry names:** `fsvd`
+
+---
+
+
+## magicl
+
+**System Name:** `magicl`
+
+**Purpose:** Matrix Algebra proGrams In Common Lisp - BLAS/LAPACK wrapper with high-level interface.
+
+**Why Use It:**
+- **Linear Algebra**: Comprehensive matrix operations
+- **BLAS/LAPACK**: Access to optimized Fortran libraries
+- **Pure Lisp Fallback**: MAGICL/CORE works without foreign libs
+- **Extensions**: BLAS, LAPACK, Expokit backends
+- **High-Level API**: MATLAB/NumPy-like interface
+- **Backend Control**: Choose Lisp vs accelerated at runtime
+- **Portable**: SBCL, CCL, ECL support
+
+**Best For:** Scientific computing, quantum computing, linear algebra, numerical analysis.
+
+**Note:** Created by Rigetti Computing. Fork of CL-BLAPACK with major improvements.
+
+**ocicl recipes:** [magicl](https://github.com/ocicl/magicl/blob/master/README.org)
+
+**Additional ASDF systems:** `magicl-gen`, `magicl-transcendental`
+
+**ocicl registry names:** `magicl`, `magicl-gen`, `magicl-transcendental`
 
 ---
 
@@ -119,7 +147,30 @@
 ---
 
 
-## linear-algebra-20230818-8c919bc
+## clem
+
+**System Name:** `clem`
+
+**Purpose:** Matrix library for Common Lisp (Common Lisp Egregious Matrices).
+
+**Why Use It:**
+- **Typed Matrices**: Support for various numeric types
+- **Non-Consing**: Efficient matrix operations
+- **Image Processing**: Designed for image and matrix operations
+- **Transform Support**: Interpolation and transformations
+
+**Best For:** Scientific computing, image processing, numerical analysis.
+
+**Note:** BSD license. Optimized for SBCL.
+
+**ocicl recipes:** [clem](https://github.com/ocicl/clem/blob/master/README.org)
+
+**ocicl registry names:** `clem`
+
+---
+
+
+## linear-algebra
 
 **System Name:** `linear-algebra`
 
@@ -177,5 +228,20 @@
 **Upstream:** [Project source](https://github.com/digikar99/cl-cblas)
 
 **ocicl recipes:** [cl-cblas](https://github.com/ocicl/cl-cblas/blob/master/README.org)
+
+---
+
+
+## cl-simple-matrix
+
+**System Name:** `simple-matrix`
+
+**Purpose:** Common Lisp library with basic functions for matrices.
+
+**Upstream:** [Project source](https://codeberg.org/glv/cl-simple-matrix)
+
+**ocicl recipes:** [cl-simple-matrix](https://github.com/ocicl/cl-simple-matrix/blob/master/README.org)
+
+**ocicl registry names:** `simple-matrix`
 
 ---

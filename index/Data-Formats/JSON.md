@@ -1,6 +1,6 @@
 # Data-Formats: JSON
 
-27 libraries
+25 libraries
 
 ---
 
@@ -407,7 +407,7 @@
 ---
 
 
-## json-lib-20240503-b3c9aaa
+## json-lib
 
 **System Name:** `json-lib`
 
@@ -505,32 +505,6 @@
 **ocicl recipes:** [mu-json](https://github.com/ocicl/mu-json/blob/main/README.org)
 
 **ocicl registry names:** `mu-json`
-
----
-
-
-## pantry
-
-**System Name:** `pantry`
-
-**Purpose:** Common Lisp client for the Pantry JSON storage service.
-
-**Upstream:** [Project source](https://github.com/dotemacs/pantry)
-
-**ocicl recipes:** [pantry](https://github.com/ocicl/pantry/blob/main/README.org)
-
----
-
-
-## qvm
-
-**System Names:** `qvm-app-ng-tests`, `qvm-app-ng`, `qvm-app-tests`, `qvm-app`, `qvm-benchmarks`, `qvm-examples`, `qvm-tests`, `qvm`
-
-**Purpose:** The high-performance and featureful Quil simulator.
-
-**Upstream:** [Project source](https://github.com/quil-lang/qvm)
-
-**ocicl recipes:** [qvm](https://github.com/ocicl/qvm/blob/master/README.org)
 
 ---
 

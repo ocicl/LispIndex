@@ -28,7 +28,7 @@
 ---
 
 
-## lftp-wrapper-20241129-f35ef8e
+## lftp-wrapper
 
 **System Name:** `lftp-wrapper`
 

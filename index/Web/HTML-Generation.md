@@ -1,6 +1,6 @@
 # Web: HTML-Generation
 
-16 libraries
+20 libraries
 
 ---
 
@@ -81,6 +81,31 @@
 ---
 
 
+## markup
+
+**System Name:** `markup`
+
+**Purpose:** Write HTML directly inside Common Lisp code with familiar HTML syntax.
+
+**Why Use It:**
+- **HTML-Like Syntax**: Write `<h1>hello</h1>` directly in Lisp code
+- **Copy-Paste Friendly**: Paste HTML snippets from web without transformation
+- **Reader Macro**: Integrates via reader macro system
+- **Lisp Escaping**: `,()` and `,@()` to embed Lisp expressions
+- **Custom Tags**: deftag for reusable HTML components
+- **Production Ready**: Used on Screenshotbot and other sites
+
+**Best For:** Web development, template generation, HTML-heavy applications.
+
+**Note:** Alternative to CL-WHO. Similar to JSX/XHP. Focuses on developer productivity.
+
+**ocicl recipes:** [markup](https://github.com/ocicl/markup/blob/master/README.org)
+
+**ocicl registry names:** `markup`
+
+---
+
+
 ## cl-durian
 
 **System Name:** `cl-durian`
@@ -152,6 +177,31 @@
 ---
 
 
+## hiccl
+
+**System Name:** `hiccl`
+
+**Purpose:** HTML generator using S-expressions with JSX-style syntax for class and ID shorthand.
+
+**Why Use It:**
+- **Function-Based Rendering**: Simple render function (not macros) for composing HTML from S-expressions
+- **XSS Protection**: Automatic string sanitization for security
+- **Raw HTML Support**: Symbol literals for embedding unescaped HTML when needed
+- **JSX-Style Shortcuts**: :div.class#id.class2 shorthand notation
+- **Generic Function Extensibility**: Easy to extend with custom generic methods
+- **Stream or String Output**: Render to streams or return strings
+
+**Best For:** HTML generation, server-side rendering, template alternatives, programmatic HTML.
+
+**Note:** Inspired by Spinneret but with function-based approach. MIT license.
+
+**ocicl recipes:** [hiccl](https://github.com/ocicl/hiccl/blob/master/README.org)
+
+**ocicl registry names:** `hiccl`
+
+---
+
+
 ## horse-html
 
 **System Name:** `horse-html`
@@ -198,6 +248,29 @@
 **ocicl recipes:** [hsx](https://github.com/ocicl/hsx/blob/master/README.org)
 
 **ocicl registry names:** `hsx`, `piccolo`
+
+---
+
+
+## html-encode
+
+**System Name:** `html-encode`
+
+**Purpose:** Library for encoding text in HTML entity encoding and other web-safe encodings.
+
+**Why Use It:**
+- **XSS Prevention**: Encode user input to prevent cross-site scripting attacks
+- **HTML Entities**: Convert special characters to HTML entities (&lt; &gt; &amp; etc.)
+- **Web-Safe Encoding**: Multiple encoding schemes for different contexts
+- **Simple API**: Straightforward encoding functions
+
+**Best For:** Web security, HTML generation, user input sanitization, template engines.
+
+**Note:** MIT license.
+
+**ocicl recipes:** [html-encode](https://github.com/ocicl/html-encode/blob/master/README.org)
+
+**ocicl registry names:** `html-encode`
 
 ---
 
@@ -326,6 +399,21 @@
 **ocicl recipes:** [print-html](https://github.com/ocicl/print-html/blob/master/README.org)
 
 **ocicl registry names:** `print-html`
+
+---
+
+
+## XHTMLambda
+
+**System Name:** `xhtmlambda`
+
+**Purpose:** (X)HTMΛ is yet another (X)HTML library which emphasizes programmability and user-friendliness.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/xhtmlambda/XHTMLambda)
+
+**ocicl recipes:** [XHTMLambda](https://github.com/ocicl/XHTMLambda/blob/master/README.org)
+
+**ocicl registry names:** `xhtmlambda`
 
 ---
 

@@ -1,6 +1,6 @@
 # Web: Forms
 
-2 libraries
+3 libraries
 
 ---
 
@@ -49,5 +49,20 @@
 **ocicl recipes:** [formlets](https://github.com/ocicl/formlets/blob/master/README.org)
 
 **ocicl registry names:** `formlets`
+
+---
+
+
+## whofields
+
+**System Name:** `whofields`
+
+**Purpose:** HTML field rendering and input validation utilities written in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/michaeljforster/whofields)
+
+**ocicl recipes:** [whofields](https://github.com/ocicl/whofields/blob/master/README.org)
+
+**ocicl registry names:** `whofields`
 
 ---

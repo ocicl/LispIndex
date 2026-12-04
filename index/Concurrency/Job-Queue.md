@@ -29,7 +29,7 @@
 ---
 
 
-## legion-20240503-281dba5
+## legion
 
 **System Name:** `legion`
 

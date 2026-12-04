@@ -1,8 +1,30 @@
 # Utilities: Timing
 
-2 libraries
+4 libraries
 
 ---
+
+## trivial-timeout
+
+**System Name:** `trivial-timeout`
+
+**Purpose:** OS and implementation independent access to timeouts.
+
+**Why Use It:**
+- **Portable Timeouts**: Works across implementations
+- **with-timeout**: Simple timeout macro
+- **OS Independent**: Abstracts OS-specific timeout mechanisms
+
+**Best For:** Portable timeout functionality.
+
+**Note:** Unmaintained but still useful. MIT license.
+
+**ocicl recipes:** [trivial-timeout](https://github.com/ocicl/trivial-timeout/blob/master/README.org)
+
+**ocicl registry names:** `trivial-timeout`
+
+---
+
 
 ## cl-stopwatch
 
@@ -24,6 +46,29 @@
 **ocicl recipes:** [cl-stopwatch](https://github.com/ocicl/cl-stopwatch/blob/master/README.org)
 
 **ocicl registry names:** `cl-stopwatch`
+
+---
+
+
+## exponential-backoff
+
+**System Name:** `exponential-backoff`
+
+**Purpose:** An implementation of the exponential backoff algorithm.
+
+**Why Use It:**
+- **Retry Logic**: Implement exponential backoff for retry operations
+- **Network Resilience**: Handle temporary failures gracefully
+- **No Dependencies**: Pure Common Lisp implementation
+- **Simple Algorithm**: Classic exponential backoff implementation
+
+**Best For:** Network applications, API clients, retry mechanisms.
+
+**Note:** Licensed under MIT. Author: death.
+
+**ocicl recipes:** [exponential-backoff](https://github.com/ocicl/exponential-backoff/blob/master/README.org)
+
+**ocicl registry names:** `exponential-backoff`
 
 ---
 

@@ -1,8 +1,58 @@
 # Meta-Programming: Types
 
-16 libraries
+17 libraries
 
 ---
+
+## cl-form-types
+
+**System Name:** `cl-form-types`
+
+**Purpose:** Determine value types of Common Lisp forms from environment information.
+
+**Why Use It:**
+- **Type Inference**: Infer types of forms from environment declarations
+- **Static Analysis**: Analyze code for type information
+- **Compiler Integration**: Works with CLTL2 environment API
+- **Full Coverage**: Supports all special forms except CATCH
+- **Macro Expansion**: Fully expands macros and symbol-macros
+- **Type Safety**: Enable better type checking in your code
+
+**Best For:** Static analysis tools, type checkers, and compiler optimizations.
+
+**Note:** Requires cl-environments library.
+
+**ocicl recipes:** [cl-form-types](https://github.com/ocicl/cl-form-types/blob/main/README.org)
+
+**ocicl registry names:** `cl-form-types`
+
+---
+
+
+## trivial-types
+
+**System Name:** `trivial-types`
+
+**Purpose:** Missing but important type definitions.
+
+**Why Use It:**
+- **Proper-List**: Proper list type (vs circular)
+- **Association-List**: Alist type definition
+- **Property-List**: Plist type definition
+- **Tuple**: Tuple types
+- **Designators**: Package/stream/pathname designators from ANSI
+- **Type Safety**: More accurate type declarations
+
+**Best For:** More precise type declarations in your code.
+
+**Note:** Makes type declarations more specific and accurate.
+
+**ocicl recipes:** [trivial-types](https://github.com/ocicl/trivial-types/blob/master/README.org)
+
+**ocicl registry names:** `trivial-types`
+
+---
+
 
 ## cl-rte
 
@@ -78,50 +128,26 @@
 ---
 
 
-## extensible-compound-types
+## ctype
 
-**System Name:** `extensible-compound-types`
+**System Name:** `ctype`
 
-**Purpose:** User-defined compound-types like (array &optional element-type dimension-spec).
-
-**Why Use It:**
-- **Type Extensions**: Define custom compound type specifiers
-- **SUBTYPEP Support**: Full subtypep functionality for custom types
-- **TYPEP Support**: Runtime type checking for extended types
-- **Environment Integration**: Works with compiler environment introspection
-
-**Best For:** Advanced type systems, custom type checking, compiler extensions.
-
-**Note:** Licensed under MIT. Author: Shubhamkar B. Ayare (digikar). Version 0.0.0 (alpha).
-
-**ocicl recipes:** [extensible-compound-types](https://github.com/ocicl/extensible-compound-types/blob/master/README.org)
-
-**Additional ASDF systems:** `extensible-compound-types-cl`
-
-**ocicl registry names:** `extensible-compound-types`, `extensible-compound-types-cl`
-
----
-
-
-## extensible-optimizing-coerce
-
-**System Name:** `extensible-optimizing-coerce`
-
-**Purpose:** Extensible alternative to cl:coerce with optimization support.
+**Purpose:** An implementation of the Common Lisp type system.
 
 **Why Use It:**
-- **Extensible Coercion**: Define custom coercion rules
-- **Type-based Dispatch**: Efficient type-based coercion selection
-- **Optimizing**: Support for compile-time optimization of coercions
-- **Integration**: Works with extensible-compound-types
+- **Type System**: Complete reimplementation of CL type operations
+- **Multi-Implementation**: Support for SBCL, CCL, CMUCL, CLASP, ABCL, ECL, SICL
+- **Type Inference**: Advanced type derivation and function return types
+- **Data Structure Types**: Extensions for typed lists, plists, arrays, and hash tables
+- **Precise Semantics**: More precise type operations than standard CL
 
-**Best For:** Type conversion frameworks, performance-critical coercion, custom type systems.
+**Best For:** Advanced type checking, type inference, and static analysis tools.
 
-**Note:** Licensed under MIT. Author: Shubhamkar Ayare. Version 0.1.0.
+**Note:** Licensed under BSD. Author: Bike.
 
-**ocicl recipes:** [extensible-optimizing-coerce](https://github.com/ocicl/extensible-optimizing-coerce/blob/master/README.org), [trivial-coerce](https://github.com/ocicl/trivial-coerce/blob/master/README.org)
+**ocicl recipes:** [ctype](https://github.com/ocicl/ctype/blob/master/README.org)
 
-**ocicl registry names:** `extensible-optimizing-coerce`
+**ocicl registry names:** `ctype`
 
 ---
 
@@ -150,17 +176,21 @@
 
 **System Name:** `extensible-optimizing-coerce`
 
-**Purpose:** `extensible-optimizing-coerce` primarily provides a `extensible-optimizing-coerce:coerce` function intended as an extensible alternative to `cl:coerce`.
+**Purpose:** Extensible alternative to cl:coerce with optimization support.
 
 **Why Use It:**
-- **Extensible Coercion**: Define custom type coercion rules beyond CL:COERCE
-- **Type System Integration**: Works with extensible-compound-types
-- **Optimization**: Optimized coercion paths for better performance
-- **MOP Integration**: Uses closer-mop for class-based coercions
-- **Pattern Matching**: Uses optima for matching coercion patterns
-- **Table-Based**: Efficient table-based dispatch for coercions
+- **Extensible Coercion**: Define custom coercion rules
+- **Type-based Dispatch**: Efficient type-based coercion selection
+- **Optimizing**: Support for compile-time optimization of coercions
+- **Integration**: Works with extensible-compound-types
 
-**Best For:** Applications with custom types requiring specialized coercion rules, or projects needing more control over type conversions.
+**Best For:** Type conversion frameworks, performance-critical coercion, custom type systems.
+
+**Note:** Licensed under MIT. Author: Shubhamkar Ayare. Version 0.1.0.
+
+**ocicl recipes:** [extensible-optimizing-coerce](https://github.com/ocicl/extensible-optimizing-coerce/blob/master/README.org), [trivial-coerce](https://github.com/ocicl/trivial-coerce/blob/master/README.org)
+
+**ocicl registry names:** `extensible-optimizing-coerce`
 
 ---
 
@@ -207,6 +237,32 @@
 **ocicl recipes:** [lisp-types](https://github.com/ocicl/lisp-types/blob/master/README.org)
 
 **ocicl registry names:** `lisp-types`
+
+---
+
+
+## peltadot
+
+**System Name:** `peltadot`
+
+**Purpose:** PELTADOT Extends Lisp's Types And Dispatches Over Them - advanced type system and polymorphic functions.
+
+**Why Use It:**
+- **Extended Types**: Advanced type system beyond standard CL
+- **Polymorphic Functions**: Multiple dispatch on types
+- **Type Inference**: Form type inference
+- **Parametric Types**: Generic type parameters
+- **Traits**: Trait-based programming
+- **Optimizations**: Compiler optimizations via type information
+- **CLOS Integration**: Works with CLOS
+- **Type Coercion**: Automatic and manual type coercion
+- **SBCL Deftransform**: SBCL-specific optimizations
+
+**Best For:** Advanced Common Lisp projects requiring sophisticated type systems, static typing benefits, or high-performance polymorphic dispatch.
+
+**ocicl recipes:** [peltadot](https://github.com/ocicl/peltadot/blob/master/README.org)
+
+**ocicl registry names:** `peltadot`
 
 ---
 
@@ -276,21 +332,6 @@
 **ocicl recipes:** [type-templates](https://github.com/ocicl/type-templates/blob/master/README.org)
 
 **ocicl registry names:** `type-templates`
-
----
-
-
-## cl-win32-types
-
-**System Names:** `cl-win32-types`, `cl-win32-types/benchmarks`
-
-**Purpose:** Common Lisp definitions for Win32 types.
-
-**Upstream:** [Project source](https://github.com/ItsMeForLua/cl-win32-types)
-
-**ocicl recipes:** [cl-win32-types](https://github.com/ocicl/cl-win32-types/blob/main/README.org)
-
-**ocicl registry names:** `cl-win32-types`, `cl-win32-types/benchmarks`
 
 ---
 

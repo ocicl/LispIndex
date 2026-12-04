@@ -1,9 +1,9 @@
 # Cloud Libraries
 
-This category contains 3 subcategories with 12 total libraries.
+This category contains 3 subcategories with 17 total libraries.
 
 ## Subcategories
 
-- [AWS](AWS.md) (8 libraries)
-- [Azure](Azure.md) (1 library)
+- [AWS](AWS.md) (11 libraries)
+- [Platforms](Platforms.md) (3 libraries)
 - [Storage](Storage.md) (3 libraries)

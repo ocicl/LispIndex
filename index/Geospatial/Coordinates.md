@@ -1,8 +1,33 @@
 # Geospatial: Coordinates
 
-12 libraries
+8 libraries
 
 ---
+
+## geodesic
+
+**System Name:** `geodesic`
+
+**Purpose:** Solve direct and inverse geodesic problems using Charles Karney's method.
+
+**Why Use It:**
+- **Geodesic Calculations**: Earth surface distance/bearing calculations
+- **Accurate**: Implements Karney's high-accuracy method
+- **Direct Problem**: Given start point and bearing, find end point
+- **Inverse Problem**: Given two points, find distance and bearings
+- **Scientific**: Based on published research (doi: 10.1007/s00190-012-0578-z)
+- **Radians**: Angle utilities included
+
+**Best For:** GIS applications, navigation, geospatial calculations.
+
+**Note:** More accurate than simpler great circle calculations.
+
+**ocicl recipes:** [geodesic](https://github.com/ocicl/geodesic/blob/master/README.org)
+
+**ocicl registry names:** `geodesic`
+
+---
+
 
 ## maidenhead
 
@@ -24,6 +49,24 @@
 **ocicl recipes:** [maidenhead](https://github.com/ocicl/maidenhead/blob/master/README.org)
 
 **ocicl registry names:** `maidenhead`
+
+---
+
+
+## cl-haversine
+
+**System Name:** `cl-haversine`
+
+**Purpose:** Calculate great-circle distances using the Haversine formula.
+
+**Why Use It:**
+- **Geographic Distance**: Calculate distances between coordinates
+- **Great Circles**: Accurate Earth surface distance calculations
+- **Simple API**: Easy distance computation from lat/long
+
+**Best For:** Mapping applications, geographic calculations, location-based services.
+
+**Note:** Implementation of Haversine formula for geodesic distances.
 
 ---
 
@@ -122,71 +165,6 @@
 ---
 
 
-## cl-geocode
-
-**System Name:** `cl-geocode`
-
-**Purpose:** Common Lisp geocoding library.
-
-**Upstream:** [Project source](https://github.com/e40/cl-geocode)
-
-**ocicl recipes:** [cl-geocode](https://github.com/ocicl/cl-geocode/blob/master/README.org)
-
----
-
-
-## cl-geoip
-
-**System Name:** `cl-geoip`
-
-**Purpose:** Wrapper around libGeoIP.
-
-**Upstream:** [Project source](https://github.com/dasuxullebt/cl-geoip)
-
-**ocicl recipes:** [cl-geoip](https://github.com/ocicl/cl-geoip/blob/master/README.org)
-
----
-
-
-## cl-geos
-
-**System Name:** `cl-geos`
-
-**Purpose:** Common Lisp bindings to GEOS.
-
-**Upstream:** [Project source](https://github.com/daewok/cl-geos)
-
-**ocicl recipes:** [cl-geos](https://github.com/ocicl/cl-geos/blob/master/README.org)
-
----
-
-
-## cl-quakeinfo
-
-**System Name:** `cl-quakeinfo`
-
-**Purpose:** Common Lisp API for USGS Earthquake info retrieval.
-
-**Upstream:** [Project source](https://github.com/e40/cl-quakeinfo)
-
-**ocicl recipes:** [cl-quakeinfo](https://github.com/ocicl/cl-quakeinfo/blob/master/README.org)
-
----
-
-
-## osmpbf
-
-**System Name:** `osmpbf`
-
-**Purpose:** Reads OpenStreetMap data in Protocolbuffer Binary Format.
-
-**Upstream:** [Project source](https://git.theta.eu.org/eta/osmpbf)
-
-**ocicl recipes:** [osmpbf](https://github.com/ocicl/osmpbf/blob/master/README.org)
-
----
-
-
 ## utm
 
 **System Name:** `utm`
@@ -198,20 +176,5 @@
 **ocicl recipes:** [utm](https://github.com/ocicl/utm/blob/master/README.org)
 
 **ocicl registry names:** `utm`
-
----
-
-
-## what3words
-
-**System Name:** `what3words`
-
-**Purpose:** What3words is a common lisp wrapper for the what3words.com api.
-
-**Upstream:** [Project source](https://github.com/MartinEnders/what3words)
-
-**ocicl recipes:** [what3words](https://github.com/ocicl/what3words/blob/master/README.org)
-
-**ocicl registry names:** `what3words`
 
 ---

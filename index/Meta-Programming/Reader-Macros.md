@@ -1,6 +1,6 @@
 # Meta-Programming: Reader-Macros
 
-29 libraries
+28 libraries
 
 ---
 
@@ -123,6 +123,28 @@
 ---
 
 
+## cl-heredoc
+
+**System Name:** `cl-heredoc`
+
+**Purpose:** Here-document syntax for embedding multi-line strings.
+
+**Why Use It:**
+- **Multi-line Strings**: Embed large text blocks without escaping
+- **Readability**: Cleaner code for SQL, HTML, or long text
+- **Syntax Extension**: Reader macro for here-document support
+
+**Best For:** Embedding SQL queries, HTML templates, multi-line text.
+
+**Note:** Implements heredoc syntax via reader macros.
+
+**ocicl recipes:** [cl-heredoc](https://github.com/ocicl/cl-heredoc/blob/master/README.org)
+
+**ocicl registry names:** `cl-heredoc`
+
+---
+
+
 ## cl-extended-comma
 
 **System Name:** `cl-extended-comma`
@@ -167,6 +189,54 @@
 **ocicl recipes:** [lambda-reader](https://github.com/ocicl/lambda-reader/blob/master/README.org)
 
 **ocicl registry names:** `lambda-reader`, `lambda-reader-8bit`
+
+---
+
+
+## mstrings
+
+**System Name:** `mstrings`
+
+**Purpose:** Reader macro for pretty multiline strings with whitespace trimming.
+
+**Why Use It:**
+- **Trim Whitespace**: Automatically remove leading indentation from multiline strings
+- **Escape Support**: Respect escaped whitespace characters
+- **Line Concatenation**: Join lines with escaped newlines
+- **Folding Mode**: Optional mode to fold multiple lines into one (space-separated)
+- **Named Readtables**: Integration with named-readtables system
+- **Shorthand Syntax**: Both #M"..." and #"..." syntax options
+
+**Best For:** Multiline string literals, docstrings, embedded text, configuration strings.
+
+**Note:** BSD 3-Clause License by Samuel Hunter. Helps keep source code aligned while removing unwanted indentation from string content.
+
+**ocicl recipes:** [mstrings](https://github.com/ocicl/mstrings/blob/master/README.org)
+
+**ocicl registry names:** `mstrings`
+
+---
+
+
+## curly
+
+**System Name:** `curly`
+
+**Purpose:** Reader macros for easy function currying and composition.
+
+**Why Use It:**
+- **Function Currying**: Convenient syntax for partial application
+- **Function Composition**: Easy-to-read function composition operators
+- **Reader Macros**: Extends Lisp syntax for functional programming
+- **Concise Code**: More compact functional code
+
+**Best For:** Functional programming with convenient currying and composition syntax.
+
+**Note:** Licensed under BSD sans advertising clause. Author: Maciej Pasternacki.
+
+**ocicl recipes:** [curly](https://github.com/ocicl/curly/blob/master/README.org)
+
+**ocicl registry names:** `curly`
 
 ---
 
@@ -288,24 +358,6 @@
 ---
 
 
-## external-symbol-not-found
-
-**System Name:** `external-symbol-not-found`
-
-**Purpose:** Portability library for detecting reader errors coming from reading non-existing or non-external symbols in packages.
-
-**Why Use It:**
-- **Portable Error Detection**: Handle reader errors for non-existent symbols portably across implementations
-- **Package Safety**: Detect attempts to read symbols that don't exist or aren't exported
-- **Public Domain**: Unlicense - completely free to use
-- **Testing**: Includes Parachute test suite
-- **Error Recovery**: Build robust code that handles package/symbol errors gracefully
-
-**Best For:** Applications that read and evaluate user input, implement DSLs, or need portable handling of symbol resolution errors.
-
----
-
-
 ## hu.dwim.syntax-sugar
 
 **System Name:** `hu.dwim.syntax-sugar`
@@ -349,74 +401,6 @@
 **ocicl recipes:** [named-read-macros](https://github.com/ocicl/named-read-macros/blob/master/README.org)
 
 **ocicl registry names:** `named-read-macros`
-
----
-
-
-## nrdl
-
-**System Name:** `com.djhaskin.nrdl`
-
-**Purpose:** Nestable Readable Document Language.
-
-**Why Use It:**
-- **Document Format**: Nestable document structure
-- **Readable Syntax**: Human-readable format
-- **Minimal Dependencies**: Uses only Alexandria
-- **Parsing**: Parse NRDL documents
-- **Generation**: Generate NRDL documents
-
-**Best For:** Applications needing a simple, nestable document format as an alternative to JSON, XML, or S-expressions.
-
-**ocicl recipes:** [nrdl](https://github.com/ocicl/nrdl/blob/master/README.org)
-
-**ocicl registry names:** `com.djhaskin.nrdl`
-
----
-
-
-## thorn
-
-**System Name:** `thorn`
-
-**Purpose:** A CommonDoc extension for entering special characters.
-
-**Why Use It:**
-- **Special Characters**: Easy special character entry
-- **CommonDoc**: Extends CommonDoc format
-- **Character Entities**: Named character references
-- **Documentation**: Enhanced documentation support
-- **MIT License**: Permissive license
-
-**Best For:** CommonDoc-based documentation systems needing convenient special character and entity support.
-
-**ocicl recipes:** [thorn](https://github.com/ocicl/thorn/blob/master/README.org)
-
-**ocicl registry names:** `thorn`
-
----
-
-
-## pounds
-
-**System Name:** `pounds`
-
-**Purpose:** Provides portable file mappings and related utilities.
-
-**Why Use It:**
-- **Memory Mapping**: Portable file memory mapping across platforms
-- **Database Support**: Includes simple database utilities
-- **Logging**: Built-in logging facilities
-- **Binary Streams**: Gray streams support for custom I/O
-- **Cross-Platform**: CFFI-based for portability
-- **Thread-Safe**: Uses bordeaux-threads for concurrent access
-- **MIT License**: Permissive licensing
-
-**Best For:** Applications requiring memory-mapped files, building custom databases, or projects needing portable low-level file I/O.
-
-**ocicl recipes:** [pounds](https://github.com/ocicl/pounds/blob/master/README.org)
-
-**ocicl registry names:** `pounds`
 
 ---
 

@@ -58,20 +58,15 @@
 ---
 
 
-## parallel
+## cl-flow
 
-**System Name:** (Not found in ocicl)
+**System Name:** `cl-flow`
 
-**Purpose:** Library not found in ocicl distribution (see cl-parallel, lparallel).
+**Purpose:** Data-flow driven concurrency model for Common Lisp.
 
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Alternatives Available**: Use lparallel or cl-parallel instead
-- **Verification Needed**: May be aliased to another library
+**Upstream:** [Project source](https://github.com/borodust/cl-flow)
 
-**Best For:** Unknown - library not documented. Consider lparallel for parallel processing.
-
-**Note:** Not found in ocicl distribution. See lparallel or cl-parallel.
+**ocicl recipes:** [cl-flow](https://github.com/ocicl/cl-flow/blob/master/README.org)
 
 ---
 

@@ -1,6 +1,6 @@
 # File-System: Pathnames
 
-8 libraries
+9 libraries
 
 ---
 
@@ -168,5 +168,20 @@
 **ocicl recipes:** [ppath](https://github.com/ocicl/ppath/blob/master/README.org)
 
 **ocicl registry names:** `ppath`
+
+---
+
+
+## trivial-glob
+
+**System Name:** `trivial-glob`
+
+**Purpose:** Shell-style glob pattern matching and filesystem globbing for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/fukamachi/trivial-glob)
+
+**ocicl recipes:** [trivial-glob](https://github.com/ocicl/trivial-glob/blob/master/README.org)
+
+**ocicl registry names:** `trivial-glob`
 
 ---

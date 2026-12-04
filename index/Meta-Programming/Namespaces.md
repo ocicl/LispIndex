@@ -1,6 +1,6 @@
 # Meta-Programming: Namespaces
 
-4 libraries
+2 libraries
 
 ---
 
@@ -46,41 +46,5 @@
 **ocicl recipes:** [in-nomine](https://github.com/ocicl/in-nomine/blob/master/README.org)
 
 **ocicl registry names:** `in-nomine`
-
----
-
-
-## in-nomine
-
-**System Name:** `in-nomine`
-
-**Purpose:** Utilities for extensible namespaces in Common Lisp.
-
-**Why Use It:**
-- **Namespace System**: Define custom namespaces
-- **Extensible**: Add new namespace types
-- **Documentation**: Integrated documentation support
-- **MOP Integration**: Closer-MOP based
-- **Clean API**: Simple namespace definition
-- **Beyond Functions/Variables**: Extend CL's namespace system
-
-**Best For:** Language extensions, namespace management, symbol organization.
-
-**Note:** Licensed under LLGPL. Authors: Masataro Asai, Michał "phoe" Herda. Requires ASDF 3.1+.
-
----
-
-
-## package-renaming
-
-**System Name:** `package-renaming`
-
-**Purpose:** This library allows you to locally rename CL packages.
-
-**Upstream:** [Project source](https://gitlab.common-lisp.net/frideau/package-renaming)
-
-**ocicl recipes:** [package-renaming](https://github.com/ocicl/package-renaming/blob/master/README.org)
-
-**ocicl registry names:** `package-renaming`
 
 ---

@@ -1,6 +1,6 @@
 # Foreign-Interface: Erlang
 
-2 libraries
+4 libraries
 
 ---
 
@@ -23,6 +23,57 @@
 **Additional ASDF systems:** `erlang-term-trivia`
 
 **ocicl registry names:** `erlang-term`, `erlang-term-trivia`
+
+---
+
+
+## cl-bert
+
+**System Name:** `cl-bert`
+
+**Purpose:** BERT (Binary ERlang Term) serializer for Erlang-compatible data encoding.
+
+**Why Use It:**
+- **BERT Protocol**: Serialize/deserialize data in BERT-RPC format
+- **Erlang Interop**: Exchange data with Erlang/Elixir systems
+- **Complete API**: encode, decode, binary, tuple, and bool operations
+- **BERP Header Support**: Optional BERP header for protocol compatibility
+- **Type Conversions**: Convert between Common Lisp and Erlang data types
+
+**Best For:** RPC communication with Erlang systems, microservices using BERT-RPC, and applications needing Erlang-compatible serialization.
+
+**Note:** License unspecified. Minimal documentation. Implements BERT specification. Generic functions for extensibility.
+
+**ocicl recipes:** [cl-bert](https://github.com/ocicl/cl-bert/blob/master/README.org)
+
+**Additional ASDF systems:** `bert`
+
+**ocicl registry names:** `bert`
+
+---
+
+
+## cl-epmd
+
+**System Name:** `cl-epmd`
+
+**Purpose:** Erlang Port Mapper Daemon (EPMD) client and server.
+
+**Why Use It:**
+- **Erlang Integration**: Communicate with Erlang's EPMD
+- **Node Discovery**: Register and discover Erlang nodes
+- **Client and Server**: Both client and server implementations
+- **Distributed Erlang**: Support for Erlang distribution protocol
+
+**Best For:** Erlang integration, distributed systems, node discovery.
+
+**Note:** Connect Common Lisp with Erlang ecosystem.
+
+**ocicl recipes:** [cl-epmd](https://github.com/ocicl/cl-epmd/blob/master/README.org)
+
+**Additional ASDF systems:** `epmd`
+
+**ocicl registry names:** `epmd`
 
 ---
 

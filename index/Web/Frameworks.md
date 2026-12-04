@@ -1,6 +1,6 @@
 # Web: Frameworks
 
-28 libraries
+25 libraries
 
 ---
 
@@ -203,48 +203,6 @@
 ---
 
 
-## okra
-
-**System Name:** (Not found in ocicl)
-
-**Purpose:** Library not found in ocicl distribution.
-
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Verification Needed**: Check alternative package sources
-- **Unknown Purpose**: No information available
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
-
----
-
-
-## myweb
-
-**System Name:** `myweb`
-
-**Purpose:** Simple web server written in Common Lisp for educational reasons.
-
-**Why Use It:**
-- **Educational**: Learn web server implementation
-- **Simple Server**: Basic HTTP server
-- **Socket Communication**: Uses usocket
-- **Threaded**: Uses bordeaux-threads
-- **Logging**: Integrated cl-log logging
-- **UTF-8 Support**: Uses trivial-utf-8
-- **Request Handling**: Basic HTTP request/response
-
-**Best For:** Learning how web servers work or simple applications needing a lightweight HTTP server.
-
-**ocicl recipes:** [myweb](https://github.com/ocicl/myweb/blob/master/README.org)
-
-**ocicl registry names:** `myweb`
-
----
-
-
 ## ningle-fbr
 
 **System Name:** `ningle-fbr`
@@ -262,31 +220,6 @@
 **ocicl recipes:** [ningle-fbr](https://github.com/ocicl/ningle-fbr/blob/master/README.org)
 
 **ocicl registry names:** `ningle-fbr`
-
----
-
-
-## patron
-
-**System Name:** `patron`
-
-**Purpose:** A compact thread pool implementation.
-
-**Why Use It:**
-- **Thread Pooling**: Efficient thread pool management
-- **Job Queue**: Queue-based job distribution
-- **Worker Threads**: Configurable worker pool
-- **Timeouts**: Job timeout support
-- **Semaphores**: Synchronization primitives
-- **Bordeaux Threads**: Portable threading
-- **Resource Management**: Efficient thread reuse
-- **Simple API**: Easy thread pool creation and use
-
-**Best For:** Applications requiring concurrent task processing with controlled thread usage and resource management.
-
-**ocicl recipes:** [patron](https://github.com/ocicl/patron/blob/master/README.org)
-
-**ocicl registry names:** `patron`
 
 ---
 

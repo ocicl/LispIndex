@@ -1,6 +1,6 @@
 # Web: URI
 
-8 libraries
+7 libraries
 
 ---
 
@@ -55,6 +55,29 @@
 ---
 
 
+## do-urlencode
+
+**System Name:** `do-urlencode`
+
+**Purpose:** Percent encoding (URL encoding) library.
+
+**Why Use It:**
+- **URL Encoding**: RFC-compliant percent encoding
+- **URL Decoding**: Decode percent-encoded strings
+- **UTF-8 Support**: Proper Unicode handling via Babel
+- **Simple API**: Easy encode/decode functions
+
+**Best For:** URL handling, HTTP clients, web applications, URI processing.
+
+**Note:** By Daniel Rebelo de Oliveira. Percent encoding per RFC specifications.
+
+**ocicl recipes:** [do-urlencode](https://github.com/ocicl/do-urlencode/blob/main/README.org)
+
+**ocicl registry names:** `do-urlencode`
+
+---
+
+
 ## cl-match-patterns
 
 **System Name:** `cl-match-patterns`
@@ -85,21 +108,6 @@
 ---
 
 
-## ningle-actions
-
-**System Name:** `ningle-actions`
-
-**Purpose:** Ningle-actions is a ningle extension for hypermedia-driven apps that keeps page URLs and partial-update URLs in separate namespaces.
-
-**Upstream:** [Project source](https://github.com/skyizwhite/ningle-actions)
-
-**ocicl recipes:** [ningle-actions](https://github.com/ocicl/ningle-actions/blob/main/README.org)
-
-**ocicl registry names:** `ningle-actions`
-
----
-
-
 ## percent-encoding
 
 **System Name:** `percent-encoding`
@@ -126,18 +134,5 @@
 **ocicl recipes:** [purl](https://github.com/ocicl/purl/blob/master/README.org)
 
 **ocicl registry names:** `purl`
-
----
-
-
-## raven
-
-**System Names:** `foo.lisp.raven`, `foo.lisp.lack-middleware-raven`
-
-**Purpose:** URL router for Clack applications.
-
-**Upstream:** [Project source](https://github.com/lisplizards/raven)
-
-**ocicl recipes:** [raven](https://github.com/ocicl/raven/blob/master/README.org)
 
 ---

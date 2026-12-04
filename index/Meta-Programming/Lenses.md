@@ -1,6 +1,6 @@
 # Meta-Programming: Lenses
 
-2 libraries
+4 libraries
 
 ---
 
@@ -25,6 +25,54 @@
 **ocicl recipes:** [fresnel](https://github.com/ocicl/fresnel/blob/master/README.org)
 
 **ocicl registry names:** `fresnel`
+
+---
+
+
+## modf
+
+**System Name:** `modf`
+
+**Purpose:** setf-like macro for functional programming - modify data structures without mutation.
+
+**Why Use It:**
+- **Functional Updates**: Create new objects with requested changes
+- **No Mutation**: Original data unchanged
+- **Familiar Syntax**: Works like setf but returns new values
+- **Many Types**: Lists, arrays, hash tables, CLOS objects, structs
+- **define-modf-expander**: Custom expansion definitions
+- **Portable**: Works on major Libre Software implementations
+
+**Best For:** Functional programming, immutable data structures, persistent data.
+
+**Note:** By Zach Kost-Smith. Uses heuristics for undefined expanders.
+
+**ocicl recipes:** [modf](https://github.com/ocicl/modf/blob/master/README.org)
+
+**ocicl registry names:** `modf`
+
+---
+
+
+## lense
+
+**System Name:** `lense`
+
+**Purpose:** Racket style lenses for the Common Lisp.
+
+**Why Use It:**
+- **Functional Lenses**: Composable data accessors
+- **Immutable Updates**: Functional data structure updates
+- **CLOS Integration**: Works with CLOS objects
+- **Documentation**: Documentation-utils integration
+
+**Best For:** Functional programming, immutable data structures, data transformation.
+
+**Note:** Licensed under BSD-2. Author: Marek Kochanowicz. Version 0.0.0.
+
+**ocicl recipes:** [lense](https://github.com/ocicl/lense/blob/master/README.org)
+
+**ocicl registry names:** `lense`
 
 ---
 

@@ -1,11 +1,10 @@
 # Finance Libraries
 
-This category contains 5 subcategories with 9 total libraries.
+This category contains 4 subcategories with 19 total libraries.
 
 ## Subcategories
 
 - [Accounting](Accounting.md) (4 libraries)
-- [Cryptocurrency](Cryptocurrency.md) (1 library)
-- [Derivatives](Derivatives.md) (1 library)
-- [Payments](Payments.md) (2 libraries)
-- [Trading-Protocols](Trading-Protocols.md) (1 library)
+- [Cryptocurrency](Cryptocurrency.md) (5 libraries)
+- [Payments](Payments.md) (8 libraries)
+- [Trading](Trading.md) (2 libraries)

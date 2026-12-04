@@ -1,6 +1,6 @@
 # System: Hardware
 
-14 libraries
+15 libraries
 
 ---
 
@@ -96,6 +96,27 @@
 **ocicl recipes:** [cserial-port](https://github.com/ocicl/cserial-port/blob/master/README.org)
 
 **ocicl registry names:** `cserial-port`
+
+---
+
+
+## mtif
+
+**System Name:** `mtif`
+
+**Purpose:** An interface to the MacOS MultiTouch framework.
+
+**Why Use It:**
+- **MultiTouch Support**: Access MacOS multitouch events
+- **FFI Bindings**: CFFI bindings to MultiTouch framework
+- **MacOS Specific**: Native MacOS trackpad support
+- **Touch Events**: Handle complex touch gestures
+
+**Best For:** MacOS applications needing access to trackpad multitouch gestures and events.
+
+**ocicl recipes:** [mtif](https://github.com/ocicl/mtif/blob/master/README.org)
+
+**ocicl registry names:** `mtif`
 
 ---
 

@@ -1,6 +1,6 @@
 # Utilities: Data-Manipulation
 
-4 libraries
+6 libraries
 
 ---
 
@@ -54,6 +54,28 @@
 ---
 
 
+## cl-general-accumulator
+
+**System Name:** `general-accumulator`
+
+**Purpose:** A general-purpose, extensible value accumulator.
+
+**Why Use It:**
+- **Accumulation**: Collect and combine values flexibly
+- **Extensible**: Add custom accumulation strategies
+- **Generic**: Works with various data types and operations
+
+**Best For:** Data aggregation, fold operations, statistical computations.
+
+**Note:** CC0 (public domain) by Teemu Likonen.
+
+**ocicl recipes:** [cl-general-accumulator](https://github.com/ocicl/cl-general-accumulator/blob/master/README.org)
+
+**ocicl registry names:** `general-accumulator`
+
+---
+
+
 ## cl-groupby
 
 **System Name:** `cl-groupby`
@@ -75,6 +97,31 @@
 **Additional ASDF systems:** `groupby`
 
 **ocicl registry names:** `groupby`
+
+---
+
+
+## dynamic-collect
+
+**System Name:** `dynamic-collect`
+
+**Purpose:** Dynamic, continuable, and abortable collection of data.
+
+**Why Use It:**
+- **Dynamic Collection**: Collect data from anywhere in code without explicit pipelines
+- **Composable**: Tag-based composition allows nested collection contexts
+- **Early Termination**: Abort collection with continuep parameter for error handling
+- **Clean Code**: Avoids threading collection parameters through function calls
+- **Code Analysis**: Originally designed for collecting warnings and errors during analysis
+- **Simple API**: Just WITH-DYNAMIC-COLLECTION and COLLECT macros
+
+**Best For:** Code analysis tools, warning/error collection, validation frameworks, data gathering from deep call stacks.
+
+**Note:** BSD 3-clause license. By Robert Smith. Elegant solution for collecting data without polluting function signatures.
+
+**ocicl recipes:** [dynamic-collect](https://github.com/ocicl/dynamic-collect/blob/master/README.org)
+
+**ocicl registry names:** `dynamic-collect`
 
 ---
 

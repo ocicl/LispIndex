@@ -1,6 +1,6 @@
 # Utilities: Logging
 
-12 libraries
+19 libraries
 
 ---
 
@@ -23,6 +23,28 @@
 **ocicl recipes:** [a-cl-logger](https://github.com/ocicl/a-cl-logger/blob/master/README.org)
 
 **ocicl registry names:** `a-cl-logger`
+
+---
+
+
+## cl-syslog
+
+**System Name:** `cl-syslog`
+
+**Purpose:** Interface to local and remote syslog facilities.
+
+**Why Use It:**
+- **Local Syslog**: FFI-based local syslog logging
+- **Remote Syslog**: UDP-based remote syslog
+- **RFC5424**: Optional complete RFC5424 support
+- **Standard Logging**: Integrate with system logging
+- **Priorities/Facilities**: Full syslog priority and facility support
+
+**Best For:** Unix/Linux applications requiring system logging integration.
+
+**ocicl recipes:** [cl-syslog](https://github.com/ocicl/cl-syslog/blob/master/README.org)
+
+**ocicl registry names:** `cl-syslog`
 
 ---
 
@@ -78,6 +100,32 @@
 ---
 
 
+## log4cl-extras
+
+**System Name:** `log4cl-extras`
+
+**Purpose:** Addons for log4cl: JSON appender, context fields, error logging, secret filtering.
+
+**Why Use It:**
+- **JSON Logging**: Output logs as JSON for Elasticsearch/Datadog/Papertrail
+- **Context Fields**: with-fields macro for structured logging
+- **Error Tracebacks**: with-log-unhandled for automatic error logging with backtraces
+- **Secret Filtering**: Keep passwords/tokens out of logs
+- **Stable Appenders**: Don't disable on errors
+- **Plain Layout**: Clean REPL output
+- **Configuration**: Simple setup function
+
+**Best For:** Production logging, structured logging, web apps, error tracking.
+
+**Note:** Works with secret-values library to automatically redact secrets from backtraces.
+
+**ocicl recipes:** [log4cl-extras](https://github.com/ocicl/log4cl-extras/blob/master/README.org)
+
+**ocicl registry names:** `log4cl-extras`
+
+---
+
+
 ## cl-fluent-logger
 
 **System Name:** `cl-fluent-logger`
@@ -96,6 +144,54 @@
 **ocicl recipes:** [cl-fluent-logger](https://github.com/ocicl/cl-fluent-logger/blob/master/README.org)
 
 **ocicl registry names:** `cl-fluent-logger`
+
+---
+
+
+## cl-graylog
+
+**System Name:** `cl-graylog`
+
+**Purpose:** Graylog Common Lisp client for centralized logging.
+
+**Why Use It:**
+- **GELF Protocol**: Native Graylog Extended Log Format support
+- **Log5 Integration**: Works with Log5 logging framework
+- **Structured Logging**: Send structured log messages
+- **Network Logging**: UDP-based log shipping
+
+**Best For:** Centralized logging, log aggregation, production monitoring.
+
+**Note:** Supports Graylog server for log collection and analysis.
+
+**ocicl recipes:** [cl-graylog](https://github.com/ocicl/cl-graylog/blob/master/README.org)
+
+**Additional ASDF systems:** `graylog`
+
+**ocicl registry names:** `graylog`
+
+---
+
+
+## cl-grip
+
+**System Name:** `cl-grip`
+
+**Purpose:** High-level logging system for Common Lisp with flexible backends.
+
+**Why Use It:**
+- **Structured Logging**: Rich structured message support
+- **Multiple Outputs**: Stream, merged, buffered journal types
+- **Extensible**: Easy to add custom output targets
+- **Level-Based**: Standard log levels from trace to emergency
+
+**Best For:** Application logging, production systems, extensible logging.
+
+**Note:** Supports JSON formatting, batching, and custom formatters. Apache v2 license.
+
+**ocicl recipes:** [cl-grip](https://github.com/ocicl/cl-grip/blob/master/README.org)
+
+**ocicl registry names:** `cl-grip`
 
 ---
 
@@ -149,7 +245,7 @@
 ---
 
 
-## journal-20250530-dcada2a
+## journal
 
 **System Name:** `journal`
 
@@ -280,5 +376,50 @@
 **ocicl recipes:** [cl-sentry-client](https://github.com/ocicl/cl-sentry-client/blob/master/README.org)
 
 **ocicl registry names:** `sentry-client`, `sentry-client.async`, `sentry-client.hunchentoot`
+
+---
+
+
+## hu.dwim.logger
+
+**System Name:** `hu.dwim.logger`
+
+**Purpose:** Logging framework for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.logger)
+
+**ocicl recipes:** [hu.dwim.logger](https://github.com/ocicl/hu.dwim.logger/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.logger`
+
+---
+
+
+## pero
+
+**System Name:** `pero`
+
+**Purpose:** A logging library for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/walpurgisnatch/pero)
+
+**ocicl recipes:** [pero](https://github.com/ocicl/pero/blob/master/README.org)
+
+**ocicl registry names:** `pero`
+
+---
+
+
+## vom-json
+
+**System Name:** `vom-json`
+
+**Purpose:** A logger for vom in the style of lambda-log.
+
+**Upstream:** [Project source](https://github.com/fisxoj/vom-json)
+
+**ocicl recipes:** [vom-json](https://github.com/ocicl/vom-json/blob/master/README.org)
+
+**ocicl registry names:** `vom-json`
 
 ---

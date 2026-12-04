@@ -1,6 +1,6 @@
 # Web: API-Client
 
-50 libraries
+54 libraries
 
 ---
 
@@ -278,32 +278,6 @@
 ---
 
 
-## geonames
-
-**System Name:** `geonames`
-
-**Purpose:** GeoNames API client for accessing geographical database and services.
-
-**Why Use It:**
-- **GeoNames API**: Access to extensive geographical database
-- **Postal Codes**: Find nearby postal codes by location
-- **Elevation**: ASTER GDEM elevation data
-- **Country Info**: Country codes, timezone data
-- **Location**: Latitude/longitude queries
-- **Beta Quality**: APIs may change
-- **Ultralisp**: Available on Ultralisp
-
-**Best For:** Location-based apps, GIS, address validation, timezone lookup.
-
-**Note:** Requires GeoNames API username. Beta quality software.
-
-**ocicl recipes:** [geonames](https://github.com/ocicl/geonames/blob/master/README.org)
-
-**ocicl registry names:** `geonames`
-
----
-
-
 ## githappy
 
 **System Name:** `githappy`
@@ -345,6 +319,89 @@
 **ocicl recipes:** [humbler](https://github.com/ocicl/humbler/blob/master/README.org)
 
 **ocicl registry names:** `humbler`
+
+---
+
+
+## inkwell
+
+**System Name:** `inkwell`
+
+**Purpose:** A client API for the Nintendo Splatoon SplatNet service.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/inkwell)
+
+**ocicl recipes:** [inkwell](https://github.com/ocicl/inkwell/blob/master/README.org)
+
+**ocicl registry names:** `inkwell`
+
+---
+
+
+## clavatar
+
+**System Name:** `clavatar`
+
+**Purpose:** Common Lisp library to find avatar URLs using various identifier types.
+
+**Why Use It:**
+- **Multiple Services**: Supports Gravatar, Libravatar (hosted and federated), and Unicornify
+- **Federated Discovery**: Checks domain DNS/HTTP for avatar service hints
+- **Flexible Identifiers**: Works with email addresses (strings) and URLs (strings or PURI objects)
+- **Service Fallback**: Tries services in order until finding valid avatar
+- **Extensible**: Easy to add new identifier types and service types
+
+**Best For:** Web applications displaying user avatars, comment systems, user profiles, and social features needing avatar lookup.
+
+**Note:** License unspecified. Slow due to DNS/HTTP queries - cache results. Similar to cl-gravatar but supports multiple services. Depends on puri.
+
+**ocicl recipes:** [clavatar](https://github.com/ocicl/clavatar/blob/master/README.org)
+
+**ocicl registry names:** `clavatar`
+
+---
+
+
+## cl-darksky
+
+**System Name:** `cl-darksky`
+
+**Purpose:** Get weather data via Dark Sky API.
+
+**Why Use It:**
+- **Weather forecasts**: Access detailed weather data and predictions
+- **Historical data**: Query past weather conditions
+- **JSON parsing**: Automatic response parsing with Jonathan
+
+**Best For:** Weather applications, environmental monitoring, and services requiring forecast data.
+
+**Note:** BSD 2-clause license. Version 0.1.1. By Artemiy Stepanov. Note: Dark Sky API shut down in 2023.
+
+**ocicl recipes:** [cl-darksky](https://github.com/ocicl/cl-darksky/blob/master/README.org)
+
+**ocicl registry names:** `cl-darksky`
+
+---
+
+
+## cl-gdata
+
+**System Name:** `cl-gdata`
+
+**Purpose:** Common Lisp interface to Google GData APIs.
+
+**Why Use It:**
+- **Google Services**: Access Google Calendar, Docs, Spreadsheets, Contacts
+- **OAuth Support**: Modern OAuth authentication
+- **Multiple APIs**: Comprehensive coverage of GData services
+
+**Best For:** Google services integration, calendar management, document automation.
+
+**Note:** BSD license by Elias Martenson.
+
+**ocicl recipes:** [cl-gdata](https://github.com/ocicl/cl-gdata/blob/master/README.org)
+
+**ocicl registry names:** `cl-gdata`
 
 ---
 
@@ -589,28 +646,6 @@
 ---
 
 
-## cl-paypal
-
-**System Name:** `cl-paypal`
-
-**Purpose:** PayPal Express Checkout API implementation in Common Lisp.
-
-**Why Use It:**
-- **Express Checkout**: Integrate PayPal payments
-- **API Access**: Access PayPal payment services
-- **Checkout Flow**: Complete express checkout implementation
-
-**Best For:** E-commerce, online payments, PayPal integration.
-
-**Note:** Minimal documentation. Refer to test file for usage examples.
-
-**ocicl recipes:** [cl-paypal](https://github.com/ocicl/cl-paypal/blob/master/README.org)
-
-**ocicl registry names:** `cl-paypal`
-
----
-
-
 ## cl-reddit
 
 **System Name:** `cl-reddit`
@@ -755,6 +790,23 @@
 ---
 
 
+## oxenfurt
+
+**System Name:** `oxenfurt`
+
+**Purpose:** Client library for the Oxford dictionary API.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/oxenfurt)
+
+**ocicl recipes:** [oxenfurt](https://github.com/ocicl/oxenfurt/blob/master/README.org)
+
+**Additional ASDF systems:** `oxenfurt`
+
+**ocicl registry names:** `oxenfurt`
+
+---
+
+
 ## Github-API-CL
 
 **System Name:** `github-api-cl`
@@ -778,6 +830,30 @@
 ---
 
 
+## clohost
+
+**System Name:** `clohost`
+
+**Purpose:** A client library for the Cohost API.
+
+**Why Use It:**
+- **Cohost Integration**: Programmatic access to Cohost social media platform
+- **JSON Handling**: Modern JSON parsing with com.inuoe.jzon
+- **HTTP Client**: Drakma-based HTTP communication
+- **Crypto Support**: Built-in cryptographic utilities
+- **MIME Detection**: Automatic MIME type handling for uploads
+
+**Best For:** Building applications that interact with the Cohost social media platform.
+
+**Note:** Licensed under zlib. Author: Yukari Hafner.
+
+**ocicl recipes:** [clohost](https://github.com/ocicl/clohost/blob/master/README.org)
+
+**ocicl registry names:** `clohost`
+
+---
+
+
 ## datamuse
 
 **System Name:** `datamuse`
@@ -797,29 +873,6 @@
 **ocicl recipes:** [datamuse](https://github.com/ocicl/datamuse/blob/master/README.org)
 
 **ocicl registry names:** `datamuse`
-
----
-
-
-## latter-day-paypal-20240503-3c23545
-
-**System Name:** `latter-day-paypal`
-
-**Purpose:** Paypal API wrapper.
-
-**Why Use It:**
-- **PayPal Integration**: Complete PayPal API access
-- **Webhook Verification**: Webhook support and verification
-- **OAuth**: Token-based authentication
-- **Modern**: Uses Dexador and Jonathan JSON
-
-**Best For:** E-commerce, payment processing, PayPal integration.
-
-**Note:** Licensed under MIT. Author: K1D77A. Version 0.0.3.
-
-**ocicl recipes:** [latter-day-paypal](https://github.com/ocicl/latter-day-paypal/blob/master/README.org)
-
-**ocicl registry names:** `latter-day-paypal`
 
 ---
 
@@ -1032,6 +1085,19 @@
 ---
 
 
+## pantry
+
+**System Name:** `pantry`
+
+**Purpose:** Common Lisp client for the Pantry JSON storage service.
+
+**Upstream:** [Project source](https://github.com/dotemacs/pantry)
+
+**ocicl recipes:** [pantry](https://github.com/ocicl/pantry/blob/main/README.org)
+
+---
+
+
 ## slack-client
 
 **System Name:** `slack-client`
@@ -1062,21 +1128,6 @@
 ---
 
 
-## stripe
-
-**System Name:** `stripe`
-
-**Purpose:** A client for the Stripe payment API.
-
-**Upstream:** [Project source](https://github.com/boogsbunny/stripe)
-
-**ocicl recipes:** [stripe](https://github.com/ocicl/stripe/blob/master/README.org)
-
-**ocicl registry names:** `stripe`
-
----
-
-
 ## twfy
 
 **System Name:** `twfy`
@@ -1088,5 +1139,20 @@
 **ocicl recipes:** [twfy](https://github.com/ocicl/twfy/blob/master/README.org)
 
 **ocicl registry names:** `twfy`
+
+---
+
+
+## webapi
+
+**System Name:** `webapi`
+
+**Purpose:** CLOS-based wrapper builder for Web APIs.
+
+**Upstream:** [Project source](https://github.com/fukamachi/webapi)
+
+**ocicl recipes:** [webapi](https://github.com/ocicl/webapi/blob/master/README.org)
+
+**ocicl registry names:** `webapi`
 
 ---

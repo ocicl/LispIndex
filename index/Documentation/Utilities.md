@@ -1,6 +1,6 @@
 # Documentation: Utilities
 
-5 libraries
+7 libraries
 
 ---
 
@@ -25,6 +25,27 @@
 ---
 
 
+## multilang-documentation
+
+**System Name:** `multilang-documentation`
+
+**Purpose:** Multi-language documentation support.
+
+**Why Use It:**
+- **Moved to Codeberg**: Project relocated in August 2025
+- **By Shinmera**: Check https://shinmera.com/projects/multilang-documentation
+
+**Best For:** Internationalized documentation.
+
+**Note:** This repository no longer receives updates. Use Codeberg instead.
+
+**ocicl recipes:** [multilang-documentation](https://github.com/ocicl/multilang-documentation/blob/master/README.org)
+
+**ocicl registry names:** `multilang-documentation`
+
+---
+
+
 ## documentation-utils-extensions
 
 **System Name:** `documentation-utils-extensions`
@@ -45,6 +66,28 @@
 **ocicl recipes:** [documentation-utils-extensions](https://github.com/ocicl/documentation-utils-extensions/blob/master/README.org)
 
 **ocicl registry names:** `documentation-utils-extensions`
+
+---
+
+
+## thorn
+
+**System Name:** `thorn`
+
+**Purpose:** A CommonDoc extension for entering special characters.
+
+**Why Use It:**
+- **Special Characters**: Easy special character entry
+- **CommonDoc**: Extends CommonDoc format
+- **Character Entities**: Named character references
+- **Documentation**: Enhanced documentation support
+- **MIT License**: Permissive license
+
+**Best For:** CommonDoc-based documentation systems needing convenient special character and entity support.
+
+**ocicl recipes:** [thorn](https://github.com/ocicl/thorn/blob/master/README.org)
+
+**ocicl registry names:** `thorn`
 
 ---
 

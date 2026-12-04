@@ -1,8 +1,32 @@
 # Graphics: GUI
 
-33 libraries
+31 libraries
 
 ---
+
+## alloy
+
+**System Name:** `alloy`
+
+**Purpose:** UI toolkit and component system (part of Shinmera ecosystem).
+
+**Why Use It:**
+- **Retained Mode UI**: High-level UI component system
+- **Backend Agnostic**: Abstract UI definition separate from rendering
+- **Layout System**: Powerful constraint-based layout engine
+- **Event Handling**: Comprehensive input and event handling
+- **Game UI**: Designed for game development but usable elsewhere
+
+**Best For:** Game development UI and applications requiring custom UI toolkits with flexible rendering backends.
+
+**ocicl recipes:** [alloy](https://github.com/ocicl/alloy/blob/master/README.org)
+
+**Additional ASDF systems:** `alloy-markless`, `alloy-windowing`, `alloy-animation`, `alloy-simple-presentations`, `alloy-simple`, `alloy-opengl-fond`, `alloy-opengl-msdf`, `alloy-opengl-png`, `alloy-opengl`, `alloy-constraint`, `alloy-examples`
+
+**ocicl registry names:** `alloy`, `alloy-animation`, `alloy-constraint`, `alloy-examples`, `alloy-markless`, `alloy-opengl`, `alloy-opengl-fond`, `alloy-opengl-msdf`, `alloy-opengl-png`, `alloy-simple`, `alloy-simple-presentations`, `alloy-windowing`
+
+---
+
 
 ## webview
 
@@ -96,6 +120,53 @@
 ---
 
 
+## cl-liballegro-nuklear
+
+**System Name:** `cl-liballegro-nuklear`
+
+**Purpose:** CFFI wrapper for Nuklear immediate-mode GUI library with Allegro backend.
+
+**Why Use It:**
+- **Immediate Mode GUI**: Minimal IM GUI toolkit for game development
+- **Allegro Integration**: Works seamlessly with cl-liballegro
+- **Auto-Build**: Automatically builds native library on load
+- **Declarative Interface**: High-level declarative API via defwindow macro
+- **Cross-Platform**: Tested on Windows, macOS, Linux, FreeBSD
+- **Multiple Lisps**: Works on SBCL, CCL, ECL, ACL, LispWorks
+
+**Best For:** Game development, interactive applications requiring lightweight GUI with Allegro graphics.
+
+**ocicl recipes:** [cl-liballegro-nuklear](https://github.com/ocicl/cl-liballegro-nuklear/blob/master/README.org)
+
+**ocicl registry names:** `cl-liballegro-nuklear`
+
+---
+
+
+## cl-xul
+
+**System Name:** `cl-xul`
+
+**Purpose:** Create Mozilla XUL user interfaces from Common Lisp.
+
+**Why Use It:**
+- **Component Architecture**: Widget-based GUI with standard components
+- **WebSocket Communication**: Real-time client-server communication via clws
+- **Automatic Updates**: View updates automatically on state changes
+- **Lisp-Based UI**: Define interfaces directly in Lisp, no external XML
+- **Rich Widgets**: Standard XUL widget support with server-side logic
+
+**Best For:** Desktop applications with web technology, cross-platform GUIs, rapid UI development.
+
+**Note:** Linux/SBCL only (IOlib limitation). Requires XULRunner. Similar to Phobos framework.
+
+**ocicl recipes:** [cl-xul](https://github.com/ocicl/cl-xul/blob/master/README.org)
+
+**ocicl registry names:** `cl-xul`
+
+---
+
+
 ## cl-tk
 
 **System Name:** `cl-tk`
@@ -161,24 +232,6 @@
 ---
 
 
-## ltk-mw
-
-**System Name:** `ltk-mw`
-
-**Purpose:** Ltk mega-widgets collection - higher-level widgets built on Ltk.
-
-**Why Use It:**
-- **Composite Widgets**: Complex widgets built from basic ones
-- **Higher Abstractions**: More powerful than basic Tk widgets
-- **Extends Ltk**: Built on top of ltk library
-
-**Best For:** Advanced GUI applications, custom widget development, complex UIs.
-
-**Note:** Part of ltk project. By Peter Herth. LLGPL license.
-
----
-
-
 ## ltk-remote
 
 **System Name:** `ltk-remote`
@@ -193,6 +246,32 @@
 **Best For:** Remote applications, networked GUIs, distributed systems.
 
 **Note:** Part of ltk project. By Peter Herth. LGPL license.
+
+---
+
+
+## mcclim
+
+**System Name:** `mcclim`
+
+**Purpose:** Free implementation of the Common Lisp Interface Manager (CLIM) specification.
+
+**Why Use It:**
+- **CLIM Implementation**: Complete implementation of CLIM 2 specification
+- **Cross-Platform GUI**: Build portable graphical applications
+- **Rich Widgets**: Extensive set of UI components and gadgets
+- **Presentation System**: Powerful command and presentation framework
+- **Multiple Backends**: Support for various graphics backends
+
+**Best For:** Building sophisticated cross-platform GUI applications in Common Lisp.
+
+**Note:** Licensed under LGPL. Large collaborative project with many contributors.
+
+**ocicl recipes:** [McCLIM](https://github.com/ocicl/McCLIM/blob/master/README.org)
+
+**Additional ASDF systems:** `clim-lisp`
+
+**ocicl registry names:** `clim-lisp`, `mcclim`
 
 ---
 
@@ -349,32 +428,6 @@
 ---
 
 
-## McCLIM
-
-**System Name:** `mcclim`
-
-**Purpose:** Free implementation of the Common Lisp Interface Manager (CLIM) specification.
-
-**Why Use It:**
-- **CLIM Implementation**: Complete implementation of CLIM 2 specification
-- **Cross-Platform GUI**: Build portable graphical applications
-- **Rich Widgets**: Extensive set of UI components and gadgets
-- **Presentation System**: Powerful command and presentation framework
-- **Multiple Backends**: Support for various graphics backends
-
-**Best For:** Building sophisticated cross-platform GUI applications in Common Lisp.
-
-**Note:** Licensed under LGPL. Large collaborative project with many contributors.
-
-**ocicl recipes:** [McCLIM](https://github.com/ocicl/McCLIM/blob/master/README.org)
-
-**Additional ASDF systems:** `clim-lisp`
-
-**ocicl registry names:** `clim-lisp`, `mcclim`
-
----
-
-
 ## nodgui
 
 **System Name:** `nodgui`
@@ -511,21 +564,6 @@
 ---
 
 
-## phos
-
-**System Name:** `phos`
-
-**Purpose:** Gemini client library and experimental GUI.
-
-**Upstream:** [Project source](https://github.com/omar-polo/phos)
-
-**ocicl recipes:** [phos](https://github.com/ocicl/phos/blob/master/README.org)
-
-**ocicl registry names:** `phos`
-
----
-
-
 ## qt-libs
 
 **System Name:** `qt-libs`
@@ -550,48 +588,5 @@
 **Upstream:** [Project source](https://codeberg.org/Shinmera/qtools)
 
 **ocicl recipes:** [qtools](https://github.com/ocicl/qtools/blob/master/README.org)
-
----
-
-
-## qtools-ui
-
-**System Name:** `qtools-ui`
-
-**Purpose:** Premade Qtools UI components.
-
-**Upstream:** [Project source](https://codeberg.org/Shinmera/qtools-ui)
-
-**ocicl recipes:** [qtools-ui](https://github.com/ocicl/qtools-ui/blob/master/README.org)
-
----
-
-
-## sheet-clj
-
-**System Name:** `sheet-clj`
-
-**Purpose:** Data grid widget for common-lisp-jupyter.
-
-**Upstream:** [Project source](https://github.com/yitzchak/sheet-clj)
-
-**ocicl recipes:** [sheet-clj](https://github.com/ocicl/sheet-clj/blob/master/README.org)
-
-**ocicl registry names:** `sheet-clj`
-
----
-
-
-## trivial-debug-console
-
-**System Name:** `trivial-debug-console`
-
-**Purpose:** Better console behavior for GUI Lisp apps on Windows.
-
-**Upstream:** [Project source](https://github.com/mtstickney/trivial-debug-console)
-
-**ocicl recipes:** [trivial-debug-console](https://github.com/ocicl/trivial-debug-console/blob/master/README.org)
-
-**ocicl registry names:** `trivial-debug-console`
 
 ---

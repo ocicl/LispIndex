@@ -26,29 +26,51 @@
 ---
 
 
-## cl-openstack-client
+## cl-s3
 
-**System Name:** `cl-openstack-client`
+**System Name:** `cl-s3`
 
-**Purpose:** A Common Lisp client for OpenStack services.
+**Purpose:** Amazon S3 Web Service client interface for object storage.
 
-**Upstream:** [Project source](https://opendev.org/x/cl-openstack-client)
+**Why Use It:**
+- **Full S3 API**: All API calls with all options
+- **REST Interface**: Uses S3 REST API
+- **Authentication**: Proper S3 authorization
+- **MD5 Validation**: Optional integrity checking
+- **Keep-alive**: Efficient connection handling via S-HTTP-CLIENT
+- **Portable**: Works across CL implementations via S-SYSDEPS
 
-**ocicl recipes:** [cl-openstack-client](https://github.com/ocicl/cl-openstack-client/blob/master/README.org)
+**Best For:** Cloud storage, backups, static file hosting, distributed storage.
+
+**Note:** LLGPL. Written by Sven Van Caekenberghe. Documented public API.
+
+**ocicl recipes:** [cl-s3](https://github.com/ocicl/cl-s3/blob/master/README.org)
+
+**ocicl registry names:** `cl-s3`
 
 ---
 
 
-## trivial-openstack
+## zs3
 
-**System Name:** `trivial-openstack`
+**System Name:** `zs3`
 
-**Purpose:** A simple OpenStack REST client/library implemented in Common Lisp.
+**Purpose:** A Common Lisp library for working with Amazon's Simple Storage Service (S3) and CloudFront content delivery service.
 
-**Upstream:** [Project source](https://github.com/zodmaner/trivial-openstack)
+**Why Use It:**
+- **Amazon S3**: Complete S3 API client
+- **CloudFront**: CloudFront distribution management
+- **Bucket Operations**: Create, delete, list buckets
+- **Object Storage**: Upload, download, delete objects
+- **ACL Management**: Access control lists
+- **Lifecycle Policies**: Object lifecycle management
+- **Drakma HTTP**: HTTP client integration
+- **BSD License**: Permissive licensing
 
-**ocicl recipes:** [trivial-openstack](https://github.com/ocicl/trivial-openstack/blob/master/README.org)
+**Best For:** Cloud applications using AWS S3 for object storage or CloudFront for content delivery.
 
-**ocicl registry names:** `trivial-openstack`
+**ocicl recipes:** [zs3](https://github.com/ocicl/zs3/blob/master/README.org)
+
+**ocicl registry names:** `zs3`
 
 ---

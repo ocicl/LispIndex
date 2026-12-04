@@ -1,6 +1,6 @@
 # Numeric: Scientific
 
-6 libraries
+7 libraries
 
 ---
 
@@ -121,6 +121,19 @@
 **ocicl recipes:** [gsll](https://github.com/ocicl/gsll/blob/master/README.org)
 
 **ocicl registry names:** `gsll`
+
+---
+
+
+## qvm
+
+**System Names:** `qvm-app-ng-tests`, `qvm-app-ng`, `qvm-app-tests`, `qvm-app`, `qvm-benchmarks`, `qvm-examples`, `qvm-tests`, `qvm`
+
+**Purpose:** The high-performance and featureful Quil simulator.
+
+**Upstream:** [Project source](https://github.com/quil-lang/qvm)
+
+**ocicl recipes:** [qvm](https://github.com/ocicl/qvm/blob/master/README.org)
 
 ---
 

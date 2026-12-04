@@ -77,20 +77,19 @@
 ---
 
 
-## parser-packrat
+## parseq
 
-**System Name:** (Not found in ocicl)
+**System Name:** `parseq`
 
-**Purpose:** Library not found in ocicl distribution.
+**Purpose:** Parsing of sequences such as strings and lists using parsing expression grammars.
 
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Packrat Parser**: Likely memoizing parser implementation
-- **Verification Needed**: Check alternative package sources or use parser-combinators
+**Upstream:** [Project source](https://github.com/mrossini-ethz/parseq)
 
-**Best For:** Unknown - library not documented. Consider parser-combinators.
+**ocicl recipes:** [parseq](https://github.com/ocicl/parseq/blob/master/README.org)
 
-**Note:** Not found in ocicl distribution.
+**Additional ASDF systems:** `parseq`
+
+**ocicl registry names:** `parseq`
 
 ---
 

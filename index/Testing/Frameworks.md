@@ -1,6 +1,6 @@
 # Testing: Frameworks
 
-40 libraries
+42 libraries
 
 ---
 
@@ -24,6 +24,28 @@
 **ocicl recipes:** [1am](https://github.com/ocicl/1am/blob/master/README.org)
 
 **ocicl registry names:** `1am`
+
+---
+
+
+## ansi-test-harness
+
+**System Name:** `ansi-test-harness`
+
+**Purpose:** Harness for running Paul Dietz's GCL ANSI test suite.
+
+**Why Use It:**
+- **ANSI Compliance**: Test implementation compliance with ANSI Common Lisp specification
+- **Implementation Testing**: Test intrinsic and extrinsic implementations of ANSI CL
+- **Expected Failures**: Track known failures and regressions
+- **Extrinsic Testing**: Test libraries that implement parts of ANSI CL
+- **Comprehensive**: Uses the extensive GCL ANSI test suite
+
+**Best For:** Common Lisp implementation testing and libraries implementing ANSI CL features.
+
+**ocicl recipes:** [ansi-test-harness](https://github.com/ocicl/ansi-test-harness/blob/master/README.org)
+
+**ocicl registry names:** `ansi-test-harness`
 
 ---
 
@@ -349,6 +371,29 @@
 ---
 
 
+## gooptest
+
+**System Name:** `gooptest`
+
+**Purpose:** Testing framework for Arduino/AVR embedded systems using simulated hardware.
+
+**Why Use It:**
+- **Hardware Simulation**: Test Arduino sketches without physical hardware using simavr emulator
+- **Cycle-Accurate Testing**: Control execution at CPU cycle level for precise timing tests
+- **Pin State Verification**: Assert and verify pin states (high/low) at specific times
+- **Temporal Assertions**: Test timing-dependent behavior with cycle-between for events within time windows
+- **Automated Compilation**: Integrates with arduino-cli for automatic sketch compilation
+- **Reproducible Tests**: Eliminate hardware flakiness and timing variations in CI/CD
+
+**Best For:** Arduino/AVR firmware testing, embedded systems TDD, hardware-in-the-loop simulation alternatives.
+
+**ocicl recipes:** [gooptest](https://github.com/ocicl/gooptest/blob/master/README.org)
+
+**ocicl registry names:** `gooptest`
+
+---
+
+
 ## lisp-unit
 
 **System Name:** `lisp-unit`
@@ -374,18 +419,11 @@
 
 ## parachute
 
-**System Name:** (Not found in ocicl)
+**System Name:** `parachute`
 
-**Purpose:** Library not found in ocicl distribution.
+**Purpose:** An extensible and cross-compatible testing framework.
 
-**Why Use It:**
-- **Not Available**: This library was not found in the ocicl directory
-- **Possible Test Framework**: Likely a testing library by Yukari Hafner
-- **Verification Needed**: Check alternative package sources
-
-**Best For:** Unknown - library not documented.
-
-**Note:** Not found in ocicl distribution.
+**Upstream:** [Project source](https://codeberg.org/shinmera/parachute)
 
 **ocicl recipes:** [parachute](https://github.com/ocicl/parachute/blob/master/README.org)
 
@@ -465,7 +503,7 @@
 ---
 
 
-## lift-20240503-a794184
+## lift
 
 **System Name:** `lift`
 
@@ -512,6 +550,7 @@
 **ocicl registry names:** `jingoh`
 
 ---
+
 
 ## monkeylib-test-framework
 

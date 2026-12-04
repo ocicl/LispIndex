@@ -1,8 +1,30 @@
 # Web: Routing
 
-9 libraries
+12 libraries
 
 ---
+
+## cl-cheshire-cat
+
+**System Name:** `cl-cheshire-cat`
+
+**Purpose:** HTTP redirection server.
+
+**Why Use It:**
+- **Redirection Server**: Dedicated HTTP redirection service
+- **Hunchentoot-Based**: Built on Hunchentoot web server
+- **Persistence**: Uses CL-STORE for persistence
+- **Daemon Support**: Can run as a daemon (via sb-daemon)
+- **URL Shortening**: Suitable for URL shortening services
+
+**Best For:** URL redirection and shortening services.
+
+**ocicl recipes:** [cl-cheshire-cat](https://github.com/ocicl/cl-cheshire-cat/blob/master/README.org)
+
+**ocicl registry names:** `cl-cheshire-cat`
+
+---
+
 
 ## easy-routes
 
@@ -78,47 +100,6 @@
 ---
 
 
-## routes (40ants-routes)
-
-**System Name:** `40ants-routes`
-
-**Purpose:** Django-inspired URL routing library with namespace support and breadcrumb generation.
-
-**Why Use It:**
-- **Framework Agnostic**: Works with any web framework
-- **Namespace Support**: Organize routes hierarchically with defroutes
-- **URL Generation**: genurl function for reverse URL generation
-- **Breadcrumbs**: Automatic breadcrumb generation for navigation
-- **Route Parameters**: <type:name> syntax for typed URL parameters (string, integer, etc.)
-- **Method Routing**: get, post, put, delete macros for HTTP methods
-
-**Best For:** Web applications needing organized routing, sites requiring breadcrumbs, RESTful APIs.
-
-**Note:** Inspired by Django's URL routing system.
-
----
-
-
-## cl-routes
-
-**System Name:** `routes`
-
-**Purpose:** URL routing library for web applications.
-
-**Why Use It:**
-- **URL Routing**: Map URLs to handlers
-- **Pattern Matching**: Route patterns with variables
-- **Web Frameworks**: Used by various CL web frameworks
-
-**Best For:** Web applications, REST APIs, URL dispatching.
-
-**Note:** Common routing library used in CL web development.
-
-**ocicl recipes:** [cl-routes](https://github.com/ocicl/cl-routes/blob/master/README.org)
-
----
-
-
 ## routes
 
 **System Name:** `40ants-routes`
@@ -143,6 +124,49 @@
 
 ---
 
+
+## cl-routes
+
+**System Name:** `routes`
+
+**Purpose:** URL routing library for web applications.
+
+**Why Use It:**
+- **URL Routing**: Map URLs to handlers
+- **Pattern Matching**: Route patterns with variables
+- **Web Frameworks**: Used by various CL web frameworks
+
+**Best For:** Web applications, REST APIs, URL dispatching.
+
+**Note:** Common routing library used in CL web development.
+
+**ocicl recipes:** [cl-routes](https://github.com/ocicl/cl-routes/blob/master/README.org)
+
+---
+
+
+## url-rewrite
+
+**System Name:** `url-rewrite`
+
+**Purpose:** URL rewriting and manipulation library.
+
+**Why Use It:**
+- **URL Rewriting**: Modify and rewrite URLs
+- **Pattern Matching**: Rule-based URL transformation
+- **Web Applications**: Essential for web frameworks
+- **Routing Support**: Can implement URL routing
+- **Edi Weitz Library**: From the author of Hunchentoot
+
+**Best For:** Web frameworks, proxies, or applications requiring sophisticated URL manipulation and rewriting.
+
+**ocicl recipes:** [url-rewrite](https://github.com/ocicl/url-rewrite/blob/master/README.org)
+
+**ocicl registry names:** `url-rewrite`
+
+---
+
+
 ## hunchenissr-routes
 
 **System Name:** `hunchenissr-routes`
@@ -152,6 +176,34 @@
 **Upstream:** [Project source](https://github.com/interactive-ssr/hunchenissr-routes)
 
 **ocicl recipes:** [hunchenissr-routes](https://github.com/ocicl/hunchenissr-routes/blob/master/README.org)
+
+---
+
+
+## ningle-actions
+
+**System Name:** `ningle-actions`
+
+**Purpose:** Ningle-actions is a ningle extension for hypermedia-driven apps that keeps page URLs and partial-update URLs in separate namespaces.
+
+**Upstream:** [Project source](https://github.com/skyizwhite/ningle-actions)
+
+**ocicl recipes:** [ningle-actions](https://github.com/ocicl/ningle-actions/blob/main/README.org)
+
+**ocicl registry names:** `ningle-actions`
+
+---
+
+
+## raven
+
+**System Names:** `foo.lisp.raven`, `foo.lisp.lack-middleware-raven`
+
+**Purpose:** URL router for Clack applications.
+
+**Upstream:** [Project source](https://github.com/lisplizards/raven)
+
+**ocicl recipes:** [raven](https://github.com/ocicl/raven/blob/master/README.org)
 
 ---
 

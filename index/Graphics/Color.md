@@ -1,6 +1,6 @@
 # Graphics: Color
 
-8 libraries
+9 libraries
 
 ---
 
@@ -49,6 +49,29 @@
 **ocicl recipes:** [cl-colors](https://github.com/ocicl/cl-colors/blob/master/README.org)
 
 **ocicl registry names:** `cl-colors`
+
+---
+
+
+## cl-base16
+
+**System Name:** `cl-base16`
+
+**Purpose:** Implementation of base16 theme builder system for generating color schemes.
+
+**Why Use It:**
+- **Base16 Themes**: Generate base16 color schemes from YAML definitions
+- **Template System**: Apply schemes to various application templates
+- **Scheme Application**: Function to apply specific scheme/template combinations
+- **Runtime Theming**: Generate and apply themes at runtime (see base16-stumpwm example)
+
+**Best For:** Theming applications, color scheme management, generating consistent color palettes across multiple applications.
+
+**Note:** License unspecified. Updates base16 schemes and templates. Configurable base directory. Used in base16-stumpwm for dynamic StumpWM theming.
+
+**ocicl recipes:** [cl-base16](https://github.com/ocicl/cl-base16/blob/master/README.org)
+
+**ocicl registry names:** `cl-base16`
 
 ---
 
@@ -124,28 +147,17 @@
 ---
 
 
-## vivid-colors
+## lem-base16-themes
 
-**System Name:** `vivid-colors`
+**System Name:** `lem-base16-themes`
 
-**Purpose:** Colored object printer.
+**Purpose:** Base16 themes for Lem editor/IDE.
 
-**Why Use It:**
-- **Colored Output**: Print objects with ANSI colors
-- **Pretty Printing**: Enhanced visual output
-- **ANSI Terminal**: Terminal color support
-- **Customizable**: Control colors and formatting
-- **CL-Colors2**: Color object integration
-- **MOP Integration**: CLOS object printing
-- **MIT License**: Permissive licensing
+**Upstream:** [Project source](https://github.com/lukpank/lem-base16-themes)
 
-**Best For:** REPL enhancements, debugging output, or any application wanting colorful terminal output.
+**ocicl recipes:** [lem-base16-themes](https://github.com/ocicl/lem-base16-themes/blob/master/README.org)
 
-**ocicl recipes:** [vivid-colors](https://github.com/ocicl/vivid-colors/blob/master/README.org)
-
-**Additional ASDF systems:** `vivid-colors.shared`, `vivid-colors.queue`, `vivid-colors.content`, `vivid-colors.stream`
-
-**ocicl registry names:** `vivid-colors`, `vivid-colors.content`, `vivid-colors.queue`, `vivid-colors.shared`, `vivid-colors.stream`
+**ocicl registry names:** `lem-base16-themes`
 
 ---
 

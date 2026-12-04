@@ -76,24 +76,26 @@
 ---
 
 
-## lense-20240503-d932036
+## lqn
 
-**System Name:** `lense`
+**System Name:** `lqn`
 
-**Purpose:** Racket style lenses for the Common Lisp.
+**Purpose:** Lisp Query Notation.
 
 **Why Use It:**
-- **Functional Lenses**: Composable data accessors
-- **Immutable Updates**: Functional data structure updates
-- **CLOS Integration**: Works with CLOS objects
-- **Documentation**: Documentation-utils integration
+- **Query Language**: DSL for data queries in Lisp
+- **JSON Support**: JSON serialization via Yason
+- **Reader Macros**: Custom reader syntax for queries
+- **Operators**: Rich set of query operators
+- **Shell Integration**: Shell command integration
+- **Documentation**: Built-in documentation system
+- **I/O**: Data input/output utilities
+- **Composable**: Compose complex queries from simple ones
 
-**Best For:** Functional programming, immutable data structures, data transformation.
+**Best For:** Data querying, filtering, and transformation; data processing pipelines; or projects needing a query DSL.
 
-**Note:** Licensed under BSD-2. Author: Marek Kochanowicz. Version 0.0.0.
+**ocicl recipes:** [lqn](https://github.com/ocicl/lqn/blob/master/README.org)
 
-**ocicl recipes:** [lense](https://github.com/ocicl/lense/blob/master/README.org)
-
-**ocicl registry names:** `lense`
+**ocicl registry names:** `lqn`
 
 ---

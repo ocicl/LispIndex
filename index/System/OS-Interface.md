@@ -1,8 +1,29 @@
 # System: OS-Interface
 
-16 libraries
+19 libraries
 
 ---
+
+## daemon
+
+**System Name:** `daemon`
+
+**Purpose:** Library for daemonizing Lisp processes on Unix-like platforms.
+
+**Why Use It:**
+- **Daemonize**: Turn Lisp process into Unix daemon
+- **Simple API**: Just `daemon:daemonize` and `daemon:exit`
+- **Background Process**: Run Lisp as background service
+- **Unix-focused**: For Unix-like platforms
+
+**Best For:** Running Lisp applications as Unix daemons/services.
+
+**ocicl recipes:** [daemon](https://github.com/ocicl/daemon/blob/master/README.org)
+
+**ocicl registry names:** `daemon`
+
+---
+
 
 ## osicat
 
@@ -53,6 +74,30 @@
 ---
 
 
+## cl-sl4a
+
+**System Name:** `cl-android`
+
+**Purpose:** Communication bridge to SL4A (Scripting Layer for Android).
+
+**Why Use It:**
+- **Android Integration**: Control Android devices from Common Lisp
+- **SL4A Protocol**: Interface with Android Scripting Layer
+- **Remote Control**: Send commands to Android devices over network
+- **Device Functions**: Access phone features like input, sensors, etc.
+- **JSON Communication**: Simple JSON-based protocol
+
+**Best For:** Android automation, mobile device control, IoT integration.
+
+**Note:** BSD-style License. Requires SL4A server running on Android device.
+
+**ocicl recipes:** [cl-sl4a](https://github.com/ocicl/cl-sl4a/blob/master/README.org)
+
+**ocicl registry names:** `cl-android`
+
+---
+
+
 ## cl-rlimit
 
 **System Name:** `cl-rlimit`
@@ -76,6 +121,29 @@
 ---
 
 
+## deoxybyte-unix
+
+**System Name:** `deoxybyte-unix`
+
+**Purpose:** Unix system utilities and POSIX bindings.
+
+**Why Use It:**
+- **Unix Operations**: Unix-specific system operations
+- **POSIX Interface**: POSIX system calls and utilities
+- **File Operations**: Unix file system utilities
+- **Process Control**: Unix process management
+
+**Best For:** Unix system programming, POSIX operations, system utilities.
+
+**Note:** GPL v3. By Keith James. Part of deoxybyte systems suite.
+
+**ocicl recipes:** [deoxybyte-unix](https://github.com/ocicl/deoxybyte-unix/blob/master/README.org)
+
+**ocicl registry names:** `deoxybyte-unix`
+
+---
+
+
 ## eventfd
 
 **System Name:** `eventfd`
@@ -83,18 +151,37 @@
 **Purpose:** IOLib based eventfd bindings.
 
 **Why Use It:**
-- **Linux Integration**: Access to Linux eventfd system calls
-- **Event Notification**: Efficient event notification mechanism
-- **IOLib Compatible**: Integrates with IOLib's I/O framework
-- **Low-Level Access**: CFFI bindings to eventfd functionality
+- **Linux Integration**: Bindings to Linux eventfd system calls
+- **Asynchronous I/O**: Support for event notification in async I/O scenarios
+- **IOLib Integration**: Works with IOLib's event system
+- **Thread Communication**: Use eventfd for efficient thread-to-thread signaling
+- **C Integration**: CFFI-based bindings via cffi-grovel
+- **Low Overhead**: Minimal overhead for event notification
 
-**Best For:** Linux system programming, event-driven I/O applications.
+**Best For:** Linux applications requiring efficient event notification mechanisms, especially for async I/O and thread synchronization.
 
-**Note:** Licensed under MIT. Author: Ilya Khaprov. Version 0.3.
+---
 
-**ocicl recipes:** [eventfd](https://github.com/ocicl/eventfd/blob/master/README.org)
 
-**ocicl registry names:** `eventfd`
+## exit-hooks
+
+**System Name:** `exit-hooks`
+
+**Purpose:** Call registered function when Common Lisp Exits.
+
+**Why Use It:**
+- **Cleanup Hooks**: Register functions to run on program exit
+- **Resource Management**: Ensure proper cleanup of resources
+- **Simple API**: Easy function registration interface
+- **Portable**: Works across different Common Lisp implementations
+
+**Best For:** Resource cleanup, shutdown procedures, application lifecycle management.
+
+**Note:** Licensed under BSD. Author: Bo Yao.
+
+**ocicl recipes:** [exit-hooks](https://github.com/ocicl/exit-hooks/blob/master/README.org)
+
+**ocicl registry names:** `exit-hooks`
 
 ---
 
@@ -119,25 +206,6 @@
 **ocicl recipes:** [input-event-codes](https://github.com/ocicl/input-event-codes/blob/master/README.org)
 
 **ocicl registry names:** `input-event-codes`
-
----
-
-
-## eventfd
-
-**System Name:** `eventfd`
-
-**Purpose:** IOLib based eventfd bindings.
-
-**Why Use It:**
-- **Linux Integration**: Bindings to Linux eventfd system calls
-- **Asynchronous I/O**: Support for event notification in async I/O scenarios
-- **IOLib Integration**: Works with IOLib's event system
-- **Thread Communication**: Use eventfd for efficient thread-to-thread signaling
-- **C Integration**: CFFI-based bindings via cffi-grovel
-- **Low Overhead**: Minimal overhead for event notification
-
-**Best For:** Linux applications requiring efficient event notification mechanisms, especially for async I/O and thread synchronization.
 
 ---
 

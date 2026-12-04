@@ -1,6 +1,6 @@
 # Concurrency: Threading
 
-8 libraries
+10 libraries
 
 ---
 
@@ -24,6 +24,74 @@
 **ocicl recipes:** [bordeaux-threads](https://github.com/ocicl/bordeaux-threads/blob/main/README.org)
 
 **ocicl registry names:** `bordeaux-threads`
+
+---
+
+
+## affinity
+
+**System Name:** `affinity`
+
+**Purpose:** Library for controlling CPU affinity of threads and processes.
+
+**Why Use It:**
+- **Performance Tuning**: Pin threads to specific CPU cores for better cache locality
+- **NUMA Optimization**: Control thread placement on NUMA systems
+- **Real-Time Systems**: Ensure critical threads run on dedicated cores
+- **Benchmarking**: Isolate workloads to specific CPUs for consistent measurements
+
+**Best For:** High-performance computing, real-time systems, performance optimization, parallel processing.
+
+**Note:** Platform-specific. Part of more-cffi utilities. Unix/Linux focused.
+
+---
+
+
+## moira
+
+**System Name:** `moira`
+
+**Purpose:** Monitor and restart background threads.
+
+**Why Use It:**
+- **Thread Monitoring**: Monitor background thread health
+- **Auto-Restart**: Automatically restart crashed threads
+- **Thread IDs**: Support for thread identification
+- **Linux Support**: Enhanced Linux thread ID support with Osicat
+- **Lightweight Option**: Light version without Osicat dependency
+- **Error Handling**: Graceful thread failure handling
+- **Garbage Collection**: Uses trivial-garbage for cleanup
+
+**Best For:** Long-running applications needing robust background thread management with automatic recovery from failures.
+
+**ocicl recipes:** [moira](https://github.com/ocicl/moira/blob/master/README.org)
+
+**ocicl registry names:** `moira`
+
+---
+
+
+## patron
+
+**System Name:** `patron`
+
+**Purpose:** A compact thread pool implementation.
+
+**Why Use It:**
+- **Thread Pooling**: Efficient thread pool management
+- **Job Queue**: Queue-based job distribution
+- **Worker Threads**: Configurable worker pool
+- **Timeouts**: Job timeout support
+- **Semaphores**: Synchronization primitives
+- **Bordeaux Threads**: Portable threading
+- **Resource Management**: Efficient thread reuse
+- **Simple API**: Easy thread pool creation and use
+
+**Best For:** Applications requiring concurrent task processing with controlled thread usage and resource management.
+
+**ocicl recipes:** [patron](https://github.com/ocicl/patron/blob/master/README.org)
+
+**ocicl registry names:** `patron`
 
 ---
 
@@ -100,21 +168,6 @@
 **ocicl recipes:** [cl-threadpool](https://github.com/ocicl/cl-threadpool/blob/master/README.org)
 
 **ocicl registry names:** `cl-threadpool`
-
----
-
-
-## faster
-
-**System Name:** `faster`
-
-**Purpose:** Pure Common Lisp library for parsing FASTQ files and multithreading their processing.
-
-**Upstream:** [Project source](https://github.com/sjl/faster)
-
-**ocicl recipes:** [faster](https://github.com/ocicl/faster/blob/main/README.org)
-
-**ocicl registry names:** `faster`
 
 ---
 

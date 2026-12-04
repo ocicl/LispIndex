@@ -1,6 +1,6 @@
 # Data-Structures: Functional
 
-15 libraries
+17 libraries
 
 ---
 
@@ -204,6 +204,28 @@
 ---
 
 
+## cl-hamt
+
+**System Name:** `cl-hamt`
+
+**Purpose:** Hash Array Mapped Trie (HAMT) persistent data structure.
+
+**Why Use It:**
+- **Persistent Maps**: Immutable hash maps with structure sharing
+- **Efficient**: Fast lookup and update operations
+- **Functional**: Ideal for functional programming patterns
+
+**Best For:** Functional programming, immutable data structures, concurrent applications.
+
+**Note:** Implementation of HAMT data structure.
+
+**ocicl recipes:** [cl-hamt](https://github.com/ocicl/cl-hamt/blob/master/README.org)
+
+**ocicl registry names:** `cl-hamt`
+
+---
+
+
 ## cl-zipper
 
 **System Name:** `cl-zipper`
@@ -228,7 +250,7 @@
 ---
 
 
-## lil-20230808-52a9c13
+## lil
 
 **System Name:** `lil`
 
@@ -292,6 +314,19 @@
 **ocicl recipes:** [modf-fset](https://github.com/ocicl/modf-fset/blob/master/README.org)
 
 **ocicl registry names:** `modf-fset`
+
+---
+
+
+## champ-lite
+
+**System Name:** `champ-lite`
+
+**Purpose:** A lightweight implementation of CHAMP (Compressed Hash-Array Mapped Prefix-tree).
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/sburson/champ-lite)
+
+**ocicl recipes:** [champ-lite](https://github.com/ocicl/champ-lite/blob/master/README.org)
 
 ---
 

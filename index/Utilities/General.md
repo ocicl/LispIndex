@@ -1,6 +1,6 @@
 # Utilities: General
 
-61 libraries
+57 libraries
 
 ---
 
@@ -90,6 +90,28 @@
 **Additional ASDF systems:** `alexandria+`
 
 **ocicl registry names:** `alexandria_plus`
+
+---
+
+
+## arnesi
+
+**System Name:** `arnesi`
+
+**Purpose:** Utilities suite (historical/legacy library, mostly superseded).
+
+**Why Use It:**
+- **Legacy Support**: Required by UCW (UnCommon Web) and other older bese.it libraries
+- **Historical**: Good building block 10+ years ago
+- **Maintenance Mode**: In indefinite maintenance; use for existing projects only
+
+**Best For:** Maintaining legacy applications that depend on it, particularly UCW-based web applications.
+
+**Note:** For new projects, use more modern alternatives like Alexandria. Arnesi is primarily maintained for legacy support.
+
+**ocicl recipes:** [arnesi](https://github.com/ocicl/arnesi/blob/master/README.org)
+
+**ocicl registry names:** `arnesi`
 
 ---
 
@@ -187,29 +209,6 @@
 ---
 
 
-## factory-alien
-
-**System Name:** `factory-alien`
-
-**Purpose:** Common Lisp library (specific functionality unclear from brief description).
-
-**Why Use It:**
-- **Well-Documented**: Has comprehensive documentation site
-- **Tested**: Travis CI and Coveralls integration
-- **Code of Conduct**: Contributor Covenant adopted
-- **Active Development**: GitHub repository maintained
-
-**Best For:** See documentation at fisxoj.github.io/factory-alien/
-
-**Note:** "Probably awesome" per author; check docs for details.
-
-**ocicl recipes:** [factory-alien](https://github.com/ocicl/factory-alien/blob/master/README.org)
-
-**ocicl registry names:** `factory-alien`
-
----
-
-
 ## gadgets
 
 **System Name:** `gadgets`
@@ -299,6 +298,31 @@
 ---
 
 
+## ciel
+
+**System Name:** `ciel`
+
+**Purpose:** Common Lisp batteries-included distribution with curated libraries and enhanced REPL.
+
+**Why Use It:**
+- **Ready-to-Use Libraries**: Pre-configured collection including JSON, CSV, HTTP, regex, threading, database access, and web utilities
+- **Scripting Support**: Fast-starting binary for writing executable Common Lisp scripts with shebang support
+- **Enhanced REPL**: Terminal REPL with readline, multiline input, TAB completion, syntax highlighting, and shell pass-through
+- **Better Hash Tables**: Simplified creation with `dict` function instead of verbose standard CL syntax
+- **Arrow Macros and Extensions**: Threading macros, pattern matching, type declarations, and functional utilities
+- **Three Deployment Forms**: Available as binary, REPL, or library/core image for different use cases
+
+**Best For:** Newcomers to Common Lisp, scripting tasks, rapid prototyping, and developers wanting modern conveniences without manual library setup.
+
+**Note:** MIT license. Active development (API may change). Includes 50+ libraries for web, data, strings, and more. Built on SBCL.
+
+**ocicl recipes:** [ciel](https://github.com/ocicl/ciel/blob/master/README.org)
+
+**ocicl registry names:** `ciel`
+
+---
+
+
 ## clj
 
 **System Name:** `clj`
@@ -341,6 +365,48 @@
 **ocicl recipes:** [cl-jpl-util](https://github.com/ocicl/cl-jpl-util/blob/main/README.org)
 
 **ocicl registry names:** `jpl-util`
+
+---
+
+
+## cl-lib-helper
+
+**System Name:** `cl-lib-helper`
+
+**Purpose:** Hierarchical organization of Common Lisp standard library and popular third-party libraries.
+
+**Why Use It:**
+- **Organized Packages**: Groups CL standard symbols into hierarchical packages (LIB.* and STD.*)
+- **Easier Discovery**: Find functions via tab completion through categorized structure
+- **Symbol Search**: Powerful find-syms function for searching symbols by name and description
+- **Class-Based Organization**: Access methods specialised to classes via dedicated packages
+- **Lazy Loading**: Third-party systems loaded on demand
+- **IDE Integration**: Works with SLIME/SLY completion
+
+**Best For:** Learning Common Lisp, discovering library functions, improving code navigation.
+
+**ocicl recipes:** [cl-lib-helper](https://github.com/ocicl/cl-lib-helper/blob/master/README.org)
+
+**Additional ASDF systems:** `lib-helper`
+
+**ocicl registry names:** `lib-helper`
+
+---
+
+
+## cl-utils
+
+**System Name:** `gt`
+
+**Purpose:** GrammaTech Common Lisp utilities.
+
+**Upstream:** [Project source](https://github.com/grammatech/cl-utils)
+
+**ocicl recipes:** [cl-utils](https://github.com/ocicl/cl-utils/blob/master/README.org)
+
+**Additional ASDF systems:** `gt`
+
+**ocicl registry names:** `gt`
 
 ---
 
@@ -627,6 +693,29 @@
 ---
 
 
+## cl-oju
+
+**System Name:** `cl-oju`
+
+**Purpose:** Common Lisp equivalents of core Clojure functions.
+
+**Why Use It:**
+- **Clojure-Style**: Familiar API for Clojure developers
+- **Sequence Operations**: Rich set of sequence manipulation functions
+- **Functional Programming**: Clojure-inspired functional utilities
+- **Easy Transition**: Help Clojure developers work in Common Lisp
+
+**Best For:** Functional programming with Clojure-style sequence operations.
+
+**Note:** Licensed under MIT. Author: John Jacobsen.
+
+**ocicl recipes:** [cl-oju](https://github.com/ocicl/cl-oju/blob/master/README.org)
+
+**ocicl registry names:** `cl-oju`
+
+---
+
+
 ## hu.dwim.common
 
 **System Name:** `hu.dwim.common`
@@ -634,18 +723,15 @@
 **Purpose:** An extended Common Lisp package to the general needs of other hu.dwim systems.
 
 **Why Use It:**
-- **Extended Utilities**: Common utilities for hu.dwim projects
-- **MOP Integration**: Uses closer-mop for metaobject protocol
-- **Iteration Support**: Includes iterate for advanced looping
-- **Binding Forms**: Metabang-bind for pattern matching and destructuring
+- **Extended Utilities**: Common utilities used across hu.dwim projects
+- **MOP Integration**: Uses closer-mop for metaobject protocol features
+- **Anaphoric Macros**: Includes anaphora for anaphoric constructs
+- **Iteration**: Uses iterate for sophisticated looping
+- **Binding**: Uses metabang-bind for destructuring
+- **Foundation Layer**: Base layer for other hu.dwim libraries
+- **Alexandria**: Includes alexandria utilities
 
-**Best For:** Building applications with hu.dwim libraries, extended Common Lisp functionality.
-
-**Note:** Part of the hu.dwim library collection.
-
-**ocicl recipes:** [hu.dwim.common](https://github.com/ocicl/hu.dwim.common/blob/master/README.org)
-
-**ocicl registry names:** `hu.dwim.common`
+**Best For:** Projects using the hu.dwim ecosystem or needing a comprehensive utility library with MOP and iteration support.
 
 ---
 
@@ -700,44 +786,6 @@
 ---
 
 
-## hu.dwim.common
-
-**System Name:** `hu.dwim.common`
-
-**Purpose:** An extended Common Lisp package to the general needs of other hu.dwim systems.
-
-**Why Use It:**
-- **Extended Utilities**: Common utilities used across hu.dwim projects
-- **MOP Integration**: Uses closer-mop for metaobject protocol features
-- **Anaphoric Macros**: Includes anaphora for anaphoric constructs
-- **Iteration**: Uses iterate for sophisticated looping
-- **Binding**: Uses metabang-bind for destructuring
-- **Foundation Layer**: Base layer for other hu.dwim libraries
-- **Alexandria**: Includes alexandria utilities
-
-**Best For:** Projects using the hu.dwim ecosystem or needing a comprehensive utility library with MOP and iteration support.
-
----
-
-
-## hu.dwim.common-lisp
-
-**System Name:** `hu.dwim.common-lisp`
-
-**Purpose:** A redefinition of the standard Common Lisp package that includes a number of renames and shadows.
-
-**Why Use It:**
-- **Enhanced CL Package**: Modified Common Lisp package with improvements
-- **Symbol Renames**: More consistent naming conventions
-- **Shadows**: Improved versions of standard functions
-- **Foundation**: Base package for hu.dwim projects
-- **Cleaner API**: More intuitive names for common operations
-
-**Best For:** Projects preferring the hu.dwim naming conventions and enhancements over standard Common Lisp names.
-
----
-
-
 ## hu.dwim.util
 
 **System Name:** `hu.dwim.util`
@@ -783,51 +831,6 @@
 **ocicl recipes:** [mutils](https://github.com/ocicl/mutils/blob/master/README.org)
 
 **ocicl registry names:** `mutils`
-
----
-
-
-## mystic
-
-**System Name:** `mystic`
-
-**Purpose:** A project skeleton generator.
-
-**Why Use It:**
-- **Project Templates**: Generate project skeletons
-- **Mustache Templates**: Uses cl-mustache for templating
-- **Configuration**: Uses ubiquitous for settings
-- **Time Support**: Uses local-time
-- **String Utilities**: Uses split-sequence and anaphora
-
-**Best For:** Creating new Common Lisp projects from customizable templates.
-
-**ocicl recipes:** [mystic](https://github.com/ocicl/mystic/blob/master/README.org)
-
-**ocicl registry names:** `mystic`
-
----
-
-
-## ngl-clj
-
-**System Name:** `ngl-clj`
-
-**Purpose:** A nglview widget for Common Lisp Jupyter.
-
-**Why Use It:**
-- **Molecular Visualization**: 3D molecular structure viewing
-- **Jupyter Integration**: Jupyter notebook widget
-- **NGLview**: Uses NGL viewer library
-- **Interactive**: Interactive molecular graphics
-- **Jupyter Lab Extension**: Custom Jupyter Lab extension
-- **Trajectory Support**: Molecular dynamics trajectory viewing
-
-**Best For:** Computational chemistry and molecular biology applications in Jupyter notebooks needing 3D molecular visualization.
-
-**ocicl recipes:** [ngl-clj](https://github.com/ocicl/ngl-clj/blob/master/README.org)
-
-**ocicl registry names:** `ngl-clj`
 
 ---
 
@@ -906,76 +909,25 @@
 ---
 
 
-## oneliner
+## orm-utils
 
-**System Name:** `cl-oneliner`
+**System Name:** `orm-utils`
 
-**Purpose:** Summarize text with a one-liner.
-
-**Why Use It:**
-- **Text Summarization**: Generate one-line summaries from text
-- **Sentence Extraction**: Extract key sentences
-- **Text Processing**: Uses split-sequence and cl-ppcre
-- **Simple API**: Straightforward text summarization
-- **Testing**: Includes lisp-unit tests
-- **Lightweight**: Minimal dependencies
-
-**Best For:** Generating quick summaries or headlines from longer text blocks in text processing applications.
-
-**ocicl recipes:** [oneliner](https://github.com/ocicl/oneliner/blob/master/README.org)
-
-**ocicl registry names:** `cl-oneliner`
-
----
-
-
-## origin
-
-**System Name:** `origin`
-
-**Purpose:** Native Lisp graphics math library with emphasis on performance and correctness.
+**Purpose:** Utilities for personal work by Orm Finnendahl.
 
 **Why Use It:**
-- **Vector Math**: Vec2, Vec3, Vec4 operations (single and double precision)
-- **Matrix Math**: Mat2, Mat3, Mat4 operations (single and double precision)
-- **Quaternions**: Quaternion math for rotations
-- **Geometric Primitives**: Points, lines, circles, spheres, planes, triangles, AABBs, OBBs
-- **Collision Detection**: Intersection testing and raycasting
-- **Shaping Functions**: Easing and interpolation
-- **Performance**: Optimized for graphics applications
-- **Correctness**: Emphasis on mathematical correctness
+- **File Utilities**: cl-fad for file operations
+- **Pattern Matching**: cl-ppcre for regex
+- **MOP Utilities**: closer-mop for metaobject protocol
+- **Universal Copy**: Universal copy functionality
+- **Collection Utilities**: org.tfeb.hax.collecting for collections
+- **Personal Tools**: Curated set of utilities
 
-**Best For:** Game development, 3D graphics, physics simulations, and any application requiring fast, correct geometric math.
+**Best For:** General Lisp development with file operations, pattern matching, and MOP-based programming.
 
-**ocicl recipes:** [origin](https://github.com/ocicl/origin/blob/master/README.org)
+**ocicl recipes:** [orm-utils](https://github.com/ocicl/orm-utils/blob/master/README.org)
 
-**ocicl registry names:** `origin`
-
----
-
-
-## peltadot
-
-**System Name:** `peltadot`
-
-**Purpose:** PELTADOT Extends Lisp's Types And Dispatches Over Them - advanced type system and polymorphic functions.
-
-**Why Use It:**
-- **Extended Types**: Advanced type system beyond standard CL
-- **Polymorphic Functions**: Multiple dispatch on types
-- **Type Inference**: Form type inference
-- **Parametric Types**: Generic type parameters
-- **Traits**: Trait-based programming
-- **Optimizations**: Compiler optimizations via type information
-- **CLOS Integration**: Works with CLOS
-- **Type Coercion**: Automatic and manual type coercion
-- **SBCL Deftransform**: SBCL-specific optimizations
-
-**Best For:** Advanced Common Lisp projects requiring sophisticated type systems, static typing benefits, or high-performance polymorphic dispatch.
-
-**ocicl recipes:** [peltadot](https://github.com/ocicl/peltadot/blob/master/README.org)
-
-**ocicl registry names:** `peltadot`
+**ocicl registry names:** `orm-utils`
 
 ---
 
@@ -1129,6 +1081,29 @@
 ---
 
 
+## wu-sugar
+
+**System Name:** `wu-sugar`
+
+**Purpose:** A minimal utility library of string, file, and date functions.
+
+**Why Use It:**
+- **String Utilities**: String concatenation and manipulation
+- **File Operations**: File handling utilities
+- **Date Functions**: Date and time utilities
+- **Minimal**: Small, focused library
+- **STR Function**: Convenient string concatenation
+- **BSD License**: Permissive licensing
+
+**Best For:** Projects wanting a lightweight utility library with essential string, file, and date functions.
+
+**ocicl recipes:** [wu-sugar](https://github.com/ocicl/wu-sugar/blob/master/README.org)
+
+**ocicl registry names:** `wu-sugar`
+
+---
+
+
 ## ace.core
 
 **System Name:** `ace.core`
@@ -1211,32 +1186,6 @@
 ---
 
 
-## patchwork
-
-**System Name:** `patchwork`
-
-**Purpose:** Mirror of https://git.mfiano.net/mfiano/patchwork.
-
-**Upstream:** [Project source](https://github.com/mfiano/patchwork)
-
-**ocicl recipes:** [patchwork](https://github.com/ocicl/patchwork/blob/master/README.org)
-
----
-
-
-## pdfreader
-
-**System Name:** `pdfreader`
-
-**Purpose:** Reading and rendering PDF files in Common Lisp.
-
-**Upstream:** [Project source](https://github.com/splittist/pdfreader)
-
-**ocicl recipes:** [pdfreader](https://github.com/ocicl/pdfreader/blob/master/README.org)
-
----
-
-
 ## phoe-toolbox
 
 **System Name:** `phoe-toolbox`
@@ -1252,15 +1201,17 @@
 ---
 
 
-## shadow
+## quickutil
 
-**System Name:** `shadow`
+**System Name:** `quickutil`
 
-**Purpose:** Mirror of https://git.mfiano.net/mfiano/shadow.
+**Purpose:** The solution to the Utility Library problem.
 
-**Upstream:** [Project source](https://github.com/mfiano/shadow)
+**Upstream:** [Project source](https://github.com/stylewarning/quickutil)
 
-**ocicl recipes:** [shadow](https://github.com/ocicl/shadow/blob/master/README.org)
+**ocicl recipes:** [quickutil](https://github.com/ocicl/quickutil/blob/master/README.org)
+
+**ocicl registry names:** `quickutil`
 
 ---
 
@@ -1274,19 +1225,6 @@
 **Upstream:** [Project source](https://github.com/galdor/tungsten)
 
 **ocicl recipes:** [tungsten](https://github.com/ocicl/tungsten/blob/master/README.org)
-
----
-
-
-## umbra
-
-**System Name:** `umbra`
-
-**Purpose:** Mirror of https://git.mfiano.net/mfiano/umbra.
-
-**Upstream:** [Project source](https://github.com/mfiano/umbra)
-
-**ocicl recipes:** [umbra](https://github.com/ocicl/umbra/blob/master/README.org)
 
 ---
 

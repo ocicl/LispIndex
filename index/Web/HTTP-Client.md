@@ -1,6 +1,6 @@
 # Web: HTTP-Client
 
-11 libraries
+12 libraries
 
 ---
 
@@ -139,6 +139,29 @@
 **ocicl recipes:** [cl-mechanize](https://github.com/ocicl/cl-mechanize/blob/master/README.org)
 
 **ocicl registry names:** `cl-mechanize`
+
+---
+
+
+## http-get-cache
+
+**System Name:** `http-get-cache`
+
+**Purpose:** Library for caching HTTP GET responses to reduce redundant requests.
+
+**Why Use It:**
+- **Response Caching**: Store HTTP GET responses to avoid repeated network requests
+- **Drakma Integration**: Works with Drakma HTTP client
+- **Performance**: Reduce latency and bandwidth for frequently accessed resources
+- **Simple API**: Transparent caching layer
+
+**Best For:** Web scraping, API clients with repeated requests, bandwidth optimization, latency reduction.
+
+**Note:** MIT license.
+
+**ocicl recipes:** [http-get-cache](https://github.com/ocicl/http-get-cache/blob/master/README.org)
+
+**ocicl registry names:** `http-get-cache`
 
 ---
 

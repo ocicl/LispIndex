@@ -4,6 +4,28 @@
 
 ---
 
+## cl-slug
+
+**System Name:** `cl-slug`
+
+**Purpose:** Create URL-friendly slugs from strings.
+
+**Why Use It:**
+- **URL Slugs**: Convert strings to URL-friendly formats
+- **Many Languages**: Supports many language alphabets
+- **Accent Removal**: Removes accented characters
+- **Configurable Separator**: Customizable slug separator
+- **Numbers Preserved**: Keeps numbers in slugs
+
+**Best For:** Web applications generating URL slugs from titles or names.
+
+**ocicl recipes:** [cl-slug](https://github.com/ocicl/cl-slug/blob/master/README.org)
+
+**ocicl registry names:** `cl-slug`
+
+---
+
+
 ## kebab
 
 **System Name:** `kebab`
@@ -72,27 +94,5 @@
 **ocicl recipes:** [cl-slugify](https://github.com/ocicl/cl-slugify/blob/master/README.org)
 
 **ocicl registry names:** `cl-slugify`
-
----
-
-
-## string-case
-
-**System Name:** `string-case`
-
-**Purpose:** Macro that generates specialized decision trees to dispatch on string equality.
-
-**Why Use It:**
-- **Optimized Dispatch**: Efficient string-based dispatch
-- **Decision Trees**: Generates optimal decision trees
-- **Performance**: Faster than naive string comparison chains
-- **Compile-Time**: Optimization happens at compile time
-- **3-clause BSD**: Permissive licensing
-
-**Best For:** Applications with many string-based dispatch cases (parsers, command processors) where performance matters.
-
-**ocicl recipes:** [string-case](https://github.com/ocicl/string-case/blob/master/README.org)
-
-**ocicl registry names:** `string-case`
 
 ---

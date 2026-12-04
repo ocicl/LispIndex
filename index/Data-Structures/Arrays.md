@@ -1,6 +1,6 @@
 # Data-Structures: Arrays
 
-13 libraries
+12 libraries
 
 ---
 
@@ -65,6 +65,25 @@
 **ocicl recipes:** [array-utils](https://github.com/ocicl/array-utils/blob/master/README.org)
 
 **ocicl registry names:** `array-utils`
+
+---
+
+
+## aplesque
+
+**System Name:** `aplesque`
+
+**Purpose:** APL-inspired array manipulation functions for Common Lisp.
+
+**Why Use It:**
+- **Array-Oriented**: APL-style array operations and manipulations
+- **Concise Notation**: Compact expressions for complex array transformations
+- **Functional Style**: Compose array operations functionally
+- **High-Level Operations**: Reshape, transpose, reduce, and scan operations
+
+**Best For:** Array processing, numerical computing, data transformation, scientific computing.
+
+**Note:** Brings APL's array programming paradigm to Common Lisp.
 
 ---
 
@@ -186,29 +205,6 @@
 ---
 
 
-## vector
-
-**System Name:** `com.elbeno.vector`
-
-**Purpose:** A simple package to do 2D vector math.
-
-**Why Use It:**
-- **2D Vectors**: Two-dimensional vector operations
-- **Vector Math**: Addition, subtraction, scaling, dot product
-- **Game Development**: Useful for 2D games
-- **Graphics**: 2D graphics calculations
-- **Simple API**: Straightforward vector operations
-- **GPLv3 License**: Free software licensing
-
-**Best For:** 2D games, graphics applications, physics simulations requiring 2D vector mathematics.
-
-**ocicl recipes:** [vector](https://github.com/ocicl/vector/blob/master/README.org)
-
-**ocicl registry names:** `com.elbeno.vector`
-
----
-
-
 ## xarray
 
 **System Name:** `xarray`
@@ -229,19 +225,6 @@
 **ocicl recipes:** [xarray](https://github.com/ocicl/xarray/blob/master/README.org)
 
 **ocicl registry names:** `xarray`
-
----
-
-
-## champ-lite
-
-**System Name:** `champ-lite`
-
-**Purpose:** A lightweight implementation of CHAMP (Compressed Hash-Array Mapped Prefix-tree).
-
-**Upstream:** [Project source](https://gitlab.common-lisp.net/sburson/champ-lite)
-
-**ocicl recipes:** [champ-lite](https://github.com/ocicl/champ-lite/blob/master/README.org)
 
 ---
 

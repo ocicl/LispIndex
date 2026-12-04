@@ -1,6 +1,6 @@
 # Development: REPL
 
-17 libraries
+18 libraries
 
 ---
 
@@ -26,6 +26,29 @@
 **ocicl recipes:** [linedit](https://github.com/ocicl/linedit/blob/master/README.org)
 
 **ocicl registry names:** `linedit`
+
+---
+
+
+## livesupport
+
+**System Name:** `livesupport`
+
+**Purpose:** Livecoding helpers for Slime/Swank and SLY/Slynk.
+
+**Why Use It:**
+- **Live REPL**: update-repl-link keeps REPL live during loops
+- **Inspector**: peek function for quick inspection
+- **Continuable**: Macro for continue restart on errors
+- **Livecoding**: Designed for interactive development/demos
+
+**Best For:** Livecoding, game development, interactive demos, creative coding.
+
+**Note:** Call update-repl-link in main loop to handle REPL requests while code runs.
+
+**ocicl recipes:** [livesupport](https://github.com/ocicl/livesupport/blob/master/README.org)
+
+**ocicl registry names:** `livesupport`
 
 ---
 
@@ -132,7 +155,7 @@
 ---
 
 
-## lime-20240503-fe97b95
+## lime
 
 **System Name:** `lime`
 
@@ -151,30 +174,6 @@
 **ocicl recipes:** [lime](https://github.com/ocicl/lime/blob/master/README.org)
 
 **ocicl registry names:** `lime`
-
----
-
-
-## portal
-
-**System Name:** `portal`
-
-**Purpose:** Portable websockets.
-
-**Why Use It:**
-- **WebSocket Support**: Full WebSocket protocol implementation
-- **Portable**: Works across different CL implementations
-- **usocket-based**: Built on usocket-server for reliability
-- **Binary Support**: Handles both text and binary WebSocket frames
-- **Cryptography**: Uses ironclad for WebSocket handshake
-- **Base64 Encoding**: Includes cl-base64 for protocol encoding
-- **LLGPL License**: Liberal licensing
-
-**Best For:** Web applications requiring real-time bidirectional communication, live updates, chat applications, or any project needing WebSocket support.
-
-**ocicl recipes:** [portal](https://github.com/ocicl/portal/blob/master/README.org)
-
-**ocicl registry names:** `portal`
 
 ---
 
@@ -326,6 +325,21 @@
 **Upstream:** [Project source](https://github.com/Shookakko/slynk-client)
 
 **ocicl recipes:** [slynk-client](https://github.com/ocicl/slynk-client/blob/master/README.org)
+
+---
+
+
+## swank.live
+
+**System Name:** `swank.live`
+
+**Purpose:** Some helpers for swank in the area of live coding.
+
+**Upstream:** [Project source](https://github.com/cbaggers/swank.live)
+
+**ocicl recipes:** [swank.live](https://github.com/ocicl/swank.live/blob/master/README.org)
+
+**ocicl registry names:** `swank.live`
 
 ---
 

@@ -104,28 +104,6 @@
 ---
 
 
-## inkwell
-
-**System Name:** `inkwell`
-
-**Purpose:** Ink rendering library (moved to Codeberg).
-
-**Why Use It:**
-- **Ink Rendering**: Vector ink/drawing system
-- **Shinmera Library**: By Shinmera
-- **Moved to Codeberg**: No longer on GitHub
-
-**Best For:** Vector drawing, ink effects.
-
-**Note:** Repository moved to Codeberg in August 2025. Check Shinmera's projects page.
-
-**ocicl recipes:** [inkwell](https://github.com/ocicl/inkwell/blob/master/README.org)
-
-**ocicl registry names:** `inkwell`
-
----
-
-
 ## cl-resvg
 
 **System Name:** `org.shirakumo.fraf.resvg`
@@ -204,6 +182,19 @@
 **Upstream:** [Project source](https://github.com/roerd/cl-rsvg2)
 
 **ocicl recipes:** [cl-rsvg2](https://github.com/ocicl/cl-rsvg2/blob/master/README.org)
+
+---
+
+
+## gordon
+
+**System Name:** `gordon`
+
+**Purpose:** A common lisp library to create flash files programmatically.
+
+**Upstream:** [Project source](https://github.com/sgarciac/gordon)
+
+**ocicl recipes:** [gordon](https://github.com/ocicl/gordon/blob/main/README.org)
 
 ---
 

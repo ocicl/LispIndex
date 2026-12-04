@@ -1,6 +1,6 @@
 # Game-Dev: Examples
 
-9 libraries
+7 libraries
 
 ---
 
@@ -45,29 +45,6 @@
 **ocicl recipes:** [cl-tetris3d](https://github.com/ocicl/cl-tetris3d/blob/master/README.org)
 
 **ocicl registry names:** `cl-tetris3d`
-
----
-
-
-## snakes
-
-**System Name:** `snakes`
-
-**Purpose:** Python-style generators for Common Lisp.
-
-**Why Use It:**
-- **Generators**: Python-like generator functions
-- **Continuations**: CL-CONT for continuation support
-- **Lazy Evaluation**: Generate values on demand
-- **Itertools**: Python itertools-like utilities
-- **Iterate Integration**: Works with the Iterate macro
-- **Apache 2.0 License**: Permissive licensing
-
-**Best For:** Projects that benefit from Python-style generators for lazy evaluation and iteration patterns.
-
-**ocicl recipes:** [snakes](https://github.com/ocicl/snakes/blob/master/README.org)
-
-**ocicl registry names:** `snakes`
 
 ---
 
@@ -122,21 +99,6 @@
 **Upstream:** [Project source](https://github.com/nlamirault/climon)
 
 **ocicl recipes:** [climon](https://github.com/ocicl/climon/blob/master/README.org)
-
----
-
-
-## queen.lisp
-
-**System Name:** `queen`
-
-**Purpose:** Chess utilities for Common Lisp.
-
-**Upstream:** [Project source](https://github.com/mishoo/queen.lisp)
-
-**ocicl recipes:** [queen.lisp](https://github.com/ocicl/queen.lisp/blob/master/README.org)
-
-**ocicl registry names:** `queen`
 
 ---
 

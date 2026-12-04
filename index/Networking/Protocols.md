@@ -1,6 +1,6 @@
 # Networking: Protocols
 
-19 libraries
+20 libraries
 
 ---
 
@@ -96,53 +96,6 @@
 ---
 
 
-## cl-xmpp
-
-**System Name:** `cl-xmpp`
-
-**Purpose:** XMPP/Jabber protocol implementation for instant messaging.
-
-**Why Use It:**
-- **Full XMPP Support**: Complete implementation of XMPP RFCs
-- **Multiple Auth**: Plain, SASL, Digest-MD5 authentication mechanisms
-- **TLS Support**: Secure connections via cl-xmpp-tls
-- **Simple API**: Connect, authenticate, send messages, receive stanzas
-- **Handler System**: Define custom handlers for different message types
-
-**Best For:** Chat clients, instant messaging, XMPP bots, presence systems, real-time communication.
-
-**Note:** Supports standard XMPP servers and Google Talk. Handle method for custom message processing.
-
-**ocicl recipes:** [cl-xmpp](https://github.com/ocicl/cl-xmpp/blob/master/README.org)
-
-**ocicl registry names:** `cl-xmpp`
-
----
-
-
-## lichat-protocol-20250821-4863bc6
-
-**System Name:** `lichat-protocol`
-
-**Purpose:** The independent protocol part of Lichat.
-
-**Why Use It:**
-- **Chat Protocol**: Chat protocol implementation
-- **Wire Format**: Serialization and deserialization
-- **Typed Slots**: CLOS typed-slot-class
-- **Documented**: Documentation-utils integration
-
-**Best For:** Chat applications, network protocols, real-time communication.
-
-**Note:** Licensed under zlib. Author: Yukari Hafner (Shinmera). Version 1.5.
-
-**ocicl recipes:** [lichat-protocol](https://github.com/ocicl/lichat-protocol/blob/master/README.org)
-
-**ocicl registry names:** `lichat-protocol`
-
----
-
-
 ## nbd
 
 **System Name:** `nbd`
@@ -161,6 +114,30 @@
 **ocicl recipes:** [nbd](https://github.com/ocicl/nbd/blob/master/README.org)
 
 **ocicl registry names:** `nbd`
+
+---
+
+
+## trivial-ldap
+
+**System Name:** `trivial-ldap`
+
+**Purpose:** TRIVIAL-LDAP is a one file, all Common Lisp client implementation of parts of RFC 2261.
+
+**Why Use It:**
+- **LDAP Client**: LDAP directory access
+- **RFC 2261**: LDAP protocol implementation
+- **Pure Lisp**: All Common Lisp
+- **SSL Support**: Secure LDAP
+- **Usocket**: Network support
+- **Yacc**: Protocol parsing
+- **Clarified Artistic**: Open source license
+
+**Best For:** Applications needing to query or update LDAP directories for authentication or data access.
+
+**ocicl recipes:** [trivial-ldap](https://github.com/ocicl/trivial-ldap/blob/master/README.org)
+
+**ocicl registry names:** `trivial-ldap`
 
 ---
 
@@ -208,19 +185,6 @@
 ---
 
 
-## climc
-
-**System Name:** `climc`
-
-**Purpose:** A Common Lisp Instant Messaging Client.
-
-**Upstream:** [Project source](https://github.com/nlamirault/climc)
-
-**ocicl recipes:** [climc](https://github.com/ocicl/climc/blob/master/README.org)
-
----
-
-
 ## org-davep-dict
 
 **System Name:** `org-davep-dict`
@@ -230,6 +194,19 @@
 **Upstream:** [Project source](https://github.com/davep/org-davep-dict)
 
 **ocicl recipes:** [org-davep-dict](https://github.com/ocicl/org-davep-dict/blob/master/README.org)
+
+---
+
+
+## org-davep-dictrepl
+
+**System Name:** `org-davep-dictrepl`
+
+**Purpose:** RFC2229 client REPL for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/davep/org-davep-dictrepl)
+
+**ocicl recipes:** [org-davep-dictrepl](https://github.com/ocicl/org-davep-dictrepl/blob/master/README.org)
 
 ---
 
@@ -249,6 +226,21 @@
 ---
 
 
+## phos
+
+**System Name:** `phos`
+
+**Purpose:** Gemini client library and experimental GUI.
+
+**Upstream:** [Project source](https://github.com/omar-polo/phos)
+
+**ocicl recipes:** [phos](https://github.com/ocicl/phos/blob/master/README.org)
+
+**ocicl registry names:** `phos`
+
+---
+
+
 ## plokami
 
 **System Name:** `plokami`
@@ -258,6 +250,21 @@
 **Upstream:** [Project source](https://github.com/atomontage/plokami)
 
 **ocicl recipes:** [plokami](https://github.com/ocicl/plokami/blob/master/README.org)
+
+---
+
+
+## purgatory
+
+**System Name:** `purgatory`
+
+**Purpose:** A client implementation of the 9P file protocol.
+
+**Upstream:** [Project source](https://notabug.org/cage/purgatory)
+
+**ocicl recipes:** [purgatory](https://github.com/ocicl/purgatory/blob/master/README.org)
+
+**ocicl registry names:** `purgatory`
 
 ---
 

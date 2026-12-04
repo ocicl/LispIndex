@@ -1,8 +1,78 @@
 # Development: Debugging
 
-11 libraries
+15 libraries
 
 ---
+
+## dissect
+
+**System Name:** `dissect`
+
+**Purpose:** Stack trace capture and pretty-printing library.
+
+**Why Use It:**
+- **Stack Traces**: Capture and manipulate stack traces
+- **Pretty Printing**: Format stack traces nicely
+- **Portable**: Works across implementations
+- **Debugging**: Essential debugging tool
+
+**Best For:** Error handling and debugging.
+
+**Note:** Repository moved to Codeberg.
+
+**ocicl recipes:** [dissect](https://github.com/ocicl/dissect/blob/master/README.org)
+
+**ocicl registry names:** `dissect`
+
+---
+
+
+## trivial-backtrace
+
+**System Name:** `trivial-backtrace`
+
+**Purpose:** Portable simple API for backtraces.
+
+**Why Use It:**
+- **Portable Backtraces**: Unified API across implementations
+- **Simple**: Easy-to-use interface
+- **Debugging**: Essential for error reporting
+
+**Best For:** Portable backtrace capture and printing.
+
+**Note:** Unmaintained but still useful.
+
+**ocicl recipes:** [trivial-backtrace](https://github.com/ocicl/trivial-backtrace/blob/master/README.org)
+
+**ocicl registry names:** `trivial-backtrace`
+
+---
+
+
+## firephp
+
+**System Name:** `firephp`
+
+**Purpose:** FirePHP protocol implementation for debugging from Common Lisp.
+
+**Why Use It:**
+- **Browser Debugging**: Send debug messages to browser console
+- **Dump & Log**: Support for dump and log message types
+- **Hunchentoot Support**: Works with Hunchentoot (extensible to others)
+- **Chrome Extension**: Works with FirePHP4Chrome extension
+- **Simple API**: `send-message`, `fb`, `descr` functions
+- **Type Support**: Log, info, warn message types
+
+**Best For:** Web application debugging, remote debugging, development.
+
+**Note:** Works with Chrome (FirePHP4Chrome). Does not work with Firefox FirePHP plugin.
+
+**ocicl recipes:** [firephp](https://github.com/ocicl/firephp/blob/master/README.org)
+
+**ocicl registry names:** `firephp`
+
+---
+
 
 ## trivial-custom-debugger
 
@@ -98,6 +168,53 @@
 ---
 
 
+## cl-tasukete
+
+**System Name:** `cl-tasukete`
+
+**Purpose:** Error reporting helper that posts backtraces to GitHub Gist.
+
+**Why Use It:**
+- **Automatic Gists**: Posts error backtraces to GitHub Gist
+- **Error Reporting**: Simplifies bug reporting from users
+- **Dissect Integration**: Uses dissect for backtraces
+- **JSON Output**: Formats errors as JSON
+- **Timestamping**: Includes local-time for error timestamps
+
+**Best For:** User bug reporting, production error tracking, support tools, debugging aids.
+
+**Note:** MIT License. Makes it easy for users to share error reports via Gist links.
+
+**ocicl recipes:** [cl-tasukete](https://github.com/ocicl/cl-tasukete/blob/master/README.org)
+
+**ocicl registry names:** `cl-tasukete`
+
+---
+
+
+## delta-debug
+
+**System Name:** `delta-debug`
+
+**Purpose:** Implementation of delta debugging algorithm.
+
+**Why Use It:**
+- **Automatic Minimization**: Minimize failing test cases automatically
+- **Delta Debugging**: Classic algorithm for test case reduction
+- **Command-Line Tool**: Includes executable delta utility
+- **Shell Integration**: Works with external test scripts
+
+**Best For:** Bug minimization, test case reduction, debugging, automated testing.
+
+**Note:** Public domain. By Eric Schulte. Implements Zeller's delta debugging.
+
+**ocicl recipes:** [delta-debug](https://github.com/ocicl/delta-debug/blob/master/README.org)
+
+**ocicl registry names:** `delta-debug`
+
+---
+
+
 ## html-inspector-views
 
 **System Name:** `html-inspector-views`
@@ -139,27 +256,6 @@
 **ocicl recipes:** [ndebug](https://github.com/ocicl/ndebug/blob/master/README.org)
 
 **ocicl registry names:** `ndebug`
-
----
-
-
-## noisy
-
-**System Name:** `noisy`
-
-**Purpose:** Perlin noise for arbitrary numbers of dimensions.
-
-**Why Use It:**
-- **Perlin Noise**: Generate Perlin noise
-- **Multi-Dimensional**: Support arbitrary dimensions
-- **Random State**: Uses random-state for seeding
-- **Procedural Generation**: Terrain, textures, patterns
-
-**Best For:** Games, procedural generation, and graphics applications needing multi-dimensional Perlin noise.
-
-**ocicl recipes:** [noisy](https://github.com/ocicl/noisy/blob/master/README.org)
-
-**ocicl registry names:** `noisy`
 
 ---
 

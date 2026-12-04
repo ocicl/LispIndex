@@ -1,6 +1,6 @@
 # System: Introspection
 
-10 libraries
+9 libraries
 
 ---
 
@@ -113,29 +113,6 @@
 **ocicl recipes:** [machine-measurements](https://github.com/ocicl/machine-measurements/blob/master/README.org)
 
 **ocicl registry names:** `machine-measurements`
-
----
-
-
-## trivial-arguments
-
-**System Name:** `trivial-arguments`
-
-**Purpose:** A simple library to retrieve the lambda-list of a function.
-
-**Why Use It:**
-- **Introspection**: Function lambda-list inspection
-- **Portable**: Cross-implementation support
-- **SBCL Support**: Uses sb-introspect
-- **Reflection**: Runtime function analysis
-- **Zlib License**: Very permissive
-- **Simple API**: Single main function
-
-**Best For:** Development tools, debuggers, or documentation generators needing to inspect function signatures.
-
-**ocicl recipes:** [trivial-arguments](https://github.com/ocicl/trivial-arguments/blob/master/README.org)
-
-**ocicl registry names:** `trivial-arguments`
 
 ---
 

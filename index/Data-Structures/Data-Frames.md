@@ -1,6 +1,6 @@
 # Data-Structures: Data-Frames
 
-7 libraries
+8 libraries
 
 ---
 
@@ -100,6 +100,21 @@
 **Upstream:** [Project source](https://github.com/Lisp-Stat/ls-server)
 
 **ocicl recipes:** [ls-server](https://github.com/ocicl/ls-server/blob/main/README.org)
+
+---
+
+
+## teddy
+
+**System Name:** `teddy`
+
+**Purpose:** A data framework for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/40ants/teddy)
+
+**ocicl recipes:** [teddy](https://github.com/ocicl/teddy/blob/master/README.org)
+
+**ocicl registry names:** `teddy`
 
 ---
 

@@ -1,8 +1,58 @@
 # Security: Authentication
 
-8 libraries
+12 libraries
 
 ---
+
+## cerberus
+
+**System Name:** `cerberus`
+
+**Purpose:** Kerberos (version 5) authentication implementation in Common Lisp.
+
+**Why Use It:**
+- **Kerberos V5**: Full Kerberos v5 protocol implementation
+- **Active Directory**: Tested against Windows KDC/Active Directory
+- **Portable**: Works across Lisp implementations and operating systems
+- **Pure Lisp**: No external Kerberos library dependencies
+- **Client and Server**: Both client authentication and server validation
+- **GSS Support**: Wrap AP-REQ messages with KRB5 OID for GSS
+
+**Best For:** Enterprise applications requiring Kerberos authentication, especially in Windows/AD environments.
+
+**ocicl recipes:** [cerberus](https://github.com/ocicl/cerberus/blob/master/README.org)
+
+**ocicl registry names:** `cerberus`
+
+---
+
+
+## glass
+
+**System Name:** `glass`
+
+**Purpose:** General Lisp Authentication Security Services - GSS-compatible API for Kerberos, NTLM, SPNEGO.
+
+**Why Use It:**
+- **GSS API**: Generalized security service API
+- **Kerberos**: Full Kerberos support via cerberus library
+- **NTLM**: Legacy Microsoft authentication
+- **SPNEGO**: Negotiate protocol (wrapper for NTLM/Kerberos)
+- **Generic Functions**: Portable authentication interface
+- **Mutual Authentication**: Client/server authentication
+- **Message Protection**: get-mic/verify-mic for integrity, wrap/unwrap for encryption
+- **MIT Licensed**: Open source
+
+**Best For:** Enterprise authentication, Kerberos integration, Windows interop.
+
+**Note:** Created by Frank James. Works with cerberus, ntlm, and spnego libraries.
+
+**ocicl recipes:** [glass](https://github.com/ocicl/glass/blob/master/README.org)
+
+**ocicl registry names:** `glass`
+
+---
+
 
 ## cl-gss
 
@@ -23,6 +73,55 @@
 **ocicl recipes:** [cl-gss](https://github.com/ocicl/cl-gss/blob/master/README.org)
 
 **ocicl registry names:** `cl-gss`
+
+---
+
+
+## cl-one-time-passwords
+
+**System Name:** `cl-one-time-passwords`
+
+**Purpose:** Implementation of HOTP and TOTP one-time password algorithms (RFC 4226, RFC 6238).
+
+**Why Use It:**
+- **HOTP Support**: HMAC-based one-time passwords
+- **TOTP Support**: Time-based one-time passwords
+- **Two-Factor Auth**: Compatible with Google Authenticator and similar apps
+- **QR Code Integration**: Easy secret sharing via QR codes
+- **RFC Compliant**: Full implementation of RFC 4226 and RFC 6238
+- **Configurable**: Adjustable digits, time steps, HMAC modes
+
+**Best For:** Two-factor authentication, secure login systems, API authentication.
+
+**Note:** Standard open source license. Production use requires thorough testing.
+
+**ocicl recipes:** [cl-one-time-passwords](https://github.com/ocicl/cl-one-time-passwords/blob/master/README.org)
+
+**ocicl registry names:** `cl-one-time-passwords`
+
+---
+
+
+## cl-sasl
+
+**System Name:** `cl-sasl`
+
+**Purpose:** SASL (Simple Authentication and Security Layer) client library per RFC 2222.
+
+**Why Use It:**
+- **Multiple Mechanisms**: PLAIN, DIGEST-MD5, ANONYMOUS support
+- **Mechanism Selection**: Choose best mechanism from server list
+- **Security Options**: Control cleartext and anonymous authentication
+- **Ironclad Integration**: Uses Ironclad for cryptography
+- **Standard API**: Common initargs for authentication
+
+**Best For:** Email clients, XMPP clients, authentication protocols, network services.
+
+**Note:** Depends on Ironclad. Supports standard SASL mechanisms for client authentication.
+
+**ocicl recipes:** [cl-sasl](https://github.com/ocicl/cl-sasl/blob/master/README.org)
+
+**ocicl registry names:** `cl-sasl`
 
 ---
 
@@ -92,6 +191,19 @@
 ---
 
 
+## cl-scram
+
+**System Name:** `cl-scram`
+
+**Purpose:** Implements SCRAM-SHA-1 authentication in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/mprelude/cl-scram)
+
+**ocicl recipes:** [cl-scram](https://github.com/ocicl/cl-scram/blob/master/README.org)
+
+---
+
+
 ## reblocks-auth
 
 **System Name:** `reblocks-auth`
@@ -116,18 +228,5 @@
 **Upstream:** [Project source](https://codeberg.org/shinmera/system-auth)
 
 **ocicl recipes:** [system-auth](https://github.com/ocicl/system-auth/blob/main/README.org)
-
----
-
-
-## zacl
-
-**System Names:** `zacl`, `zacl-aserve`
-
-**Purpose:** ACL-like layer for AllegroServe porting.
-
-**Upstream:** [Project source](https://gitlab.common-lisp.net/dcooper/zacl)
-
-**ocicl recipes:** [zacl](https://github.com/ocicl/zacl/blob/master/README.org)
 
 ---

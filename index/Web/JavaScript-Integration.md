@@ -1,8 +1,94 @@
 # Web: JavaScript-Integration
 
-5 libraries
+14 libraries
 
 ---
+
+## cl-uglify-js
+
+**System Name:** `cl-uglify-js`
+
+**Purpose:** JavaScript compressor and beautifier for minifying JS code.
+
+**Why Use It:**
+- **Fast Compression**: Faster than YUI Compressor and Google Closure
+- **Variable Mangling**: Reduces variable names to single letters
+- **Dead Code Removal**: Eliminates unreachable code
+- **Safe Minification**: Preserves code semantics
+
+**Best For:** JavaScript minification, web asset optimization, build systems.
+
+**Note:** Common Lisp version of UglifyJS. Works with parse-js library.
+
+**ocicl recipes:** [cl-uglify-js](https://github.com/ocicl/cl-uglify-js/blob/master/README.org)
+
+**ocicl registry names:** `cl-uglify-js`
+
+---
+
+
+## cl-source-map
+
+**System Name:** `cl-source-map`
+
+**Purpose:** JavaScript source map generator for Common Lisp.
+
+**Why Use It:**
+- **Source Map Generation**: Create source maps for transpiled JavaScript code
+- **Base64 VLQ Encoding**: Implements efficient Base64 VLQ encoding for mappings
+- **JSON Output**: Generates standard source map JSON format
+- **Debugging Support**: Enables debugging of generated JavaScript in browser dev tools
+
+**Best For:** JavaScript transpilers, code generators, debugging tools, build systems.
+
+**Note:** Useful for any CL project that generates JavaScript and needs browser debugging support.
+
+**ocicl recipes:** [cl-source-map](https://github.com/ocicl/cl-source-map/blob/master/README.org)
+
+**ocicl registry names:** `cl-source-map`
+
+---
+
+
+## ht-simple-ajax
+
+**System Name:** `ht-simple-ajax`
+
+**Purpose:** Simple AJAX support for Hunchentoot web server.
+
+**Why Use It:**
+- **Hunchentoot Integration**: Seamless AJAX handling for Hunchentoot applications
+- **Minimal Setup**: Simple API for AJAX endpoints
+- **Client-Server Communication**: Easy asynchronous communication between browser and server
+- **Lightweight**: Single-file implementation with no heavy dependencies
+
+**Best For:** Hunchentoot AJAX applications, dynamic web pages, client-server communication.
+
+**Note:** BSD-style license.
+
+**ocicl recipes:** [ht-simple-ajax](https://github.com/ocicl/ht-simple-ajax/blob/master/README.org)
+
+**ocicl registry names:** `ht-simple-ajax`
+
+---
+
+
+## paren6
+
+**System Name:** `paren6`
+
+**Purpose:** ES6 macros for Parenscript.
+
+**Upstream:** [Project source](https://github.com/BnMcGn/paren6)
+
+**ocicl recipes:** [paren6](https://github.com/ocicl/paren6/blob/master/README.org)
+
+**Additional ASDF systems:** `paren6`
+
+**ocicl registry names:** `paren6`
+
+---
+
 
 ## intercom
 
@@ -67,6 +153,36 @@
 ---
 
 
+## paren-jquery
+
+**System Name:** `paren-jquery`
+
+**Purpose:** Parenscript macros for jQuery.
+
+**Upstream:** [Project source](https://github.com/Junker/paren-jquery/archive/refs/tags/0.2.3.tar.gz)
+
+**ocicl recipes:** [paren-jquery](https://github.com/ocicl/paren-jquery/blob/master/README.org)
+
+**ocicl registry names:** `paren-jquery`
+
+---
+
+
+## paren-util
+
+**System Name:** `paren-util`
+
+**Purpose:** Utility library for Parenscript.
+
+**Upstream:** [Project source](https://github.com/gonzojive/paren-util)
+
+**ocicl recipes:** [paren-util](https://github.com/ocicl/paren-util/blob/master/README.org)
+
+**ocicl registry names:** `paren-util`
+
+---
+
+
 ## reblocks-parenscript
 
 **System Name:** `reblocks-parenscript`
@@ -82,6 +198,36 @@
 ---
 
 
+## SmackJack
+
+**System Name:** `smackjack`
+
+**Purpose:** An AJAX library using Parenscript for client code and Hunchentoot for HTTP.
+
+**Upstream:** [Project source](https://github.com/aarvid/SmackJack)
+
+**ocicl recipes:** [SmackJack](https://github.com/ocicl/SmackJack/blob/master/README.org)
+
+**ocicl registry names:** `smackjack`
+
+---
+
+
+## water
+
+**System Name:** `water`
+
+**Purpose:** An ES6-compatible class definition for ParenScript.
+
+**Upstream:** [Project source](https://github.com/handicraftsman/water)
+
+**ocicl recipes:** [water](https://github.com/ocicl/water/blob/master/README.org)
+
+**ocicl registry names:** `water`
+
+---
+
+
 ## weblocks-prototype-js
 
 **System Name:** `weblocks-prototype-js`
@@ -91,5 +237,18 @@
 **Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-prototype-js)
 
 **ocicl recipes:** [weblocks-prototype-js](https://github.com/ocicl/weblocks-prototype-js/blob/master/README.org)
+
+---
+
+
+## wuwei
+
+**System Name:** `wuwei`
+
+**Purpose:** WuWei -- effortless Ajax web UIs from Common Lisp.
+
+**Upstream:** [Project source](https://github.com/mtravers/wuwei)
+
+**ocicl recipes:** [wuwei](https://github.com/ocicl/wuwei/blob/master/README.org)
 
 ---

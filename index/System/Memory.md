@@ -1,6 +1,6 @@
 # System: Memory
 
-6 libraries
+7 libraries
 
 ---
 
@@ -94,6 +94,30 @@
 **ocicl recipes:** [mmap](https://github.com/ocicl/mmap/blob/master/README.org)
 
 **ocicl registry names:** `mmap`
+
+---
+
+
+## pounds
+
+**System Name:** `pounds`
+
+**Purpose:** Provides portable file mappings and related utilities.
+
+**Why Use It:**
+- **Memory Mapping**: Portable file memory mapping across platforms
+- **Database Support**: Includes simple database utilities
+- **Logging**: Built-in logging facilities
+- **Binary Streams**: Gray streams support for custom I/O
+- **Cross-Platform**: CFFI-based for portability
+- **Thread-Safe**: Uses bordeaux-threads for concurrent access
+- **MIT License**: Permissive licensing
+
+**Best For:** Applications requiring memory-mapped files, building custom databases, or projects needing portable low-level file I/O.
+
+**ocicl recipes:** [pounds](https://github.com/ocicl/pounds/blob/master/README.org)
+
+**ocicl registry names:** `pounds`
 
 ---
 
