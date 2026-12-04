@@ -22,6 +22,12 @@
 
 **Note:** One of the fundamental libraries in the CL ecosystem for encoding handling.
 
+**ocicl recipes:** [babel](https://github.com/ocicl/babel/blob/main/README.org)
+
+**Additional ASDF systems:** `babel-streams`
+
+**ocicl registry names:** `babel`, `babel-streams`
+
 ---
 
 
@@ -39,6 +45,10 @@
 
 **Best For:** Applications needing simple Base64 encoding/decoding, particularly for text data.
 
+**ocicl recipes:** [base64](https://github.com/ocicl/base64/blob/master/README.org)
+
+**ocicl registry names:** `base64`
+
 ---
 
 
@@ -55,6 +65,10 @@
 - **API Documentation**: Good API docs available
 
 **Best For:** Email applications and MIME encoding.
+
+**ocicl recipes:** [cl-qprint](https://github.com/ocicl/cl-qprint/blob/master/README.org)
+
+**ocicl registry names:** `cl-qprint`
 
 ---
 
@@ -76,6 +90,10 @@
 
 **Note:** For when you don't need Babel's full power.
 
+**ocicl recipes:** [trivial-utf-8](https://github.com/ocicl/trivial-utf-8/blob/master/README.org)
+
+**ocicl registry names:** `trivial-utf-8`
+
 ---
 
 
@@ -95,6 +113,10 @@
 **Best For:** Base64 encoding/decoding.
 
 **Note:** Essential for binary-to-text encoding.
+
+**ocicl recipes:** [cl-base64](https://github.com/ocicl/cl-base64/blob/main/README.org)
+
+**ocicl registry names:** `cl-base64`
 
 ---
 
@@ -116,6 +138,10 @@
 
 **Note:** MIT License. Effective for texts with repeated Unicode ranges.
 
+**ocicl recipes:** [cl-scsu](https://github.com/ocicl/cl-scsu/blob/master/README.org)
+
+**ocicl registry names:** `cl-scsu`
+
 ---
 
 
@@ -134,6 +160,10 @@
 
 **Note:** SBCL only. Limited documentation, consult source code.
 
+**ocicl recipes:** [clonsigna](https://github.com/ocicl/clonsigna/blob/master/README.org)
+
+**ocicl registry names:** `clonsigna`
+
 ---
 
 
@@ -151,6 +181,10 @@
 **Best For:** Email processing, MIME handling, email clients, mail servers.
 
 **Note:** Originally by Christian Haselbach. API documentation available.
+
+**ocicl recipes:** [cl-rfc2047](https://github.com/ocicl/cl-rfc2047/blob/master/README.org)
+
+**ocicl registry names:** `cl-rfc2047`
 
 ---
 
@@ -173,6 +207,10 @@
 
 **Note:** Licensed under MIT. Author: Shinichi Tanaka. DFA-based encoding detection.
 
+**ocicl recipes:** [inquisitor](https://github.com/ocicl/inquisitor/blob/master/README.org)
+
+**ocicl registry names:** `inquisitor`
+
 ---
 
 
@@ -191,6 +229,10 @@
 - **Public Domain**: CC0 1.0 Public Domain license
 
 **Best For:** Interfacing with Progress OpenEdge databases or systems requiring ENCODE() hash compatibility.
+
+**ocicl recipes:** [oe-encode](https://github.com/ocicl/oe-encode/blob/master/README.org)
+
+**ocicl registry names:** `oe-encode`
 
 ---
 
@@ -212,6 +254,10 @@
 
 **Best For:** Web applications, email systems, data encoding/decoding, or any project requiring fast base64 operations.
 
+**ocicl recipes:** [qbase64](https://github.com/ocicl/qbase64/blob/master/README.org)
+
+**ocicl registry names:** `qbase64`
+
 ---
 
 
@@ -229,6 +275,10 @@
 - **Mature Library**: Part of the S-* family of libraries
 
 **Best For:** Applications requiring Base64 encoding/decoding for data transmission, storage, or API communication.
+
+**ocicl recipes:** [s-base64](https://github.com/ocicl/s-base64/blob/master/README.org)
+
+**ocicl registry names:** `s-base64`
 
 ---
 
@@ -249,5 +299,3 @@
 **Best For:** Applications requiring basic UTF-8 text handling without heavyweight dependencies.
 
 ---
-
-

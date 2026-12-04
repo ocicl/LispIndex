@@ -20,6 +20,10 @@
 
 **Note:** AGPL licensed.
 
+**ocicl recipes:** [cl-mock](https://github.com/ocicl/cl-mock/blob/master/README.org)
+
+**ocicl registry names:** `cl-mock`
+
 ---
 
 
@@ -41,6 +45,10 @@
 
 **Note:** Formerly cl-mock. Useful for isolating units under test.
 
+**ocicl recipes:** [mockingbird](https://github.com/ocicl/mockingbird/blob/master/README.org)
+
+**ocicl registry names:** `mockingbird`
+
 ---
 
 
@@ -61,6 +69,10 @@
 
 **Note:** Cannot mock functions in locked packages. Compiler may inline function calls, bypassing mocks.
 
+**ocicl recipes:** [bytecurry.mocks](https://github.com/ocicl/bytecurry.mocks/blob/master/README.org)
+
+**ocicl registry names:** `bytecurry.mocks`
+
 ---
 
 
@@ -80,6 +92,8 @@
 
 **Note:** Performance overhead via generic functions. See example.lisp for usage.
 
+**ocicl recipes:** [de-mock-racy](https://github.com/ocicl/de-mock-racy/blob/master/README.org)
+
+**ocicl registry names:** `de-mock-racy`
+
 ---
-
-

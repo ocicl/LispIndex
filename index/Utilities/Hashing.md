@@ -1,6 +1,6 @@
 # Utilities: Hashing
 
-2 libraries
+3 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Hash tables, checksums, data fingerprinting (non-security), bloom filters.
 
 **Note:** MurmurHash3 implementation. Perfect seed finding usually fast but not guaranteed.
+
+**ocicl recipes:** [cl-murmurhash](https://github.com/ocicl/cl-murmurhash/blob/master/README.org)
+
+**ocicl registry names:** `cl-murmurhash`
 
 ---
 
@@ -41,6 +45,23 @@
 
 **Note:** MIT license. Identical algorithm to Google's open source C++ implementation. Depends on nibbles and swap-bytes. SBCL-specific optimizations with sb-rotate-byte.
 
+**ocicl recipes:** [city-hash](https://github.com/ocicl/city-hash/blob/master/README.org)
+
+**ocicl registry names:** `city-hash`
+
 ---
 
 
+## sip-hash
+
+**System Name:** `sip-hash`
+
+**Purpose:** Common Lisp implementation of the SipHash family of cryptographically secure hash functions.
+
+**Upstream:** [Project source](https://github.com/brown/sip-hash)
+
+**ocicl recipes:** [sip-hash](https://github.com/ocicl/sip-hash/blob/master/README.org)
+
+**ocicl registry names:** `sip-hash`
+
+---

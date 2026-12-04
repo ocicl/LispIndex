@@ -19,6 +19,10 @@
 
 **Note:** MIT license. Includes web-chat interface. Requires completions library.
 
+**ocicl recipes:** [cl-chat](https://github.com/ocicl/cl-chat/blob/master/README.org)
+
+**Additional ASDF systems:** `web-chat`
+
+**ocicl registry names:** `chat`, `web-chat`
+
 ---
-
-

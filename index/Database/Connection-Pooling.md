@@ -1,6 +1,6 @@
 # Database: Connection-Pooling
 
-2 libraries
+3 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 **Best For:** Web applications, high-throughput database access, and services requiring connection management.
 
 **Note:** LLGPL license. Version 0.1. By tamura shingo. Wrapper for dbi-cp.
+
+**ocicl recipes:** [cl-dbi-connection-pool](https://github.com/ocicl/cl-dbi-connection-pool/blob/master/README.org)
+
+**ocicl registry names:** `cl-dbi-connection-pool`
 
 ---
 
@@ -38,6 +42,23 @@
 
 **Note:** Snapshot branch separate from main CLSQL. MIT License.
 
+**ocicl recipes:** [clsql-fluid](https://github.com/ocicl/clsql-fluid/blob/master/README.org)
+
+**ocicl registry names:** `clsql-fluid`
+
 ---
 
 
+## trivial-pooled-database
+
+**System Name:** `trivial-pooled-database`
+
+**Purpose:** A Common Lisp library that provides a multi-threaded DB connection pool.
+
+**Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-pooled-database)
+
+**ocicl recipes:** [trivial-pooled-database](https://github.com/ocicl/trivial-pooled-database/blob/master/README.org)
+
+**ocicl registry names:** `trivial-pooled-database`
+
+---

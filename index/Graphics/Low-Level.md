@@ -20,6 +20,10 @@
 
 **Note:** Developed for ulubis Wayland compositor. Linux only.
 
+**ocicl recipes:** [cl-drm](https://github.com/ocicl/cl-drm/blob/master/README.org)
+
+**ocicl registry names:** `cl-drm`
+
 ---
 
 
@@ -39,6 +43,8 @@
 
 **Note:** Developed for ulubis Wayland compositor. Linux only.
 
+**ocicl recipes:** [cl-gbm](https://github.com/ocicl/cl-gbm/blob/master/README.org)
+
+**ocicl registry names:** `cl-gbm`
+
 ---
-
-

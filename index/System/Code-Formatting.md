@@ -19,6 +19,10 @@
 
 **Best For:** Code formatting and maintaining consistent style in projects.
 
+**ocicl recipes:** [cl-indentify](https://github.com/ocicl/cl-indentify/blob/master/README.org)
+
+**ocicl registry names:** `cl-indentify`
+
 ---
 
 
@@ -37,6 +41,8 @@
 
 **Best For:** Library authors wanting to provide proper indentation hints for their macros in SLIME/Emacs.
 
+**ocicl recipes:** [trivial-indent](https://github.com/ocicl/trivial-indent/blob/main/README.org)
+
+**ocicl registry names:** `trivial-indent`
+
 ---
-
-

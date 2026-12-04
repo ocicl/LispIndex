@@ -1,6 +1,6 @@
 # Development: Code-Analysis
 
-3 libraries
+8 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** MIT License. Requires MOSS user ID from Stanford.
 
+**ocicl recipes:** [cl-moss](https://github.com/ocicl/cl-moss/blob/master/README.org)
+
+**ocicl registry names:** `cl-moss`
+
 ---
 
 
@@ -40,7 +44,42 @@
 
 **Note:** Licensed under MIT. Author: Chris Riesbeck. Maintainer: CHIBA Masaomi. Version 1.1.
 
+**ocicl recipes:** [lisp-critic](https://github.com/ocicl/lisp-critic/blob/master/README.org)
+
+**ocicl registry names:** `lisp-critic`
+
 ---
+
+
+## clgrep
+
+**System Name:** `clgrep`
+
+**Purpose:** Semantic grep for Common Lisp codebases.
+
+**Upstream:** [Project source](https://github.com/masatoi/clgrep)
+
+**ocicl recipes:** [clgrep](https://github.com/ocicl/clgrep/blob/master/README.org)
+
+**ocicl registry names:** `clgrep`
+
+---
+
+
+## pro-lisp-critic
+
+**System Name:** `pro-lisp-critic`
+
+**Purpose:** Source analysis for Common Lisp programming style.
+
+**Upstream:** [Project source](https://github.com/gpcz/pro-lisp-critic)
+
+**ocicl recipes:** [pro-lisp-critic](https://github.com/ocicl/pro-lisp-critic/blob/master/README.org)
+
+**ocicl registry names:** `pro-lisp-critic`
+
+---
+
 
 ## rewrite-cl
 
@@ -60,5 +99,53 @@
 
 **Note:** MIT license. Inspired by Clojure's rewrite-clj. Dependencies: cl-ppcre, alexandria.
 
+**ocicl recipes:** [rewrite-cl](https://github.com/ocicl/rewrite-cl/blob/master/README.org)
+
+**ocicl registry names:** `rewrite-cl`
+
 ---
 
+
+## sblint
+
+**System Name:** `sblint`
+
+**Purpose:** A linter for Common Lisp source code using SBCL.
+
+**Upstream:** [Project source](https://github.com/cxxxr/sblint)
+
+**ocicl recipes:** [sblint](https://github.com/ocicl/sblint/blob/master/README.org)
+
+**ocicl registry names:** `sblint`
+
+---
+
+
+## sel
+
+**System Name:** `software-evolution-library`
+
+**Purpose:** Programmatic modification and evaluation of software.
+
+**Upstream:** [Project source](https://github.com/GrammaTech/sel)
+
+**ocicl recipes:** [sel](https://github.com/ocicl/sel/blob/master/README.org)
+
+**ocicl registry names:** `software-evolution-library`
+
+---
+
+
+## skiptrace
+
+**System Name:** `skiptrace`
+
+**Purpose:** Audits Common Lisp reader conditionals and ASDF `:if-feature` expressions, reporting impossible chains and typo-like feature names without loading or reading the audited system.
+
+**Upstream:** [Project source](https://github.com/Michael-A-Kuykendall/skiptrace)
+
+**ocicl recipes:** [skiptrace](https://github.com/ocicl/skiptrace/blob/main/README.org)
+
+**ocicl registry names:** `skiptrace`
+
+---

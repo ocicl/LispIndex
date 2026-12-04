@@ -1,6 +1,6 @@
 # Testing: Coverage
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,23 @@
 
 **Note:** MIT licensed. Described in MERL technical report TR91-04. Classic Lisp testing tool.
 
+**ocicl recipes:** [cover](https://github.com/ocicl/cover/blob/master/README.org)
+
+**ocicl registry names:** `cover`
+
 ---
 
 
+## trivial-coverage
+
+**System Name:** `trivial-coverage`
+
+**Purpose:** A simple Common Lisp library to print out the code coverage collected. Supports SBCL and CCL.
+
+**Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-coverage)
+
+**ocicl recipes:** [trivial-coverage](https://github.com/ocicl/trivial-coverage/blob/master/README.org)
+
+**ocicl registry names:** `trivial-coverage`
+
+---

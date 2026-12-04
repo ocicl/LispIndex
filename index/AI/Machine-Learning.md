@@ -19,6 +19,12 @@
 
 **Best For:** Machine learning and data science projects in Common Lisp.
 
+**ocicl recipes:** [clml](https://github.com/ocicl/clml/blob/master/README.org)
+
+**Additional ASDF systems:** `fork-future`, `future`, `clml.association-rule`, `clml.blas`, `f2cl-lib`, `clml.classifiers`, `clml.clustering`, `clml.data`, `clml.data.r-datasets`, `clml.decision-tree`, `clml.graph`, `clml.hjs`, `clml.lapack`, `clml.nearest-search`, `clml.nonparametric`, `clml.numeric`, `clml.pca`, `clml.som`, `clml.statistics`, `clml.statistics.rand`, `clml.svm`, `clml.text`, `clml.time-series`, `clml.utility`
+
+**ocicl registry names:** `clml`, `clml.association-rule`, `clml.blas`, `clml.classifiers`, `clml.clustering`, `clml.data`, `clml.data.r-datasets`, `clml.decision-tree`, `clml.graph`, `clml.hjs`, `clml.lapack`, `clml.nearest-search`, `clml.nonparametric`, `clml.numeric`, `clml.pca`, `clml.som`, `clml.statistics`, `clml.statistics.rand`, `clml.svm`, `clml.text`, `clml.time-series`, `clml.utility`, `f2cl-lib`, `fork-future`, `future`
+
 ---
 
 
@@ -36,6 +42,8 @@
 **Best For:** Machine learning, classification, pattern recognition.
 
 **Note:** Interface to LIBSVM library.
+
+**ocicl recipes:** [cl-libsvm](https://github.com/ocicl/cl-libsvm/blob/master/README.org)
 
 ---
 
@@ -55,6 +63,10 @@
 **Best For:** Machine learning, classification, decision trees, AI.
 
 **Note:** Classic ID3 algorithm by R. Quinlan. Handles missing variables.
+
+**ocicl recipes:** [cl-id3](https://github.com/ocicl/cl-id3/blob/master/README.org)
+
+**ocicl registry names:** `cl-id3`
 
 ---
 
@@ -76,6 +88,12 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-mlep](https://github.com/ocicl/cl-mlep/blob/master/README.org)
+
+**Additional ASDF systems:** `mlep-add`
+
+**ocicl registry names:** `mlep`, `mlep-add`
+
 ---
 
 
@@ -95,6 +113,10 @@
 **Best For:** Machine learning, classification problems, pattern recognition, data mining.
 
 **Note:** Communist License. By Red Daly.
+
+**ocicl recipes:** [cl-svm](https://github.com/ocicl/cl-svm/blob/master/README.org)
+
+**ocicl registry names:** `cl-svm`
 
 ---
 
@@ -117,6 +139,10 @@
 
 **Note:** MIT License. Well-tested with comprehensive examples.
 
+**ocicl recipes:** [cl-online-learning](https://github.com/ocicl/cl-online-learning/blob/master/README.org)
+
+**ocicl registry names:** `cl-online-learning`
+
 ---
 
 
@@ -137,6 +163,10 @@
 
 **Note:** Requires cl-online-learning. Superior performance to major implementations in speed and accuracy.
 
+**ocicl recipes:** [cl-random-forest](https://github.com/ocicl/cl-random-forest/blob/master/README.org)
+
+**ocicl registry names:** `cl-random-forest`
+
 ---
 
 
@@ -155,6 +185,10 @@
 **Best For:** Machine learning, data analysis, pattern recognition, unsupervised learning.
 
 **Note:** BSD simplified license. Modern clustering library for CL.
+
+**ocicl recipes:** [clusters](https://github.com/ocicl/clusters/blob/master/README.org)
+
+**ocicl registry names:** `clusters`
 
 ---
 
@@ -195,6 +229,8 @@
 
 **Best For:** Machine learning research, deep learning, statistical modeling.
 
+**ocicl recipes:** [mgl](https://github.com/ocicl/mgl/blob/master/README.org)
+
+**ocicl registry names:** `mgl`
+
 ---
-
-

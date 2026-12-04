@@ -19,6 +19,10 @@
 
 **Best For:** URL redirection and shortening services.
 
+**ocicl recipes:** [cl-cheshire-cat](https://github.com/ocicl/cl-cheshire-cat/blob/master/README.org)
+
+**ocicl registry names:** `cl-cheshire-cat`
+
 ---
 
 
@@ -37,6 +41,8 @@
 
 **Best For:** Web frameworks, proxies, or applications requiring sophisticated URL manipulation and rewriting.
 
+**ocicl recipes:** [url-rewrite](https://github.com/ocicl/url-rewrite/blob/master/README.org)
+
+**ocicl registry names:** `url-rewrite`
+
 ---
-
-

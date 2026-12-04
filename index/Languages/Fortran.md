@@ -20,6 +20,12 @@
 
 **Note:** Fortran to Common Lisp translator.
 
+**ocicl recipes:** [f2cl](https://github.com/ocicl/f2cl/blob/master/README.org)
+
+**Additional ASDF systems:** `f2cl-asdf`
+
+**ocicl registry names:** `f2cl`, `f2cl-asdf`
+
 ---
 
 
@@ -40,5 +46,3 @@
 **Best For:** Porting Fortran numerical libraries to Common Lisp, accessing legacy Fortran code, or building scientific computing applications.
 
 ---
-
-

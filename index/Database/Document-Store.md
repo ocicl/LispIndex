@@ -23,6 +23,8 @@
 
 **Note:** MIT License. Plists for human-readable persistence.
 
+**ocicl recipes:** [cl-naive-store](https://github.com/ocicl/cl-naive-store/blob/master/README.org)
+
+**ocicl registry names:** `cl-naive-store`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Terminal: UI
 
-13 libraries
+15 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Best For:** Terminal applications requiring formatted, colorized output.
 
+**ocicl recipes:** [cl-ansi-term](https://github.com/ocicl/cl-ansi-term/blob/master/README.org)
+
+**ocicl registry names:** `cl-ansi-term`
+
 ---
 
 
@@ -37,6 +41,10 @@
 - **Duration Display**: Shows formatted duration on completion
 
 **Best For:** Command-line applications showing operation progress.
+
+**ocicl recipes:** [cl-progress-bar](https://github.com/ocicl/cl-progress-bar/blob/master/README.org)
+
+**ocicl registry names:** `cl-progress-bar`
 
 ---
 
@@ -56,6 +64,10 @@
 **Best For:** Long-running operations, batch processing, data processing.
 
 **Note:** Superseded by cl-tqdm but still in use.
+
+**ocicl recipes:** [cl-cram](https://github.com/ocicl/cl-cram/blob/master/README.org)
+
+**ocicl registry names:** `cl-cram`
 
 ---
 
@@ -77,6 +89,10 @@
 
 **Note:** Requires real terminal, not Emacs REPL. Works with SWANK for Emacs connectivity.
 
+**ocicl recipes:** [cl-termbox](https://github.com/ocicl/cl-termbox/blob/master/README.org)
+
+**ocicl registry names:** `cl-termbox`
+
 ---
 
 
@@ -96,6 +112,10 @@
 **Best For:** Terminal applications, roguelikes, CLI tools, system utilities, dashboards.
 
 **Note:** Well-commented examples. SBCL and CCL supported. Pure TUI abstraction.
+
+**ocicl recipes:** [cl-tui](https://github.com/ocicl/cl-tui/blob/master/README.org)
+
+**ocicl registry names:** `cl-tui`
 
 ---
 
@@ -118,6 +138,12 @@
 
 **Note:** MIT license. By Mariano Montone. Makes building interactive command-line interfaces easy and user-friendly.
 
+**ocicl recipes:** [duologue](https://github.com/ocicl/duologue/blob/master/README.org)
+
+**Additional ASDF systems:** `duologue-readline`
+
+**ocicl registry names:** `duologue`, `duologue-readline`
+
 ---
 
 
@@ -136,6 +162,10 @@
 **Best For:** Adding progress bars to batch processing and iterative tasks.
 
 **Note:** Licensed under MIT. Author: hikettei.
+
+**ocicl recipes:** [cl-tqdm](https://github.com/ocicl/cl-tqdm/blob/main/README.org)
+
+**ocicl registry names:** `cl-tqdm`
 
 ---
 
@@ -156,6 +186,10 @@
 
 **Note:** Licensed under BSD. Author: David Botton.
 
+**ocicl recipes:** [clog-terminal](https://github.com/ocicl/clog-terminal/blob/master/README.org)
+
+**ocicl registry names:** `clog-terminal`
+
 ---
 
 
@@ -174,6 +208,10 @@
 **Best For:** Interactive Lisp development, debugging visualizations, web-based REPLs.
 
 **Note:** Licensed under BSD-style. Author: Martin Loetzsch. Version 0.1.3.
+
+**ocicl recipes:** [gtfl](https://github.com/ocicl/gtfl/blob/master/README.org)
+
+**ocicl registry names:** `gtfl`
 
 ---
 
@@ -214,6 +252,10 @@
 
 **Best For:** Terminal applications needing to query and adapt to terminal capabilities across different terminal types.
 
+**ocicl recipes:** [terminfo](https://github.com/ocicl/terminfo/blob/master/README.org)
+
+**ocicl registry names:** `terminfo`
+
 ---
 
 
@@ -231,6 +273,10 @@
 - **MIT License**: Permissive license
 
 **Best For:** CLI applications that need to adjust behavior based on terminal capabilities or provide appropriate quit mechanisms.
+
+**ocicl recipes:** [termp](https://github.com/ocicl/termp/blob/master/README.org)
+
+**ocicl registry names:** `termp`
 
 ---
 
@@ -260,6 +306,38 @@
 
 **Note:** Inspired by Bubble Tea, Lip Gloss, and the Charmbracelet ecosystem. Uses bordeaux-threads and trivial-channels. MIT license. Created by Anthony Green.
 
+**ocicl recipes:** [cl-tuition](https://github.com/ocicl/cl-tuition/blob/master/README.org)
+
+**ocicl registry names:** `tuition`
+
 ---
 
 
+## replic
+
+**System Name:** `replic`
+
+**Purpose:** Build a terminal application in no time from an existing library.
+
+**Upstream:** [Project source](https://github.com/vindarel/replic)
+
+**ocicl recipes:** [replic](https://github.com/ocicl/replic/blob/master/README.org)
+
+**ocicl registry names:** `replic`
+
+---
+
+
+## uncursed
+
+**System Name:** `uncursed`
+
+**Purpose:** A blessed fixed greased +3 terminal library.
+
+**Upstream:** [Project source](https://github.com/Plisp/uncursed)
+
+**ocicl recipes:** [uncursed](https://github.com/ocicl/uncursed/blob/master/README.org)
+
+**ocicl registry names:** `uncursed`
+
+---

@@ -1,6 +1,6 @@
 # Web: Chat
 
-6 libraries
+7 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Enterprise chat servers, LDAP-based authentication, centralized user management.
 
 **Note:** zlib license.
+
+**ocicl recipes:** [lichat-ldap](https://github.com/ocicl/lichat-ldap/blob/master/README.org)
+
+**ocicl registry names:** `lichat-ldap`
 
 ---
 
@@ -39,6 +43,10 @@
 
 **Note:** zlib license.
 
+**ocicl recipes:** [lichat-serverlib](https://github.com/ocicl/lichat-serverlib/blob/master/README.org)
+
+**ocicl registry names:** `lichat-serverlib`
+
 ---
 
 
@@ -57,6 +65,10 @@
 **Best For:** Chat client applications, Lichat protocol clients, messaging integrations.
 
 **Note:** zlib license.
+
+**ocicl recipes:** [lichat-tcp-client](https://github.com/ocicl/lichat-tcp-client/blob/master/README.org)
+
+**ocicl registry names:** `lichat-tcp-client`
 
 ---
 
@@ -77,6 +89,10 @@
 
 **Note:** zlib license.
 
+**ocicl recipes:** [lichat-tcp-server](https://github.com/ocicl/lichat-tcp-server/blob/master/README.org)
+
+**ocicl registry names:** `lichat-tcp-server`
+
 ---
 
 
@@ -95,6 +111,10 @@
 **Best For:** Real-time chat servers, WebSocket applications, instant messaging.
 
 **Note:** Licensed under zlib. Author: Yukari Hafner (Shinmera). Version 1.0.0.
+
+**ocicl recipes:** [lichat-ws-server](https://github.com/ocicl/lichat-ws-server/blob/master/README.org)
+
+**ocicl registry names:** `lichat-ws-server`
 
 ---
 
@@ -116,6 +136,21 @@
 
 **Note:** Licensed under MIT. Author: Manoel Vilela. Version 0.2.0.
 
+**ocicl recipes:** [lisp-chat](https://github.com/ocicl/lisp-chat/blob/master/README.org)
+
+**ocicl registry names:** `lisp-chat`
+
 ---
 
 
+## lionchat
+
+**System Name:** `lionchat`
+
+**Purpose:** Qt client for Lichat.
+
+**Upstream:** [Project source](https://codeberg.org/shirakumo/lionchat)
+
+**ocicl recipes:** [lionchat](https://github.com/ocicl/lionchat/blob/master/README.org)
+
+---

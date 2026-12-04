@@ -20,6 +20,10 @@
 
 **Note:** Licensed under MIT. Author: death.
 
+**ocicl recipes:** [exponential-backoff](https://github.com/ocicl/exponential-backoff/blob/master/README.org)
+
+**ocicl registry names:** `exponential-backoff`
+
 ---
 
 
@@ -39,5 +43,3 @@
 **Best For:** Network applications, API clients, and any code that needs to retry operations with progressively increasing delays.
 
 ---
-
-

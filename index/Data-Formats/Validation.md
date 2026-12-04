@@ -21,6 +21,8 @@
 
 **Note:** BSD-3 licensed. Depends on local-time, lparallel, parse-float. Version 1.0.0.
 
+**ocicl recipes:** [csv-validator](https://github.com/ocicl/csv-validator/blob/master/README.org)
+
+**ocicl registry names:** `csv-validator`
+
 ---
-
-

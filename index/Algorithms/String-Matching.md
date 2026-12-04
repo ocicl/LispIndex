@@ -22,6 +22,10 @@
 
 **Note:** MIT licensed. Authors: Ambrevar, Vindarel. Used in cl-autocorrect and Lem editor.
 
+**ocicl recipes:** [fuzzy-match](https://github.com/ocicl/fuzzy-match/blob/master/README.org)
+
+**ocicl registry names:** `fuzzy-match`
+
 ---
 
 
@@ -43,6 +47,8 @@
 
 **Note:** Well-tested across multiple CL implementations.
 
+**ocicl recipes:** [cl-string-match](https://github.com/ocicl/cl-string-match/blob/master/README.org)
+
+**ocicl registry names:** `cl-string-match`
+
 ---
-
-

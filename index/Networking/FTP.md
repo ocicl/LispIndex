@@ -19,6 +19,12 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-ftp](https://github.com/ocicl/cl-ftp/blob/master/README.org)
+
+**Additional ASDF systems:** `ftp`
+
+**ocicl registry names:** `cl-ftp`, `ftp`
+
 ---
 
 
@@ -38,6 +44,8 @@
 
 **Note:** Licensed under WTFPL. Author: vindarel. Version 0.1.
 
+**ocicl recipes:** [lftp-wrapper](https://github.com/ocicl/lftp-wrapper/blob/master/README.org)
+
+**ocicl registry names:** `lftp-wrapper`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Data-Structures: General
 
-5 libraries
+6 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 
 **Best For:** Projects needing specialized data structures beyond CL standard.
 
+**ocicl recipes:** [cl-containers](https://github.com/ocicl/cl-containers/blob/main/README.org)
+
+**ocicl registry names:** `cl-containers`
+
 ---
 
 
@@ -34,6 +38,10 @@
 - **Comprehensive**: Wide variety of data structures
 
 **Best For:** Functional programming and applications requiring persistent data structures.
+
+**ocicl recipes:** [cl-data-structures](https://github.com/ocicl/cl-data-structures/blob/master/README.org)
+
+**ocicl registry names:** `cl-data-structures`
 
 ---
 
@@ -55,6 +63,10 @@
 
 **Note:** Four components: liter, garten, silo, and colliflower main package. Iterate integration included.
 
+**ocicl recipes:** [colliflower](https://github.com/ocicl/colliflower/blob/master/README.org)
+
+**ocicl registry names:** `colliflower`
+
 ---
 
 
@@ -74,6 +86,10 @@
 **Best For:** Generic data structure code, swappable collections, library implementors, functional programming.
 
 **Note:** Pre-1.0 APIs may change. Not for end-user utilities, designed for library implementors. CL naming conventions.
+
+**ocicl recipes:** [com.clearly-useful.generic-collection-interface](https://github.com/ocicl/com.clearly-useful.generic-collection-interface/blob/master/README.org)
+
+**ocicl registry names:** `com.clearly-useful.generic-collection-interface`
 
 ---
 
@@ -96,5 +112,22 @@
 
 **Best For:** Applications requiring priority queues, task scheduling, or any use case needing efficient min/max heap operations with thread safety.
 
+**ocicl recipes:** [pileup](https://github.com/ocicl/pileup/blob/master/README.org)
+
+**ocicl registry names:** `pileup`
+
 ---
 
+## lisp-interface-library
+
+**System Name:** `lisp-interface-library`
+
+**Purpose:** The long-form ASDF alias for LIL, a library of abstract interfaces and concrete data structures.
+
+**Upstream:** [Project source](https://github.com/fare/lisp-interface-library)
+
+**ocicl recipes:** [lisp-interface-library](https://github.com/ocicl/lisp-interface-library/blob/master/README.org)
+
+**ocicl registry names:** `lisp-interface-library`
+
+---

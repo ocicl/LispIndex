@@ -22,6 +22,8 @@
 
 **Note:** GPLv3 license. Comprehensive documentation via Kenzo Handbook.
 
+**ocicl recipes:** [kenzo](https://github.com/ocicl/kenzo/blob/master/README.org)
+
+**ocicl registry names:** `kenzo`
+
 ---
-
-

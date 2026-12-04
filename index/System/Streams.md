@@ -1,6 +1,6 @@
 # System: Streams
 
-11 libraries
+19 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** Essential for libraries that define new stream classes.
 
+**ocicl recipes:** [trivial-gray-streams](https://github.com/ocicl/trivial-gray-streams/blob/main/README.org)
+
+**ocicl registry names:** `trivial-gray-streams`
+
 ---
 
 
@@ -42,6 +46,10 @@
 **Best For:** Binary file format parsing, protocol implementation, media codec development, embedded systems communication.
 
 **Note:** Read-only currently, write support not yet implemented. Works with any (unsigned-byte 8) stream.
+
+**ocicl recipes:** [bitio](https://github.com/ocicl/bitio/blob/master/README.org)
+
+**ocicl registry names:** `bitio`
 
 ---
 
@@ -64,6 +72,10 @@
 
 **Note:** LGPL2 License. Source stream must be at position 0. Read-only, no write operations supported.
 
+**ocicl recipes:** [changed-stream](https://github.com/ocicl/changed-stream/blob/master/README.org)
+
+**ocicl registry names:** `changed-stream`
+
 ---
 
 
@@ -84,6 +96,10 @@
 
 **Note:** LLGPL license. Originally written for Clack. Only works with octet streams that support read-byte. Depends on fast-io and trivial-gray-streams.
 
+**ocicl recipes:** [circular-streams](https://github.com/ocicl/circular-streams/blob/master/README.org)
+
+**ocicl registry names:** `circular-streams`
+
 ---
 
 
@@ -102,6 +118,10 @@
 **Best For:** Functional programming approaches to I/O, applications requiring cleaner stream semantics, and projects valuing referential transparency.
 
 **Note:** BSD-3 licensed. Author: Thomas Bartscher. Version 0.0.1. Minimal documentation available.
+
+**ocicl recipes:** [cl-bus](https://github.com/ocicl/cl-bus/blob/master/README.org)
+
+**ocicl registry names:** `cl-bus`
 
 ---
 
@@ -124,6 +144,10 @@
 
 **Note:** Clean abstraction over Common Lisp streams with modern I/O patterns.
 
+**ocicl recipes:** [cl-stream](https://github.com/ocicl/cl-stream/blob/master/README.org)
+
+**ocicl registry names:** `cl-stream`
+
 ---
 
 
@@ -142,6 +166,10 @@
 **Best For:** Testing stream-based code, debugging I/O behavior.
 
 **Note:** Licensed under Public Domain. Author: Michał "phoe" Herda. Version 1.0.
+
+**ocicl recipes:** [everblocking-stream](https://github.com/ocicl/everblocking-stream/blob/master/README.org)
+
+**ocicl registry names:** `everblocking-stream`
 
 ---
 
@@ -180,6 +208,10 @@
 
 **Best For:** Applications needing convenient binary I/O operations on streams.
 
+**ocicl recipes:** [nibbles-streams](https://github.com/ocicl/nibbles-streams/blob/master/README.org)
+
+**ocicl registry names:** `nibbles-streams`
+
 ---
 
 
@@ -197,6 +229,10 @@
 - **Modern Interface**: Enhanced beyond basic Gray streams
 
 **Best For:** Libraries implementing custom stream types that need maximum portability and enhanced Gray streams features.
+
+**ocicl recipes:** [nontrivial-gray-streams](https://github.com/ocicl/nontrivial-gray-streams/blob/master/README.org)
+
+**ocicl registry names:** `nontrivial-gray-streams`
 
 ---
 
@@ -217,6 +253,126 @@
 
 **Best For:** Libraries needing flexible output redirection with FORMAT-like stream argument handling.
 
+**ocicl recipes:** [with-output-to-stream](https://github.com/ocicl/with-output-to-stream/blob/master/README.org)
+
+**ocicl registry names:** `with-output-to-stream`
+
 ---
 
 
+## buffered-streams
+
+**System Name:** `buffered-streams`
+
+**Purpose:** A library that provides buffering for underlying streams, avoiding frequent I/O operations during frequent seeking to improve performance.
+
+**Upstream:** [Project source](https://github.com/bohonghuang/buffered-streams)
+
+**ocicl recipes:** [buffered-streams](https://github.com/ocicl/buffered-streams/blob/main/README.org)
+
+**ocicl registry names:** `buffered-streams`
+
+---
+
+
+## privacy-output-stream
+
+**System Name:** `privacy-output-stream`
+
+**Purpose:** A Common Lisp output stream that masks secret strings.
+
+**Upstream:** [Project source](https://github.com/atgreen/privacy-output-stream)
+
+**ocicl recipes:** [privacy-output-stream](https://github.com/ocicl/privacy-output-stream/blob/master/README.org)
+
+**ocicl registry names:** `privacy-output-stream`
+
+---
+
+
+## redirect-stream
+
+**System Name:** `redirect-stream`
+
+**Purpose:** A level of indirection for streams, implemented as a gray-stream.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/redirect-stream)
+
+**ocicl recipes:** [redirect-stream](https://github.com/ocicl/redirect-stream/blob/master/README.org)
+
+**ocicl registry names:** `redirect-stream`
+
+---
+
+
+## sb-vector-io
+
+**System Name:** `sb-vector-io`
+
+**Purpose:** Writing and reading raw vector data in SBCL.
+
+**Upstream:** [Project source](https://github.com/nikodemus/sb-vector-io)
+
+**ocicl recipes:** [sb-vector-io](https://github.com/ocicl/sb-vector-io/blob/master/README.org)
+
+**ocicl registry names:** `sb-vector-io`
+
+---
+
+
+## srfi-6
+
+**System Name:** `srfi-6`
+
+**Purpose:** SRFI-6 for CL: Basic String Ports.
+
+**Upstream:** [Project source](https://github.com/g000001/srfi-6)
+
+**ocicl recipes:** [srfi-6](https://github.com/ocicl/srfi-6/blob/master/README.org)
+
+**ocicl registry names:** `srfi-6`
+
+---
+
+
+## trivial-bit-streams
+
+**System Name:** `trivial-bit-streams`
+
+**Purpose:** Flexible buffered bit streams.
+
+**Upstream:** [Project source](https://github.com/Lovesan/trivial-bit-streams)
+
+**ocicl recipes:** [trivial-bit-streams](https://github.com/ocicl/trivial-bit-streams/blob/master/README.org)
+
+**ocicl registry names:** `trivial-bit-streams`
+
+---
+
+
+## trivial-octet-streams
+
+**System Name:** `trivial-octet-streams`
+
+**Purpose:** A Common Lisp library for octet input and output streams analogous to string streams.
+
+**Upstream:** [Project source](https://github.com/sharplispers/trivial-octet-streams)
+
+**ocicl recipes:** [trivial-octet-streams](https://github.com/ocicl/trivial-octet-streams/blob/master/README.org)
+
+**ocicl registry names:** `trivial-octet-streams`
+
+---
+
+
+## utf8-input-stream
+
+**System Name:** `utf8-input-stream`
+
+**Purpose:** A UTF-8 string input stream over a binary stream for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/veer66/utf8-input-stream)
+
+**ocicl recipes:** [utf8-input-stream](https://github.com/ocicl/utf8-input-stream/blob/main/README.org)
+
+---

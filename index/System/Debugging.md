@@ -20,6 +20,10 @@
 
 **Note:** Repository moved to Codeberg.
 
+**ocicl recipes:** [dissect](https://github.com/ocicl/dissect/blob/master/README.org)
+
+**ocicl registry names:** `dissect`
+
 ---
 
 
@@ -38,6 +42,8 @@
 
 **Note:** Unmaintained but still useful.
 
+**ocicl recipes:** [trivial-backtrace](https://github.com/ocicl/trivial-backtrace/blob/master/README.org)
+
+**ocicl registry names:** `trivial-backtrace`
+
 ---
-
-

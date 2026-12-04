@@ -19,6 +19,10 @@
 
 **Note:** See manual at http://mr.gy/software/file-types/
 
+**ocicl recipes:** [file-types](https://github.com/ocicl/file-types/blob/master/README.org)
+
+**ocicl registry names:** `file-types`
+
 ---
 
 
@@ -37,7 +41,8 @@
 
 **Note:** Repository moved from GitHub to Codeberg in August 2025.
 
+**ocicl recipes:** [file-attributes](https://github.com/ocicl/file-attributes/blob/master/README.org)
+
+**ocicl registry names:** `file-attributes`
+
 ---
-
-
-

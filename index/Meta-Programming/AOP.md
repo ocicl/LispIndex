@@ -22,6 +22,8 @@
 
 **Note:** Similar to Emacs Lisp's advice system.
 
+**ocicl recipes:** [cl-advice](https://github.com/ocicl/cl-advice/blob/master/README.org)
+
+**ocicl registry names:** `cl-advice`
+
 ---
-
-

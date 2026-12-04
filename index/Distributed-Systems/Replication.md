@@ -21,6 +21,8 @@
 
 **Note:** Implements epidemic algorithms for hash-table replication across thousands of nodes.
 
+**ocicl recipes:** [cl-replica](https://github.com/ocicl/cl-replica/blob/master/README.org)
+
+**ocicl registry names:** `cl-replica`
+
 ---
-
-

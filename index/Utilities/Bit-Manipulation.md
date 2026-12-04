@@ -21,6 +21,10 @@
 
 **Note:** BSD License. Depends on iterate. Useful for systems requiring bit-level data access patterns.
 
+**ocicl recipes:** [bitfield-schema](https://github.com/ocicl/bitfield-schema/blob/master/README.org)
+
+**ocicl registry names:** `bitfield-schema`
+
 ---
 
 
@@ -41,6 +45,10 @@
 **Best For:** High-performance bit manipulation, Boolean algebra operations, set operations on bit-vectors, computational logic.
 
 **Note:** LLGPL License. Provides AS-BITWISE-OPERATIONS macro for optimized bit-vector arithmetic.
+
+**ocicl recipes:** [bit-ops](https://github.com/ocicl/bit-ops/blob/master/README.org)
+
+**ocicl registry names:** `bit-ops`
 
 ---
 
@@ -63,6 +71,8 @@
 
 **Note:** MIT License. Only handles non-negative integers.
 
+**ocicl recipes:** [bit-smasher](https://github.com/ocicl/bit-smasher/blob/master/README.org)
+
+**ocicl registry names:** `bit-smasher`
+
 ---
-
-

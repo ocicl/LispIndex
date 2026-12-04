@@ -1,8 +1,23 @@
 # Security: Sanitization
 
-1 libraries
+3 libraries
 
 ---
+
+## cl-sanitize
+
+**System Name:** `sanitize`
+
+**Purpose:** Whitelist-based Common Lisp HTML sanitizer.
+
+**Upstream:** [Project source](https://github.com/archimag/cl-sanitize)
+
+**ocicl recipes:** [cl-sanitize](https://github.com/ocicl/cl-sanitize/blob/master/README.org)
+
+**ocicl registry names:** `sanitize`
+
+---
+
 
 ## cl-sanitize-html
 
@@ -23,5 +38,23 @@
 
 **Note:** Built on Plump HTML parser. Comparable to bleach (Python), ammonia (Rust), bluemonday (Go). See also: Web/HTML.
 
+**ocicl recipes:** [cl-sanitize-html](https://github.com/ocicl/cl-sanitize-html/blob/master/README.org)
+
+**ocicl registry names:** `sanitize-html`
+
 ---
 
+
+## trivial-sanitize
+
+**System Name:** `trivial-sanitize`
+
+**Purpose:** Clean html strings: "<a>foo</a>" → "foo".
+
+**Upstream:** [Project source](https://notabug.org/cage/trivial-sanitize)
+
+**ocicl recipes:** [trivial-sanitize](https://github.com/ocicl/trivial-sanitize/blob/master/README.org)
+
+**ocicl registry names:** `trivial-sanitize`
+
+---

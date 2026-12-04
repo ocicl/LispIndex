@@ -22,6 +22,8 @@
 
 **Note:** MIT License. Clean object-oriented FSM design.
 
+**ocicl recipes:** [cl-simple-fsm](https://github.com/ocicl/cl-simple-fsm/blob/master/README.org)
+
+**ocicl registry names:** `finite-state-machine`
+
 ---
-
-

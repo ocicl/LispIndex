@@ -1,6 +1,6 @@
 # Utilities: General
 
-48 libraries
+61 libraries
 
 ---
 
@@ -17,6 +17,10 @@
 - **Common Patterns**: Helper functions for frequently-needed operations
 
 **Best For:** Projects needing utility functions not found in other libraries like Alexandria.
+
+**ocicl recipes:** [adjuvant](https://github.com/ocicl/adjuvant/blob/master/README.org)
+
+**ocicl registry names:** `adjuvant`
 
 ---
 
@@ -37,6 +41,10 @@
 
 **Best For:** Rapid development and prototyping with a collection of convenient utilities.
 
+**ocicl recipes:** [ahungry-fleece](https://github.com/ocicl/ahungry-fleece/blob/master/README.org)
+
+**ocicl registry names:** `ahungry-fleece`
+
 ---
 
 
@@ -56,6 +64,10 @@
 
 **Best For:** Every Common Lisp project. Alexandria should be your first dependency for general utilities.
 
+**ocicl recipes:** [alexandria](https://github.com/ocicl/alexandria/blob/main/README.org)
+
+**ocicl registry names:** `alexandria`
+
 ---
 
 
@@ -72,6 +84,12 @@
 - **Well Maintained**: Active maintenance and development
 
 **Best For:** Projects wanting more utilities beyond Alexandria's conservative set.
+
+**ocicl recipes:** [alexandria-plus](https://github.com/ocicl/alexandria-plus/blob/master/README.org)
+
+**Additional ASDF systems:** `alexandria+`
+
+**ocicl registry names:** `alexandria_plus`
 
 ---
 
@@ -90,6 +108,10 @@
 
 **Note:** Mirror of common-lisp.net project.
 
+**ocicl recipes:** [cl-utilities](https://github.com/ocicl/cl-utilities/blob/master/README.org)
+
+**ocicl registry names:** `cl-utilities`
+
 ---
 
 
@@ -105,6 +127,10 @@
 - **Community Fork**: Maintained fork of the original
 
 **Best For:** Projects needing utilities from the Closure ecosystem.
+
+**ocicl recipes:** [closure-common](https://github.com/ocicl/closure-common/blob/master/README.org)
+
+**ocicl registry names:** `closure-common`
 
 ---
 
@@ -125,6 +151,10 @@
 **Best For:** General-purpose utilities and data structures.
 
 **Note:** Bugroff license. Mix of debugged and WIP code.
+
+**ocicl recipes:** [fare-utils](https://github.com/ocicl/fare-utils/blob/main/README.org)
+
+**ocicl registry names:** `fare-utils`
 
 ---
 
@@ -150,6 +180,10 @@
 
 **Note:** More extensive than Alexandria, very well-documented.
 
+**ocicl recipes:** [serapeum](https://github.com/ocicl/serapeum/blob/master/README.org)
+
+**ocicl registry names:** `serapeum`
+
 ---
 
 
@@ -168,6 +202,10 @@
 **Best For:** See documentation at fisxoj.github.io/factory-alien/
 
 **Note:** "Probably awesome" per author; check docs for details.
+
+**ocicl recipes:** [factory-alien](https://github.com/ocicl/factory-alien/blob/master/README.org)
+
+**ocicl registry names:** `factory-alien`
 
 ---
 
@@ -191,6 +229,10 @@
 
 **Note:** Eclectic collection covering many common patterns.
 
+**ocicl recipes:** [gadgets](https://github.com/ocicl/gadgets/blob/master/README.org)
+
+**ocicl registry names:** `gadgets`
+
 ---
 
 
@@ -208,6 +250,10 @@
 **Best For:** General-purpose Lisp development.
 
 **Note:** Created by Michael Fiano. Documentation minimal.
+
+**ocicl recipes:** [golden-utils](https://github.com/ocicl/golden-utils/blob/master/README.org)
+
+**ocicl registry names:** `golden-utils`
 
 ---
 
@@ -246,6 +292,10 @@
 
 **Note:** WARNING: API is unstable and intended only for bodge libraries. Not recommended for external projects - copy relevant code instead. Subject to change without notice.
 
+**ocicl recipes:** [bodge-utilities](https://github.com/ocicl/bodge-utilities/blob/master/README.org)
+
+**ocicl registry names:** `bodge-utilities`
+
 ---
 
 
@@ -264,6 +314,10 @@
 **Best For:** Developers familiar with Clojure, functional programming patterns.
 
 **Note:** MIT licensed. Implements Clojure conveniences in Common Lisp style.
+
+**ocicl recipes:** [clj](https://github.com/ocicl/clj/blob/master/README.org)
+
+**ocicl registry names:** `clj`
 
 ---
 
@@ -284,6 +338,10 @@
 
 **Note:** ISC-style permissive license. Version 0.4.
 
+**ocicl recipes:** [cl-jpl-util](https://github.com/ocicl/cl-jpl-util/blob/main/README.org)
+
+**ocicl registry names:** `jpl-util`
+
 ---
 
 
@@ -303,6 +361,10 @@
 
 **Note:** BSD license by Edi Weitz. Personal utility collection.
 
+**ocicl recipes:** [cl-why](https://github.com/ocicl/cl-why/blob/master/README.org)
+
+**ocicl registry names:** `cl-why`
+
 ---
 
 
@@ -320,6 +382,10 @@
 **Best For:** General Common Lisp projects, reducing boilerplate, common patterns.
 
 **Note:** Home-grown utilities library. Documentation is minimal but code is public.
+
+**ocicl recipes:** [cl-stdutils](https://github.com/ocicl/cl-stdutils/blob/master/README.org)
+
+**ocicl registry names:** `stdutils`
 
 ---
 
@@ -339,6 +405,10 @@
 **Best For:** General programming, utility functions, helper libraries.
 
 **Note:** GPL v3. By Keith James. Part of deoxybyte systems suite.
+
+**ocicl recipes:** [deoxybyte-utilities](https://github.com/ocicl/deoxybyte-utilities/blob/master/README.org)
+
+**ocicl registry names:** `deoxybyte-utilities`
 
 ---
 
@@ -360,6 +430,10 @@
 
 **Note:** Refactored from Lore project. MIT license.
 
+**ocicl recipes:** [gute](https://github.com/ocicl/gute/blob/master/README.org)
+
+**ocicl registry names:** `gute`
+
 ---
 
 
@@ -379,6 +453,10 @@
 **Best For:** General-purpose utility library, rapid development.
 
 **Note:** Depends on metatilities-base, moptilities, cl-containers, metabang-bind. Unmaintained.
+
+**ocicl recipes:** [metatilities](https://github.com/ocicl/metatilities/blob/master/README.org)
+
+**ocicl registry names:** `metatilities`
 
 ---
 
@@ -400,6 +478,10 @@
 
 **Note:** Base layer for metatilities. Unmaintained.
 
+**ocicl recipes:** [metatilities-base](https://github.com/ocicl/metatilities-base/blob/master/README.org)
+
+**ocicl registry names:** `metatilities-base`
+
 ---
 
 
@@ -417,6 +499,10 @@
 - **Lightweight**: Small, focused utility library
 
 **Best For:** Portable introspection, development tools, autodoc generation.
+
+**ocicl recipes:** [millet](https://github.com/ocicl/millet/blob/master/README.org)
+
+**ocicl registry names:** `millet`
 
 ---
 
@@ -441,6 +527,10 @@
 
 **Note:** Peter Seibel's utility collection. Depends on Alexandria and split-sequence.
 
+**ocicl recipes:** [monkeylib-utilities](https://github.com/ocicl/monkeylib-utilities/blob/master/README.org)
+
+**ocicl registry names:** `com.gigamonkeys.utilities`
+
 ---
 
 
@@ -459,6 +549,10 @@
 **Best For:** General utility functions, syntactic sugar, data structure support.
 
 **Note:** MIT licensed by modula t. Version 0.5. Multiple subsystems: mutility, mutility/loopy, mutility/files. Depends on Alexandria, local-time, closer-mop.
+
+**ocicl recipes:** [mutility](https://github.com/ocicl/mutility/blob/master/README.org)
+
+**ocicl registry names:** `mutility`
 
 ---
 
@@ -479,6 +573,10 @@
 
 **Note:** Licensed under MIT. Author: Dirk Esser.
 
+**ocicl recipes:** [DartsCLTools](https://github.com/ocicl/DartsCLTools/blob/master/README.org)
+
+**ocicl registry names:** `darts.lib.tools`
+
 ---
 
 
@@ -497,6 +595,10 @@
 **Best For:** Building complex systems with clean architectural boundaries.
 
 **Note:** Licensed under MIT. Author: Tarn W. Burton.
+
+**ocicl recipes:** [Trinsic](https://github.com/ocicl/Trinsic/blob/master/README.org)
+
+**ocicl registry names:** `trinsic`
 
 ---
 
@@ -518,6 +620,10 @@
 
 **Note:** Licensed under New BSD. Author: Robert Brown (Google).
 
+**ocicl recipes:** [base](https://github.com/ocicl/base/blob/master/README.org)
+
+**ocicl registry names:** `com.google.base`
+
 ---
 
 
@@ -537,6 +643,10 @@
 
 **Note:** Part of the hu.dwim library collection.
 
+**ocicl recipes:** [hu.dwim.common](https://github.com/ocicl/hu.dwim.common/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.common`
+
 ---
 
 
@@ -555,6 +665,10 @@
 **Best For:** Projects using hu.dwim libraries, customized Common Lisp environments.
 
 **Note:** Part of the hu.dwim library collection.
+
+**ocicl recipes:** [hu.dwim.common-lisp](https://github.com/ocicl/hu.dwim.common-lisp/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.common-lisp`
 
 ---
 
@@ -578,6 +692,10 @@
 **Best For:** Reducing boilerplate, functional programming, utility functions.
 
 **Note:** Licensed under X11/MIT. Author: Juan M. Bello Rivas. Depends on cl-ppcre.
+
+**ocicl recipes:** [incf-cl](https://github.com/ocicl/incf-cl/blob/master/README.org)
+
+**ocicl registry names:** `incf-cl`
 
 ---
 
@@ -639,6 +757,12 @@
 
 **Best For:** Large projects needing a comprehensive utility library with many optional extension systems.
 
+**ocicl recipes:** [hu.dwim.util](https://github.com/ocicl/hu.dwim.util/blob/master/README.org)
+
+**Additional ASDF systems:** `hu.dwim.util+iolib`
+
+**ocicl registry names:** `hu.dwim.util`, `hu.dwim.util_plus_iolib`
+
 ---
 
 
@@ -655,6 +779,10 @@
 - **Alexandria Integration**: Built on Alexandria utilities
 
 **Best For:** Projects needing directory-based module organization and loading.
+
+**ocicl recipes:** [mutils](https://github.com/ocicl/mutils/blob/master/README.org)
+
+**ocicl registry names:** `mutils`
 
 ---
 
@@ -673,6 +801,10 @@
 - **String Utilities**: Uses split-sequence and anaphora
 
 **Best For:** Creating new Common Lisp projects from customizable templates.
+
+**ocicl recipes:** [mystic](https://github.com/ocicl/mystic/blob/master/README.org)
+
+**ocicl registry names:** `mystic`
 
 ---
 
@@ -693,6 +825,10 @@
 
 **Best For:** Computational chemistry and molecular biology applications in Jupyter notebooks needing 3D molecular visualization.
 
+**ocicl recipes:** [ngl-clj](https://github.com/ocicl/ngl-clj/blob/master/README.org)
+
+**ocicl registry names:** `ngl-clj`
+
 ---
 
 
@@ -712,6 +848,12 @@
 - **Generic**: Works with CLOS objects
 
 **Best For:** Applications requiring object cloning, undo/redo systems, snapshotting, or managing complex object graphs.
+
+**ocicl recipes:** [metacopy](https://github.com/ocicl/metacopy/blob/master/README.org)
+
+**Additional ASDF systems:** `metacopy-with-contextl`
+
+**ocicl registry names:** `metacopy`, `metacopy-with-contextl`
 
 ---
 
@@ -734,6 +876,10 @@
 
 **Best For:** Projects wanting a comprehensive utility library, or developers familiar with the mfiano ecosystem.
 
+**ocicl recipes:** [mfiano-utils](https://github.com/ocicl/mfiano-utils/blob/master/README.org)
+
+**ocicl registry names:** `mfiano-utils`
+
 ---
 
 
@@ -753,6 +899,10 @@
 
 **Best For:** Adding convenient utility macros and functions to Common Lisp projects without heavy dependencies.
 
+**ocicl recipes:** [nytpu.lisp-utils](https://github.com/ocicl/nytpu.lisp-utils/blob/master/README.org)
+
+**ocicl registry names:** `nytpu.lisp-utils`
+
 ---
 
 
@@ -771,6 +921,10 @@
 - **Lightweight**: Minimal dependencies
 
 **Best For:** Generating quick summaries or headlines from longer text blocks in text processing applications.
+
+**ocicl recipes:** [oneliner](https://github.com/ocicl/oneliner/blob/master/README.org)
+
+**ocicl registry names:** `cl-oneliner`
 
 ---
 
@@ -793,6 +947,10 @@
 
 **Best For:** Game development, 3D graphics, physics simulations, and any application requiring fast, correct geometric math.
 
+**ocicl recipes:** [origin](https://github.com/ocicl/origin/blob/master/README.org)
+
+**ocicl registry names:** `origin`
+
 ---
 
 
@@ -814,6 +972,10 @@
 - **SBCL Deftransform**: SBCL-specific optimizations
 
 **Best For:** Advanced Common Lisp projects requiring sophisticated type systems, static typing benefits, or high-performance polymorphic dispatch.
+
+**ocicl recipes:** [peltadot](https://github.com/ocicl/peltadot/blob/master/README.org)
+
+**ocicl registry names:** `peltadot`
 
 ---
 
@@ -839,6 +1001,12 @@
 
 **Best For:** Projects wanting a comprehensive collection of advanced Common Lisp utilities including iteration, binding, and CLOS extensions.
 
+**ocicl recipes:** [tfeb-lisp-hax](https://github.com/ocicl/tfeb-lisp-hax/blob/master/README.org)
+
+**Additional ASDF systems:** `org.tfeb.hax.wrapping-standard`, `org.tfeb.hax.utilities`, `org.tfeb.hax.types`, `org.tfeb.hax.trace-macroexpand`, `org.tfeb.hax.stringtable`, `org.tfeb.hax.spam`, `org.tfeb.hax.slog`, `org.tfeb.hax.singleton-classes`, `org.tfeb.hax.simple-loops`, `org.tfeb.hax.read-package`, `org.tfeb.hax.process-declarations`, `org.tfeb.hax.object-accessors`, `org.tfeb.hax.metatronic`, `org.tfeb.hax.memoize`, `org.tfeb.hax.let-values`, `org.tfeb.hax.iterate`, `org.tfeb.hax.dynamic-state`, `org.tfeb.hax.define-functions`, `org.tfeb.hax.cs-forms`, `org.tfeb.hax.comment-form`, `org.tfeb.hax.collecting`, `org.tfeb.hax.binding`, `org.tfeb.hax.abstract-classes`
+
+**ocicl registry names:** `org.tfeb.hax`, `org.tfeb.hax.abstract-classes`, `org.tfeb.hax.binding`, `org.tfeb.hax.collecting`, `org.tfeb.hax.comment-form`, `org.tfeb.hax.cs-forms`, `org.tfeb.hax.define-functions`, `org.tfeb.hax.dynamic-state`, `org.tfeb.hax.iterate`, `org.tfeb.hax.let-values`, `org.tfeb.hax.memoize`, `org.tfeb.hax.metatronic`, `org.tfeb.hax.object-accessors`, `org.tfeb.hax.process-declarations`, `org.tfeb.hax.read-package`, `org.tfeb.hax.simple-loops`, `org.tfeb.hax.singleton-classes`, `org.tfeb.hax.slog`, `org.tfeb.hax.spam`, `org.tfeb.hax.stringtable`, `org.tfeb.hax.trace-macroexpand`, `org.tfeb.hax.types`, `org.tfeb.hax.utilities`, `org.tfeb.hax.wrapping-standard`
+
 ---
 
 
@@ -857,6 +1025,12 @@
 - **MIT License**: Permissive license
 
 **Best For:** Large Common Lisp projects requiring a module system, deprecation management, or advanced ASDF integration.
+
+**ocicl recipes:** [tfeb-lisp-tools](https://github.com/ocicl/tfeb-lisp-tools/blob/master/README.org)
+
+**Additional ASDF systems:** `org.tfeb.tools.require-module`, `org.tfeb.tools.install-providers`, `org.tfeb.tools.feature-expressions`, `org.tfeb.tools.deprecations`, `org.tfeb.tools.build-modules`, `org.tfeb.tools.asdf-module-sysdcls`
+
+**ocicl registry names:** `org.tfeb.tools`, `org.tfeb.tools.asdf-module-sysdcls`, `org.tfeb.tools.build-modules`, `org.tfeb.tools.deprecations`, `org.tfeb.tools.feature-expressions`, `org.tfeb.tools.install-providers`, `org.tfeb.tools.require-module`
 
 ---
 
@@ -879,6 +1053,12 @@
 
 **Best For:** Projects requiring a rich set of utility functions and syntactic extensions beyond the Common Lisp standard.
 
+**ocicl recipes:** [rutils](https://github.com/ocicl/rutils/blob/master/README.org)
+
+**Additional ASDF systems:** `rutilsx`
+
+**ocicl registry names:** `rutils`, `rutilsx`
+
 ---
 
 
@@ -895,6 +1075,10 @@
 - **LLGPL License**: Lisp Lesser General Public License
 
 **Best For:** Projects that can benefit from additional utility functions and are using other S-* libraries.
+
+**ocicl recipes:** [s-utils](https://github.com/ocicl/s-utils/blob/master/README.org)
+
+**ocicl registry names:** `s-utils`
 
 ---
 
@@ -915,6 +1099,10 @@
 
 **Best For:** Projects needing a curated collection of utility functions beyond what Alexandria provides.
 
+**ocicl recipes:** [trivial-utilities](https://github.com/ocicl/trivial-utilities/blob/master/README.org)
+
+**ocicl registry names:** `trivial-utilities`
+
 ---
 
 
@@ -934,6 +1122,185 @@
 
 **Best For:** Projects using Kenny Tilton's other libraries (Cells, etc.) or needing his collection of utility functions.
 
+**ocicl recipes:** [utils-kt](https://github.com/ocicl/utils-kt/blob/master/README.org)
+
+**ocicl registry names:** `utils-kt`
+
 ---
 
 
+## ace.core
+
+**System Name:** `ace.core`
+
+**Purpose:** This is ITA/Google's library containing utilities for working with Common Lisp.
+
+**Upstream:** [Project source](https://github.com/qitab/ace.core)
+
+**ocicl recipes:** [ace.core](https://github.com/ocicl/ace.core/blob/master/README.org)
+
+---
+
+
+## clam
+
+**System Name:** `clam`
+
+**Purpose:** A Common Lisp project named Clam.
+
+**Upstream:** [Project source](https://codeberg.org/thegreatcatadorer/cluster)
+
+**ocicl recipes:** [clam](https://github.com/ocicl/clam/blob/main/README.org)
+
+**ocicl registry names:** `clam`
+
+---
+
+
+## clutter
+
+**System Name:** `clutter`
+
+**Purpose:** Common Lisp utilities collection.
+
+**Upstream:** [Project source](https://github.com/alessiostalla/clutter)
+
+**ocicl recipes:** [clutter](https://github.com/ocicl/clutter/blob/master/README.org)
+
+---
+
+
+## dendrite
+
+**System Name:** `dendrite`
+
+**Purpose:** Master package for all dendrite packages.
+
+**Upstream:** [Project source](https://github.com/cbaggers/dendrite)
+
+**ocicl recipes:** [dendrite](https://github.com/ocicl/dendrite/blob/master/README.org)
+
+---
+
+
+## ftw
+
+**System Name:** `ftw`
+
+**Purpose:** The For The Win (FTW) library is a collection of Common Lisp utilities and functions that I've found useful in my projects.
+
+**Upstream:** [Project source](https://github.com/fjames86/ftw)
+
+**ocicl recipes:** [ftw](https://github.com/ocicl/ftw/blob/main/README.org)
+
+**ocicl registry names:** `ftw`
+
+---
+
+
+## mtlisp
+
+**System Name:** `mtlisp`
+
+**Purpose:** An assorted collection of Common Lisp utilities.
+
+**Upstream:** [Project source](https://github.com/mtravers/mtlisp)
+
+**ocicl recipes:** [mtlisp](https://github.com/ocicl/mtlisp/blob/master/README.org)
+
+---
+
+
+## patchwork
+
+**System Name:** `patchwork`
+
+**Purpose:** Mirror of https://git.mfiano.net/mfiano/patchwork.
+
+**Upstream:** [Project source](https://github.com/mfiano/patchwork)
+
+**ocicl recipes:** [patchwork](https://github.com/ocicl/patchwork/blob/master/README.org)
+
+---
+
+
+## pdfreader
+
+**System Name:** `pdfreader`
+
+**Purpose:** Reading and rendering PDF files in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/splittist/pdfreader)
+
+**ocicl recipes:** [pdfreader](https://github.com/ocicl/pdfreader/blob/master/README.org)
+
+---
+
+
+## phoe-toolbox
+
+**System Name:** `phoe-toolbox`
+
+**Purpose:** Personal utility library.
+
+**Upstream:** [Project source](https://github.com/phoe/phoe-toolbox)
+
+**ocicl recipes:** [phoe-toolbox](https://github.com/ocicl/phoe-toolbox/blob/master/README.org)
+
+**ocicl registry names:** `phoe-toolbox`
+
+---
+
+
+## shadow
+
+**System Name:** `shadow`
+
+**Purpose:** Mirror of https://git.mfiano.net/mfiano/shadow.
+
+**Upstream:** [Project source](https://github.com/mfiano/shadow)
+
+**ocicl recipes:** [shadow](https://github.com/ocicl/shadow/blob/master/README.org)
+
+---
+
+
+## tungsten
+
+**System Names:** `tungsten-asdf-utils`, `tungsten-core`, `tungsten-email`, `tungsten-ffi`, `tungsten-fonts`, `tungsten-html`, `tungsten-http`, `tungsten-influxdb`, `tungsten-json`, `tungsten-libssh`, `tungsten-log`, `tungsten-netrc`, `tungsten-openapi`, `tungsten-openssl`, `tungsten-postgresql`, `tungsten-program`, `tungsten-sqlite`, `tungsten-streams`, `tungsten-system`, `tungsten-test`, `tungsten-text`, `tungsten-time`, `tungsten-uri`, `tungsten-uuid`
+
+**Purpose:** A Common Lisp toolkit.
+
+**Upstream:** [Project source](https://github.com/galdor/tungsten)
+
+**ocicl recipes:** [tungsten](https://github.com/ocicl/tungsten/blob/master/README.org)
+
+---
+
+
+## umbra
+
+**System Name:** `umbra`
+
+**Purpose:** Mirror of https://git.mfiano.net/mfiano/umbra.
+
+**Upstream:** [Project source](https://github.com/mfiano/umbra)
+
+**ocicl recipes:** [umbra](https://github.com/ocicl/umbra/blob/master/README.org)
+
+---
+
+
+## utility
+
+**System Name:** `utility`
+
+**Purpose:** Yet another personal utility library.
+
+**Upstream:** [Project source](https://github.com/terminal625/utility)
+
+**ocicl recipes:** [utility](https://github.com/ocicl/utility/blob/master/README.org)
+
+**ocicl registry names:** `utility`
+
+---

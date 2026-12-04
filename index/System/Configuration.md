@@ -1,6 +1,6 @@
 # System: Configuration
 
-11 libraries
+15 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** Set config with environment variable (e.g., APP_ENV=development).
 
+**ocicl recipes:** [envy](https://github.com/ocicl/envy/blob/master/README.org)
+
+**ocicl registry names:** `envy`
+
 ---
 
 
@@ -42,6 +46,10 @@
 
 **Note:** Enables Emacs-style file-local variables in Common Lisp.
 
+**ocicl recipes:** [file-local-variable](https://github.com/ocicl/file-local-variable/blob/master/README.org)
+
+**ocicl registry names:** `file-local-variable`
+
 ---
 
 
@@ -60,6 +68,10 @@
 
 **Note:** MIT License. Tested with SBCL, Allegro, and ECL.
 
+**ocicl recipes:** [cl-dotenv](https://github.com/ocicl/cl-dotenv/blob/master/README.org)
+
+**ocicl registry names:** `cl-dotenv`
+
 ---
 
 
@@ -77,6 +89,10 @@
 **Best For:** Application configuration, environment management, deployment flexibility.
 
 **Note:** MIT License.
+
+**ocicl recipes:** [cl-env](https://github.com/ocicl/cl-env/blob/master/README.org)
+
+**ocicl registry names:** `cl-env`
 
 ---
 
@@ -98,6 +114,10 @@
 
 **Note:** Comprehensive tutorial and documentation included. Extensible via protocols.
 
+**ocicl recipes:** [configuration.options](https://github.com/ocicl/configuration.options/blob/master/README.org)
+
+**ocicl registry names:** `configuration.options`
+
 ---
 
 
@@ -118,6 +138,10 @@
 
 **Note:** Standard dotenv file support for Common Lisp applications.
 
+**ocicl recipes:** [dotenv](https://github.com/ocicl/dotenv/blob/master/README.org)
+
+**ocicl registry names:** `dotenv`
+
 ---
 
 
@@ -136,6 +160,10 @@
 **Best For:** Managing application configurations across different environments.
 
 **Note:** Licensed under MIT. Author: YUE Daian.
+
+**ocicl recipes:** [chameleon](https://github.com/ocicl/chameleon/blob/master/README.org)
+
+**ocicl registry names:** `chameleon`
 
 ---
 
@@ -157,6 +185,10 @@
 
 **Note:** Licensed under GPLv3. Author: szos.
 
+**ocicl recipes:** [defconfig](https://github.com/ocicl/defconfig/blob/master/README.org)
+
+**ocicl registry names:** `defconfig`
+
 ---
 
 
@@ -172,6 +204,10 @@
 - **Easy to Use**: Straightforward API
 
 **Best For:** Applications needing simple configuration file loading without heavy dependencies.
+
+**ocicl recipes:** [modest-config](https://github.com/ocicl/modest-config/blob/master/README.org)
+
+**ocicl registry names:** `modest-config`
 
 ---
 
@@ -192,6 +228,10 @@
 
 **Best For:** Applications that need simple configuration file parsing without complex formats like YAML or JSON.
 
+**ocicl recipes:** [simple-config](https://github.com/ocicl/simple-config/blob/master/README.org)
+
+**ocicl registry names:** `simple-config`
+
 ---
 
 
@@ -211,6 +251,70 @@
 
 **Best For:** Applications needing a flexible, format-agnostic configuration system with persistence.
 
+**ocicl recipes:** [ubiquitous](https://github.com/ocicl/ubiquitous/blob/master/README.org)
+
+**Additional ASDF systems:** `ubiquitous-concurrent`
+
+**ocicl registry names:** `ubiquitous`, `ubiquitous-concurrent`
+
 ---
 
 
+## consfigurator
+
+**System Name:** `consfigurator`
+
+**Purpose:** Lisp declarative configuration management system.
+
+**Upstream:** [Project source](https://github.com/spwhitton/consfigurator)
+
+**ocicl recipes:** [consfigurator](https://github.com/ocicl/consfigurator/blob/master/README.org)
+
+**ocicl registry names:** `consfigurator`
+
+---
+
+
+## piggyback-parameters
+
+**System Name:** `piggyback-parameters`
+
+**Purpose:** This is a Common Lisp configuration system that supports local file and database based parameter storage.
+
+**Upstream:** [Project source](https://gitlab.com/ediethelm/piggyback-parameters)
+
+**ocicl recipes:** [piggyback-parameters](https://github.com/ocicl/piggyback-parameters/blob/master/README.org)
+
+**ocicl registry names:** `piggyback-parameters`
+
+---
+
+
+## srfi-98
+
+**System Name:** `srfi-98`
+
+**Purpose:** Implements the SRFI 98 interface to environment variables.
+
+**Upstream:** [Project source](https://github.com/g000001/srfi-98)
+
+**ocicl recipes:** [srfi-98](https://github.com/ocicl/srfi-98/blob/master/README.org)
+
+**ocicl registry names:** `srfi-98`
+
+---
+
+
+## universal-config
+
+**System Name:** `universal-config`
+
+**Purpose:** Common Lisp library to provide a universal configuration layer.
+
+**Upstream:** [Project source](https://github.com/Shinmera/universal-config)
+
+**ocicl recipes:** [universal-config](https://github.com/ocicl/universal-config/blob/master/README.org)
+
+**ocicl registry names:** `universal-config`
+
+---

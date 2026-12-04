@@ -22,6 +22,10 @@
 
 **Note:** By Shinmera. Includes many agents (markov, trivia, weather, etc.).
 
+**ocicl recipes:** [maiden](https://github.com/ocicl/maiden/blob/master/README.org)
+
+**ocicl registry names:** `maiden`
+
 ---
 
 
@@ -428,5 +432,3 @@
 **Note:** Part of Maiden framework. zlib license.
 
 ---
-
-

@@ -21,6 +21,10 @@
 
 **Note:** Simple, focused message passing primitive.
 
+**ocicl recipes:** [mailbox](https://github.com/ocicl/mailbox/blob/master/README.org)
+
+**ocicl registry names:** `mailbox`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Note:** Part of Lem editor infrastructure. Thread-safe mailbox implementation.
 
+**ocicl recipes:** [lem-mailbox](https://github.com/ocicl/lem-mailbox/blob/master/README.org)
+
+**ocicl registry names:** `lem-mailbox`
+
 ---
-
-

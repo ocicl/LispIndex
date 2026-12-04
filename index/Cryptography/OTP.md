@@ -22,6 +22,8 @@
 
 **Note:** Standard open source license. Production use requires thorough testing.
 
+**ocicl recipes:** [cl-one-time-passwords](https://github.com/ocicl/cl-one-time-passwords/blob/master/README.org)
+
+**ocicl registry names:** `cl-one-time-passwords`
+
 ---
-
-

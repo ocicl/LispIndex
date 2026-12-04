@@ -17,6 +17,10 @@
 
 **Best For:** Date arithmetic and calendar calculations.
 
+**ocicl recipes:** [date-calc](https://github.com/ocicl/date-calc/blob/master/README.org)
+
+**ocicl registry names:** `date-calc`
+
 ---
 
 
@@ -36,6 +40,8 @@
 
 **Note:** Licensed under MIT. Author: cage.
 
+**ocicl recipes:** [easter-gauss](https://github.com/ocicl/easter-gauss/blob/master/README.org)
+
+**ocicl registry names:** `easter-gauss`
+
 ---
-
-

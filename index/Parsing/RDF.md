@@ -1,6 +1,6 @@
 # Parsing: RDF
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,23 @@
 
 **Note:** Builds on Closure XML and Puri. Documentation available at project website.
 
+**ocicl recipes:** [cl-rdfxml](https://github.com/ocicl/cl-rdfxml/blob/master/README.org)
+
+**ocicl registry names:** `cl-rdfxml`
+
 ---
 
 
+## de.setf.wilbur
+
+**System Name:** `wilbur`
+
+**Purpose:** A fork of the Wilbur RDF toolkit with MCL and SBCL support.
+
+**Upstream:** [Project source](https://github.com/lisp/de.setf.wilbur)
+
+**ocicl recipes:** [de.setf.wilbur](https://github.com/ocicl/de.setf.wilbur/blob/master/README.org)
+
+**ocicl registry names:** `wilbur`
+
+---

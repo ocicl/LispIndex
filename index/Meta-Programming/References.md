@@ -19,6 +19,8 @@
 
 **Best For:** Porting C code to Lisp, implementing data structures requiring references.
 
+**ocicl recipes:** [cl-locatives](https://github.com/ocicl/cl-locatives/blob/master/README.org)
+
+**ocicl registry names:** `cl-locatives`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # System: Memory
 
-4 libraries
+6 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** Critical for FFI code and resource management.
 
+**ocicl recipes:** [trivial-garbage](https://github.com/ocicl/trivial-garbage/blob/main/README.org)
+
+**ocicl registry names:** `trivial-garbage`
+
 ---
 
 
@@ -41,6 +45,10 @@
 **Best For:** Projects using other bodge libraries (bodge-gl, bodge-host, etc.) or requiring low-level memory operations for game engines and graphics programming.
 
 **Note:** Part of the bodge library collection. Minimal standalone use - primarily a dependency for other bodge components.
+
+**ocicl recipes:** [bodge-memory](https://github.com/ocicl/bodge-memory/blob/master/README.org)
+
+**ocicl registry names:** `bodge-memory`
 
 ---
 
@@ -61,6 +69,10 @@
 
 **Best For:** High-performance applications, embedded systems, memory-constrained environments, custom allocators.
 
+**ocicl recipes:** [memory-regions](https://github.com/ocicl/memory-regions/blob/master/README.org)
+
+**ocicl registry names:** `memory-regions`
+
 ---
 
 
@@ -79,6 +91,38 @@
 
 **Best For:** Large file processing, high-performance I/O, database implementations.
 
+**ocicl recipes:** [mmap](https://github.com/ocicl/mmap/blob/master/README.org)
+
+**ocicl registry names:** `mmap`
+
 ---
 
 
+## Simple-Finalizer
+
+**System Name:** `simple-finalizer`
+
+**Purpose:** A simple finalizer for Common Lisp when using CFFI.
+
+**Upstream:** [Project source](https://github.com/Balooga/Simple-Finalizer)
+
+**ocicl recipes:** [Simple-Finalizer](https://github.com/ocicl/Simple-Finalizer/blob/master/README.org)
+
+**ocicl registry names:** `simple-finalizer`
+
+---
+
+
+## trivial-mmap
+
+**System Name:** `trivial-mmap`
+
+**Purpose:** A library providing an easy-to-use API for working with memory-mapped files.
+
+**Upstream:** [Project source](https://github.com/zodmaner/trivial-mmap)
+
+**ocicl recipes:** [trivial-mmap](https://github.com/ocicl/trivial-mmap/blob/master/README.org)
+
+**ocicl registry names:** `trivial-mmap`
+
+---

@@ -19,6 +19,8 @@
 
 **Note:** BSD licensed by Marco Antoniotti. Provides a uniform constructor interface for Common Lisp.
 
+**ocicl recipes:** [new-op](https://github.com/ocicl/new-op/blob/master/README.org)
+
+**ocicl registry names:** `new-op`
+
 ---
-
-

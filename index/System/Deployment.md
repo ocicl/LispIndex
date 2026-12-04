@@ -1,6 +1,6 @@
 # System: Deployment
 
-5 libraries
+8 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 **Best For:** Deploying Common Lisp applications as executables.
 
 **Note:** Repository moved to Codeberg.
+
+**ocicl recipes:** [deploy](https://github.com/ocicl/deploy/blob/master/README.org)
+
+**ocicl registry names:** `deploy`
 
 ---
 
@@ -37,6 +41,10 @@
 **Best For:** Application deployment, package distribution, Linux system integration.
 
 **Note:** Licensed under MIT. Author: Florian Margaine. Uses wild-package-inferred-system.
+
+**ocicl recipes:** [linux-packaging](https://github.com/ocicl/linux-packaging/blob/master/README.org)
+
+**ocicl registry names:** `linux-packaging`
 
 ---
 
@@ -58,7 +66,46 @@
 
 **Note:** Licensed under Simplified BSD. Author: Mark Cox. Multi-implementation support.
 
+**ocicl recipes:** [lisp-executable](https://github.com/ocicl/lisp-executable/blob/master/README.org)
+
+**ocicl registry names:** `lisp-executable`
+
 ---
+
+## trivial-exe
+
+**System Name:** `trivial-exe`
+
+**Purpose:** Tools for working with executables.
+
+**Why Use It:**
+- **Executable Tools**: Query executable info
+- **Permissions**: Set executable permissions
+- **Osicat**: Unix file operations
+- **Cross-Platform**: Multi-OS support
+- **MIT License**: Permissive license
+
+**Best For:** Build systems or deployment tools needing to manipulate executable file permissions and properties.
+
+**ocicl recipes:** [trivial-exe](https://github.com/ocicl/trivial-exe/blob/master/README.org)
+
+**ocicl registry names:** `trivial-exe`
+
+---
+
+
+## cl-brewer
+
+**System Name:** `cl-brewer`
+
+**Purpose:** Builds Homebrew formulas for Common Lisp applications.
+
+**Upstream:** [Project source](https://github.com/40ants/cl-brewer)
+
+**ocicl recipes:** [cl-brewer](https://github.com/ocicl/cl-brewer/blob/master/README.org)
+
+---
+
 
 ## cl-selfupdate
 
@@ -80,23 +127,38 @@
 
 **Note:** MIT license. Inspired by go-github-selfupdate. CLOS-based provider abstraction for easy extension.
 
----
+**ocicl recipes:** [cl-selfupdate](https://github.com/ocicl/cl-selfupdate/blob/master/README.org)
 
-## trivial-exe
+**Additional ASDF systems:** `cl-selfupdate/drakma`, `cl-selfupdate/dexador`
 
-**System Name:** `trivial-exe`
-
-**Purpose:** Tools for working with executables.
-
-**Why Use It:**
-- **Executable Tools**: Query executable info
-- **Permissions**: Set executable permissions
-- **Osicat**: Unix file operations
-- **Cross-Platform**: Multi-OS support
-- **MIT License**: Permissive license
-
-**Best For:** Build systems or deployment tools needing to manipulate executable file permissions and properties.
+**ocicl registry names:** `cl-selfupdate`, `cl-selfupdate_slash_dexador`, `cl-selfupdate_slash_drakma`
 
 ---
 
 
+## cl-server-manager
+
+**System Name:** `cl-server-manager`
+
+**Purpose:** A library for managing server processes.
+
+**Upstream:** [Project source](https://github.com/pw4ever/cl-server-manager)
+
+**ocicl recipes:** [cl-server-manager](https://github.com/ocicl/cl-server-manager/blob/master/README.org)
+
+---
+
+
+## trivial-msi
+
+**System Name:** `trivial-msi`
+
+**Purpose:** Tools for working with Windows Installer files.
+
+**Upstream:** [Project source](https://github.com/roswell/trivial-msi)
+
+**ocicl recipes:** [trivial-msi](https://github.com/ocicl/trivial-msi/blob/master/README.org)
+
+**ocicl registry names:** `trivial-msi`
+
+---

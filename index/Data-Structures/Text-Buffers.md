@@ -19,6 +19,8 @@
 
 **Note:** No explicit license mentioned.
 
+**ocicl recipes:** [cl-gap-buffer](https://github.com/ocicl/cl-gap-buffer/blob/master/README.org)
+
+**ocicl registry names:** `cl-gap-buffer`
+
 ---
-
-

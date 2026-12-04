@@ -19,6 +19,10 @@
 
 **Note:** Unmaintained. Consider cl-html5-parser for HTML5.
 
+**ocicl recipes:** [cl-html-parse](https://github.com/ocicl/cl-html-parse/blob/master/README.org)
+
+**ocicl registry names:** `cl-html-parse`
+
 ---
 
 
@@ -39,6 +43,12 @@
 
 **Note:** Works best with SBCL or ECL.
 
+**ocicl recipes:** [cl-html5-parser](https://github.com/ocicl/cl-html5-parser/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-html5-parser`
+
+**ocicl registry names:** `cl-html5-parser`
+
 ---
 
 
@@ -58,6 +68,12 @@
 **Best For:** Parsing real-world HTML (not just well-formed XML).
 
 **Note:** Repository moved to Codeberg. Better than strict parsers for web scraping.
+
+**ocicl recipes:** [plump](https://github.com/ocicl/plump/blob/master/README.org)
+
+**Additional ASDF systems:** `plump-dom`, `plump-lexer`, `plump-parser`
+
+**ocicl registry names:** `plump`, `plump-dom`, `plump-lexer`, `plump-parser`
 
 ---
 
@@ -81,6 +97,10 @@
 
 **Note:** More lenient than strict XML parsers for HTML content.
 
+**ocicl recipes:** [closure-html](https://github.com/ocicl/closure-html/blob/master/README.org)
+
+**ocicl registry names:** `closure-html`
+
 ---
 
 
@@ -98,6 +118,10 @@
 **Best For:** Web scraping, HTML manipulation, quick HTML parsing.
 
 **Note:** Pragmatic approach to HTML parsing.
+
+**ocicl recipes:** [cl-htmlprag](https://github.com/ocicl/cl-htmlprag/blob/master/README.org)
+
+**ocicl registry names:** `cl-htmlprag`
 
 ---
 
@@ -119,6 +143,10 @@
 
 **Note:** MIT License. By Fernando Borretti. Texinfo/Sphinx-style multi-file output. Slug-based filenames.
 
+**ocicl recipes:** [common-html](https://github.com/ocicl/common-html/blob/master/README.org)
+
+**ocicl registry names:** `common-html`
+
 ---
 
 
@@ -138,6 +166,10 @@
 
 **Note:** MIT License. Wraps the standard HTML Tidy library for HTML cleaning.
 
+**ocicl recipes:** [cl-tidy](https://github.com/ocicl/cl-tidy/blob/master/README.org)
+
+**ocicl registry names:** `cl-tidy`
+
 ---
 
 
@@ -155,6 +187,12 @@
 **Best For:** Unknown - library not documented.
 
 **Note:** Not found in ocicl distribution.
+
+**ocicl recipes:** [parsnip](https://github.com/ocicl/parsnip/blob/master/README.org)
+
+**Additional ASDF systems:** `parsnip`
+
+**ocicl registry names:** `parsnip`
 
 ---
 
@@ -175,6 +213,10 @@
 
 **Best For:** Projects that need to manipulate HTML/XML documents using S-expressions, or generate DOM structures from Lisp code.
 
+**ocicl recipes:** [plump-sexp](https://github.com/ocicl/plump-sexp/blob/master/README.org)
+
+**ocicl registry names:** `plump-sexp`
+
 ---
 
 
@@ -194,6 +236,8 @@
 
 **Best For:** Applications that need to parse TeX-like syntax or want a simpler markup alternative that integrates with Plump-based HTML/XML processing.
 
+**ocicl recipes:** [plump-tex](https://github.com/ocicl/plump-tex/blob/master/README.org)
+
+**ocicl registry names:** `plump-tex`
+
 ---
-
-

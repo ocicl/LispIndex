@@ -1,6 +1,6 @@
 # Audio: Processing
 
-1 libraries
+2 libraries
 
 ---
 
@@ -22,6 +22,21 @@
 
 **Note:** zlib License. See also Harmony sound server built on cl-mixed.
 
+**ocicl recipes:** [cl-mixed](https://github.com/ocicl/cl-mixed/blob/master/README.org)
+
+**ocicl registry names:** `cl-mixed`
+
 ---
 
 
+## cl-aubio
+
+**System Name:** `cl-aubio`
+
+**Purpose:** Aubio bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/Lautaro-Garcia/cl-aubio)
+
+**ocicl recipes:** [cl-aubio](https://github.com/ocicl/cl-aubio/blob/master/README.org)
+
+---

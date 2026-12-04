@@ -1,6 +1,6 @@
 # Foreign-Interface: Memory
 
-3 libraries
+4 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **Zero-Copy**: Enables zero-copy data transfer with foreign code
 
 **Best For:** FFI-heavy applications, particularly those interfacing with TLS, crypto, or other libraries requiring stable memory addresses.
+
+**ocicl recipes:** [alien-ring](https://github.com/ocicl/alien-ring/blob/master/README.org)
+
+**ocicl registry names:** `alien-ring`
 
 ---
 
@@ -41,6 +45,10 @@
 
 **Note:** Essential for performance-critical FFI applications.
 
+**ocicl recipes:** [static-vectors](https://github.com/ocicl/static-vectors/blob/master/README.org)
+
+**ocicl registry names:** `static-vectors`
+
 ---
 
 
@@ -61,6 +69,23 @@
 
 **Note:** Simplifies array passing between Lisp and C code.
 
+**ocicl recipes:** [ffa](https://github.com/ocicl/ffa/blob/master/README.org)
+
+**ocicl registry names:** `ffa`
+
 ---
 
 
+## cffi-c-ref
+
+**System Name:** `cffi-c-ref`
+
+**Purpose:** Adds streamlined access to foreign memory.
+
+**Upstream:** [Project source](https://github.com/borodust/cffi-c-ref)
+
+**ocicl recipes:** [cffi-c-ref](https://github.com/ocicl/cffi-c-ref/blob/master/README.org)
+
+**ocicl registry names:** `cffi-c-ref`
+
+---

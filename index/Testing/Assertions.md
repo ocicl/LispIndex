@@ -22,6 +22,10 @@
 
 **Note:** Makes test assertions more expressive.
 
+**ocicl recipes:** [fiveam-matchers](https://github.com/ocicl/fiveam-matchers/blob/master/README.org)
+
+**ocicl registry names:** `fiveam-matchers`
+
 ---
 
 
@@ -41,6 +45,8 @@
 
 **Note:** Enhances standard `assert` with predicate-based checking.
 
+**ocicl recipes:** [assert-p](https://github.com/ocicl/assert-p/blob/master/README.org)
+
 ---
 
 
@@ -59,6 +65,8 @@
 
 **Note:** Port of Hamcrest matcher framework to Common Lisp.
 
+**ocicl recipes:** [cl-hamcrest](https://github.com/ocicl/cl-hamcrest/blob/master/README.org)
+
+**Additional ASDF systems:** `hamcrest`, `hamcrest-docs`, `hamcrest-ci`
+
 ---
-
-

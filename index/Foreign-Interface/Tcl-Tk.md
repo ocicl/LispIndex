@@ -18,6 +18,8 @@
 
 **Best For:** Projects needing Tcl/Tk GUI integration.
 
+**ocicl recipes:** [cltcl](https://github.com/ocicl/cltcl/blob/master/README.org)
+
+**ocicl registry names:** `cltcl`
+
 ---
-
-

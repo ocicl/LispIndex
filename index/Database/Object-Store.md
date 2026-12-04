@@ -22,6 +22,12 @@
 
 **Note:** Requires understanding of CLOS and transaction concepts for effective use.
 
+**ocicl recipes:** [bknr-datastore](https://github.com/ocicl/bknr-datastore/blob/master/README.org)
+
+**Additional ASDF systems:** `bknr.datastore`
+
+**ocicl registry names:** `bknr.datastore`
+
 ---
 
 
@@ -40,6 +46,10 @@
 **Best For:** Character databases, knowledge bases, prototype-based data modeling.
 
 **Note:** Backend for CHISE system. Requires Redis/Valkey.
+
+**ocicl recipes:** [cl-concord](https://github.com/ocicl/cl-concord/blob/master/README.org)
+
+**ocicl registry names:** `cl-concord`
 
 ---
 
@@ -62,6 +72,12 @@
 
 **Note:** Public domain or permissive license.
 
+**ocicl recipes:** [Clobber](https://github.com/ocicl/Clobber/blob/master/README.org)
+
+**Additional ASDF systems:** `clobber`
+
+**ocicl registry names:** `clobber`
+
 ---
 
 
@@ -83,6 +99,8 @@
 
 **Note:** Standard license. Fork from Bitbucket.
 
+**ocicl recipes:** [cl-prevalence](https://github.com/ocicl/cl-prevalence/blob/master/README.org)
+
+**ocicl registry names:** `cl-prevalence`
+
 ---
-
-

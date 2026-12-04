@@ -1,6 +1,6 @@
 # AI: Integration
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,21 @@
 
 **Note:** Active development with likely interface changes.
 
+**ocicl recipes:** [40ants-mcp](https://github.com/ocicl/40ants-mcp/blob/master/README.org)
+
+**ocicl registry names:** `40ants-mcp`
+
 ---
 
 
+## cl-mcp
+
+**System Name:** `cl-mcp`
+
+**Purpose:** Model Context Protocol server for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/cl-ai-project/cl-mcp)
+
+**ocicl recipes:** [cl-mcp](https://github.com/ocicl/cl-mcp/blob/main/README.org)
+
+---

@@ -1,6 +1,6 @@
 # Parsing: Lexers
 
-3 libraries
+4 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **Macro-Based**: Clean macro interface for lexer definition
 
 **Best For:** Building lexical analyzers for parsers and language processing.
+
+**ocicl recipes:** [cl-lex](https://github.com/ocicl/cl-lex/blob/master/README.org)
+
+**ocicl registry names:** `cl-lex`
 
 ---
 
@@ -39,6 +43,10 @@
 
 **Note:** MIT License. Closer to shell behavior with punctuation-chars option.
 
+**ocicl recipes:** [cl-shlex](https://github.com/ocicl/cl-shlex/blob/master/README.org)
+
+**ocicl registry names:** `shlex`
+
 ---
 
 
@@ -59,6 +67,23 @@
 
 **Note:** Inspired by dso-lex but designed for streaming. GPLv3+ license.
 
+**ocicl recipes:** [graylex](https://github.com/ocicl/graylex/blob/master/README.org)
+
+**ocicl registry names:** `graylex`
+
 ---
 
 
+## alexa
+
+**System Name:** `alexa`
+
+**Purpose:** A lexical analyzer generator similar to lex/flex, embedded as a DSL in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/rigetti/alexa)
+
+**ocicl recipes:** [alexa](https://github.com/ocicl/alexa/blob/master/README.org)
+
+**ocicl registry names:** `alexa`
+
+---

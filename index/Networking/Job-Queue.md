@@ -19,8 +19,8 @@
 
 **Note:** MIT or similar permissive license.
 
+**ocicl recipes:** [cl-gearman](https://github.com/ocicl/cl-gearman/blob/master/README.org)
+
+**ocicl registry names:** `cl-gearman`
+
 ---
-
-
-
-

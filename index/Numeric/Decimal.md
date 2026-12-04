@@ -21,6 +21,8 @@
 
 **Best For:** Financial applications, scientific computing, or any domain requiring exact decimal arithmetic.
 
+**ocicl recipes:** [wu-decimal](https://github.com/ocicl/wu-decimal/blob/master/README.org)
+
+**ocicl registry names:** `wu-decimal`
+
 ---
-
-

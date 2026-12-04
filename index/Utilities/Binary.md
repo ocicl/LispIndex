@@ -1,6 +1,6 @@
 # Utilities: Binary
 
-2 libraries
+3 libraries
 
 ---
 
@@ -19,8 +19,11 @@
 
 **Note:** Integer to byte array conversion utilities.
 
----
+**ocicl recipes:** [cl-intbytes](https://github.com/ocicl/cl-intbytes/blob/master/README.org)
 
+**ocicl registry names:** `cl-intbytes`
+
+---
 
 
 ## swap-bytes
@@ -39,6 +42,23 @@
 
 **Best For:** Network protocols, binary file formats, or any application requiring efficient byte-order conversions.
 
+**ocicl recipes:** [swap-bytes](https://github.com/ocicl/swap-bytes/blob/master/README.org)
+
+**ocicl registry names:** `swap-bytes`
+
 ---
 
 
+## romreader
+
+**System Name:** `romreader`
+
+**Purpose:** A library for reading game roms.
+
+**Upstream:** [Project source](https://github.com/kingcons/romreader)
+
+**ocicl recipes:** [romreader](https://github.com/ocicl/romreader/blob/master/README.org)
+
+**ocicl registry names:** `romreader`
+
+---

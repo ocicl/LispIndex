@@ -21,6 +21,10 @@
 
 **Note:** Licensed under BSD. Authors: Robert Strandh, Jan Moringen.
 
+**ocicl recipes:** [Eclector](https://github.com/ocicl/Eclector/blob/master/README.org)
+
+**Additional ASDF systems:** `eclector-concrete-syntax-tree`
+
+**ocicl registry names:** `eclector`, `eclector-concrete-syntax-tree`
+
 ---
-
-

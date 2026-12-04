@@ -20,6 +20,8 @@
 
 **Note:** MIT-0 license.
 
+**ocicl recipes:** [kdlcl](https://github.com/ocicl/kdlcl/blob/master/README.org)
+
+**ocicl registry names:** `kdl`
+
 ---
-
-

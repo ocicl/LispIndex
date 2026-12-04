@@ -21,6 +21,10 @@
 
 **Note:** Essential for desktop application integration on Linux/Unix systems following XDG standards.
 
+**ocicl recipes:** [cl-xdg](https://github.com/ocicl/cl-xdg/blob/master/README.org)
+
+**ocicl registry names:** `cl-xdg`
+
 ---
 
 
@@ -41,6 +45,8 @@
 
 **Best For:** Opening files with system-default or appropriate external applications from Common Lisp programs.
 
+**ocicl recipes:** [open-with](https://github.com/ocicl/open-with/blob/master/README.org)
+
+**ocicl registry names:** `open-with`
+
 ---
-
-

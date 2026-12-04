@@ -18,6 +18,10 @@
 
 **Note:** This repository no longer receives updates. Use Codeberg instead.
 
+**ocicl recipes:** [modularize](https://github.com/ocicl/modularize/blob/master/README.org)
+
+**ocicl registry names:** `modularize`
+
 ---
 
 
@@ -36,6 +40,10 @@
 **Best For:** Event-driven architectures, plugin communication, module lifecycle management.
 
 **Note:** zlib License by Yukari Hafner. Extends modularize with event handling capabilities.
+
+**ocicl recipes:** [modularize-hooks](https://github.com/ocicl/modularize-hooks/blob/master/README.org)
+
+**ocicl registry names:** `modularize-hooks`
 
 ---
 
@@ -56,6 +64,8 @@
 
 **Note:** zlib License by Yukari Hafner. Enables interface-based programming in modularize.
 
+**ocicl recipes:** [modularize-interfaces](https://github.com/ocicl/modularize-interfaces/blob/master/README.org)
+
+**ocicl registry names:** `modularize-interfaces`
+
 ---
-
-

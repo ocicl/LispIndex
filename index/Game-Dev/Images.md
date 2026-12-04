@@ -20,6 +20,8 @@
 
 **Note:** Requires SDL2_image C library.
 
+**ocicl recipes:** [cl-sdl2-image](https://github.com/ocicl/cl-sdl2-image/blob/master/README.org)
+
+**ocicl registry names:** `sdl2-image`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Testing: Reporting
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,23 @@
 
 **Note:** Integrates with popular Common Lisp test frameworks.
 
+**ocicl recipes:** [cl-junit-xml](https://github.com/ocicl/cl-junit-xml/blob/master/README.org)
+
+**ocicl registry names:** `cl-junit-xml`
+
 ---
 
 
+## testbild
+
+**System Name:** `testbild`
+
+**Purpose:** Universal test output production and consumption facility.
+
+**Upstream:** [Project source](https://github.com/outergod/testbild)
+
+**ocicl recipes:** [testbild](https://github.com/ocicl/testbild/blob/master/README.org)
+
+**ocicl registry names:** `testbild`
+
+---

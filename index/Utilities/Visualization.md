@@ -19,6 +19,8 @@
 
 **Best For:** Visualizing and understanding cons tree structures.
 
+**ocicl recipes:** [draw-cons-tree](https://github.com/ocicl/draw-cons-tree/blob/master/README.org)
+
+**ocicl registry names:** `draw-cons-tree`
+
 ---
-
-

@@ -19,6 +19,8 @@
 
 **Note:** 2-clause BSD by Vasily Postnicov.
 
+**ocicl recipes:** [cl-forward-diff](https://github.com/ocicl/cl-forward-diff/blob/master/README.org)
+
+**ocicl registry names:** `cl-forward-diff`
+
 ---
-
-

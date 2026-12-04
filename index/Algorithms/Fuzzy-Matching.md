@@ -19,6 +19,8 @@
 
 **Note:** MIT License by Jen-Chieh Shen.
 
+**ocicl recipes:** [cl-flx](https://github.com/ocicl/cl-flx/blob/master/README.org)
+
+**ocicl registry names:** `flx`
+
 ---
-
-

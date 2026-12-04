@@ -1,6 +1,6 @@
 # AI Libraries
 
-This category contains 16 subcategories with 31 total libraries.
+This category contains 16 subcategories with 39 total libraries.
 
 ## Subcategories
 
@@ -12,11 +12,11 @@ This category contains 16 subcategories with 31 total libraries.
 - [Expert-Systems](Expert-Systems.md) (3 libraries)
 - [Genetic-Algorithms](Genetic-Algorithms.md) (1 library)
 - [Genetic-Programming](Genetic-Programming.md) (1 library)
-- [Integration](Integration.md) (1 library)
-- [Knowledge-Representation](Knowledge-Representation.md) (1 library)
-- [LLM](LLM.md) (4 libraries)
+- [Integration](Integration.md) (2 libraries)
+- [Knowledge-Representation](Knowledge-Representation.md) (4 libraries)
+- [LLM](LLM.md) (5 libraries)
 - [Machine-Learning](Machine-Learning.md) (10 libraries)
-- [Neural-Networks](Neural-Networks.md) (2 libraries)
-- [Planning](Planning.md) (1 library)
+- [Neural-Networks](Neural-Networks.md) (4 libraries)
+- [Planning](Planning.md) (2 libraries)
 - [Search](Search.md) (1 library)
 - [Vector-Databases](Vector-Databases.md) (1 library)

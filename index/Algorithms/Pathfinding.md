@@ -23,6 +23,10 @@
 
 **Note:** See Amit's A* Pages for algorithm details.
 
+**ocicl recipes:** [cl-astar](https://github.com/ocicl/cl-astar/blob/master/README.org)
+
+**ocicl registry names:** `cl-astar`
+
 ---
 
 
@@ -43,6 +47,8 @@
 
 **Note:** Implementation of LaValle's RRT algorithm. Extensible for various RRT variants.
 
+**ocicl recipes:** [cl-rrt](https://github.com/ocicl/cl-rrt/blob/master/README.org)
+
+**ocicl registry names:** `cl-rrt`
+
 ---
-
-

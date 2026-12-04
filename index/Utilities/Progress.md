@@ -21,6 +21,8 @@
 
 **Best For:** CLI applications with long-running tasks, batch processing, or any terminal application that benefits from visual progress feedback.
 
+**ocicl recipes:** [progressons](https://github.com/ocicl/progressons/blob/master/README.org)
+
+**ocicl registry names:** `progressons`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Data-Formats: Binary
 
-12 libraries
+25 libraries
 
 ---
 
@@ -17,6 +17,10 @@
 - **Binary Protocols**: Parse and generate ASN.1-based protocols
 
 **Best For:** Cryptographic applications, X.509 certificate handling, and protocols using ASN.1 encoding.
+
+**ocicl recipes:** [asn1](https://github.com/ocicl/asn1/blob/master/README.org)
+
+**ocicl registry names:** `asn1`
 
 ---
 
@@ -39,6 +43,10 @@
 
 **Note:** Centralizes binary I/O facilities. Comprehensive and efficient.
 
+**ocicl recipes:** [nibbles](https://github.com/ocicl/nibbles/blob/master/README.org)
+
+**ocicl registry names:** `nibbles`
+
 ---
 
 
@@ -58,6 +66,12 @@
 
 **Note:** Specialized for IBM IXF file format handling.
 
+**ocicl recipes:** [cl-ixf](https://github.com/ocicl/cl-ixf/blob/master/README.org)
+
+**Additional ASDF systems:** `ixf`
+
+**ocicl registry names:** `ixf`
+
 ---
 
 
@@ -75,6 +89,10 @@
 - **Multiple Lisps**: Works on SBCL, CCL, Allegro CL, ABCL
 
 **Best For:** Machine learning applications, SVM training, reading sparse matrix data.
+
+**ocicl recipes:** [cl-libsvm-format](https://github.com/ocicl/cl-libsvm-format/blob/master/README.org)
+
+**ocicl registry names:** `cl-libsvm-format`
 
 ---
 
@@ -97,6 +115,10 @@
 
 **Note:** zlib License. Implements SF3 standard by Shirakumo.
 
+**ocicl recipes:** [cl-sf3](https://github.com/ocicl/cl-sf3/blob/master/README.org)
+
+**ocicl registry names:** `cl-sf3`
+
 ---
 
 
@@ -118,6 +140,10 @@
 
 **Note:** BSD-3-Clause. Developed on x86/Ubuntu/SBCL but should be portable.
 
+**ocicl recipes:** [cl-pack](https://github.com/ocicl/cl-pack/blob/master/README.org)
+
+**ocicl registry names:** `cl-pack`
+
 ---
 
 
@@ -138,6 +164,10 @@
 
 **Note:** Supports all data types from RFC 4251 Section 5 plus extensions.
 
+**ocicl recipes:** [cl-rfc4251](https://github.com/ocicl/cl-rfc4251/blob/master/README.org)
+
+**ocicl registry names:** `cl-rfc4251`
+
 ---
 
 
@@ -157,6 +187,10 @@
 
 **Note:** GPLv3 license.
 
+**ocicl recipes:** [lisp-binary](https://github.com/ocicl/lisp-binary/blob/master/README.org)
+
+**ocicl registry names:** `lisp-binary`
+
 ---
 
 
@@ -175,6 +209,10 @@
 **Best For:** Binary file parsing, network protocol implementation, binary data serialization.
 
 **Note:** Peter Seibel's library. Part of the monkeylib collection.
+
+**ocicl recipes:** [monkeylib-binary-data](https://github.com/ocicl/monkeylib-binary-data/blob/master/README.org)
+
+**ocicl registry names:** `com.gigamonkeys.binary-data`
 
 ---
 
@@ -196,6 +234,10 @@
 
 **Note:** Licensed under MIT. Author: Masayuki Takagi.
 
+**ocicl recipes:** [intel-hex](https://github.com/ocicl/intel-hex/blob/master/README.org)
+
+**ocicl registry names:** `intel-hex`
+
 ---
 
 
@@ -215,6 +257,10 @@
 - **Array Storing**: Store Lisp arrays as NumPy files
 
 **Best For:** Exchanging numerical array data between Common Lisp and Python/NumPy applications.
+
+**ocicl recipes:** [numpy-file-format](https://github.com/ocicl/numpy-file-format/blob/master/README.org)
+
+**ocicl registry names:** `numpy-file-format`
 
 ---
 
@@ -236,6 +282,197 @@
 
 **Best For:** Binary file format handling, network protocols, and interfacing with systems using packed binary data.
 
+**ocicl recipes:** [pack](https://github.com/ocicl/pack/blob/master/README.org)
+
+**ocicl registry names:** `pack`
+
 ---
 
 
+## apple-binary-plist
+
+**System Names:** `apple-binary-plist`, `apple-binary-plist/cli`
+
+**Purpose:** A minimal-dependency parser for Apple binary property lists (bplist00), with an NSKeyedArchiver unarchiver, a Safari .webarchive resource extractor, and a human-readable structure dumper.
+
+**Upstream:** [Project source](https://github.com/lispnik/apple-binary-plist)
+
+**ocicl recipes:** [apple-binary-plist](https://github.com/ocicl/apple-binary-plist/blob/main/README.org)
+
+**ocicl registry names:** `apple-binary-plist`, `apple-binary-plist/cli`
+
+---
+
+
+## binstruct
+
+**System Name:** `binstruct`
+
+**Purpose:** Binstruct is a feature-rich declarative binary parsing/emitting library for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/bohonghuang/binstruct)
+
+**ocicl recipes:** [binstruct](https://github.com/ocicl/binstruct/blob/main/README.org)
+
+**ocicl registry names:** `binstruct`
+
+---
+
+
+## cl-arrow
+
+**System Names:** `cl-arrow`, `cl-arrow/tests`
+
+**Purpose:** A zero-dependency Common Lisp implementation of Apache Arrow (columnar format + IPC).
+
+**Upstream:** [Project source](https://github.com/atgreen/cl-arrow/archive/refs/tags/v0.1.0.tar.gz)
+
+**ocicl recipes:** [cl-arrow](https://github.com/ocicl/cl-arrow/blob/main/README.org)
+
+---
+
+
+## cl-nbt
+
+**System Name:** `cl-nbt`
+
+**Purpose:** A library to generate Minecraft bedrock NBT files.
+
+**Upstream:** [Project source](https://github.com/myonX/cl-nbt)
+
+**ocicl recipes:** [cl-nbt](https://github.com/ocicl/cl-nbt/blob/main/README.org)
+
+**ocicl registry names:** `cl-nbt`
+
+---
+
+
+## cl-protobufs
+
+**System Name:** `cl-protobufs`
+
+**Purpose:** Common Lisp protocol buffer implementation.
+
+**Upstream:** [Project source](https://github.com/qitab/cl-protobufs)
+
+**ocicl recipes:** [cl-protobufs](https://github.com/ocicl/cl-protobufs/blob/master/README.org)
+
+---
+
+
+## cl-uf2
+
+**System Name:** `cl-uf2`
+
+**Purpose:** A Common Lisp library for parsing UF2 files.
+
+**Upstream:** [Project source](https://github.com/turtle-bazon/cl-uf2)
+
+**ocicl recipes:** [cl-uf2](https://github.com/ocicl/cl-uf2/blob/main/README.org)
+
+**ocicl registry names:** `cl-uf2`
+
+---
+
+
+## protobuf
+
+**System Name:** `protobuf`
+
+**Purpose:** Common Lisp implementation of Google's protocol buffers.
+
+**Upstream:** [Project source](https://github.com/brown/protobuf)
+
+**ocicl recipes:** [protobuf](https://github.com/ocicl/protobuf/blob/master/README.org)
+
+**ocicl registry names:** `protobuf`
+
+---
+
+
+## s-protobuf
+
+**System Name:** `s-protobuf`
+
+**Purpose:** Protocol Buffers in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/ndantam/s-protobuf)
+
+**ocicl recipes:** [s-protobuf](https://github.com/ocicl/s-protobuf/blob/master/README.org)
+
+---
+
+
+## simpbin
+
+**System Name:** `simpbin`
+
+**Purpose:** A common lisp library to store data in a simple binary format.
+
+**Upstream:** [Project source](https://github.com/fstamour/simpbin)
+
+**ocicl recipes:** [simpbin](https://github.com/ocicl/simpbin/blob/master/README.org)
+
+**ocicl registry names:** `simpbin`
+
+---
+
+
+## utilities.binary-dump
+
+**System Name:** `utilities.binary-dump`
+
+**Purpose:** Functions for printing binary data (subset of the od(1) UNIX tool).
+
+**Upstream:** [Project source](https://github.com/scymtym/utilities.binary-dump)
+
+**ocicl recipes:** [utilities.binary-dump](https://github.com/ocicl/utilities.binary-dump/blob/master/README.org)
+
+**ocicl registry names:** `utilities.binary-dump`
+
+---
+
+
+## varint
+
+**System Name:** `varint`
+
+**Purpose:** Variable-size integer encoding and decoding for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/brown/protobuf)
+
+**ocicl recipes:** [varint](https://github.com/ocicl/varint/blob/master/README.org)
+
+**ocicl registry names:** `varint`
+
+---
+
+
+## vellum-binary
+
+**System Name:** `vellum-binary`
+
+**Purpose:** A custom, binary, file format for VELLUM library.
+
+**Upstream:** [Project source](https://github.com/sirherrbatka/vellum-binary)
+
+**ocicl recipes:** [vellum-binary](https://github.com/ocicl/vellum-binary/blob/master/README.org)
+
+**ocicl registry names:** `vellum-binary`
+
+---
+
+
+## wasm-encoder
+
+**System Name:** `wasm-encoder`
+
+**Purpose:** Simple library for generating binary WebAssembly files.
+
+**Upstream:** [Project source](https://github.com/alex-gutev/wasm-encoder)
+
+**ocicl recipes:** [wasm-encoder](https://github.com/ocicl/wasm-encoder/blob/master/README.org)
+
+**ocicl registry names:** `wasm-encoder`
+
+---

@@ -1,6 +1,6 @@
 # Parsing: Numbers
 
-2 libraries
+3 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 **Best For:** Parsing numbers from untrusted input safely.
 
 **Note:** Standard utility for safe number parsing.
+
+**ocicl recipes:** [parse-number](https://github.com/ocicl/parse-number/blob/master/README.org)
+
+**ocicl registry names:** `parse-number`
 
 ---
 
@@ -43,6 +47,23 @@
 
 **Note:** Mimics parse-integer API. Portable across implementations.
 
+**ocicl recipes:** [parse-float](https://github.com/ocicl/parse-float/blob/master/README.org)
+
+**ocicl registry names:** `parse-float`
+
 ---
 
 
+## read-number
+
+**System Name:** `read-number`
+
+**Purpose:** Reading numbers from an input stream without using the Lisp reader.
+
+**Upstream:** [Project source](https://github.com/ralph-schleicher/read-number)
+
+**ocicl recipes:** [read-number](https://github.com/ocicl/read-number/blob/master/README.org)
+
+**ocicl registry names:** `read-number`
+
+---

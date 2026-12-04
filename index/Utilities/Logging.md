@@ -1,6 +1,6 @@
 # Utilities: Logging
 
-11 libraries
+12 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 - **Multiple Outputs**: Log to local files, streams, or remote services
 
 **Best For:** Applications requiring structured logging, especially those integrating with log aggregation services like Logstash.
+
+**ocicl recipes:** [a-cl-logger](https://github.com/ocicl/a-cl-logger/blob/master/README.org)
+
+**ocicl registry names:** `a-cl-logger`
 
 ---
 
@@ -40,6 +44,10 @@
 **Best For:** Applications requiring structured logging.
 
 **Note:** Emacs integration via Log4Slime (SLIME) or Log4Sly (Sly).
+
+**ocicl recipes:** [log4cl](https://github.com/ocicl/log4cl/blob/main/README.org)
+
+**ocicl registry names:** `log4cl`
 
 ---
 
@@ -63,6 +71,10 @@
 
 **Note:** Good alternative to log4cl for minimalist logging.
 
+**ocicl recipes:** [vom](https://github.com/ocicl/vom/blob/main/README.org)
+
+**ocicl registry names:** `vom`
+
 ---
 
 
@@ -80,6 +92,10 @@
 **Best For:** Log aggregation, distributed logging, observability, production monitoring.
 
 **Note:** BSD 3-Clause License.
+
+**ocicl recipes:** [cl-fluent-logger](https://github.com/ocicl/cl-fluent-logger/blob/master/README.org)
+
+**ocicl registry names:** `cl-fluent-logger`
 
 ---
 
@@ -99,6 +115,10 @@
 **Best For:** Adding logging capabilities to applications and libraries.
 
 **Note:** Licensed under Public Domain. Author: Nick Levine.
+
+**ocicl recipes:** [cl-log](https://github.com/ocicl/cl-log/blob/master/README.org)
+
+**ocicl registry names:** `cl-log`
 
 ---
 
@@ -122,6 +142,10 @@
 
 **Note:** Licensed under MIT. Author: Anthony Green.
 
+**ocicl recipes:** [cl-llog](https://github.com/ocicl/cl-llog/blob/master/README.org)
+
+**ocicl registry names:** `llog`
+
 ---
 
 
@@ -140,6 +164,10 @@
 **Best For:** Advanced logging, execution tracing, test persistence, debugging workflows.
 
 **Note:** Licensed under MIT. Author: Gábor Melis. Version 0.1.0.
+
+**ocicl recipes:** [journal](https://github.com/ocicl/journal/blob/master/README.org)
+
+**ocicl registry names:** `journal`
 
 ---
 
@@ -163,6 +191,10 @@
 
 **Best For:** Production Common Lisp applications requiring professional error monitoring, crash reporting, and application health tracking with Sentry.
 
+**ocicl recipes:** [lisp-sentry](https://github.com/ocicl/lisp-sentry/blob/master/README.org)
+
+**ocicl registry names:** `lisp-sentry`
+
 ---
 
 
@@ -183,6 +215,10 @@
 
 **Best For:** Application logging, debugging, production monitoring, or any project requiring flexible logging capabilities.
 
+**ocicl recipes:** [log5](https://github.com/ocicl/log5/blob/master/README.org)
+
+**ocicl registry names:** `log5`
+
 ---
 
 
@@ -201,6 +237,10 @@
 - **Minimal Dependencies**: Lightweight with few dependencies
 
 **Best For:** Simple logging needs, lightweight applications, or projects wanting minimal logging overhead.
+
+**ocicl recipes:** [logv](https://github.com/ocicl/logv/blob/master/README.org)
+
+**ocicl registry names:** `logv`
 
 ---
 
@@ -222,6 +262,23 @@
 
 **Best For:** Applications requiring sophisticated logging with flexible output routing and thread safety.
 
+**ocicl recipes:** [verbose](https://github.com/ocicl/verbose/blob/master/README.org)
+
+**ocicl registry names:** `verbose`
+
 ---
 
 
+## cl-sentry-client
+
+**System Names:** `sentry-client`, `sentry-client.async`, `sentry-client.hunchentoot`
+
+**Purpose:** Sentry client for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/mmontone/cl-sentry-client)
+
+**ocicl recipes:** [cl-sentry-client](https://github.com/ocicl/cl-sentry-client/blob/master/README.org)
+
+**ocicl registry names:** `sentry-client`, `sentry-client.async`, `sentry-client.hunchentoot`
+
+---

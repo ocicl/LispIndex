@@ -21,6 +21,8 @@
 
 **Note:** Licensed under GPLv3. Author: Matthew Carter. Depends on cl-yaml.
 
+**ocicl recipes:** [injection](https://github.com/ocicl/injection/blob/master/README.org)
+
+**ocicl registry names:** `injection`
+
 ---
-
-

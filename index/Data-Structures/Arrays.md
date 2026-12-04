@@ -1,6 +1,6 @@
 # Data-Structures: Arrays
 
-10 libraries
+13 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Note:** Beta status - API may change.
 
+**ocicl recipes:** [abstract-arrays](https://github.com/ocicl/abstract-arrays/blob/master/README.org)
+
+**ocicl registry names:** `abstract-arrays`
+
 ---
 
 
@@ -38,6 +42,10 @@
 
 **Best For:** Scientific computing, data analysis, and statistical programming with Lisp-Stat.
 
+**ocicl recipes:** [array-operations](https://github.com/ocicl/array-operations/blob/master/README.org)
+
+**ocicl registry names:** `array-operations`
+
 ---
 
 
@@ -53,6 +61,10 @@
 - **Shinmera Ecosystem**: Consistent with other Shinmera libraries
 
 **Best For:** Projects using Shinmera libraries needing additional array utilities.
+
+**ocicl recipes:** [array-utils](https://github.com/ocicl/array-utils/blob/master/README.org)
+
+**ocicl registry names:** `array-utils`
 
 ---
 
@@ -75,26 +87,9 @@
 
 **Note:** Abandoned. Superseded by https://github.com/Lisp-Stat/select
 
----
+**ocicl recipes:** [cl-slice](https://github.com/ocicl/cl-slice/blob/master/README.org)
 
-
-## select
-
-**System Name:** `select`
-
-**Purpose:** Array slices for Common Lisp.
-
-**Why Use It:**
-- **Array Slicing**: Modern array slicing DSL (successor to cl-slice)
-- **Lisp-Stat Ecosystem**: Part of the Lisp-Stat statistical computing framework
-- **Pythonic Syntax**: Python-like array indexing and slicing
-- **Multi-dimensional**: Support for multi-dimensional arrays
-- **Efficient**: Optimized array access patterns
-- **Active Development**: Maintained as part of Lisp-Stat
-
-**Best For:** Statistical computing, data analysis, numerical programming requiring efficient array slicing.
-
-**Note:** This is the actively maintained successor to cl-slice.
+**ocicl registry names:** `cl-slice`
 
 ---
 
@@ -115,6 +110,10 @@
 
 **Note:** Licensed under MIT. Author: Michael Fiano.
 
+**ocicl recipes:** [dynamic-array](https://github.com/ocicl/dynamic-array/blob/master/README.org)
+
+**ocicl registry names:** `dynamic-array`
+
 ---
 
 
@@ -134,6 +133,10 @@
 
 **Best For:** Statistical computing, data analysis projects, or applications requiring tabular data structures compatible with xarray.
 
+**ocicl recipes:** [listoflist](https://github.com/ocicl/listoflist/blob/master/README.org)
+
+**ocicl registry names:** `listoflist`
+
 ---
 
 
@@ -151,6 +154,34 @@
 - **MIT License**: Permissive license
 
 **Best For:** Applications needing to resize arrays while ensuring they remain simple arrays for performance.
+
+**ocicl recipes:** [trivial-adjust-simple-array](https://github.com/ocicl/trivial-adjust-simple-array/blob/master/README.org)
+
+**ocicl registry names:** `trivial-adjust-simple-array`
+
+---
+
+
+## select
+
+**System Name:** `select`
+
+**Purpose:** DSL for array and data-frame slicing and selection.
+
+**Why Use It:**
+- **Array Slicing**: Powerful array indexing and slicing operations
+- **Data Frame Support**: Works with data frames for data science
+- **DSL**: Domain-specific language for selections
+- **Lisp-Stat Integration**: Part of the Lisp-Stat ecosystem
+- **Sampling**: Random sampling capabilities
+- **Anaphoric Macros**: Convenient selection syntax
+- **MS-PL License**: Microsoft Public License
+
+**Best For:** Data analysis, scientific computing, or any application requiring sophisticated array slicing and data frame operations.
+
+**ocicl recipes:** [select](https://github.com/ocicl/select/blob/master/README.org)
+
+**ocicl registry names:** `select`
 
 ---
 
@@ -170,6 +201,10 @@
 - **GPLv3 License**: Free software licensing
 
 **Best For:** 2D games, graphics applications, physics simulations requiring 2D vector mathematics.
+
+**ocicl recipes:** [vector](https://github.com/ocicl/vector/blob/master/README.org)
+
+**ocicl registry names:** `com.elbeno.vector`
 
 ---
 
@@ -191,6 +226,51 @@
 
 **Best For:** Numerical computing, data processing, or applications requiring advanced array manipulation beyond standard CL.
 
+**ocicl recipes:** [xarray](https://github.com/ocicl/xarray/blob/master/README.org)
+
+**ocicl registry names:** `xarray`
+
 ---
 
 
+## champ-lite
+
+**System Name:** `champ-lite`
+
+**Purpose:** A lightweight implementation of CHAMP (Compressed Hash-Array Mapped Prefix-tree).
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/sburson/champ-lite)
+
+**ocicl recipes:** [champ-lite](https://github.com/ocicl/champ-lite/blob/master/README.org)
+
+---
+
+
+## unboxables
+
+**System Name:** `unboxables`
+
+**Purpose:** A simple wrapper around CFFI to enable contiguously allocated arrays of structures in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/digikar99/unboxables)
+
+**ocicl recipes:** [unboxables](https://github.com/ocicl/unboxables/blob/master/README.org)
+
+**ocicl registry names:** `unboxables`
+
+---
+
+
+## Xecto
+
+**System Name:** `xecto`
+
+**Purpose:** Vectors and operations on vectors in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/pkhuong/Xecto)
+
+**ocicl recipes:** [Xecto](https://github.com/ocicl/Xecto/blob/master/README.org)
+
+**ocicl registry names:** `xecto`
+
+---

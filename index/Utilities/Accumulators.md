@@ -19,6 +19,8 @@
 
 **Note:** CC0 (public domain) by Teemu Likonen.
 
+**ocicl recipes:** [cl-general-accumulator](https://github.com/ocicl/cl-general-accumulator/blob/master/README.org)
+
+**ocicl registry names:** `general-accumulator`
+
 ---
-
-

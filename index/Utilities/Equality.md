@@ -19,6 +19,8 @@
 
 **Note:** See http://cdr.eurolisp.org/document/8/
 
+**ocicl recipes:** [equals](https://github.com/ocicl/equals/blob/master/README.org)
+
+**ocicl registry names:** `equals`
+
 ---
-
-

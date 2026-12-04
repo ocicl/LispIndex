@@ -1,6 +1,6 @@
 # Meta-Programming: Namespaces
 
-3 libraries
+4 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Note:** LLGPL license.
 
+**ocicl recipes:** [lisp-namespace](https://github.com/ocicl/lisp-namespace/blob/main/README.org)
+
+**ocicl registry names:** `lisp-namespace`
+
 ---
 
 
@@ -38,6 +42,10 @@
 **Best For:** Language extensions, custom namespaces, symbol management.
 
 **Note:** Licensed under LLGPL. Authors: Masataro Asai and Michał "phoe" Herda. Version 1.0.
+
+**ocicl recipes:** [in-nomine](https://github.com/ocicl/in-nomine/blob/master/README.org)
+
+**ocicl registry names:** `in-nomine`
 
 ---
 
@@ -63,3 +71,16 @@
 ---
 
 
+## package-renaming
+
+**System Name:** `package-renaming`
+
+**Purpose:** This library allows you to locally rename CL packages.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/frideau/package-renaming)
+
+**ocicl recipes:** [package-renaming](https://github.com/ocicl/package-renaming/blob/master/README.org)
+
+**ocicl registry names:** `package-renaming`
+
+---

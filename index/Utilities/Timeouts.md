@@ -19,6 +19,8 @@
 
 **Note:** Unmaintained but still useful. MIT license.
 
+**ocicl recipes:** [trivial-timeout](https://github.com/ocicl/trivial-timeout/blob/master/README.org)
+
+**ocicl registry names:** `trivial-timeout`
+
 ---
-
-

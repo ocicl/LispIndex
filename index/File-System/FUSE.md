@@ -1,6 +1,6 @@
 # File-System: FUSE
 
-1 libraries
+3 libraries
 
 ---
 
@@ -20,6 +20,38 @@
 
 **Note:** Maintained in Monotone repository.
 
+**ocicl recipes:** [cl-fuse](https://github.com/ocicl/cl-fuse/blob/master/README.org)
+
+**ocicl registry names:** `cl-fuse`
+
 ---
 
 
+## cl-fuse-meta-fs
+
+**System Name:** `cl-fuse-meta-fs`
+
+**Purpose:** CL-Fuse extension for implementing the Meta-FS filesystem in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/fb08af68/cl-fuse-meta-fs)
+
+**ocicl recipes:** [cl-fuse-meta-fs](https://github.com/ocicl/cl-fuse-meta-fs/blob/master/README.org)
+
+**ocicl registry names:** `cl-fuse-meta-fs`
+
+---
+
+
+## query-fs
+
+**System Name:** `query-fs`
+
+**Purpose:** A queryable filesystem built on CL-Fuse.
+
+**Upstream:** [Project source](https://github.com/fb08af68/query-fs)
+
+**ocicl recipes:** [query-fs](https://github.com/ocicl/query-fs/blob/master/README.org)
+
+**ocicl registry names:** `query-fs`
+
+---

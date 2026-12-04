@@ -1,6 +1,6 @@
 # Database: Search
 
-2 libraries
+3 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 **Best For:** Search integration, full-text search, analytics, log aggregation.
 
 **Note:** MIT License.
+
+**ocicl recipes:** [cl-elastic](https://github.com/ocicl/cl-elastic/blob/master/README.org), [cl-elasticsearch](https://github.com/ocicl/cl-elasticsearch/blob/master/README.org)
+
+**ocicl registry names:** `cl-elastic`
 
 ---
 
@@ -40,3 +44,14 @@
 ---
 
 
+## cl-sphinx
+
+**System Name:** `sphinx`
+
+**Purpose:** A Common Lisp client for the Sphinx search server.
+
+**Upstream:** [Project source](https://github.com/archimag/cl-sphinx)
+
+**ocicl recipes:** [cl-sphinx](https://github.com/ocicl/cl-sphinx/blob/master/README.org)
+
+---

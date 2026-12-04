@@ -1,6 +1,6 @@
 # Data-Structures: Trees
 
-18 libraries
+19 libraries
 
 ---
 
@@ -20,22 +20,9 @@
 
 **Note:** Not heavily tested in production yet.
 
----
+**ocicl recipes:** [avl-tree](https://github.com/ocicl/avl-tree/blob/master/README.org)
 
-
-## bst
-
-**System Name:** `bst`
-
-**Purpose:** Binary search tree library for Common Lisp.
-
-**Why Use It:**
-- **Binary Search Trees**: Classic binary search tree data structure
-- **Sorted Data**: Efficient ordered data management
-- **Search Operations**: Fast key-based lookups
-- **Pure Lisp**: Simple implementation without dependencies
-
-**Best For:** Applications needing basic binary search tree functionality for sorted data.
+**ocicl registry names:** `avl-tree`
 
 ---
 
@@ -55,6 +42,12 @@
 
 **Best For:** Applications with many start-end pairs needing efficient overlap queries.
 
+**ocicl recipes:** [cl-interval](https://github.com/ocicl/cl-interval/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-interval`
+
+**ocicl registry names:** `cl-interval`
+
 ---
 
 
@@ -72,6 +65,10 @@
 - **Well Tested**: Good test coverage
 
 **Best For:** Applications needing prefix matching or autocomplete functionality.
+
+**ocicl recipes:** [cl-trie](https://github.com/ocicl/cl-trie/blob/master/README.org)
+
+**ocicl registry names:** `cl-trie`
 
 ---
 
@@ -92,6 +89,10 @@
 **Best For:** Ordered data storage, search operations, algorithms education.
 
 **Note:** Basic BST; consider red-black trees for guaranteed balance.
+
+**ocicl recipes:** [binary-search-tree](https://github.com/ocicl/binary-search-tree/blob/master/README.org)
+
+**ocicl registry names:** `binary-search-tree`
 
 ---
 
@@ -115,6 +116,10 @@
 
 **Note:** Used by Nyxt browser. Not thread-safe by design.
 
+**ocicl recipes:** [history-tree](https://github.com/ocicl/history-tree/blob/master/README.org)
+
+**ocicl registry names:** `history-tree`
+
 ---
 
 
@@ -135,6 +140,10 @@
 **Best For:** Spell checkers, autocomplete systems, DNA sequence matching, OCR error correction, or any application requiring efficient similarity searches.
 
 **Note:** GPL-3 license. Levenshtein function has input length and cost constraints (configurable). Excellent performance characteristics shown in included benchmarks.
+
+**ocicl recipes:** [bk-tree](https://github.com/ocicl/bk-tree/blob/master/README.org)
+
+**ocicl registry names:** `bk-tree`
 
 ---
 
@@ -157,6 +166,10 @@
 
 **Note:** GPL-3 license. Defaults to numeric comparisons; bind special variables for other types. Includes FiveAM test suite. Balanced trees significantly improve performance.
 
+**ocicl recipes:** [bst](https://github.com/ocicl/bst/blob/master/README.org)
+
+**ocicl registry names:** `bst`
+
 ---
 
 
@@ -176,6 +189,10 @@
 **Best For:** Text prediction, autocomplete, spell correction, natural language processing, or applications requiring probabilistic suffix analysis.
 
 **Note:** All functions are destructive for efficiency with large datasets. Non-destructive versions planned. Removal and set operations not yet implemented. Bit trie support planned.
+
+**ocicl recipes:** [btrie](https://github.com/ocicl/btrie/blob/master/README.org)
+
+**ocicl registry names:** `btrie`
 
 ---
 
@@ -198,6 +215,10 @@
 
 **Note:** No external dependencies. Key/value store mode available by providing explicit keys. Numeric keys use default comparison; custom comparers needed for strings or other types.
 
+**ocicl recipes:** [cl-bplustree](https://github.com/ocicl/cl-bplustree/blob/master/README.org)
+
+**ocicl registry names:** `cl-bplustree`
+
 ---
 
 
@@ -215,6 +236,10 @@
 **Best For:** Merkle trees, binary heap implementations, tree-based data structures.
 
 **Note:** MIT License by noffle.
+
+**ocicl recipes:** [cl-flat-tree](https://github.com/ocicl/cl-flat-tree/blob/master/README.org)
+
+**ocicl registry names:** `flat-tree`
 
 ---
 
@@ -234,6 +259,10 @@
 **Best For:** Configuration management, structured data manipulation, property-based data structures.
 
 **Note:** MIT License.
+
+**ocicl recipes:** [cl-naive-ptrees](https://github.com/ocicl/cl-naive-ptrees/blob/master/README.org)
+
+**ocicl registry names:** `cl-naive-ptrees`
 
 ---
 
@@ -255,6 +284,10 @@
 
 **Note:** BSD License. Currently SBCL-specific (1.0.42+).
 
+**ocicl recipes:** [cl-skip-list](https://github.com/ocicl/cl-skip-list/blob/master/README.org)
+
+**ocicl registry names:** `cl-skip-list`
+
 ---
 
 
@@ -273,6 +306,12 @@
 **Best For:** Implementing search trees, ordered sequences, custom data structures.
 
 **Note:** Part of Second Climacs. Provides foundation for other tree-based structures.
+
+**ocicl recipes:** [Clump](https://github.com/ocicl/Clump/blob/master/README.org)
+
+**Additional ASDF systems:** `clump`
+
+**ocicl registry names:** `clump`
 
 ---
 
@@ -295,6 +334,10 @@
 
 **Note:** Based on Introduction to Algorithms (CLRS). MIT license.
 
+**ocicl recipes:** [hh-redblack](https://github.com/ocicl/hh-redblack/blob/master/README.org)
+
+**ocicl registry names:** `hh-redblack`
+
 ---
 
 
@@ -312,6 +355,12 @@
 **Best For:** Applications requiring efficient balanced tree data structures.
 
 **Note:** Licensed under MIT. Author: Dirk Esser.
+
+**ocicl recipes:** [DartsCLHashTree](https://github.com/ocicl/DartsCLHashTree/blob/master/README.org)
+
+**Additional ASDF systems:** `darts.lib.hashtrie`
+
+**ocicl registry names:** `darts.lib.hashtrie`, `darts.lib.wbtree`
 
 ---
 
@@ -333,6 +382,10 @@
 
 **Best For:** Applications requiring efficient ordered data structures with O(log n) operations for insert, delete, and search.
 
+**ocicl recipes:** [trees](https://github.com/ocicl/trees/blob/master/README.org)
+
+**ocicl registry names:** `trees`
+
 ---
 
 
@@ -352,6 +405,38 @@
 
 **Best For:** GIS applications, games, or any system requiring efficient spatial indexing and queries on geometric data.
 
+**ocicl recipes:** [spatial-trees](https://github.com/ocicl/spatial-trees/blob/master/README.org)
+
+**ocicl registry names:** `spatial-trees`
+
 ---
 
 
+## quadtree
+
+**System Name:** `quadtree`
+
+**Purpose:** Quadtree data structure in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/takagi/quadtree)
+
+**ocicl recipes:** [quadtree](https://github.com/ocicl/quadtree/blob/master/README.org)
+
+**ocicl registry names:** `quadtree`
+
+---
+
+
+## red-black-tree
+
+**System Name:** `red-black-tree`
+
+**Purpose:** An implementation of the red-black tree data structure.
+
+**Upstream:** [Project source](https://github.com/mfiano/red-black-tree)
+
+**ocicl recipes:** [red-black-tree](https://github.com/ocicl/red-black-tree/blob/master/README.org)
+
+**ocicl registry names:** `red-black-tree`
+
+---

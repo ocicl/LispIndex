@@ -20,6 +20,10 @@
 
 **Note:** Provides low-level GIR interface. See cl-gobject-introspection-wrapper for higher-level API.
 
+**ocicl recipes:** [cl-gobject-introspection](https://github.com/ocicl/cl-gobject-introspection/blob/master/README.org)
+
+**ocicl registry names:** `cl-gobject-introspection`
+
 ---
 
 
@@ -39,6 +43,8 @@
 
 **Note:** Built on cl-gobject-introspection. Converts snake_case to kebab-case.
 
+**ocicl recipes:** [cl-gobject-introspection-wrapper](https://github.com/ocicl/cl-gobject-introspection-wrapper/blob/master/README.org)
+
+**ocicl registry names:** `cl-gobject-introspection-wrapper`
+
 ---
-
-

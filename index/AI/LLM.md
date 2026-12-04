@@ -1,6 +1,6 @@
 # AI: LLM
 
-4 libraries
+5 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** Requires binary-types and optionally LLA for BLAS acceleration.
 
+**ocicl recipes:** [llama.cl](https://github.com/ocicl/llama.cl/blob/master/README.org)
+
+**ocicl registry names:** `llama`
+
 ---
 
 
@@ -39,6 +43,10 @@
 **Best For:** Building AI-powered applications, chatbots, code generation, and function-calling LLM integrations.
 
 **Note:** MIT license. By Anthony Green. Includes advanced tool definition macro with hooks.
+
+**ocicl recipes:** [cl-completions](https://github.com/ocicl/cl-completions/blob/master/README.org)
+
+**ocicl registry names:** `completions`
 
 ---
 
@@ -60,6 +68,10 @@
 
 **Best For:** Building applications that integrate OpenAI's language models and AI services into Common Lisp programs.
 
+**ocicl recipes:** [openai](https://github.com/ocicl/openai/blob/master/README.org)
+
+**ocicl registry names:** `openai`
+
 ---
 
 
@@ -80,6 +92,23 @@
 
 **Best For:** Applications requiring comprehensive, spec-compliant access to the full OpenAI API.
 
+**ocicl recipes:** [openai-openapi-client](https://github.com/ocicl/openai-openapi-client/blob/master/README.org)
+
+**ocicl registry names:** `openai-openapi-client`
+
 ---
 
 
+## cl-llm-provider
+
+**System Name:** `cl-llm-provider`
+
+**Purpose:** Easy interface to connect with multiple LLM providers.
+
+**Upstream:** [Project source](https://github.com/quasi/cl-llm-provider)
+
+**ocicl recipes:** [cl-llm-provider](https://github.com/ocicl/cl-llm-provider/blob/master/README.org)
+
+**ocicl registry names:** `cl-llm-provider`
+
+---

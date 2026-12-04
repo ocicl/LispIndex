@@ -1,6 +1,6 @@
 # Cryptography: Primitives
 
-1 libraries
+2 libraries
 
 ---
 
@@ -23,6 +23,25 @@
 
 **Note:** Not side-channel safe. Objects not thread-safe.
 
+**ocicl recipes:** [ironclad](https://github.com/ocicl/ironclad/blob/main/README.org)
+
+**Additional ASDF systems:** `ironclad-text`
+
+**ocicl registry names:** `ironclad`, `ironclad-text`
+
 ---
 
 
+## cl-secp256k1
+
+**System Name:** `secp256k1`
+
+**Purpose:** Common Lisp bindings for bitcoin-core/secp256k1.
+
+**Upstream:** [Project source](https://github.com/dvush/cl-secp256k1)
+
+**ocicl recipes:** [cl-secp256k1](https://github.com/ocicl/cl-secp256k1/blob/master/README.org)
+
+**ocicl registry names:** `secp256k1`
+
+---

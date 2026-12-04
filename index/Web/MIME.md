@@ -19,6 +19,10 @@
 
 **Note:** Repository moved to Codeberg.
 
+**ocicl recipes:** [trivial-mimes](https://github.com/ocicl/trivial-mimes/blob/master/README.org)
+
+**ocicl registry names:** `trivial-mimes`
+
 ---
 
 
@@ -37,6 +41,10 @@
 **Best For:** Web servers, file upload handlers, content-type detection in HTTP applications.
 
 **Note:** MIT License.
+
+**ocicl recipes:** [cl-mime-from-string](https://github.com/ocicl/cl-mime-from-string/blob/master/README.org)
+
+**ocicl registry names:** `cl-mime-from-string`
 
 ---
 
@@ -57,6 +65,8 @@
 
 **Best For:** Web applications, HTTP servers, content negotiation, file type detection.
 
+**ocicl recipes:** [media-types](https://github.com/ocicl/media-types/blob/master/README.org)
+
+**ocicl registry names:** `media-types`
+
 ---
-
-

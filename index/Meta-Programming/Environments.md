@@ -1,6 +1,6 @@
 # Meta-Programming: Environments
 
-2 libraries
+3 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 **Best For:** Metaprogramming, macros, code analysis, compiler development.
 
 **Note:** No explicit license in README.
+
+**ocicl recipes:** [cl-environments](https://github.com/ocicl/cl-environments/blob/main/README.org)
+
+**ocicl registry names:** `cl-environments`
 
 ---
 
@@ -40,6 +44,23 @@
 
 **Note:** Licensed under WTFPL. Author: Bike. Based on CLtL2 extensions.
 
+**ocicl recipes:** [introspect-environment](https://github.com/ocicl/introspect-environment/blob/main/README.org)
+
+**ocicl registry names:** `introspect-environment`
+
 ---
 
 
+## Trucler
+
+**System Names:** `trucler`, `trucler-base`, `trucler-reference`, `trucler-native`
+
+**Purpose:** Environment protocol for Common Lisp compilers.
+
+**Upstream:** [Project source](https://github.com/s-expressionists/Trucler)
+
+**ocicl recipes:** [Trucler](https://github.com/ocicl/Trucler/blob/master/README.org)
+
+**ocicl registry names:** `trucler`, `trucler-base`, `trucler-native`, `trucler-reference`
+
+---

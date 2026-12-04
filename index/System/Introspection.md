@@ -1,6 +1,6 @@
 # System: Introspection
 
-7 libraries
+10 libraries
 
 ---
 
@@ -17,6 +17,10 @@
 - **Multiple Implementations**: Supports SBCL, ECL, CCL
 
 **Best For:** Applications needing to know CPU count for parallel processing.
+
+**ocicl recipes:** [cl-cpus](https://github.com/ocicl/cl-cpus/blob/master/README.org)
+
+**ocicl registry names:** `cl-cpus`
 
 ---
 
@@ -36,6 +40,10 @@
 
 **Best For:** System utilities needing disk space information.
 
+**ocicl recipes:** [cl-diskspace](https://github.com/ocicl/cl-diskspace/blob/master/README.org)
+
+**ocicl registry names:** `cl-diskspace`
+
 ---
 
 
@@ -53,6 +61,10 @@
 - **Precompiled Libraries**: Includes precompiled libmonitors
 
 **Best For:** Applications needing to detect or change monitor resolutions.
+
+**ocicl recipes:** [cl-monitors](https://github.com/ocicl/cl-monitors/blob/master/README.org)
+
+**ocicl registry names:** `cl-monitors`
 
 ---
 
@@ -74,6 +86,10 @@
 
 **Note:** LLGPL License. Alpha stage, GNU/Linux only.
 
+**ocicl recipes:** [cl-mount-info](https://github.com/ocicl/cl-mount-info/blob/master/README.org)
+
+**ocicl registry names:** `cl-mount-info`
+
 ---
 
 
@@ -94,6 +110,10 @@
 
 **Best For:** Performance profiling, benchmarking, resource monitoring, or applications requiring detailed system metrics.
 
+**ocicl recipes:** [machine-measurements](https://github.com/ocicl/machine-measurements/blob/master/README.org)
+
+**ocicl registry names:** `machine-measurements`
+
 ---
 
 
@@ -113,6 +133,10 @@
 
 **Best For:** Development tools, debuggers, or documentation generators needing to inspect function signatures.
 
+**ocicl recipes:** [trivial-arguments](https://github.com/ocicl/trivial-arguments/blob/master/README.org)
+
+**ocicl registry names:** `trivial-arguments`
+
 ---
 
 
@@ -131,6 +155,51 @@
 
 **Best For:** Desktop applications needing to monitor or display battery status and power information.
 
+**ocicl recipes:** [trivial-battery](https://github.com/ocicl/trivial-battery/blob/master/README.org)
+
+**ocicl registry names:** `trivial-battery`
+
 ---
 
 
+## clog-moldable-inspector
+
+**System Name:** `clog-moldable-inspector`
+
+**Purpose:** A moldable Common Lisp object inspector based on CLOG.
+
+**Upstream:** [Project source](https://codeberg.org/khinsen/clog-moldable-inspector)
+
+**ocicl recipes:** [clog-moldable-inspector](https://github.com/ocicl/clog-moldable-inspector/blob/master/README.org)
+
+---
+
+
+## trivial-inspect
+
+**System Name:** `trivial-inspect`
+
+**Purpose:** A portable Common Lisp toolkit for building inspectors.
+
+**Upstream:** [Project source](https://github.com/aartaka/trivial-inspect)
+
+**ocicl recipes:** [trivial-inspect](https://github.com/ocicl/trivial-inspect/blob/master/README.org)
+
+**ocicl registry names:** `trivial-inspect`
+
+---
+
+
+## trivial-inspector-hook
+
+**System Name:** `trivial-inspector-hook`
+
+**Purpose:** A simple compatibility library for the *inspector-hook* of CDR-6.
+
+**Upstream:** [Project source](https://github.com/yitzchak/trivial-inspector-hook)
+
+**ocicl recipes:** [trivial-inspector-hook](https://github.com/ocicl/trivial-inspector-hook/blob/master/README.org)
+
+**ocicl registry names:** `trivial-inspector-hook`
+
+---

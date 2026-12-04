@@ -19,6 +19,8 @@
 
 **Note:** BSD license by Elias Martenson.
 
+**ocicl recipes:** [cl-gdata](https://github.com/ocicl/cl-gdata/blob/master/README.org)
+
+**ocicl registry names:** `cl-gdata`
+
 ---
-
-

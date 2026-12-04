@@ -21,6 +21,8 @@
 
 **Note:** License unspecified. Proof-of-concept implementation. Requires Azure account credentials. PFX certificate needed for Management API. Christmas 2010/2011 holiday project.
 
+**ocicl recipes:** [cl-azure](https://github.com/ocicl/cl-azure/blob/master/README.org)
+
+**ocicl registry names:** `cl-azure`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Parsing: Combinators
 
-5 libraries
+10 libraries
 
 ---
 
@@ -23,6 +23,12 @@
 
 **Note:** Functional alternative to traditional parser generators.
 
+**ocicl recipes:** [cl-parser-combinators](https://github.com/ocicl/cl-parser-combinators/blob/master/README.org)
+
+**Additional ASDF systems:** `parser-combinators-cl-ppcre`
+
+**ocicl registry names:** `parser-combinators`, `parser-combinators-cl-ppcre`
+
 ---
 
 
@@ -41,6 +47,10 @@
 **Best For:** Parser development, lexer creation, DSL implementation.
 
 **Note:** GNU AGPL license.
+
+**ocicl recipes:** [maxpc](https://github.com/ocicl/maxpc/blob/master/README.org)
+
+**ocicl registry names:** `maxpc`
 
 ---
 
@@ -62,6 +72,10 @@
 
 **Note:** GNU Affero GPL. Deprecated in favor of MaxPC. Friendly fork of Drew Crampsie's Smug library.
 
+**ocicl recipes:** [mpc](https://github.com/ocicl/mpc/blob/master/README.org)
+
+**ocicl registry names:** `mpc`
+
 ---
 
 
@@ -79,6 +93,12 @@
 **Best For:** Unknown - library not documented.
 
 **Note:** Not found in ocicl distribution.
+
+**ocicl recipes:** [parseq](https://github.com/ocicl/parseq/blob/master/README.org)
+
+**Additional ASDF systems:** `parseq`
+
+**ocicl registry names:** `parseq`
 
 ---
 
@@ -104,3 +124,76 @@
 ---
 
 
+## parcom
+
+**System Name:** `parcom`
+
+**Purpose:** Simple parser combinators for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/fosskers/parcom)
+
+**ocicl recipes:** [parcom](https://github.com/ocicl/parcom/blob/master/README.org)
+
+**ocicl registry names:** `parcom`
+
+---
+
+
+## parse
+
+**System Name:** `parse`
+
+**Purpose:** Monadic parsing for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/massung/parse)
+
+**ocicl recipes:** [parse](https://github.com/ocicl/parse/blob/master/README.org)
+
+**ocicl registry names:** `parse`
+
+---
+
+
+## parseltongue
+
+**System Name:** `parseltongue`
+
+**Purpose:** A monadic parser combinator library for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/VincentToups/parseltongue)
+
+**ocicl recipes:** [parseltongue](https://github.com/ocicl/parseltongue/blob/master/README.org)
+
+**ocicl registry names:** `parseltongue`
+
+---
+
+
+## parsonic
+
+**System Names:** `parsonic`, `parsonic.stream`
+
+**Purpose:** A parser combinator framework for Common Lisp with an optimizing compiler that compiles parsers into efficient Lisp functions.
+
+**Upstream:** [Project source](https://github.com/bohonghuang/parsonic)
+
+**ocicl recipes:** [parsonic](https://github.com/ocicl/parsonic/blob/main/README.org)
+
+**ocicl registry names:** `parsonic`, `parsonic.stream`
+
+---
+
+
+## smug
+
+**System Name:** `smug`
+
+**Purpose:** Super Monadic Über Go-into : parser combinators for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/drewc/smug)
+
+**ocicl recipes:** [smug](https://github.com/ocicl/smug/blob/main/README.org)
+
+**ocicl registry names:** `smug`
+
+---

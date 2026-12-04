@@ -19,6 +19,10 @@
 
 **Best For:** Parsing/querying HTML/XML documents with CSS selectors.
 
+**ocicl recipes:** [css-selectors](https://github.com/ocicl/css-selectors/blob/master/README.org)
+
+**ocicl registry names:** `css-selectors`
+
 ---
 
 
@@ -38,6 +42,8 @@
 
 **Note:** zlib license. By Shinmera. Part of the Shirakumo ecosystem.
 
+**ocicl recipes:** [CLSS](https://github.com/ocicl/CLSS/blob/master/README.org)
+
+**ocicl registry names:** `clss`
+
 ---
-
-

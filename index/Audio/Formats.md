@@ -19,6 +19,10 @@
 
 **Note:** No README found, inferred from ASD file.
 
+**ocicl recipes:** [cl-flac](https://github.com/ocicl/cl-flac/blob/master/README.org)
+
+**ocicl registry names:** `cl-flac`
+
 ---
 
 
@@ -39,6 +43,12 @@
 
 **Note:** Based on QOA reference implementation. Supports various storage backends via binary-structures.
 
+**ocicl recipes:** [cl-qoa](https://github.com/ocicl/cl-qoa/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-qoa`
+
+**ocicl registry names:** `cl-qoa`
+
 ---
 
 
@@ -58,6 +68,8 @@
 
 **Note:** Standard WAV file support using RIFF format parser.
 
+**ocicl recipes:** [cl-wav](https://github.com/ocicl/cl-wav/blob/master/README.org)
+
+**ocicl registry names:** `cl-wav`
+
 ---
-
-

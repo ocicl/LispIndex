@@ -19,6 +19,8 @@
 
 **Note:** Implementation of HAMT data structure.
 
+**ocicl recipes:** [cl-hamt](https://github.com/ocicl/cl-hamt/blob/master/README.org)
+
+**ocicl registry names:** `cl-hamt`
+
 ---
-
-

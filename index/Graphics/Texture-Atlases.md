@@ -1,6 +1,6 @@
 # Graphics: Texture-Atlases
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,21 @@
 
 **Note:** MIT License. Multiple authors including Bart Botta, Pavel Korolev, and Michael Fiano.
 
+**ocicl recipes:** [binpack](https://github.com/ocicl/binpack/blob/master/README.org)
+
+**ocicl registry names:** `binpack`
+
 ---
 
 
+## dirt
+
+**System Name:** `dirt`
+
+**Purpose:** Utilities for working with textures in CEPL.
+
+**Upstream:** [Project source](https://github.com/cbaggers/dirt)
+
+**ocicl recipes:** [dirt](https://github.com/ocicl/dirt/blob/master/README.org)
+
+---

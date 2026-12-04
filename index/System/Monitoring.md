@@ -1,6 +1,6 @@
 # System: Monitoring
 
-3 libraries
+5 libraries
 
 ---
 
@@ -18,6 +18,12 @@
 **Best For:** System monitoring, performance profiling, resource tracking.
 
 **Note:** By Yukari Hafner. Optional OpenGL extension. zlib license.
+
+**ocicl recipes:** [machine-state](https://github.com/ocicl/machine-state/blob/master/README.org)
+
+**Additional ASDF systems:** `machine-state/opengl`
+
+**ocicl registry names:** `machine-state`
 
 ---
 
@@ -38,6 +44,10 @@
 - **Unlicense**: Public domain dedication
 
 **Best For:** Production applications using Prometheus for monitoring, performance analysis, or debugging memory issues in deployed systems.
+
+**ocicl recipes:** [prometheus-gc](https://github.com/ocicl/prometheus-gc/blob/master/README.org)
+
+**ocicl registry names:** `prometheus-gc`
 
 ---
 
@@ -60,6 +70,38 @@
 
 **Best For:** Applications requiring Prometheus monitoring, microservices, or any production system needing observability and metrics collection.
 
+**ocicl recipes:** [prometheus.cl](https://github.com/ocicl/prometheus.cl/blob/master/README.org)
+
+**Additional ASDF systems:** `prometheus.formats.text`, `prometheus.exposers.hunchentoot`, `prometheus.collectors.sbcl`, `prometheus.collectors.process`, `prometheus.pushgateway`
+
+**ocicl registry names:** `prometheus`, `prometheus.collectors.process`, `prometheus.collectors.sbcl`, `prometheus.exposers.hunchentoot`, `prometheus.formats.text`, `prometheus.pushgateway`
+
 ---
 
 
+## Opsis
+
+**System Names:** `opsis`, `opsis/conditions`, `opsis/vigil`
+
+**Purpose:** Condition-based observability for Common Lisp. Libraries signal structured events. Applications decide what to do with them.
+
+**Upstream:** [Project source](https://github.com/quasi/opsis)
+
+**ocicl recipes:** [Opsis](https://github.com/ocicl/Opsis/blob/main/README.org)
+
+**ocicl registry names:** `opsis`, `opsis/conditions`, `opsis/vigil`
+
+---
+
+
+## ryeboy
+
+**System Name:** `ryeboy`
+
+**Purpose:** A Common Lisp Riemann client - https://github.com/aphyr/riemann.
+
+**Upstream:** [Project source](https://github.com/AeroNotix/ryeboy)
+
+**ocicl recipes:** [ryeboy](https://github.com/ocicl/ryeboy/blob/master/README.org)
+
+---

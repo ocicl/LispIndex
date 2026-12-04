@@ -1,6 +1,6 @@
 # Web: AJAX
 
-1 libraries
+3 libraries
 
 ---
 
@@ -20,6 +20,36 @@
 
 **Note:** BSD-style license.
 
+**ocicl recipes:** [ht-simple-ajax](https://github.com/ocicl/ht-simple-ajax/blob/master/README.org)
+
+**ocicl registry names:** `ht-simple-ajax`
+
 ---
 
 
+## SmackJack
+
+**System Name:** `smackjack`
+
+**Purpose:** An AJAX library using Parenscript for client code and Hunchentoot for HTTP.
+
+**Upstream:** [Project source](https://github.com/aarvid/SmackJack)
+
+**ocicl recipes:** [SmackJack](https://github.com/ocicl/SmackJack/blob/master/README.org)
+
+**ocicl registry names:** `smackjack`
+
+---
+
+
+## wuwei
+
+**System Name:** `wuwei`
+
+**Purpose:** WuWei -- effortless Ajax web UIs from Common Lisp.
+
+**Upstream:** [Project source](https://github.com/mtravers/wuwei)
+
+**ocicl recipes:** [wuwei](https://github.com/ocicl/wuwei/blob/master/README.org)
+
+---

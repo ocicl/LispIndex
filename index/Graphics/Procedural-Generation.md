@@ -23,6 +23,8 @@
 
 **Note:** MIT licensed. Well-documented with examples. Inspired by libnoise but with many improvements.
 
+**ocicl recipes:** [cricket](https://github.com/ocicl/cricket/blob/master/README.org)
+
+**ocicl registry names:** `cricket`
+
 ---
-
-

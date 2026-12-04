@@ -20,6 +20,8 @@
 
 **Note:** MIT license. Full Forth 2012 Standard support.
 
+**ocicl recipes:** [cl-forth](https://github.com/ocicl/cl-forth/blob/master/README.org)
+
+**ocicl registry names:** `cl-forth`
+
 ---
-
-

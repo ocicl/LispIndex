@@ -22,6 +22,8 @@
 
 **Note:** By Zach Kost-Smith. Uses heuristics for undefined expanders.
 
+**ocicl recipes:** [modf](https://github.com/ocicl/modf/blob/master/README.org)
+
+**ocicl registry names:** `modf`
+
 ---
-
-

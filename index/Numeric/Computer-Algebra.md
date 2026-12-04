@@ -1,6 +1,6 @@
 # Numeric: Computer-Algebra
 
-2 libraries
+3 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** Mailing list at sr.ht/~jmbr/cl-buchberger-devel. Uses patches via git-send-email workflow. Default ring is ℚ[X,Y,Z]. Functions groebner, reduced-groebner, and basis available for computations.
 
+**ocicl recipes:** [cl-buchberger](https://github.com/ocicl/cl-buchberger/blob/master/README.org)
+
+**ocicl registry names:** `cl-buchberger`
+
 ---
 
 
@@ -42,6 +46,23 @@
 
 **Best For:** Symbolic mathematics, educational purposes, prototyping mathematical software, or lightweight computer algebra needs.
 
+**ocicl recipes:** [mini-cas](https://github.com/ocicl/mini-cas/blob/master/README.org)
+
+**ocicl registry names:** `mini-cas`
+
 ---
 
 
+## symath
+
+**System Name:** `symath`
+
+**Purpose:** A simple symbolic math package for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/hemml/symath)
+
+**ocicl recipes:** [symath](https://github.com/ocicl/symath/blob/master/README.org)
+
+**ocicl registry names:** `symath`
+
+---

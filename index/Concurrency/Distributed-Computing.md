@@ -1,6 +1,6 @@
 # Concurrency: Distributed-Computing
 
-4 libraries
+7 libraries
 
 ---
 
@@ -57,6 +57,12 @@
 
 **Note:** Part of lfarm system. BSD license.
 
+**ocicl recipes:** [lfarm](https://github.com/ocicl/lfarm/blob/master/README.org)
+
+**Additional ASDF systems:** `lfarm-server`, `lfarm-launcher`, `lfarm-gss`, `lfarm-common`, `lfarm-client`, `lfarm-admin`
+
+**ocicl registry names:** `lfarm-admin`, `lfarm-client`, `lfarm-common`, `lfarm-gss`, `lfarm-launcher`, `lfarm-server`, `lfarm-ssl`
+
 ---
 
 
@@ -79,3 +85,42 @@
 ---
 
 
+## cl-mw
+
+**System Name:** `cl-mw`
+
+**Purpose:** A Common Lisp Master-Worker Library for Distributed Computation.
+
+**Upstream:** [Project source](https://github.com/psilord/cl-mw)
+
+**ocicl recipes:** [cl-mw](https://github.com/ocicl/cl-mw/blob/master/README.org)
+
+---
+
+
+## monomyth
+
+**System Name:** `monomyth`
+
+**Purpose:** Monomyth is a distributed data processing system built using Common Lisp and based heavily on Broadway.
+
+**Upstream:** [Project source](https://gitlab.com/smaller-infinity/monomyth)
+
+**ocicl recipes:** [monomyth](https://github.com/ocicl/monomyth/blob/master/README.org)
+
+---
+
+
+## swank-crew
+
+**System Name:** `swank-crew`
+
+**Purpose:** Common Lisp distributed computation framework implemented using Swank Client.
+
+**Upstream:** [Project source](https://github.com/brown/swank-crew)
+
+**ocicl recipes:** [swank-crew](https://github.com/ocicl/swank-crew/blob/master/README.org)
+
+**ocicl registry names:** `swank-crew`
+
+---

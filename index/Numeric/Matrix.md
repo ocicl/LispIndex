@@ -1,6 +1,6 @@
 # Numeric: Matrix
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,23 @@
 
 **Note:** BSD license. Optimized for SBCL.
 
+**ocicl recipes:** [clem](https://github.com/ocicl/clem/blob/master/README.org)
+
+**ocicl registry names:** `clem`
+
 ---
 
 
+## cl-simple-matrix
+
+**System Name:** `simple-matrix`
+
+**Purpose:** Common Lisp library with basic functions for matrices.
+
+**Upstream:** [Project source](https://codeberg.org/glv/cl-simple-matrix)
+
+**ocicl recipes:** [cl-simple-matrix](https://github.com/ocicl/cl-simple-matrix/blob/master/README.org)
+
+**ocicl registry names:** `simple-matrix`
+
+---

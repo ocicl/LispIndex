@@ -20,6 +20,10 @@
 
 **Note:** Licensed under BSD.
 
+**ocicl recipes:** [clog-ace](https://github.com/ocicl/clog-ace/blob/master/README.org)
+
+**ocicl registry names:** `clog-ace`
+
 ---
 
 
@@ -38,6 +42,10 @@
 **Best For:** Extending CLOG applications with additional widget and utility plugins.
 
 **Note:** Licensed under MIT. Author: Jingtao Xu.
+
+**ocicl recipes:** [clog-collection](https://github.com/ocicl/clog-collection/blob/master/README.org)
+
+**ocicl registry names:** `clog-collection`
 
 ---
 
@@ -58,6 +66,8 @@
 
 **Note:** Licensed under GPL 2.0 or later. Author: Orm Finnendahl.
 
+**ocicl recipes:** [clog-dsp-widgets](https://github.com/ocicl/clog-dsp-widgets/blob/master/README.org)
+
+**ocicl registry names:** `clog-dsp-widgets`
+
 ---
-
-

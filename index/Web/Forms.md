@@ -21,6 +21,10 @@
 
 **Best For:** Web applications requiring form handling with validation and rendering.
 
+**ocicl recipes:** [cl-forms](https://github.com/ocicl/cl-forms/blob/master/README.org)
+
+**ocicl registry names:** `cl-forms`
+
 ---
 
 
@@ -42,6 +46,8 @@
 
 **Note:** Reduces boilerplate for form display/validation/re-display cycle.
 
+**ocicl recipes:** [formlets](https://github.com/ocicl/formlets/blob/master/README.org)
+
+**ocicl registry names:** `formlets`
+
 ---
-
-

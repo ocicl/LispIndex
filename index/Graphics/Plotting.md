@@ -1,6 +1,6 @@
 # Graphics: Plotting
 
-6 libraries
+10 libraries
 
 ---
 
@@ -24,6 +24,10 @@
 
 **Note:** Modern, idiomatic Lisp interface to gnuplot.
 
+**ocicl recipes:** [eazy-gnuplot](https://github.com/ocicl/eazy-gnuplot/blob/master/README.org)
+
+**ocicl registry names:** `eazy-gnuplot`
+
 ---
 
 
@@ -45,6 +49,10 @@
 
 **Note:** Alternative gnuplot interface; compare with eazy-gnuplot.
 
+**ocicl recipes:** [vgplot](https://github.com/ocicl/vgplot/blob/master/README.org)
+
+**ocicl registry names:** `vgplot`
+
 ---
 
 
@@ -63,6 +71,10 @@
 **Best For:** Data visualization, scientific plotting, graph generation.
 
 **Note:** Requires Gnuplot 4 or higher installed. MIT license.
+
+**ocicl recipes:** [clgplot](https://github.com/ocicl/clgplot/blob/master/README.org)
+
+**ocicl registry names:** `clgplot`
 
 ---
 
@@ -84,6 +96,10 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [clnuplot](https://github.com/ocicl/clnuplot/blob/master/README.org)
+
+**ocicl registry names:** `clnuplot`
+
 ---
 
 
@@ -103,6 +119,10 @@
 
 **Note:** Licensed under BSD.
 
+**ocicl recipes:** [clog-plotly](https://github.com/ocicl/clog-plotly/blob/master/README.org)
+
+**ocicl registry names:** `clog-plotly`
+
 ---
 
 
@@ -120,6 +140,62 @@
 
 **Best For:** Signal processing and wavelet analysis applications needing to visualize wavelet functions.
 
+**ocicl recipes:** [mra-wavelet-plot](https://github.com/ocicl/mra-wavelet-plot/blob/master/README.org)
+
+**ocicl registry names:** `mra-wavelet-plot`
+
 ---
 
 
+## cl-plplot
+
+**System Name:** `cl-plplot`
+
+**Purpose:** A CFFI based interface to the PLplot scientific plotting library.
+
+**Upstream:** [Project source](https://github.com/HazenBabcock/cl-plplot)
+
+**ocicl recipes:** [cl-plplot](https://github.com/ocicl/cl-plplot/blob/master/README.org)
+
+---
+
+
+## cl-vega-lite
+
+**System Name:** `vega-lite-wip`
+
+**Purpose:** A Common Lisp interface to Vega-Lite for data visualization.
+
+**Upstream:** [Project source](https://github.com/digikar99/cl-vega-lite)
+
+**ocicl recipes:** [cl-vega-lite](https://github.com/ocicl/cl-vega-lite/blob/main/README.org)
+
+---
+
+
+## plot
+
+**System Name:** `plot`
+
+**Purpose:** A vega-lite DSL for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/Lisp-Stat/plot)
+
+**ocicl recipes:** [plot](https://github.com/ocicl/plot/blob/master/README.org)
+
+**ocicl registry names:** `plot`
+
+---
+
+
+## quick-plot
+
+**System Name:** `quick-plot`
+
+**Purpose:** A Grammar of Graphics plotting library for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/Lisp-Stat/quick-plot)
+
+**ocicl recipes:** [quick-plot](https://github.com/ocicl/quick-plot/blob/main/README.org)
+
+---

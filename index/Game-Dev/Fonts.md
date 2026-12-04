@@ -20,6 +20,8 @@
 
 **Note:** Requires SDL2_TTF C library.
 
+**ocicl recipes:** [cl-sdl2-ttf](https://github.com/ocicl/cl-sdl2-ttf/blob/master/README.org)
+
+**ocicl registry names:** `sdl2-ttf`
+
 ---
-
-

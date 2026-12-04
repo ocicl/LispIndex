@@ -1,6 +1,6 @@
 # Concurrency: Parallelism
 
-3 libraries
+7 libraries
 
 ---
 
@@ -26,6 +26,10 @@
 
 **Note:** Very comprehensive parallel programming library.
 
+**ocicl recipes:** [lparallel](https://github.com/ocicl/lparallel/blob/master/README.org)
+
+**ocicl registry names:** `lparallel`
+
 ---
 
 
@@ -46,6 +50,10 @@
 **Best For:** CPU-bound computations, data processing, concurrent operations.
 
 **Note:** Standard license. Based on bordeaux-threads, tested on SBCL.
+
+**ocicl recipes:** [cl-parallel](https://github.com/ocicl/cl-parallel/blob/master/README.org)
+
+**ocicl registry names:** `cl-parallel`
 
 ---
 
@@ -68,3 +76,59 @@
 ---
 
 
+## cl-mpi
+
+**System Name:** `cl-mpi`
+
+**Purpose:** MPI bindings for Common Lisp with many useful extras.
+
+**Upstream:** [Project source](https://github.com/marcoheisig/cl-mpi)
+
+**ocicl recipes:** [cl-mpi](https://github.com/ocicl/cl-mpi/blob/master/README.org)
+
+---
+
+
+## pcall
+
+**System Names:** `pcall`, `pcall-queue`
+
+**Purpose:** A Common Lisp parallelization library.
+
+**Upstream:** [Project source](https://github.com/marijnh/pcall)
+
+**ocicl recipes:** [pcall](https://github.com/ocicl/pcall/blob/master/README.org)
+
+**ocicl registry names:** `pcall`, `pcall-queue`
+
+---
+
+
+## Petalisp
+
+**System Names:** `petalisp`, `petalisp.utilities`
+
+**Purpose:** Elegant High Performance Computing.
+
+**Upstream:** [Project source](https://github.com/marcoheisig/Petalisp)
+
+**ocicl recipes:** [Petalisp](https://github.com/ocicl/Petalisp/blob/master/README.org)
+
+**ocicl registry names:** `petalisp`, `petalisp.utilities`
+
+---
+
+
+## simple-parallel-tasks
+
+**System Name:** `simple-parallel-tasks`
+
+**Purpose:** Simple parallel task execution library.
+
+**Upstream:** [Project source](https://codeberg.org/glv/simple-parallel-tasks)
+
+**ocicl recipes:** [simple-parallel-tasks](https://github.com/ocicl/simple-parallel-tasks/blob/master/README.org)
+
+**ocicl registry names:** `simple-parallel-tasks`
+
+---

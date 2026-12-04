@@ -21,6 +21,10 @@
 
 **Note:** Zlib licensed. Version 2.0.0. Documentation included.
 
+**ocicl recipes:** [crypto-shortcuts](https://github.com/ocicl/crypto-shortcuts/blob/master/README.org)
+
+**ocicl registry names:** `crypto-shortcuts`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Best For:** Any application handling passwords, API keys, or other sensitive data that should not appear in logs or debug output.
 
+**ocicl recipes:** [secret-values](https://github.com/ocicl/secret-values/blob/master/README.org)
+
+**ocicl registry names:** `secret-values`
+
 ---
-
-

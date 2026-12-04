@@ -22,6 +22,8 @@
 
 **Note:** Includes example programs. Functions: set-automaton, get-automaton, run-step. Well-documented with docstrings.
 
+**ocicl recipes:** [cl-ca](https://github.com/ocicl/cl-ca/blob/master/README.org)
+
+**ocicl registry names:** `cl-ca`
+
 ---
-
-

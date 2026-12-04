@@ -22,6 +22,8 @@
 
 **Note:** DEPRECATED: Library will nag on load and may be intentionally broken. Twitter (X) has become problematic. Consider alternatives. API keys should be kept secret. Example keys provided for testing only.
 
+**ocicl recipes:** [chirp](https://github.com/ocicl/chirp/blob/master/README.org)
+
+**ocicl registry names:** `chirp`
+
 ---
-
-

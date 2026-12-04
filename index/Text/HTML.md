@@ -23,6 +23,8 @@
 
 **Note:** Originally by Aaron Sokoloski.
 
+**ocicl recipes:** [html-entities](https://github.com/ocicl/html-entities/blob/master/README.org)
+
+**ocicl registry names:** `html-entities`
+
 ---
-
-

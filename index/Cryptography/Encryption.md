@@ -21,6 +21,8 @@
 
 **Note:** MIT License. Author: Koga Kazuo. Depends on Ironclad. Uses AES in CTR mode with CMAC. Encrypted format includes 2-byte header, 16-byte nonce, ciphertext with padding, and 16-byte authentication tag.
 
+**ocicl recipes:** [authenticated-encryption](https://github.com/ocicl/authenticated-encryption/blob/master/README.org)
+
+**ocicl registry names:** `authenticated-encryption`
+
 ---
-
-

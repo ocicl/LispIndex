@@ -19,6 +19,8 @@
 
 **Note:** MIT license. Version 0.1. By Masayuki Takagi. Requires CUDA SDK.
 
+**ocicl recipes:** [cl-cuda](https://github.com/ocicl/cl-cuda/blob/master/README.org)
+
+**ocicl registry names:** `cl-cuda`
+
 ---
-
-

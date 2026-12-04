@@ -22,6 +22,8 @@
 
 **Note:** Makes type declarations more specific and accurate.
 
+**ocicl recipes:** [trivial-types](https://github.com/ocicl/trivial-types/blob/master/README.org)
+
+**ocicl registry names:** `trivial-types`
+
 ---
-
-

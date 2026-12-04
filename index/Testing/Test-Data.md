@@ -19,6 +19,8 @@
 
 **Note:** MIT License, package-inferred system.
 
+**ocicl recipes:** [cl-gimei](https://github.com/ocicl/cl-gimei/blob/master/README.org)
+
+**ocicl registry names:** `cl-gimei`
+
 ---
-
-

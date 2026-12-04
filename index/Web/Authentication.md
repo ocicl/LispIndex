@@ -23,6 +23,10 @@
 
 **Note:** Created by Fernando Borretti. Avoids weak hashing like SHA-256 alone.
 
+**ocicl recipes:** [hermetic](https://github.com/ocicl/hermetic/blob/master/README.org)
+
+**ocicl registry names:** `hermetic`
+
 ---
 
 
@@ -60,6 +64,10 @@
 
 **Note:** Apache License 2.0.
 
+**ocicl recipes:** [clath](https://github.com/ocicl/clath/blob/master/README.org)
+
+**ocicl registry names:** `clath`
+
 ---
 
 
@@ -78,6 +86,10 @@
 **Best For:** Web authentication, SSO integration, identity management with Keycloak.
 
 **Note:** GPLv3 licensed. Basic Keycloak OIDC client.
+
+**ocicl recipes:** [cl-keycloak](https://github.com/ocicl/cl-keycloak/blob/master/README.org)
+
+**ocicl registry names:** `cl-keycloak`
 
 ---
 
@@ -99,6 +111,10 @@
 
 **Note:** LGPL License.
 
+**ocicl recipes:** [cl-oauth](https://github.com/ocicl/cl-oauth/blob/master/README.org)
+
+**ocicl registry names:** `cl-oauth`
+
 ---
 
 
@@ -118,6 +134,10 @@
 **Best For:** Enterprise web apps, corporate intranets, Kerberos environments.
 
 **Note:** Licensed under BSD. Author: Elias Martenson. Depends on cl-gss.
+
+**ocicl recipes:** [hunchentoot-single-signon](https://github.com/ocicl/hunchentoot-single-signon/blob/master/README.org)
+
+**ocicl registry names:** `hunchentoot-single-signon`
 
 ---
 
@@ -139,6 +159,10 @@
 
 **Best For:** Hunchentoot web applications requiring user authentication, login systems, and access control.
 
+**ocicl recipes:** [hunchentoot-auth](https://github.com/ocicl/hunchentoot-auth/blob/master/README.org)
+
+**ocicl registry names:** `hunchentoot-auth`
+
 ---
 
 
@@ -157,6 +181,8 @@
 
 **Best For:** Web applications requiring secure session token generation for user authentication and session management.
 
+**ocicl recipes:** [session-token](https://github.com/ocicl/session-token/blob/master/README.org)
+
+**ocicl registry names:** `session-token`
+
 ---
-
-

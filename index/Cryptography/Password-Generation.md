@@ -1,6 +1,6 @@
 # Cryptography: Password-Generation
 
-2 libraries
+3 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 **Best For:** Generating memorable yet secure passphrases for passwords, encryption keys, and authentication.
 
 **Note:** MIT License by Bill St. Clair.
+
+**ocicl recipes:** [cl-diceware](https://github.com/ocicl/cl-diceware/blob/master/README.org)
+
+**ocicl registry names:** `cl-diceware`
 
 ---
 
@@ -41,3 +45,16 @@
 ---
 
 
+## lesspass-cl
+
+**System Name:** `lesspass`
+
+**Purpose:** Lesspass v2 implementation in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/echawk/lesspass-cl)
+
+**ocicl recipes:** [lesspass-cl](https://github.com/ocicl/lesspass-cl/blob/master/README.org)
+
+**ocicl registry names:** `lesspass`
+
+---

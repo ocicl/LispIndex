@@ -23,6 +23,10 @@
 
 **Note:** De facto standard for database-agnostic access in CL.
 
+**ocicl recipes:** [cl-dbi](https://github.com/ocicl/cl-dbi/blob/master/README.org)
+
+**Additional ASDF systems:** `dbi`, `dbd-mysql`, `dbd-postgres`, `dbd-sqlite3`
+
+**ocicl registry names:** `cl-dbi`, `dbd-mysql`, `dbd-posgres`, `dbd-postgres`, `dbd-sqlite3`, `dbi`
+
 ---
-
-

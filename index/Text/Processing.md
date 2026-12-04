@@ -1,6 +1,6 @@
 # Text: Processing
 
-1 libraries
+2 libraries
 
 ---
 
@@ -19,6 +19,21 @@
 
 **Note:** BSD-style license. Originally by Michael Parker, updated by Michael Weber and Zach Beane. Depends on regex library. Includes test suite and example data.
 
+**ocicl recipes:** [clawk](https://github.com/ocicl/clawk/blob/master/README.org)
+
+**ocicl registry names:** `clawk`
+
 ---
 
 
+## org-davep-dictrepl
+
+**System Name:** `org-davep-dictrepl`
+
+**Purpose:** RFC2229 client REPL for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/davep/org-davep-dictrepl)
+
+**ocicl recipes:** [org-davep-dictrepl](https://github.com/ocicl/org-davep-dictrepl/blob/master/README.org)
+
+---

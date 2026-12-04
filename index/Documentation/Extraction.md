@@ -20,6 +20,10 @@
 
 **Best For:** Building documentation generators or extracting system documentation.
 
+**ocicl recipes:** [docparser](https://github.com/ocicl/docparser/blob/master/README.org)
+
+**ocicl registry names:** `docparser`
+
 ---
 
 
@@ -39,6 +43,8 @@
 
 **Note:** Licensed under AGPL V3 or later. Author: Charles Jackson.
 
+**ocicl recipes:** [charje.documentation](https://github.com/ocicl/charje.documentation/blob/master/README.org)
+
+**ocicl registry names:** `charje.documentation`
+
 ---
-
-

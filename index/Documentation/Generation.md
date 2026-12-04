@@ -1,29 +1,8 @@
 # Documentation: Generation
 
-24 libraries
+34 libraries
 
 ---
-
-## 40ants-plantuml
-
-**System Name:** `40ants-plantuml`
-
-**Purpose:** Wrapper around PlantUML Java program for rendering UML diagrams.
-
-**Why Use It:**
-- **UML Diagrams**: Generate UML diagrams from text descriptions
-- **PlantUML Integration**: Convenient Common Lisp wrapper for PlantUML
-- **Text-to-Diagram**: Create diagrams from simple text syntax
-- **Multiple Formats**: Export to PNG, SVG, and other formats
-- **40ants Ecosystem**: Part of the 40ants toolkit
-- **Documentation**: Embed UML diagrams in documentation
-
-**Best For:** Projects needing UML diagrams in documentation, system architecture diagrams, design documentation.
-
-**Note:** Requires PlantUML Java program to be installed.
-
----
-
 
 ## adp
 
@@ -39,6 +18,10 @@
 - **Literate Programming**: Mix code and documentation seamlessly
 
 **Best For:** Projects wanting to use Scribble-style documentation with automatic generation during builds.
+
+**ocicl recipes:** [adp](https://github.com/ocicl/adp/blob/master/README.org)
+
+**ocicl registry names:** `adp`
 
 ---
 
@@ -60,6 +43,12 @@
 
 **Note:** Moving to GitHub (github.com/mbattyani/cl-pdf).
 
+**ocicl recipes:** [cl-pdf](https://github.com/ocicl/cl-pdf/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-pdf-parser`
+
+**ocicl registry names:** `cl-pdf`, `cl-pdf-parser`
+
 ---
 
 
@@ -77,6 +66,10 @@
 - **PDF Planned**: Future PDF manual generation
 
 **Best For:** Generating online documentation for Common Lisp projects.
+
+**ocicl recipes:** [codex](https://github.com/ocicl/codex/blob/master/README.org)
+
+**ocicl registry names:** `codex`
 
 ---
 
@@ -100,6 +93,10 @@
 
 **Note:** Supports texinfo, Pandoc formats. Used by NUMCL and others.
 
+**ocicl recipes:** [eazy-documentation](https://github.com/ocicl/eazy-documentation/blob/master/README.org)
+
+**ocicl registry names:** `eazy-documentation`
+
 ---
 
 
@@ -122,6 +119,10 @@
 
 **Note:** Reference implementation in Common Lisp. Full docs at inters.co/geneva/.
 
+**ocicl recipes:** [geneva](https://github.com/ocicl/geneva/blob/master/README.org)
+
+**ocicl registry names:** `geneva`
+
 ---
 
 
@@ -141,6 +142,10 @@
 **Best For:** Library authors needing API documentation, open source projects requiring maintainable documentation, generating reference manuals from source code, and documentation-driven development workflows.
 
 **Note:** Author: David Lichteblau. X11-style license. Dependencies: Closure XML, Split-sequence, Swank, Xuriella, Closer MOP, cl-ppcre. Includes SBCL-specific compiler note suppression.
+
+**ocicl recipes:** [atdoc](https://github.com/ocicl/atdoc/blob/master/README.org)
+
+**ocicl registry names:** `atdoc`
 
 ---
 
@@ -162,6 +167,10 @@
 
 **Note:** Used for official Clozure CL documentation. LaTeX converter requires xelatex. Stylesheet customization supported.
 
+**ocicl recipes:** [ccldoc](https://github.com/ocicl/ccldoc/blob/master/README.org)
+
+**ocicl registry names:** `ccldoc`
+
 ---
 
 
@@ -180,6 +189,10 @@
 
 **Note:** LLGPL/BSD by Ryan Pavlik.
 
+**ocicl recipes:** [cl-gendoc](https://github.com/ocicl/cl-gendoc/blob/master/README.org)
+
+**ocicl registry names:** `cl-gendoc`
+
 ---
 
 
@@ -197,6 +210,10 @@
 **Best For:** Documentation generation, project websites, API docs.
 
 **Note:** HTML README generation tool.
+
+**ocicl recipes:** [cl-html-readme](https://github.com/ocicl/cl-html-readme/blob/master/README.org)
+
+**ocicl registry names:** `cl-html-readme`
 
 ---
 
@@ -217,6 +234,10 @@
 
 **Note:** BSD-like license. Aims to be for typesetting what Emacs is for text editing.
 
+**ocicl recipes:** [cl-typesetting](https://github.com/ocicl/cl-typesetting/blob/master/README.org)
+
+**ocicl registry names:** `cl-typesetting`
+
 ---
 
 
@@ -235,6 +256,12 @@
 **Best For:** SBCL documentation generation, manual creation, API documentation.
 
 **Note:** Public domain. Part of SBCL ecosystem.
+
+**ocicl recipes:** [cl-utils](https://github.com/ocicl/cl-utils/blob/master/README.org)
+
+**Additional ASDF systems:** `gt`
+
+**ocicl registry names:** `gt`
 
 ---
 
@@ -257,6 +284,10 @@
 
 **Note:** Fork of MGL-PAX with lighter core and modular design. By Alexander Artemenko.
 
+**ocicl recipes:** [doc](https://github.com/ocicl/doc/blob/master/README.org)
+
+**ocicl registry names:** `40ants-doc`
+
 ---
 
 
@@ -276,6 +307,12 @@
 **Best For:** CI/CD documentation, automated doc building, multi-format docs.
 
 **Note:** Unlicense. By Alexander Artemenko. Universal doc builder for CI.
+
+**ocicl recipes:** [docs-builder](https://github.com/ocicl/docs-builder/blob/master/README.org)
+
+**Additional ASDF systems:** `docs-config`
+
+**ocicl registry names:** `docs-builder`, `docs-config`
 
 ---
 
@@ -297,6 +334,10 @@
 **Best For:** Project documentation, system analysis, dependency visualization, automated documentation generation.
 
 **Note:** GNU GPL v3. Designed to work with Codex documentation system. Includes multiple subsystems for different aspects of analysis.
+
+**ocicl recipes:** [mnas-package](https://github.com/ocicl/mnas-package/blob/master/README.org)
+
+**ocicl registry names:** `mnas-package`
 
 ---
 
@@ -356,6 +397,12 @@
 
 **Note:** Licensed under BSD. Author: Didier Verna. SBCL only.
 
+**ocicl recipes:** [declt](https://github.com/ocicl/declt/blob/master/README.org)
+
+**Additional ASDF systems:** `net.didierverna.declt.core`, `net.didierverna.declt.setup`
+
+**ocicl registry names:** `net.didierverna.declt`, `net.didierverna.declt.core`, `net.didierverna.declt.setup`
+
 ---
 
 
@@ -377,6 +424,10 @@
 
 **Best For:** Generating professional-looking HTML documentation for Common Lisp libraries and applications.
 
+**ocicl recipes:** [litterae](https://github.com/ocicl/litterae/blob/master/README.org)
+
+**ocicl registry names:** `litterae`
+
 ---
 
 
@@ -397,6 +448,10 @@
 
 **Best For:** Generating package-level documentation, API references, or browsing package contents through a web interface.
 
+**ocicl recipes:** [manifest](https://github.com/ocicl/manifest/blob/master/README.org)
+
+**ocicl registry names:** `manifest`
+
 ---
 
 
@@ -416,6 +471,10 @@
 - **Anaphora**: Anaphoric macros for concise code
 
 **Best For:** Creating assembly manuals and documentation for open source hardware projects.
+
+**ocicl recipes:** [osh-autodoc-base](https://github.com/ocicl/osh-autodoc-base/blob/master/README.org)
+
+**ocicl registry names:** `osh-autodoc-base`
 
 ---
 
@@ -438,6 +497,10 @@
 
 **Best For:** Generating professional PDF assembly instructions for open source hardware projects from Scribble markup.
 
+**ocicl recipes:** [osh-autodoc-pdf](https://github.com/ocicl/osh-autodoc-pdf/blob/master/README.org)
+
+**ocicl registry names:** `osh-autodoc-pdf`
+
 ---
 
 
@@ -456,6 +519,10 @@
 - **MIT License**: Permissive licensing
 
 **Best For:** Projects that need a markup language for documentation generation, particularly those using the CommonDoc ecosystem.
+
+**ocicl recipes:** [scriba](https://github.com/ocicl/scriba/blob/master/README.org)
+
+**ocicl registry names:** `scriba`
 
 ---
 
@@ -476,6 +543,175 @@
 
 **Best For:** Literate programming, documentation generation, or any project that needs to elegantly mix prose and code.
 
+**ocicl recipes:** [scribble](https://github.com/ocicl/scribble/blob/master/README.org)
+
+**ocicl registry names:** `scribble`
+
 ---
 
 
+## 40ants-doc-plantuml
+
+**System Name:** `40ants-doc-plantuml`
+
+**Purpose:** PlantUML diagrams extension for 40ants-doc documentation builder.
+
+**Upstream:** [Project source](https://github.com/40ants/doc-plantuml)
+
+**ocicl recipes:** [40ants-doc-plantuml](https://github.com/ocicl/40ants-doc-plantuml/blob/master/README.org)
+
+---
+
+
+## 40ants-plantuml
+
+**System Name:** `40ants-plantuml`
+
+**Purpose:** Wrapper around PlantUML Java program for rendering UML diagrams.
+
+**Why Use It:**
+- **UML Diagrams**: Generate UML diagrams from text descriptions
+- **PlantUML Integration**: Convenient Common Lisp wrapper for PlantUML
+- **Text-to-Diagram**: Create diagrams from simple text syntax
+- **Multiple Formats**: Export to PNG, SVG, and other formats
+- **40ants Ecosystem**: Part of the 40ants toolkit
+- **Documentation**: Embed UML diagrams in documentation
+
+**Best For:** Projects needing UML diagrams in documentation, system architecture diagrams, design documentation.
+
+**Note:** Requires PlantUML Java program to be installed.
+
+**ocicl recipes:** [40ants-plantuml](https://github.com/ocicl/40ants-plantuml/blob/master/README.org)
+
+**ocicl registry names:** `40ants-plantuml`
+
+---
+
+
+## clim-pkg-doc
+
+**System Name:** `clim-pkg-doc`
+
+**Purpose:** Package documentation with clim.
+
+**Upstream:** [Project source](https://github.com/jschatzer/clim-pkg-doc)
+
+**ocicl recipes:** [clim-pkg-doc](https://github.com/ocicl/clim-pkg-doc/blob/master/README.org)
+
+---
+
+
+## exscribe
+
+**System Name:** `exscribe`
+
+**Purpose:** Programmable document generation in Common Lisp, inspired by Manuel Serrano's Scribe.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/frideau/exscribe)
+
+**ocicl recipes:** [exscribe](https://github.com/ocicl/exscribe/blob/master/README.org)
+
+---
+
+
+## more-docstrings
+
+**System Name:** `more-docstrings`
+
+**Purpose:** Augment the docstring of built-in CL functions.
+
+**Upstream:** [Project source](https://github.com/ciel-lang/more-docstrings)
+
+**ocicl recipes:** [more-docstrings](https://github.com/ocicl/more-docstrings/blob/master/README.org)
+
+**ocicl registry names:** `more-docstrings`
+
+---
+
+
+## package-doc-dump
+
+**System Name:** `package-doc-dump`
+
+**Purpose:** Simple API doc generator.
+
+**Upstream:** [Project source](https://github.com/avodonosov/package-doc-dump)
+
+**ocicl recipes:** [package-doc-dump](https://github.com/ocicl/package-doc-dump/blob/master/README.org)
+
+**ocicl registry names:** `package-doc-dump`
+
+---
+
+
+## pkg-doc
+
+**System Name:** `pkg-doc`
+
+**Purpose:** Generates documentation for Common Lisp packages.
+
+**Upstream:** [Project source](https://github.com/jschatzer/pkg-doc)
+
+**ocicl recipes:** [pkg-doc](https://github.com/ocicl/pkg-doc/blob/master/README.org)
+
+**ocicl registry names:** `pkg-doc`
+
+---
+
+
+## qbook
+
+**System Name:** `qbook`
+
+**Purpose:** Generates Common Lisp project documentation from source.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/bese/qbook)
+
+**ocicl recipes:** [qbook](https://github.com/ocicl/qbook/blob/master/README.org)
+
+**ocicl registry names:** `qbook`
+
+---
+
+
+## staple
+
+**System Names:** `staple`, `staple-markdown`, `staple-markless`, `staple-package-recording`, `staple-restructured-text`, `staple-code-parser`, `staple-server`
+
+**Purpose:** Common Lisp tool to compile documentation pages using an HTML template.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/staple)
+
+**ocicl recipes:** [staple](https://github.com/ocicl/staple/blob/master/README.org)
+
+**ocicl registry names:** `staple`, `staple-code-parser`, `staple-markdown`, `staple-markless`, `staple-package-recording`, `staple-restructured-text`, `staple-server`
+
+---
+
+
+## tinaa
+
+**System Name:** `tinaa`
+
+**Purpose:** Tinaa is a flexible and general purpose Lisp documentation system.
+
+**Upstream:** [Project source](https://github.com/gwkkwg/tinaa)
+
+**ocicl recipes:** [tinaa](https://github.com/ocicl/tinaa/blob/master/README.org)
+
+---
+
+
+## trivial-documentation
+
+**System Name:** `trivial-documentation`
+
+**Purpose:** Scrape on-line documentation out of a running Lisp image.
+
+**Upstream:** [Project source](https://github.com/eugeneia/trivial-documentation)
+
+**ocicl recipes:** [trivial-documentation](https://github.com/ocicl/trivial-documentation/blob/master/README.org)
+
+**ocicl registry names:** `trivial-documentation`
+
+---

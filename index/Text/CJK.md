@@ -20,6 +20,8 @@
 
 **Note:** Requires Redis/Valkey backend. Uses cl-concord.
 
+**ocicl recipes:** [cl-chise](https://github.com/ocicl/cl-chise/blob/master/README.org)
+
+**ocicl registry names:** `cl-chise`
+
 ---
-
-

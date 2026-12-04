@@ -1,6 +1,6 @@
 # Numeric: Number-Theory
 
-3 libraries
+6 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Number theory, cryptography, mathematics, prime generation.
 
 **Note:** Standard license. Minimal documentation.
+
+**ocicl recipes:** [cl-primality](https://github.com/ocicl/cl-primality/blob/master/README.org)
+
+**ocicl registry names:** `cl-primality`
 
 ---
 
@@ -41,6 +45,10 @@
 
 **Note:** Standard license. Translated from Erlang. May produce pseudo-primes for n>65535.
 
+**ocicl recipes:** [cl-prime-maker](https://github.com/ocicl/cl-prime-maker/blob/master/README.org)
+
+**ocicl registry names:** `cl-prime-maker`
+
 ---
 
 
@@ -60,6 +68,49 @@
 
 **Note:** Licensed under GPL-3. Author: Guillaume LE VAILLANT.
 
+**ocicl recipes:** [cf](https://github.com/ocicl/cf/blob/master/README.org), [cl-cf](https://github.com/ocicl/cl-cf/blob/master/README.org)
+
+**ocicl registry names:** `cf`
+
 ---
 
 
+## cl-factoring
+
+**System Name:** `cl-factoring`
+
+**Purpose:** Factoring numbers in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/smithzvk/cl-factoring)
+
+**ocicl recipes:** [cl-factoring](https://github.com/ocicl/cl-factoring/blob/master/README.org)
+
+---
+
+
+## cl-permutation
+
+**System Name:** `cl-permutation`
+
+**Purpose:** Permutations and permutation groups in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/stylewarning/cl-permutation)
+
+**ocicl recipes:** [cl-permutation](https://github.com/ocicl/cl-permutation/blob/master/README.org)
+
+---
+
+
+## primecount
+
+**System Name:** `primecount`
+
+**Purpose:** Prime counting of sublinear complexity in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/AaronChen0/primecount)
+
+**ocicl recipes:** [primecount](https://github.com/ocicl/primecount/blob/master/README.org)
+
+**ocicl registry names:** `primecount`
+
+---

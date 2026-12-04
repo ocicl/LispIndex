@@ -22,6 +22,8 @@
 
 **Note:** Requires cl-environments library.
 
+**ocicl recipes:** [cl-form-types](https://github.com/ocicl/cl-form-types/blob/main/README.org)
+
+**ocicl registry names:** `cl-form-types`
+
 ---
-
-

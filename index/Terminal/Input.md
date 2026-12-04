@@ -1,6 +1,6 @@
 # Terminal: Input
 
-2 libraries
+4 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** GPL 3 licensed.
 
+**ocicl recipes:** [cl-readline](https://github.com/ocicl/cl-readline/blob/master/README.org)
+
+**ocicl registry names:** `cl-readline`
+
 ---
 
 
@@ -40,6 +44,38 @@
 
 **Note:** Bindings to linenoise library for line editing.
 
+**ocicl recipes:** [clinenoise](https://github.com/ocicl/clinenoise/blob/master/README.org)
+
+**ocicl registry names:** `clinenoise`
+
 ---
 
 
+## prompt-for
+
+**System Name:** `prompt-for`
+
+**Purpose:** Type safe user input.
+
+**Upstream:** [Project source](https://github.com/hyotang666/prompt-for)
+
+**ocicl recipes:** [prompt-for](https://github.com/ocicl/prompt-for/blob/master/README.org)
+
+**ocicl registry names:** `prompt-for`
+
+---
+
+
+## prompter
+
+**System Name:** `prompter`
+
+**Purpose:** Live-narrowing, fuzzy-matching, extensible prompt framework.
+
+**Upstream:** [Project source](https://github.com/atlas-engineer/prompter)
+
+**ocicl recipes:** [prompter](https://github.com/ocicl/prompter/blob/master/README.org)
+
+**ocicl registry names:** `prompter`
+
+---

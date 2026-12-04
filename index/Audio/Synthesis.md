@@ -1,6 +1,6 @@
 # Audio: Synthesis
 
-4 libraries
+6 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 **Best For:** Audio synthesis, algorithmic composition, and live coding performances.
 
 **Note:** Experimental project - API may change.
+
+**ocicl recipes:** [cl-collider](https://github.com/ocicl/cl-collider/blob/master/README.org)
+
+**ocicl registry names:** `cl-collider`
 
 ---
 
@@ -44,6 +48,10 @@
 
 **Note:** MIT License. Late alpha, actively developed, extensive documentation.
 
+**ocicl recipes:** [cl-patterns](https://github.com/ocicl/cl-patterns/blob/master/README.org)
+
+**ocicl registry names:** `cl-patterns`
+
 ---
 
 
@@ -63,6 +71,10 @@
 **Best For:** Computer music synthesis, audio signal processing, sound generation, DSP research.
 
 **Note:** Sound output is experimental. Mathematical/signal functions are stable. Unix/Linux/MacOS support (M1 not fully supported).
+
+**ocicl recipes:** [common-tones](https://github.com/ocicl/common-tones/blob/master/README.org)
+
+**ocicl registry names:** `common-tones`
 
 ---
 
@@ -89,6 +101,38 @@
 
 **Note:** Licensed under GPL v2. Author: Tito Latini. Comprehensive music programming system.
 
+**ocicl recipes:** [incudine](https://github.com/ocicl/incudine/blob/master/README.org)
+
+**Additional ASDF systems:** `incudine-snd`, `incudine-lv2`, `incudine-ladspa`, `incudine-fluidsynth`, `cudere-clm`
+
+**ocicl registry names:** `cudere-clm`, `incudine`, `incudine-fluidsynth`, `incudine-ladspa`, `incudine-lv2`, `incudine-snd`
+
 ---
 
 
+## cl-fluidsynth
+
+**System Name:** `fluidsynth`
+
+**Purpose:** Wrapper for FluidSynth SoundFont synthesizer.
+
+**Upstream:** [Project source](https://github.com/zazzerino/cl-fluidsynth)
+
+**ocicl recipes:** [cl-fluidsynth](https://github.com/ocicl/cl-fluidsynth/blob/master/README.org)
+
+---
+
+
+## sc-extensions
+
+**System Name:** `sc-extensions`
+
+**Purpose:** Additional library for cl-collider.
+
+**Upstream:** [Project source](https://github.com/byulparan/sc-extensions)
+
+**ocicl recipes:** [sc-extensions](https://github.com/ocicl/sc-extensions/blob/master/README.org)
+
+**ocicl registry names:** `sc-extensions`
+
+---

@@ -1,6 +1,6 @@
 # Graphics: 2D-Graphics
 
-4 libraries
+8 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** GPL-2.0-only license. Requires SBCL for desktop, JSCL for web. Windows/macOS require workarounds for SmartScreen/Gatekeeper. Semantic versioning since 1.0.0.
 
+**ocicl recipes:** [calm](https://github.com/ocicl/calm/blob/master/README.org)
+
+**ocicl registry names:** `calm`
+
 ---
 
 
@@ -43,6 +47,10 @@
 **Best For:** 2D graphics rendering, PDF/SVG generation, cross-platform GUI graphics, data visualization, diagram generation, and applications requiring consistent output across platforms.
 
 **Note:** Project webpage at common-lisp.net/project/cl-cairo2. Includes tutorial (requires LaTeX with dvipdfm). Multiple backend-specific systems available (xlib, xcb, win32, quartz, gtk2). Check tutorial to get started.
+
+**ocicl recipes:** [cl-cairo2](https://github.com/ocicl/cl-cairo2/blob/master/README.org)
+
+**ocicl registry names:** `cl-cairo2`
 
 ---
 
@@ -65,6 +73,10 @@
 
 **Note:** MIT licensed. Runs on SBCL and CCL (Ubuntu, Windows). Examples available via cairo-example system. API documentation included in cl-cffi-gtk4 docs at crategus.com. Requires Cairo 1.18.4+.
 
+**ocicl recipes:** [cl-cffi-cairo](https://github.com/ocicl/cl-cffi-cairo/blob/master/README.org)
+
+**ocicl registry names:** `cl-cffi-cairo`
+
 ---
 
 
@@ -86,6 +98,66 @@
 
 **Note:** Licensed under MIT. Author: Ingvar Mattsson. Maintainer: Kevin Lynx.
 
+**ocicl recipes:** [image](https://github.com/ocicl/image/blob/master/README.org)
+
+**ocicl registry names:** `image`
+
 ---
 
 
+## cl-sdl3
+
+**System Name:** `sdl3`
+
+**Purpose:** Cffi bindings for sdl3.
+
+**Upstream:** [Project source](https://github.com/aiffc/cl-sdl3)
+
+**ocicl recipes:** [cl-sdl3](https://github.com/ocicl/cl-sdl3/blob/master/README.org)
+
+**ocicl registry names:** `sdl3`
+
+---
+
+
+## hu.dwim.sdl
+
+**System Name:** `hu.dwim.sdl`
+
+**Purpose:** SDL bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.sdl)
+
+**ocicl recipes:** [hu.dwim.sdl](https://github.com/ocicl/hu.dwim.sdl/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.sdl`
+
+---
+
+
+## sdl2kit
+
+**System Name:** `sdl2kit`
+
+**Purpose:** Utility kit for CL-SDL2.
+
+**Upstream:** [Project source](https://github.com/lispgames/sdl2kit)
+
+**ocicl recipes:** [sdl2kit](https://github.com/ocicl/sdl2kit/blob/master/README.org)
+
+**ocicl registry names:** `sdl2kit`
+
+---
+
+
+## ulubis-sdl
+
+**System Name:** `ulubis-sdl`
+
+**Purpose:** SDL2 backend for ulubis.
+
+**Upstream:** [Project source](https://github.com/malcolmstill/ulubis-sdl)
+
+**ocicl recipes:** [ulubis-sdl](https://github.com/ocicl/ulubis-sdl/blob/master/README.org)
+
+---

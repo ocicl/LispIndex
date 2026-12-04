@@ -20,6 +20,8 @@
 
 **Note:** MIT License. Requires areYouAHuman.com API credentials.
 
+**ocicl recipes:** [ayah-captcha](https://github.com/ocicl/ayah-captcha/blob/master/README.org)
+
+**ocicl registry names:** `ayah-captcha`
+
 ---
-
-

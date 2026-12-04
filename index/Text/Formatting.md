@@ -18,6 +18,10 @@
 
 **Best For:** Applications needing intelligent pretty printing of complex data structures.
 
+**ocicl recipes:** [cl-wadler-pprint](https://github.com/ocicl/cl-wadler-pprint/blob/master/README.org)
+
+**ocicl registry names:** `cl-wadler-pprint`
+
 ---
 
 
@@ -38,6 +42,12 @@
 **Best For:** Text formatting, template generation, string building.
 
 **Note:** Modern alternative to FORMAT with s-expression syntax.
+
+**ocicl recipes:** [fmt](https://github.com/ocicl/fmt/blob/master/README.org)
+
+**Additional ASDF systems:** `fmt-time`
+
+**ocicl registry names:** `fmt`, `fmt-time`
 
 ---
 
@@ -60,6 +70,12 @@
 
 **Note:** See documentation at lrde.epita.fr/~didier/software/lisp/misc.php#focus
 
+**ocicl recipes:** [focus](https://github.com/ocicl/focus/blob/master/README.org)
+
+**Additional ASDF systems:** `net.didierverna.focus.setup`, `net.didierverna.focus.flv`, `net.didierverna.focus.demos.quotation`, `net.didierverna.focus.core`, `net.didierverna.focus`
+
+**ocicl registry names:** `net.didierverna.focus`, `net.didierverna.focus.core`, `net.didierverna.focus.demos.quotation`, `net.didierverna.focus.flv`, `net.didierverna.focus.setup`
+
 ---
 
 
@@ -79,6 +95,10 @@
 **Best For:** Applications generating dynamic format strings, i18n messages.
 
 **Note:** Alternative approach to writing raw FORMAT control strings.
+
+**ocicl recipes:** [format-string-builder](https://github.com/ocicl/format-string-builder/blob/master/README.org)
+
+**ocicl registry names:** `format-string-builder`
 
 ---
 
@@ -100,6 +120,10 @@
 
 **Note:** MIT License. Not optimized for high performance, but reliable for typical use cases.
 
+**ocicl recipes:** [bobbin](https://github.com/ocicl/bobbin/blob/master/README.org)
+
+**ocicl registry names:** `bobbin`
+
 ---
 
 
@@ -120,6 +144,10 @@
 
 **Note:** API: colorize-file, colorize-file-to-stream, html-colorization. *coloring-css* variable for styles.
 
+**ocicl recipes:** [colorize](https://github.com/ocicl/colorize/blob/master/README.org)
+
+**ocicl registry names:** `colorize`
+
 ---
 
 
@@ -137,6 +165,10 @@
 **Best For:** Report generation, formatted text output, pretty printing.
 
 **Note:** BSD License by Peter Seibel. Version 1.0. Part of monkeylib collection.
+
+**ocicl recipes:** [monkeylib-text-output](https://github.com/ocicl/monkeylib-text-output/blob/master/README.org)
+
+**ocicl registry names:** `monkeylib-text-output`
 
 ---
 
@@ -179,6 +211,12 @@
 
 **Note:** Licensed under MIT. Author: Tarn W. Burton. Part of S-Expressionists project.
 
+**ocicl recipes:** [inravina](https://github.com/ocicl/inravina/blob/master/README.org)
+
+**Additional ASDF systems:** `inravina-shim`, `inravina-native`, `inravina-extrinsic`, `inravina-examples`, `inravina-extension-intrinsic`, `inravina-extension-extrinsic`
+
+**ocicl registry names:** `inravina`, `inravina-examples`, `inravina-extrinsic`, `inravina-native`, `inravina-shim`
+
 ---
 
 
@@ -201,6 +239,12 @@
 
 **Note:** Licensed under BSD. Authors: Robert Strandh, Tarn W. Burton. Part of S-Expressionists.
 
+**ocicl recipes:** [invistra](https://github.com/ocicl/invistra/blob/master/README.org)
+
+**Additional ASDF systems:** `invistra-numeral`, `invistra-extrinsic`, `invistra-extension`, `invistra-extension-intrinsic`, `invistra-extension-extrinsic`
+
+**ocicl registry names:** `invistra`, `invistra-extrinsic`, `invistra-numeral`
+
 ---
 
 
@@ -221,6 +265,8 @@
 
 **Best For:** Generating syntax-highlighted code for documentation, blogs, code review tools, or educational materials.
 
+**ocicl recipes:** [lowlight](https://github.com/ocicl/lowlight/blob/master/README.org)
+
+**ocicl registry names:** `lowlight`
+
 ---
-
-

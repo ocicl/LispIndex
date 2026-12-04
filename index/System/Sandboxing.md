@@ -20,6 +20,10 @@
 
 **Note:** AGPL license. Forked from cl-eval-bot project.
 
+**ocicl recipes:** [cl-isolated](https://github.com/ocicl/cl-isolated/blob/master/README.org)
+
+**ocicl registry names:** `isolated`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Note:** MIT License. Not compatible with CLISP. Available as cl-sandbox or sandbox package.
 
+**ocicl recipes:** [cl-sandbox](https://github.com/ocicl/cl-sandbox/blob/master/README.org)
+
+**ocicl registry names:** `cl-sandbox`
+
 ---
-
-

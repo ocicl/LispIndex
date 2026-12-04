@@ -1,6 +1,6 @@
 # Database: Graph
 
-1 libraries
+3 libraries
 
 ---
 
@@ -24,6 +24,36 @@
 
 **Note:** Author volunteering in Ukraine, seeking maintainers. Breaking changes in recent versions.
 
+**ocicl recipes:** [graph-db](https://github.com/ocicl/graph-db/blob/master/README.org)
+
+**ocicl registry names:** `graph-db`
+
 ---
 
 
+## cl-neo4j
+
+**System Name:** `cl-neo4j`
+
+**Purpose:** Common Lisp client for the Neo4j graph database.
+
+**Upstream:** [Project source](https://github.com/kraison/cl-neo4j)
+
+**ocicl recipes:** [cl-neo4j](https://github.com/ocicl/cl-neo4j/blob/master/README.org)
+
+**ocicl registry names:** `cl-neo4j`
+
+---
+
+
+## cozodb-lisp
+
+**System Name:** `cozodb`
+
+**Purpose:** A lisp wrapper for Cozodb.
+
+**Upstream:** [Project source](https://github.com/pegesund/cozodb-lisp)
+
+**ocicl recipes:** [cozodb-lisp](https://github.com/ocicl/cozodb-lisp/blob/master/README.org)
+
+---

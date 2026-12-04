@@ -21,6 +21,8 @@
 
 **Note:** Licensed under zlib. Author: Yukari Hafner.
 
+**ocicl recipes:** [clohost](https://github.com/ocicl/clohost/blob/master/README.org)
+
+**ocicl registry names:** `clohost`
+
 ---
-
-

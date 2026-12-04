@@ -19,6 +19,8 @@
 
 **Best For:** Applications requiring efficient byte buffer management, particularly for network protocols or binary data processing.
 
+**ocicl recipes:** [smart-buffer](https://github.com/ocicl/smart-buffer/blob/master/README.org)
+
+**ocicl registry names:** `smart-buffer`
+
 ---
-
-

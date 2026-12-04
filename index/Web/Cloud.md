@@ -19,6 +19,10 @@
 
 **Best For:** Applications integrating with AWS services like Cognito, Transcribe, etc.
 
+**ocicl recipes:** [aws-foundation](https://github.com/ocicl/aws-foundation/blob/master/README.org)
+
+**ocicl registry names:** `aws-foundation`
+
 ---
 
 
@@ -39,6 +43,10 @@
 
 **Note:** Alpha quality - APIs likely to change.
 
+**ocicl recipes:** [aws-sdk-lisp](https://github.com/ocicl/aws-sdk-lisp/blob/master/README.org)
+
+**ocicl registry names:** `aws-sdk`
+
 ---
 
 
@@ -57,6 +65,10 @@
 - **S3 Presigning**: Generate time-limited S3 download URLs
 
 **Best For:** Applications needing low-level AWS request signing or S3 presigned URL generation.
+
+**ocicl recipes:** [aws-sign4](https://github.com/ocicl/aws-sign4/blob/master/README.org)
+
+**ocicl registry names:** `aws-sign4`
 
 ---
 
@@ -79,6 +91,10 @@
 
 **Note:** Public Domain (UNLICENSE). Requires AWS credentials.
 
+**ocicl recipes:** [cl-ses4](https://github.com/ocicl/cl-ses4/blob/master/README.org)
+
+**ocicl registry names:** `cl-ses4`
+
 ---
 
 
@@ -100,6 +116,10 @@
 
 **Note:** LLGPL. Written by Sven Van Caekenberghe. Documented public API.
 
+**ocicl recipes:** [cl-s3](https://github.com/ocicl/cl-s3/blob/master/README.org)
+
+**ocicl registry names:** `cl-s3`
+
 ---
 
 
@@ -119,6 +139,10 @@
 **Best For:** AWS integration, cloud storage (S3), cloud computing (EC2), message queues (SQS), SimpleDB access.
 
 **Note:** Uses older AWS API versions - may need updates. MIT license.
+
+**ocicl recipes:** [hh-aws](https://github.com/ocicl/hh-aws/blob/master/README.org)
+
+**ocicl registry names:** `hh-aws`
 
 ---
 
@@ -141,7 +165,8 @@
 
 **Best For:** Cloud applications using AWS S3 for object storage or CloudFront for content delivery.
 
+**ocicl recipes:** [zs3](https://github.com/ocicl/zs3/blob/master/README.org)
+
+**ocicl registry names:** `zs3`
+
 ---
-
-
-

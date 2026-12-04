@@ -18,6 +18,10 @@
 
 **Best For:** Applications accepting date/time input from users in natural language.
 
+**ocicl recipes:** [chronicity](https://github.com/ocicl/chronicity/blob/master/README.org)
+
+**ocicl registry names:** `chronicity`
+
 ---
 
 
@@ -38,6 +42,10 @@
 
 **Note:** Created by Yukari Hafner (Shinmera). Moved to Codeberg from GitHub.
 
+**ocicl recipes:** [fuzzy-dates](https://github.com/ocicl/fuzzy-dates/blob/master/README.org)
+
+**ocicl registry names:** `fuzzy-dates`
+
 ---
 
 
@@ -56,6 +64,10 @@
 
 **Note:** MIT license. Version 0.1.03. By Takaya OCHIAI. Depends on local-time.
 
+**ocicl recipes:** [cl-date-time-parser](https://github.com/ocicl/cl-date-time-parser/blob/master/README.org)
+
+**ocicl registry names:** `cl-date-time-parser`
+
 ---
 
 
@@ -73,6 +85,8 @@
 
 **Best For:** Applications needing basic date parsing without heavyweight time libraries.
 
+**ocicl recipes:** [net-telent-date](https://github.com/ocicl/net-telent-date/blob/master/README.org)
+
+**ocicl registry names:** `net-telent-date`
+
 ---
-
-

@@ -1,7 +1,7 @@
 # Blockchain Libraries
 
-This category contains 1 subcategories with 1 total libraries.
+This category contains 1 subcategories with 2 total libraries.
 
 ## Subcategories
 
-- [Bitcoin](Bitcoin.md) (1 library)
+- [Bitcoin](Bitcoin.md) (2 libraries)

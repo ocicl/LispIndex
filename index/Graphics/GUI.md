@@ -1,6 +1,6 @@
 # Graphics: GUI
 
-19 libraries
+33 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Creating desktop applications with web-based UIs without embedding a full browser.
 
 **Note:** Requires CFFI. Uses system webview for native integration.
+
+**ocicl recipes:** [webview](https://github.com/ocicl/webview/blob/master/README.org)
+
+**ocicl registry names:** `webview`
 
 ---
 
@@ -41,6 +45,10 @@
 
 **Note:** Requires GTK+ 3.4+ and GLIB 2.32+. Online docs at crategus.com/books/cl-cffi-gtk/. Tutorial at crategus.com/books/cl-gtk/gtk-tutorial.html. Windows 7 support has window movement freeze bug. Check GitHub wiki for development news.
 
+**ocicl recipes:** [cl-cffi-gtk](https://github.com/ocicl/cl-cffi-gtk/blob/master/README.org)
+
+**ocicl registry names:** `cl-cffi-gtk`
+
 ---
 
 
@@ -58,6 +66,10 @@
 **Best For:** Building cross-platform desktop applications with modern GTK 3 UI components, forms, menus, and custom widgets.
 
 **Note:** MIT license. Developed on SBCL/Ubuntu, runs on Windows. Separated from cl-cffi-gtk for independent GTK 3 support.
+
+**ocicl recipes:** [cl-cffi-gtk3](https://github.com/ocicl/cl-cffi-gtk3/blob/master/README.org)
+
+**ocicl registry names:** `cl-cffi-gtk3`
 
 ---
 
@@ -77,6 +89,10 @@
 
 **Note:** GTK 4 bindings via GObject Introspection.
 
+**ocicl recipes:** [cl-gtk4](https://github.com/ocicl/cl-gtk4/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-gdk4`, `cl-gtk4.adw`, `cl-gtk4.sourceview`, `cl-gtk4.webkit`
+
 ---
 
 
@@ -95,6 +111,10 @@
 **Best For:** Quick GUIs, prototyping, simple windowed applications, Tk integration.
 
 **Note:** BSD License. Minimal but functional Tk bridge. Supports CFFI and Allegro.
+
+**ocicl recipes:** [cl-tk](https://github.com/ocicl/cl-tk/blob/master/README.org)
+
+**ocicl registry names:** `cl-tk`
 
 ---
 
@@ -133,6 +153,10 @@
 **Best For:** Quick GUI prototypes, simple desktop applications, educational projects.
 
 **Note:** By Peter Herth. LGPL license.
+
+**ocicl recipes:** [ltk](https://github.com/ocicl/ltk/blob/master/README.org)
+
+**ocicl registry names:** `ltk`
 
 ---
 
@@ -342,6 +366,12 @@
 
 **Note:** Licensed under LGPL. Large collaborative project with many contributors.
 
+**ocicl recipes:** [McCLIM](https://github.com/ocicl/McCLIM/blob/master/README.org)
+
+**Additional ASDF systems:** `clim-lisp`
+
+**ocicl registry names:** `clim-lisp`, `mcclim`
+
 ---
 
 
@@ -364,6 +394,204 @@
 
 **Best For:** Cross-platform GUI applications needing a mature, feature-rich toolkit with native look and feel.
 
+**ocicl recipes:** [nodgui](https://github.com/ocicl/nodgui/blob/master/README.org)
+
+**ocicl registry names:** `nodgui`
+
 ---
 
 
+## bodge-nuklear
+
+**System Name:** `bodge-nuklear`
+
+**Purpose:** Nuklear immediate mode GUI bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/borodust/bodge-nuklear)
+
+**ocicl recipes:** [bodge-nuklear](https://github.com/ocicl/bodge-nuklear/blob/master/README.org)
+
+---
+
+
+## cl-cffi-gtk4
+
+**System Name:** `cl-cffi-gtk4`
+
+**Purpose:** Cl-cffi-gtk4 is a Lisp binding to the GTK4 library.
+
+**Upstream:** [Project source](https://github.com/crategus/cl-cffi-gtk4)
+
+**ocicl recipes:** [cl-cffi-gtk4](https://github.com/ocicl/cl-cffi-gtk4/blob/master/README.org)
+
+---
+
+
+## cl-gtk2
+
+**System Name:** `cl-gtk2-gtk`
+
+**Purpose:** Common Lisp binding for Gtk+.
+
+**Upstream:** [Project source](https://github.com/dmitryvk/cl-gtk2)
+
+**ocicl recipes:** [cl-gtk2](https://github.com/ocicl/cl-gtk2/blob/master/README.org)
+
+---
+
+
+## commonqt
+
+**System Names:** `qt`, `qt-tutorial`, `qt-repl`, `qt+libs`
+
+**Purpose:** Common Lisp bindings for Qt.
+
+**Upstream:** [Project source](https://github.com/commonqt/commonqt)
+
+**ocicl recipes:** [commonqt](https://github.com/ocicl/commonqt/blob/master/README.org)
+
+---
+
+
+## gtk-tagged-streams
+
+**System Name:** `gtk-tagged-streams`
+
+**Purpose:** Tagged streams support for GTK in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/stacksmith/gtk-tagged-streams)
+
+**ocicl recipes:** [gtk-tagged-streams](https://github.com/ocicl/gtk-tagged-streams/blob/master/README.org)
+
+**ocicl registry names:** `gtk-tagged-streams`
+
+---
+
+
+## interact
+
+**System Name:** `interact`
+
+**Purpose:** CLIM library for interaction policies and input translation.
+
+**Upstream:** [Project source](https://codeberg.org/contrapunctus/interact)
+
+**ocicl recipes:** [interact](https://github.com/ocicl/interact/blob/master/README.org)
+
+---
+
+
+## nuklear-blob
+
+**System Name:** `nuklear-blob`
+
+**Purpose:** Precompiled Nuklear GUI library binaries.
+
+**Upstream:** [Project source](https://github.com/borodust/nuklear-blob)
+
+**ocicl recipes:** [nuklear-blob](https://github.com/ocicl/nuklear-blob/blob/master/README.org)
+
+**ocicl registry names:** `nuklear-blob`
+
+---
+
+
+## nuklear-renderer-blob
+
+**System Name:** `nuklear-renderer-blob`
+
+**Purpose:** Precompiled Nuklear renderer binaries.
+
+**Upstream:** [Project source](https://github.com/borodust/nuklear-renderer-blob)
+
+**ocicl recipes:** [nuklear-renderer-blob](https://github.com/ocicl/nuklear-renderer-blob/blob/master/README.org)
+
+**ocicl registry names:** `nuklear-renderer-blob`
+
+---
+
+
+## phos
+
+**System Name:** `phos`
+
+**Purpose:** Gemini client library and experimental GUI.
+
+**Upstream:** [Project source](https://github.com/omar-polo/phos)
+
+**ocicl recipes:** [phos](https://github.com/ocicl/phos/blob/master/README.org)
+
+**ocicl registry names:** `phos`
+
+---
+
+
+## qt-libs
+
+**System Name:** `qt-libs`
+
+**Purpose:** Helper system to ensure the necessary library for CommonQt/Qtools development are available and deployable.
+
+**Upstream:** [Project source](https://github.com/Shinmera/qt-libs)
+
+**ocicl recipes:** [qt-libs](https://github.com/ocicl/qt-libs/blob/master/README.org)
+
+**ocicl registry names:** `qt-libs`
+
+---
+
+
+## qtools
+
+**System Name:** `qtools`
+
+**Purpose:** Qtools is a collection of utilities to aid development with CommonQt.
+
+**Upstream:** [Project source](https://codeberg.org/Shinmera/qtools)
+
+**ocicl recipes:** [qtools](https://github.com/ocicl/qtools/blob/master/README.org)
+
+---
+
+
+## qtools-ui
+
+**System Name:** `qtools-ui`
+
+**Purpose:** Premade Qtools UI components.
+
+**Upstream:** [Project source](https://codeberg.org/Shinmera/qtools-ui)
+
+**ocicl recipes:** [qtools-ui](https://github.com/ocicl/qtools-ui/blob/master/README.org)
+
+---
+
+
+## sheet-clj
+
+**System Name:** `sheet-clj`
+
+**Purpose:** Data grid widget for common-lisp-jupyter.
+
+**Upstream:** [Project source](https://github.com/yitzchak/sheet-clj)
+
+**ocicl recipes:** [sheet-clj](https://github.com/ocicl/sheet-clj/blob/master/README.org)
+
+**ocicl registry names:** `sheet-clj`
+
+---
+
+
+## trivial-debug-console
+
+**System Name:** `trivial-debug-console`
+
+**Purpose:** Better console behavior for GUI Lisp apps on Windows.
+
+**Upstream:** [Project source](https://github.com/mtstickney/trivial-debug-console)
+
+**ocicl recipes:** [trivial-debug-console](https://github.com/ocicl/trivial-debug-console/blob/master/README.org)
+
+**ocicl registry names:** `trivial-debug-console`
+
+---

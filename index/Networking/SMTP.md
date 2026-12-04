@@ -1,6 +1,6 @@
 # Networking: SMTP
 
-1 libraries
+2 libraries
 
 ---
 
@@ -23,6 +23,23 @@
 
 **Note:** De facto standard SMTP client for Common Lisp.
 
+**ocicl recipes:** [cl-smtp](https://github.com/ocicl/cl-smtp/blob/master/README.org)
+
+**ocicl registry names:** `cl-smtp`
+
 ---
 
 
+## smtp
+
+**System Names:** `smtp`, `smtp/core`, `smtp/pure-tls`, `smtp/dkim`, `smtp/delivery`
+
+**Purpose:** SMTP client and MIME message builder with TLS, authentication, connection pooling, and DKIM signing.
+
+**Upstream:** [Project source](https://github.com/lispnik/smtp)
+
+**ocicl recipes:** [smtp](https://github.com/ocicl/smtp/blob/main/README.org)
+
+**ocicl registry names:** `smtp`, `smtp/core`, `smtp/delivery`, `smtp/dkim`, `smtp/pure-tls`
+
+---

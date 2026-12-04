@@ -22,6 +22,10 @@
 
 **Note:** Comprehensive strftime implementation compatible with C strftime.
 
+**ocicl recipes:** [cl-strftime](https://github.com/ocicl/cl-strftime/blob/master/README.org)
+
+**ocicl registry names:** `cl-strftime`
+
 ---
 
 
@@ -40,6 +44,10 @@
 
 **Best For:** HTTP clients or servers needing to parse RFC 1123 date/time strings from headers.
 
+**ocicl recipes:** [trivial-rfc-1123](https://github.com/ocicl/trivial-rfc-1123/blob/master/README.org)
+
+**ocicl registry names:** `trivial-rfc-1123`
+
 ---
 
 
@@ -57,6 +65,8 @@
 
 **Best For:** Applications that need to read or write universal time values as strings for logging, serialization, or display.
 
+**ocicl recipes:** [rw-ut](https://github.com/ocicl/rw-ut/blob/master/README.org)
+
+**ocicl registry names:** `rw-ut`
+
 ---
-
-

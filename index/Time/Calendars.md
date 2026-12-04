@@ -19,6 +19,10 @@
 
 **Best For:** Applications requiring calendar-based time calculations with timezone awareness.
 
+**ocicl recipes:** [calendar-times](https://github.com/ocicl/calendar-times/blob/master/README.org)
+
+**ocicl registry names:** `calendar-times`
+
 ---
 
 
@@ -36,6 +40,10 @@
 **Best For:** Chinese calendar applications, astrological software, cultural date conversions.
 
 **Note:** 3-Clause BSD by Jin ChunHe.
+
+**ocicl recipes:** [cl-ganzhi](https://github.com/ocicl/cl-ganzhi/blob/master/README.org)
+
+**ocicl registry names:** `cl-ganzhi`
 
 ---
 
@@ -58,6 +66,10 @@
 
 **Note:** Licensed under zlib. Author: Yukari Hafner (Shinmera). Note: "lirbary" typo in description.
 
+**ocicl recipes:** [iclendar](https://github.com/ocicl/iclendar/blob/master/README.org)
+
+**ocicl registry names:** `iclendar`
+
 ---
 
 
@@ -78,6 +90,8 @@
 
 **Note:** Licensed under LLGPL. Author: David K. Trudgett. Note: Actual system name is eclecticse.iso-8601-date.
 
+**ocicl recipes:** [iso-8601-date](https://github.com/ocicl/iso-8601-date/blob/master/README.org)
+
+**ocicl registry names:** `eclecticse.iso-8601-date`
+
 ---
-
-

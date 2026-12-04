@@ -22,6 +22,8 @@
 
 **Note:** MIT license. Active development (API may change). Includes 50+ libraries for web, data, strings, and more. Built on SBCL.
 
+**ocicl recipes:** [ciel](https://github.com/ocicl/ciel/blob/master/README.org)
+
+**ocicl registry names:** `ciel`
+
 ---
-
-

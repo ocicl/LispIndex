@@ -18,6 +18,8 @@
 
 **Note:** License unspecified. Minimal documentation. Depends on ASDF. Part of the claw ecosystem for C interop.
 
+**ocicl recipes:** [claw-utils](https://github.com/ocicl/claw-utils/blob/master/README.org)
+
+**ocicl registry names:** `claw-utils`
+
 ---
-
-

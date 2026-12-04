@@ -20,6 +20,8 @@
 
 **Note:** Supports registration and notification of multiple message types.
 
+**ocicl recipes:** [cl-growl](https://github.com/ocicl/cl-growl/blob/master/README.org)
+
+**ocicl registry names:** `cl-growl`
+
 ---
-
-

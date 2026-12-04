@@ -1,6 +1,6 @@
 # Foreign-Interface: Objective-C
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,23 @@
 
 **Note:** Zlib license. Shinmera project. Repository moved to Codeberg in August 2025. See documentation at shinmera.com.
 
+**ocicl recipes:** [cocoas](https://github.com/ocicl/cocoas/blob/master/README.org)
+
+**ocicl registry names:** `cocoas`
+
 ---
 
 
+## objc
+
+**System Name:** `objc`
+
+**Purpose:** The LispWorks Objective-C and Cocoa interface, reimplemented for SBCL on macOS.
+
+**Upstream:** [Project source](https://github.com/lispnik/objc)
+
+**ocicl recipes:** [objc](https://github.com/ocicl/objc/blob/main/README.org)
+
+**ocicl registry names:** `objc`
+
+---

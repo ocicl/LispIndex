@@ -24,6 +24,10 @@
 
 **Note:** Version 2.3 released. Used in commercial products.
 
+**ocicl recipes:** [clog](https://github.com/ocicl/clog/blob/master/README.org)
+
+**Additional ASDF systems:** `clog/tools`
+
+**ocicl registry names:** `clog`, `clog_slash_tools`
+
 ---
-
-

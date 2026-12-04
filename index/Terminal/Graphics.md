@@ -19,6 +19,10 @@
 
 **Note:** MIT License by Goheeca.
 
+**ocicl recipes:** [cl-drawille](https://github.com/ocicl/cl-drawille/blob/master/README.org)
+
+**ocicl registry names:** `cl-drawille`
+
 ---
 
 
@@ -39,6 +43,8 @@
 
 **Best For:** CLI applications, TUIs, or documentation tools needing to create visually appealing text-based presentations and layouts.
 
+**ocicl recipes:** [text-draw](https://github.com/ocicl/text-draw/blob/master/README.org)
+
+**ocicl registry names:** `text-draw`
+
 ---
-
-

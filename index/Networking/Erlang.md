@@ -20,6 +20,10 @@
 
 **Note:** Connect Common Lisp with Erlang ecosystem.
 
+**ocicl recipes:** [cl-epmd](https://github.com/ocicl/cl-epmd/blob/master/README.org)
+
+**Additional ASDF systems:** `epmd`
+
+**ocicl registry names:** `epmd`
+
 ---
-
-

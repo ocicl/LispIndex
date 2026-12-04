@@ -22,6 +22,8 @@
 
 **Note:** Works with Chrome (FirePHP4Chrome). Does not work with Firefox FirePHP plugin.
 
+**ocicl recipes:** [firephp](https://github.com/ocicl/firephp/blob/master/README.org)
+
+**ocicl registry names:** `firephp`
+
 ---
-
-

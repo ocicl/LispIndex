@@ -21,6 +21,8 @@
 
 **Note:** MIT license. See documentation at ceramic.github.io. Requires understanding of both web development and desktop deployment considerations.
 
+**ocicl recipes:** [ceramic](https://github.com/ocicl/ceramic/blob/master/README.org)
+
+**ocicl registry names:** `ceramic`
+
 ---
-
-

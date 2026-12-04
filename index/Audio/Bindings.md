@@ -1,6 +1,6 @@
 # Audio: Bindings
 
-3 libraries
+8 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** Linux-specific.
 
+**ocicl recipes:** [also-alsa](https://github.com/ocicl/also-alsa/blob/master/README.org)
+
+**ocicl registry names:** `also-alsa`
+
 ---
 
 
@@ -39,6 +43,10 @@
 - **Precompiled**: Includes precompiled libraries
 
 **Best For:** Cross-platform audio playback and mixing.
+
+**ocicl recipes:** [cl-soloud](https://github.com/ocicl/cl-soloud/blob/master/README.org)
+
+**ocicl registry names:** `cl-soloud`
 
 ---
 
@@ -61,6 +69,75 @@
 
 **Note:** Public domain. Requires OpenAL and optionally ALUT libraries installed.
 
+**ocicl recipes:** [cl-openal](https://github.com/ocicl/cl-openal/blob/master/README.org)
+
+**ocicl registry names:** `cl-openal`
+
 ---
 
 
+## bodge-openal
+
+**System Name:** `bodge-openal`
+
+**Purpose:** OpenAL audio bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/borodust/bodge-openal)
+
+**ocicl recipes:** [bodge-openal](https://github.com/ocicl/bodge-openal/blob/master/README.org)
+
+---
+
+
+## bodge-sndfile
+
+**System Name:** `bodge-sndfile`
+
+**Purpose:** Libsndfile bindings for Common Lisp audio file I/O.
+
+**Upstream:** [Project source](https://github.com/borodust/bodge-sndfile)
+
+**ocicl recipes:** [bodge-sndfile](https://github.com/ocicl/bodge-sndfile/blob/master/README.org)
+
+---
+
+
+## cl-portaudio
+
+**System Name:** `cl-portaudio`
+
+**Purpose:** Common Lisp bindings to portaudio library.
+
+**Upstream:** [Project source](https://github.com/filonenko-mikhail/cl-portaudio)
+
+**ocicl recipes:** [cl-portaudio](https://github.com/ocicl/cl-portaudio/blob/master/README.org)
+
+---
+
+
+## openal-blob
+
+**System Name:** `openal-blob`
+
+**Purpose:** Foreign library collection for bodge-openal.
+
+**Upstream:** [Project source](https://github.com/borodust/openal-blob)
+
+**ocicl recipes:** [openal-blob](https://github.com/ocicl/openal-blob/blob/master/README.org)
+
+---
+
+
+## sndfile-blob
+
+**System Name:** `sndfile-blob`
+
+**Purpose:** Foreign library collection for bodge-sndfile.
+
+**Upstream:** [Project source](https://github.com/borodust/sndfile-blob)
+
+**ocicl recipes:** [sndfile-blob](https://github.com/ocicl/sndfile-blob/blob/master/README.org)
+
+**ocicl registry names:** `sndfile-blob`
+
+---

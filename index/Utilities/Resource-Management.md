@@ -20,6 +20,8 @@
 
 **Note:** Common disposable pattern extracted to reusable library.
 
+**ocicl recipes:** [disposable](https://github.com/ocicl/disposable/blob/master/README.org)
+
+**ocicl registry names:** `disposable`
+
 ---
-
-

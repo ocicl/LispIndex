@@ -22,6 +22,10 @@
 
 **Note:** Solves print-unreadable-object composability issues with CLOS.
 
+**ocicl recipes:** [utilities.print-items](https://github.com/ocicl/utilities.print-items/blob/master/README.org)
+
+**ocicl registry names:** `utilities.print-items`
+
 ---
 
 
@@ -42,6 +46,8 @@
 
 **Note:** Plays nicely with CL pretty-printing.
 
+**ocicl recipes:** [utilities.print-tree](https://github.com/ocicl/utilities.print-tree/blob/master/README.org)
+
+**ocicl registry names:** `utilities.print-tree`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Distributed-Systems: Consensus
 
-1 libraries
+2 libraries
 
 ---
 
@@ -19,6 +19,21 @@
 
 **Note:** No explicit license mentioned.
 
+**ocicl recipes:** [cl-etcd](https://github.com/ocicl/cl-etcd/blob/master/README.org)
+
+**ocicl registry names:** `cl-etcd`
+
 ---
 
 
+## cl-raft
+
+**System Names:** `cl-raft`, `cl-raft/wal`
+
+**Purpose:** A transport-independent Raft state machine with write-ahead logging support.
+
+**Upstream:** [Project source](https://github.com/atgreen/cl-raft)
+
+**ocicl recipes:** [cl-raft](https://github.com/ocicl/cl-raft/blob/main/README.org)
+
+---

@@ -1,6 +1,6 @@
 # Data-Structures: Queues
 
-6 libraries
+11 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 - **ChanL Origin**: Originally from the ChanL library
 
 **Best For:** High-performance applications requiring fast, allocation-free queues.
+
+**ocicl recipes:** [cl-speedy-queue](https://github.com/ocicl/cl-speedy-queue/blob/master/README.org)
+
+**ocicl registry names:** `cl-speedy-queue`
 
 ---
 
@@ -41,6 +45,10 @@
 
 **Note:** Created for game engine hot loops.
 
+**ocicl recipes:** [damn-fast-priority-queue](https://github.com/ocicl/damn-fast-priority-queue/blob/master/README.org)
+
+**ocicl registry names:** `damn-fast-priority-queue`
+
 ---
 
 
@@ -60,6 +68,10 @@
 **Best For:** Actor systems, concurrent programming, message passing.
 
 **Note:** SBCL x86-64 only. Ideal for building actor frameworks.
+
+**ocicl recipes:** [fast-mpsc-queue](https://github.com/ocicl/fast-mpsc-queue/blob/master/README.org)
+
+**ocicl registry names:** `fast-mpsc-queue`
 
 ---
 
@@ -82,6 +94,10 @@
 
 **Note:** Automatically selects best implementation for your Common Lisp.
 
+**ocicl recipes:** [safe-queue](https://github.com/ocicl/safe-queue/blob/master/README.org)
+
+**ocicl registry names:** `safe-queue`
+
 ---
 
 
@@ -100,6 +116,10 @@
 **Best For:** Concurrent programming, producer-consumer patterns, task queues, thread coordination.
 
 **Note:** Licensed under ISC-style permissive. Author: J.P. Larocque. Version 0.1.
+
+**ocicl recipes:** [jpl-queues](https://github.com/ocicl/jpl-queues/blob/main/README.org)
+
+**ocicl registry names:** `jpl-queues`
 
 ---
 
@@ -120,6 +140,85 @@
 
 **Best For:** Task scheduling, message passing, breadth-first algorithms, or any application requiring queue data structures.
 
+**ocicl recipes:** [queues](https://github.com/ocicl/queues/blob/master/README.org)
+
+**Additional ASDF systems:** `queues.simple-queue`, `queues.simple-cqueue`, `queues.priority-queue`, `queues.priority-cqueue`
+
+**ocicl registry names:** `queues`, `queues.priority-cqueue`, `queues.priority-queue`, `queues.simple-cqueue`, `queues.simple-queue`
+
 ---
 
 
+## bodge-queue
+
+**System Name:** `bodge-queue`
+
+**Purpose:** Queue data structure utilities for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/borodust/bodge-queue)
+
+**ocicl recipes:** [bodge-queue](https://github.com/ocicl/bodge-queue/blob/master/README.org)
+
+**ocicl registry names:** `bodge-queue`
+
+---
+
+
+## pettomato-deque
+
+**System Name:** `pettomato-deque`
+
+**Purpose:** Double-ended queue implementations.
+
+**Upstream:** [Project source](https://github.com/austinhaas/pettomato-deque)
+
+**ocicl recipes:** [pettomato-deque](https://github.com/ocicl/pettomato-deque/blob/master/README.org)
+
+**ocicl registry names:** `pettomato-deque`
+
+---
+
+
+## pettomato-indexed-priority-queue
+
+**System Name:** `pettomato-indexed-priority-queue`
+
+**Purpose:** A binary heap based priority queue implementation with efficient support for find, update, replace, and delete operations.
+
+**Upstream:** [Project source](https://github.com/austinhaas/pettomato-indexed-priority-queue)
+
+**ocicl recipes:** [pettomato-indexed-priority-queue](https://github.com/ocicl/pettomato-indexed-priority-queue/blob/master/README.org)
+
+**ocicl registry names:** `pettomato-indexed-priority-queue`
+
+---
+
+
+## priority-queue
+
+**System Name:** `priority-queue`
+
+**Purpose:** A priority queue for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/dsorokin/priority-queue)
+
+**ocicl recipes:** [priority-queue](https://github.com/ocicl/priority-queue/blob/master/README.org)
+
+**ocicl registry names:** `priority-queue`
+
+---
+
+
+## tsqueue
+
+**System Name:** `tsqueue`
+
+**Purpose:** Thread-safe queue for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/plkrueger/tsqueue)
+
+**ocicl recipes:** [tsqueue](https://github.com/ocicl/tsqueue/blob/master/README.org)
+
+**ocicl registry names:** `tsqueue`
+
+---

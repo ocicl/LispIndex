@@ -23,6 +23,8 @@
 
 **Note:** MIT license. By Eitaro Fukamachi.
 
+**ocicl recipes:** [cl-project](https://github.com/ocicl/cl-project/blob/master/README.org)
+
+**ocicl registry names:** `cl-project`
+
 ---
-
-

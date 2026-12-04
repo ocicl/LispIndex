@@ -1,6 +1,6 @@
 # Concurrency: Futures
 
-2 libraries
+3 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **Well-Tested**: Originally part of cl-async
 
 **Best For:** Applications needing futures/promises without full async framework.
+
+**ocicl recipes:** [cl-async-future](https://github.com/ocicl/cl-async-future/blob/master/README.org)
+
+**ocicl registry names:** `cl-async-future`
 
 ---
 
@@ -40,6 +44,23 @@
 
 **Note:** LGPL-3.0-or-later license. By Vladimir Sedach. Unifies parallel and lazy evaluation with excellent resource management.
 
+**ocicl recipes:** [eager-future2](https://github.com/ocicl/eager-future2/blob/master/README.org)
+
+**ocicl registry names:** `eager-future2`
+
 ---
 
 
+## trivial-wish
+
+**System Name:** `trivial-wish`
+
+**Purpose:** A wish is a request for a later computation.
+
+**Upstream:** [Project source](https://github.com/stacksmith/trivial-wish)
+
+**ocicl recipes:** [trivial-wish](https://github.com/ocicl/trivial-wish/blob/master/README.org)
+
+**ocicl registry names:** `trivial-wish`
+
+---

@@ -23,6 +23,8 @@
 
 **Note:** Essential library for text encoding handling.
 
+**ocicl recipes:** [flexi-streams](https://github.com/ocicl/flexi-streams/blob/main/README.org)
+
+**ocicl registry names:** `flexi-streams`
+
 ---
-
-

@@ -20,6 +20,8 @@
 
 **Note:** License unspecified. Updates base16 schemes and templates. Configurable base directory. Used in base16-stumpwm for dynamic StumpWM theming.
 
+**ocicl recipes:** [cl-base16](https://github.com/ocicl/cl-base16/blob/master/README.org)
+
+**ocicl registry names:** `cl-base16`
+
 ---
-
-

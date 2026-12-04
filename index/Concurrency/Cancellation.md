@@ -1,6 +1,6 @@
 # Concurrency: Cancellation
 
-1 libraries
+2 libraries
 
 ---
 
@@ -22,5 +22,19 @@
 
 **Note:** Inspired by Go's context package. MIT license. Dependencies: bordeaux-threads, atomics, precise-time.
 
+**ocicl recipes:** [cl-cancel](https://github.com/ocicl/cl-cancel/blob/master/README.org)
+
+**ocicl registry names:** `cl-cancel`
+
 ---
 
+
+## cl-context
+
+**System Name:** `cl-context`
+
+**Purpose:** Propagates cancellation, deadlines, and request-scoped values across call chains and threads.
+
+**ocicl registry names:** [`cl-context`](https://github.com/orgs/ocicl/packages/container/package/cl-context)
+
+---

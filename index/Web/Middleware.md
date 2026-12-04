@@ -1,6 +1,6 @@
 # Web: Middleware
 
-10 libraries
+11 libraries
 
 ---
 
@@ -17,6 +17,10 @@
 - **Modern Web Apps**: Essential for frontend-backend separation
 
 **Best For:** Clack web applications needing CORS support.
+
+**ocicl recipes:** [clack-cors](https://github.com/ocicl/clack-cors/blob/master/README.org)
+
+**ocicl registry names:** `clack-cors`
 
 ---
 
@@ -36,6 +40,10 @@
 
 **Best For:** Clack web applications needing better error handling.
 
+**ocicl recipes:** [clack-errors](https://github.com/ocicl/clack-errors/blob/master/README.org)
+
+**ocicl registry names:** `clack-errors`
+
 ---
 
 
@@ -54,6 +62,10 @@
 
 **Best For:** Clack application development and debugging.
 
+**ocicl recipes:** [clack-pretend](https://github.com/ocicl/clack-pretend/blob/master/README.org)
+
+**ocicl registry names:** `clack-pretend`
+
 ---
 
 
@@ -71,6 +83,10 @@
 - **40ants Ecosystem**: Part of 40ants suite
 
 **Best For:** Clack applications requiring Prometheus monitoring.
+
+**ocicl recipes:** [clack-prometheus](https://github.com/ocicl/clack-prometheus/blob/master/README.org)
+
+**ocicl registry names:** `clack-prometheus`
 
 ---
 
@@ -93,6 +109,12 @@
 
 **Note:** Used with Clack for web applications.
 
+**ocicl recipes:** [lack](https://github.com/ocicl/lack/blob/master/README.org)
+
+**Additional ASDF systems:** `lack-util`, `lack-request`, `lack-response`, `lack-middleware-backtrace`, `lack-component`, `lack-middleware-mount`
+
+**ocicl registry names:** `lack`, `lack-component`, `lack-middleware-backtrace`, `lack-middleware-mount`, `lack-request`, `lack-response`, `lack-util`
+
 ---
 
 
@@ -113,6 +135,10 @@
 
 **Note:** MIT license. Not optimized for direct file serving - use behind nginx or CDN. Works with Clack/Hunchentoot. Includes Djula template helpers in separate system.
 
+**ocicl recipes:** [clack-static-asset-middleware](https://github.com/ocicl/clack-static-asset-middleware/blob/master/README.org)
+
+**ocicl registry names:** `clack-static-asset-middleware`
+
 ---
 
 
@@ -131,6 +157,10 @@
 **Best For:** Web applications, bandwidth optimization, Lack-based servers.
 
 **Note:** Part of the Lack ecosystem.
+
+**ocicl recipes:** [lack-compression-cache](https://github.com/ocicl/lack-compression-cache/blob/master/README.org)
+
+**ocicl registry names:** `lack-compression-cache`
 
 ---
 
@@ -191,6 +221,23 @@
 
 **Note:** Licensed under MIT. Author: Mariano Montone. Depends on Hunchentoot, string-case, parse-number, cl-mimeparse.
 
+**ocicl recipes:** [hunchentoot-errors](https://github.com/ocicl/hunchentoot-errors/blob/master/README.org)
+
+**ocicl registry names:** `hunchentoot-errors`
+
 ---
 
 
+## lack-rerouter
+
+**System Name:** `lack-rerouter`
+
+**Purpose:** Lack middleware to reroute URIs of requests.
+
+**Upstream:** [Project source](https://github.com/daninus14/lack-rerouter)
+
+**ocicl recipes:** [lack-rerouter](https://github.com/ocicl/lack-rerouter/blob/master/README.org)
+
+**ocicl registry names:** `lack-rerouter`
+
+---

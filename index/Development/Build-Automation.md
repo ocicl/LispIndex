@@ -22,6 +22,10 @@
 
 **Note:** Currently alpha status. SBCL on Linux only. MIT license.
 
+**ocicl recipes:** [kiln](https://github.com/ocicl/kiln/blob/master/README.org)
+
+**ocicl registry names:** `kiln`
+
 ---
 
 
@@ -41,6 +45,8 @@
 
 **Note:** Alternative to Make for Lisp projects.
 
+**ocicl recipes:** [lake](https://github.com/ocicl/lake/blob/master/README.org)
+
+**ocicl registry names:** `lake`
+
 ---
-
-

@@ -20,6 +20,8 @@
 
 **Best For:** Retro computing, emulator development, 6502-based projects, and programmer archaeology.
 
+**ocicl recipes:** [cl-6502](https://github.com/ocicl/cl-6502/blob/master/README.org)
+
+**ocicl registry names:** `cl-6502`
+
 ---
-
-

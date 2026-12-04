@@ -24,6 +24,10 @@
 
 **Note:** PAX = "Programmable API eXplorer". Very comprehensive documentation system.
 
+**ocicl recipes:** [mgl-pax](https://github.com/ocicl/mgl-pax/blob/master/README.org)
+
+**Additional ASDF systems:** `mgl-pax.asdf`, `mgl-pax-bootstrap`
+
+**ocicl registry names:** `mgl-pax`, `mgl-pax-bootstrap`, `mgl-pax.asdf`
+
 ---
-
-

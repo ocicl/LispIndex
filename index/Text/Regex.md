@@ -21,6 +21,10 @@
 
 **Best For:** Any application needing regular expressions - this is the standard CL regex library.
 
+**ocicl recipes:** [cl-ppcre](https://github.com/ocicl/cl-ppcre/blob/main/README.org)
+
+**Additional ASDF systems:** `cl-ppcre-unicode`
+
+**ocicl registry names:** `cl-ppcre`, `cl-ppcre-unicode`
+
 ---
-
-

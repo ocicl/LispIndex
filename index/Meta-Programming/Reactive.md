@@ -1,6 +1,6 @@
 # Meta-Programming: Reactive
 
-2 libraries
+3 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Reactive UI programming, data flow applications, and managing complex state dependencies.
 
 **Note:** Licensed under MIT. Author: Alexander Gutev. Beta software subject to changes.
+
+**ocicl recipes:** [live-cells-cl](https://github.com/ocicl/live-cells-cl/blob/master/README.org)
+
+**ocicl registry names:** `live-cells`
 
 ---
 
@@ -41,6 +45,23 @@
 
 **Note:** Ports to Clojure/ClojureScript (MatrixCLJS) and Javascript (MatrixJS) available. Limited documentation, test suite available.
 
+**ocicl recipes:** [cells](https://github.com/ocicl/cells/blob/master/README.org)
+
+**ocicl registry names:** `cells`
+
 ---
 
 
+## observables
+
+**System Name:** `observables`
+
+**Purpose:** A library for defining activity/changes on objects that can be observed by remote trigger functions.
+
+**Upstream:** [Project source](https://shinmera.com/projects/observables)
+
+**ocicl recipes:** [observables](https://github.com/ocicl/observables/blob/main/README.org)
+
+**ocicl registry names:** `observables`
+
+---

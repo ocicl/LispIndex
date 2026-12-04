@@ -23,6 +23,8 @@
 
 **Note:** Great for coroutine-style programming.
 
+**ocicl recipes:** [green-threads](https://github.com/ocicl/green-threads/blob/master/README.org)
+
+**ocicl registry names:** `green-threads`
+
 ---
-
-

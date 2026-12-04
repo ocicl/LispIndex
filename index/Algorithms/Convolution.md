@@ -19,6 +19,8 @@
 
 **Note:** MIT licensed. Depends on tile-grid and mfiano-utils.
 
+**ocicl recipes:** [convolution-kernel](https://github.com/ocicl/convolution-kernel/blob/master/README.org)
+
+**ocicl registry names:** `convolution-kernel`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # GPU: OpenCL
 
-3 libraries
+6 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** Licensed under Public Domain. Author: Gary Hollis.
 
+**ocicl recipes:** [cl-opencl](https://github.com/ocicl/cl-opencl/blob/master/README.org)
+
+**ocicl registry names:** `cl-opencl`
+
 ---
 
 
@@ -40,6 +44,10 @@
 **Best For:** Advanced GPU computing with high-level utilities for scientific computing and numerical analysis.
 
 **Note:** Licensed under GPLv3. Author: Gary Hollis.
+
+**ocicl recipes:** [cl-opencl-utils](https://github.com/ocicl/cl-opencl-utils/blob/master/README.org)
+
+**ocicl registry names:** `cl-opencl-utils`
 
 ---
 
@@ -62,6 +70,47 @@
 
 **Best For:** Writing OpenCL GPU kernels using Lisp syntax for high-performance parallel computing.
 
+**ocicl recipes:** [oclcl](https://github.com/ocicl/oclcl/blob/master/README.org)
+
+**ocicl registry names:** `oclcl`
+
 ---
 
 
+## cl-clsparse
+
+**System Name:** `cl-clsparse`
+
+**Purpose:** Common Lisp bindings for clSPARSE.
+
+**Upstream:** [Project source](https://github.com/gos-k/cl-clsparse)
+
+**ocicl recipes:** [cl-clsparse](https://github.com/ocicl/cl-clsparse/blob/master/README.org)
+
+---
+
+
+## eazy-opencl
+
+**System Name:** `eazy-opencl`
+
+**Purpose:** OpenCL binding for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/guicho271828/eazy-opencl)
+
+**ocicl recipes:** [eazy-opencl](https://github.com/ocicl/eazy-opencl/blob/master/README.org)
+
+---
+
+
+## nineveh
+
+**System Name:** `nineveh`
+
+**Purpose:** A library of common GPU functions.
+
+**Upstream:** [Project source](https://github.com/cbaggers/nineveh)
+
+**ocicl recipes:** [nineveh](https://github.com/ocicl/nineveh/blob/master/README.org)
+
+---

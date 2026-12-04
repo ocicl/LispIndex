@@ -1,6 +1,6 @@
 # Audio: Metadata
 
-6 libraries
+8 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Audio library management and metadata editing applications.
 
 **Note:** Currently only FLAC is supported. May have bugs - use carefully.
+
+**ocicl recipes:** [audio-tag](https://github.com/ocicl/audio-tag/blob/master/README.org)
+
+**ocicl registry names:** `audio-tag`
 
 ---
 
@@ -42,6 +46,10 @@
 
 **Note:** Comprehensive FLAC metadata parser for Common Lisp.
 
+**ocicl recipes:** [flac-metadata](https://github.com/ocicl/flac-metadata/blob/master/README.org)
+
+**ocicl registry names:** `flac-metadata`
+
 ---
 
 
@@ -61,6 +69,12 @@
 
 **Note:** Requires libFLAC 1.4+.
 
+**ocicl recipes:** [cl-flac-metadata-bindings](https://github.com/ocicl/cl-flac-metadata-bindings/blob/master/README.org)
+
+**Additional ASDF systems:** `flac-metadata-bindings`
+
+**ocicl registry names:** `flac-metadata-bindings`
+
 ---
 
 
@@ -79,6 +93,10 @@
 **Best For:** Audio applications that need to parse CD/audio cue sheets.
 
 **Note:** Licensed under 2-clause BSD. Author: Vasily Postnicov.
+
+**ocicl recipes:** [cue-parser](https://github.com/ocicl/cue-parser/blob/master/README.org)
+
+**ocicl registry names:** `cue-parser`
 
 ---
 
@@ -100,6 +118,10 @@
 
 **Note:** Licensed under BSD 2-Clause. Author: Eitaro Fukamachi.
 
+**ocicl recipes:** [id3v2](https://github.com/ocicl/id3v2/blob/master/README.org)
+
+**ocicl registry names:** `id3v2`
+
 ---
 
 
@@ -117,6 +139,38 @@
 
 **Best For:** Applications needing to determine MP3 file lengths without heavyweight audio libraries.
 
+**ocicl recipes:** [mp3-duration](https://github.com/ocicl/mp3-duration/blob/master/README.org)
+
+**ocicl registry names:** `mp3-duration`
+
 ---
 
 
+## taglib
+
+**System Name:** `taglib`
+
+**Purpose:** Pure Lisp implementation of reading M4A/MP3 tags.
+
+**Upstream:** [Project source](https://github.com/mv2devnul/taglib)
+
+**ocicl recipes:** [taglib](https://github.com/ocicl/taglib/blob/master/README.org)
+
+**ocicl registry names:** `taglib`
+
+---
+
+
+## taglib-bindings
+
+**System Name:** `taglib-bindings`
+
+**Purpose:** Common Lisp bindings for the taglib library, a library to read or write audio files metadata.
+
+**Upstream:** [Project source](https://forge.tedomum.net/dimucolor/cl-taglib-bindings)
+
+**ocicl recipes:** [taglib-bindings](https://github.com/ocicl/taglib-bindings/blob/main/README.org)
+
+**ocicl registry names:** `taglib-bindings`
+
+---

@@ -1,6 +1,6 @@
 # Graphics: Images
 
-21 libraries
+37 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Best For:** Graphics applications requiring HDR imaging support, particularly those using physically-based rendering or environment maps.
 
+**ocicl recipes:** [3b-hdr](https://github.com/ocicl/3b-hdr/blob/master/README.org)
+
+**ocicl registry names:** `3b-hdr`
+
 ---
 
 
@@ -38,6 +42,10 @@
 - **Stream Support**: Decode from streams or files
 
 **Best For:** Applications needing JPEG image processing without external libraries.
+
+**ocicl recipes:** [cl-jpeg](https://github.com/ocicl/cl-jpeg/blob/master/README.org)
+
+**ocicl registry names:** `cl-jpeg`
 
 ---
 
@@ -61,6 +69,10 @@
 
 **Note:** Used by vecto for PNG output.
 
+**ocicl recipes:** [zpng](https://github.com/ocicl/zpng/blob/master/README.org)
+
+**ocicl registry names:** `zpng`
+
 ---
 
 
@@ -82,6 +94,12 @@
 
 **Note:** More comprehensive than zpng but with LGPL license.
 
+**ocicl recipes:** [cl-png](https://github.com/ocicl/cl-png/blob/master/README.org)
+
+**Additional ASDF systems:** `png`
+
+**ocicl registry names:** `png`
+
 ---
 
 
@@ -102,6 +120,10 @@
 **Best For:** Creating and manipulating GIF images and animations.
 
 **Note:** Primary Common Lisp library for GIF file operations.
+
+**ocicl recipes:** [skippy](https://github.com/ocicl/skippy/blob/master/README.org)
+
+**ocicl registry names:** `skippy`
 
 ---
 
@@ -127,6 +149,10 @@
 
 **Note:** Comprehensive image library with many transformations and effects.
 
+**ocicl recipes:** [imago](https://github.com/ocicl/imago/blob/master/README.org)
+
+**ocicl registry names:** `imago`
+
 ---
 
 
@@ -149,6 +175,10 @@
 
 **Note:** By Cyrus Harmon. Designed for SBCL performance. opticl-core required.
 
+**ocicl recipes:** [opticl](https://github.com/ocicl/opticl/blob/master/README.org)
+
+**ocicl registry names:** `opticl`
+
 ---
 
 
@@ -165,6 +195,10 @@
 **Best For:** Applications requiring BMP image format support, image conversion utilities, and graphics applications dealing with Windows bitmap files.
 
 **Note:** Repository has moved to Codeberg in August 2025 due to Microsoft platform issues. GitHub repository no longer receives updates - submit issues and patches to shirakumo@tymoon.eu or Codeberg repository.
+
+**ocicl recipes:** [cl-bmp](https://github.com/ocicl/cl-bmp/blob/master/README.org)
+
+**ocicl registry names:** `cl-bmp`
 
 ---
 
@@ -185,6 +219,10 @@
 
 **Note:** Formerly part of cl-cffi-gtk library, now independent for flexible use. Loaded automatically by GTK 3 and GTK 4 bindings. Complements cl-cffi-gtk3/gtk4 ecosystem.
 
+**ocicl recipes:** [cl-cffi-gdk-pixbuf](https://github.com/ocicl/cl-cffi-gdk-pixbuf/blob/master/README.org)
+
+**ocicl registry names:** `cl-cffi-gdk-pixbuf`
+
 ---
 
 
@@ -202,6 +240,10 @@
 **Best For:** Image generation, charts, thumbnails, web graphics, captchas.
 
 **Note:** Installation requires libgd2-xpm-dev and supporting libraries.
+
+**ocicl recipes:** [cl-gd](https://github.com/ocicl/cl-gd/blob/master/README.org)
+
+**ocicl registry names:** `cl-gd`
 
 ---
 
@@ -221,6 +263,10 @@
 
 **Best For:** OpenGL/WebGL applications requiring efficient texture loading, game engines, 3D graphics applications.
 
+**ocicl recipes:** [cl-ktx](https://github.com/ocicl/cl-ktx/blob/master/README.org)
+
+**ocicl registry names:** `cl-ktx`
+
 ---
 
 
@@ -238,6 +284,12 @@
 **Best For:** Unknown - library not documented.
 
 **Note:** Not found in ocicl distribution.
+
+**ocicl recipes:** [cl-soil](https://github.com/ocicl/cl-soil/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-soil`
+
+**ocicl registry names:** `cl-soil`
 
 ---
 
@@ -259,6 +311,10 @@
 
 **Note:** Non-RLE formats only currently. Returns data in BGR/BGRA format for direct GL use.
 
+**ocicl recipes:** [cl-tga](https://github.com/ocicl/cl-tga/blob/master/README.org)
+
+**ocicl registry names:** `cl-tga`
+
 ---
 
 
@@ -278,6 +334,10 @@
 
 **Note:** zlib license. By Shinmera. Up-to-date bindings to JPEG Turbo library.
 
+**ocicl recipes:** [cl-turbojpeg](https://github.com/ocicl/cl-turbojpeg/blob/master/README.org)
+
+**ocicl registry names:** `cl-turbojpeg`
+
 ---
 
 
@@ -295,6 +355,10 @@
 **Best For:** Building custom image libraries, minimal image type support, opticl foundation.
 
 **Note:** BSD by Cyrus Harmon. Required by opticl. Depends only on alexandria.
+
+**ocicl recipes:** [opticl-core](https://github.com/ocicl/opticl-core/blob/master/README.org)
+
+**ocicl registry names:** `opticl-core`
 
 ---
 
@@ -334,6 +398,10 @@
 
 **Note:** Licensed under 2-clause BSD. Author: Vasily Postnicov. Version 1.0.
 
+**ocicl recipes:** [jpeg-turbo](https://github.com/ocicl/jpeg-turbo/blob/master/README.org)
+
+**ocicl registry names:** `jpeg-turbo`
+
 ---
 
 
@@ -350,6 +418,10 @@
 - **Touch Events**: Handle complex touch gestures
 
 **Best For:** MacOS applications needing access to trackpad multitouch gestures and events.
+
+**ocicl recipes:** [mtif](https://github.com/ocicl/mtif/blob/master/README.org)
+
+**ocicl registry names:** `mtif`
 
 ---
 
@@ -371,6 +443,10 @@
 
 **Best For:** Game development, image processing applications, or any project requiring PNG image loading without external dependencies on image libraries.
 
+**ocicl recipes:** [pngload](https://github.com/ocicl/pngload/blob/master/README.org)
+
+**ocicl registry names:** `pngload`
+
 ---
 
 
@@ -391,6 +467,10 @@
 
 **Best For:** Scientific imaging, medical imaging, document scanning, or any application requiring TIFF image format support.
 
+**ocicl recipes:** [retrospectiff](https://github.com/ocicl/retrospectiff/blob/master/README.org)
+
+**ocicl registry names:** `retrospectiff`
+
 ---
 
 
@@ -410,6 +490,232 @@
 
 **Best For:** Photo management applications, image processors, or any system needing to extract EXIF metadata from images.
 
+**ocicl recipes:** [zpb-exif](https://github.com/ocicl/zpb-exif/blob/master/README.org)
+
+**ocicl registry names:** `zpb-exif`
+
 ---
 
 
+## celosia
+
+**System Name:** `celosia`
+
+**Purpose:** Common Lisp compression and decompression for a graphics image format.
+
+**Upstream:** [Project source](https://git.sr.ht/~jungy/celosia)
+
+**ocicl recipes:** [celosia](https://github.com/ocicl/celosia/blob/main/README.org)
+
+**ocicl registry names:** `celosia`
+
+---
+
+
+## cepl.devil
+
+**System Name:** `cepl.devil`
+
+**Purpose:** DevIL image loading integration for CEPL.
+
+**Upstream:** [Project source](https://github.com/cbaggers/cepl.devil)
+
+**ocicl recipes:** [cepl.devil](https://github.com/ocicl/cepl.devil/blob/master/README.org)
+
+---
+
+
+## cepl.sdl2-image
+
+**System Name:** `cepl.sdl2-image`
+
+**Purpose:** SDL2_image integration for CEPL.
+
+**Upstream:** [Project source](https://github.com/cbaggers/cepl.sdl2-image)
+
+**ocicl recipes:** [cepl.sdl2-image](https://github.com/ocicl/cepl.sdl2-image/blob/master/README.org)
+
+---
+
+
+## cl-devil
+
+**System Name:** `cl-devil`
+
+**Purpose:** Common Lisp bindings for DevIL.
+
+**Upstream:** [Project source](https://github.com/zkat/cl-devil)
+
+**ocicl recipes:** [cl-devil](https://github.com/ocicl/cl-devil/blob/master/README.org)
+
+---
+
+
+## cl-freeimage
+
+**System Name:** `cl-freeimage`
+
+**Purpose:** Lisp CFFI Bindings for FreeImage.
+
+**Upstream:** [Project source](https://github.com/BradWBeer/cl-freeimage)
+
+**ocicl recipes:** [cl-freeimage](https://github.com/ocicl/cl-freeimage/blob/master/README.org)
+
+---
+
+
+## cl-libpuzzle
+
+**System Name:** `cl-libpuzzle`
+
+**Purpose:** Libpuzzle binding for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/pocket7878/cl-libpuzzle)
+
+**ocicl recipes:** [cl-libpuzzle](https://github.com/ocicl/cl-libpuzzle/blob/master/README.org)
+
+---
+
+
+## cl-sane
+
+**System Name:** `sane`
+
+**Purpose:** Bindings to the SANE scanner interface.
+
+**Upstream:** [Project source](http://repo.or.cz/cl-sane)
+
+**ocicl recipes:** [cl-sane](https://github.com/ocicl/cl-sane/blob/master/README.org)
+
+---
+
+
+## cl-tesseract
+
+**System Name:** `cl-tesseract`
+
+**Purpose:** Common Lisp bindings for the Tesseract OCR library.
+
+**Upstream:** [Project source](https://github.com/GOFAI/cl-tesseract)
+
+**ocicl recipes:** [cl-tesseract](https://github.com/ocicl/cl-tesseract/blob/master/README.org)
+
+---
+
+
+## imagine
+
+**System Names:** `imagine`, `imagine/memory-region`, `imagine/foreign-pointer`, `imagine/raw`
+
+**Purpose:** A general image decoding and manipulation library.
+
+**Upstream:** [Project source](https://codeberg.org/shirakumo/imagine)
+
+**ocicl recipes:** [imagine](https://github.com/ocicl/imagine/blob/master/README.org)
+
+**ocicl registry names:** `imagine`
+
+---
+
+
+## perceptual-hashes
+
+**System Name:** `perceptual-hashes`
+
+**Purpose:** Perceptual image hashing for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/shamazmazum/perceptual-hashes)
+
+**ocicl recipes:** [perceptual-hashes](https://github.com/ocicl/perceptual-hashes/blob/master/README.org)
+
+**ocicl registry names:** `perceptual-hashes`
+
+---
+
+
+## png-read
+
+**System Name:** `png-read`
+
+**Purpose:** A PNG decoder for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/Ramarren/png-read)
+
+**ocicl recipes:** [png-read](https://github.com/ocicl/png-read/blob/master/README.org)
+
+**ocicl registry names:** `png-read`
+
+---
+
+
+## qoi
+
+**System Name:** `qoi`
+
+**Purpose:** Encodes and decodes the Quite OK Image format in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/bpanthi977/qoi)
+
+**ocicl recipes:** [qoi](https://github.com/ocicl/qoi/blob/master/README.org)
+
+**ocicl registry names:** `qoi`
+
+---
+
+
+## skippy-renderer
+
+**System Name:** `skippy-renderer`
+
+**Purpose:** GIF renderer for SKIPPY.
+
+**Upstream:** [Project source](https://github.com/phoe/skippy-renderer)
+
+**ocicl recipes:** [skippy-renderer](https://github.com/ocicl/skippy-renderer/blob/master/README.org)
+
+**ocicl registry names:** `skippy-renderer`
+
+---
+
+
+## targa
+
+**System Name:** `targa`
+
+**Purpose:** Targa Image Loading for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/massung/targa)
+
+**ocicl recipes:** [targa](https://github.com/ocicl/targa/blob/master/README.org)
+
+**ocicl registry names:** `targa`
+
+---
+
+
+## tesseract-capi
+
+**System Name:** `tesseract-capi`
+
+**Purpose:** Low level Tesseract C API wrapper for versions 3.05.02, 4.1.1 and 5.0.0.
+
+**Upstream:** [Project source](https://github.com/egao1980/tesseract-capi)
+
+**ocicl recipes:** [tesseract-capi](https://github.com/ocicl/tesseract-capi/blob/master/README.org)
+
+---
+
+
+## trivial-thumbnail
+
+**System Name:** `trivial-thumbnail`
+
+**Purpose:** Tiny Common Lisp library to create image thumbnails with imagemagick.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/trivial-thumbnail)
+
+**ocicl recipes:** [trivial-thumbnail](https://github.com/ocicl/trivial-thumbnail/blob/master/README.org)
+
+**ocicl registry names:** `trivial-thumbnail`
+
+---

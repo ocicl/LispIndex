@@ -1,6 +1,6 @@
 # Text: Spell-Checking
 
-1 libraries
+3 libraries
 
 ---
 
@@ -19,6 +19,38 @@
 
 **Note:** Creative Commons CC0 (public domain).
 
+**ocicl recipes:** [cl-enchant](https://github.com/ocicl/cl-enchant/blob/master/README.org)
+
+**ocicl registry names:** `enchant`
+
 ---
 
 
+## Spell
+
+**System Name:** `spell`
+
+**Purpose:** A Common Lisp spelling checker.
+
+**Upstream:** [Project source](https://github.com/robert-strandh/Spell)
+
+**ocicl recipes:** [Spell](https://github.com/ocicl/Spell/blob/master/README.org)
+
+**ocicl registry names:** `spell`
+
+---
+
+
+## spellcheck
+
+**System Name:** `spellcheck`
+
+**Purpose:** Peter Norvig's spell corrector for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/RobBlackwell/spellcheck)
+
+**ocicl recipes:** [spellcheck](https://github.com/ocicl/spellcheck/blob/master/README.org)
+
+**ocicl registry names:** `spellcheck`
+
+---

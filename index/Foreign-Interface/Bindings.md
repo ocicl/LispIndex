@@ -1,6 +1,6 @@
 # Foreign-Interface: Bindings
 
-12 libraries
+16 libraries
 
 ---
 
@@ -22,6 +22,12 @@
 
 **Note:** Usually bundled with Lisp implementations; this is the standalone version.
 
+**ocicl recipes:** [cffi](https://github.com/ocicl/cffi/blob/main/README.org)
+
+**Additional ASDF systems:** `cffi-libffi`, `cffi-toolchain`, `cffi-grovel`, `cffi-uffi-compat`
+
+**ocicl registry names:** `cffi`, `cffi-grovel`, `cffi-libffi`, `cffi-toolchain`, `cffi-uffi-compat`
+
 ---
 
 
@@ -41,6 +47,12 @@
 **Best For:** Projects wrapping C libraries without manually writing bindings.
 
 **Note:** Libffi support requires libffi library.
+
+**ocicl recipes:** [cl-autowrap](https://github.com/ocicl/cl-autowrap/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-plus-c`
+
+**ocicl registry names:** `cl-autowrap`, `cl-plus-c`
 
 ---
 
@@ -62,6 +74,12 @@
 
 **Note:** Primarily built for cl-async; limited documentation.
 
+**ocicl recipes:** [cl-libuv](https://github.com/ocicl/cl-libuv/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-libuv`, `cl-libuv-config`
+
+**ocicl registry names:** `cl-libuv`, `cl-libuv-config`
+
 ---
 
 
@@ -82,6 +100,10 @@
 
 **Note:** For full YAML functionality, consider using cl-yaml which is built on this.
 
+**ocicl recipes:** [cl-libyaml](https://github.com/ocicl/cl-libyaml/blob/master/README.org)
+
+**ocicl registry names:** `cl-libyaml`
+
 ---
 
 
@@ -97,6 +119,10 @@
 - **Khronos API**: Full OpenCL API access
 
 **Best For:** GPU computing and parallel processing applications.
+
+**ocicl recipes:** [cl-oclapi](https://github.com/ocicl/cl-oclapi/blob/master/README.org)
+
+**ocicl registry names:** `cl-oclapi`
 
 ---
 
@@ -116,6 +142,10 @@
 **Best For:** Creating Common Lisp bindings to C/C++ libraries.
 
 **Note:** BETA quality. Recommended to use CCL for generation.
+
+**ocicl recipes:** [claw](https://github.com/ocicl/claw/blob/master/README.org)
+
+**ocicl registry names:** `claw`
 
 ---
 
@@ -138,6 +168,10 @@
 
 **Note:** Licensed under Lisp-LGPL.
 
+**ocicl recipes:** [cl-libxml2](https://github.com/ocicl/cl-libxml2/blob/master/README.org)
+
+**ocicl registry names:** `cl-libxml2`
+
 ---
 
 
@@ -154,6 +188,10 @@
 **Best For:** Projects using libresect, claw-based bindings.
 
 **Note:** Minimal bindings library for libresect integration.
+
+**ocicl recipes:** [cl-resect](https://github.com/ocicl/cl-resect/blob/master/README.org)
+
+**ocicl registry names:** `cl-resect`
 
 ---
 
@@ -175,6 +213,10 @@
 
 **Note:** Provides low-level access - consider cl-ana for higher-level interface. BSD license.
 
+**ocicl recipes:** [hdf5-cffi](https://github.com/ocicl/hdf5-cffi/blob/master/README.org)
+
+**ocicl registry names:** `hdf5-cffi`
+
 ---
 
 
@@ -194,6 +236,10 @@
 
 **Note:** Licensed under BSD 2-Clause. Author: Eitaro Fukamachi. Version 0.1.0.
 
+**ocicl recipes:** [lev](https://github.com/ocicl/lev/blob/master/README.org)
+
+**ocicl registry names:** `lev`
+
 ---
 
 
@@ -212,6 +258,10 @@
 - **CFFI Grovel**: Platform-independent foreign definitions
 
 **Best For:** File upload handling, content-type detection, file validation, or applications processing files of unknown types.
+
+**ocicl recipes:** [magicffi](https://github.com/ocicl/magicffi/blob/master/README.org)
+
+**ocicl registry names:** `magicffi`
 
 ---
 
@@ -233,6 +283,66 @@
 
 **Best For:** Functional programming patterns, recursive algorithms, or porting code from Scheme and other languages with guaranteed tail call optimization.
 
+**ocicl recipes:** [ptc](https://github.com/ocicl/ptc/blob/master/README.org)
+
+**ocicl registry names:** `ptc`
+
 ---
 
 
+## bike
+
+**System Name:** `bike`
+
+**Purpose:** .NET interop library for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/Lovesan/bike)
+
+**ocicl recipes:** [bike](https://github.com/ocicl/bike/blob/master/README.org)
+
+---
+
+
+## bodge-blobs-support
+
+**System Name:** `bodge-blobs-support`
+
+**Purpose:** Library for packaging and loading compiled foreign library collections.
+
+**Upstream:** [Project source](https://github.com/borodust/bodge-blobs-support)
+
+**ocicl recipes:** [bodge-blobs-support](https://github.com/ocicl/bodge-blobs-support/blob/master/README.org)
+
+**ocicl registry names:** `bodge-blobs-support`
+
+---
+
+
+## bodge-libc-essentials
+
+**System Name:** `bodge-libc-essentials`
+
+**Purpose:** Essential libc bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/borodust/bodge-libc-essentials)
+
+**ocicl recipes:** [bodge-libc-essentials](https://github.com/ocicl/bodge-libc-essentials/blob/master/README.org)
+
+**ocicl registry names:** `bodge-libc-essentials`
+
+---
+
+
+## uffi
+
+**System Name:** `uffi`
+
+**Purpose:** UFFI (Universal Foreign Language Interface).
+
+**Upstream:** [Project source](http://git.kpe.io/uffi)
+
+**ocicl recipes:** [uffi](https://github.com/ocicl/uffi/blob/master/README.org)
+
+**ocicl registry names:** `uffi`
+
+---

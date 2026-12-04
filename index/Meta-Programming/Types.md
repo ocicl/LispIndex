@@ -1,6 +1,6 @@
 # Meta-Programming: Types
 
-12 libraries
+16 libraries
 
 ---
 
@@ -21,6 +21,12 @@
 
 **Note:** Includes several utility packages.
 
+**ocicl recipes:** [cl-rte](https://github.com/ocicl/cl-rte/blob/master/README.org)
+
+**Additional ASDF systems:** `dispatch`, `rte-regexp`
+
+**ocicl registry names:** `dispatch`, `rte`, `rte-regexp`
+
 ---
 
 
@@ -39,6 +45,10 @@
 **Best For:** Functional programming, abstract syntax trees, type-safe data structures.
 
 **Note:** Brings ML-style variants with pattern matching to Common Lisp.
+
+**ocicl recipes:** [defvariant](https://github.com/ocicl/defvariant/blob/master/README.org)
+
+**ocicl registry names:** `defvariant`
 
 ---
 
@@ -61,6 +71,10 @@
 
 **Note:** Part of NUMCL project. Best performance on SBCL. MIT license.
 
+**ocicl recipes:** [gtype](https://github.com/ocicl/gtype/blob/master/README.org)
+
+**ocicl registry names:** `gtype`
+
 ---
 
 
@@ -80,6 +94,12 @@
 
 **Note:** Licensed under MIT. Author: Shubhamkar B. Ayare (digikar). Version 0.0.0 (alpha).
 
+**ocicl recipes:** [extensible-compound-types](https://github.com/ocicl/extensible-compound-types/blob/master/README.org)
+
+**Additional ASDF systems:** `extensible-compound-types-cl`
+
+**ocicl registry names:** `extensible-compound-types`, `extensible-compound-types-cl`
+
 ---
 
 
@@ -98,6 +118,10 @@
 **Best For:** Type conversion frameworks, performance-critical coercion, custom type systems.
 
 **Note:** Licensed under MIT. Author: Shubhamkar Ayare. Version 0.1.0.
+
+**ocicl recipes:** [extensible-optimizing-coerce](https://github.com/ocicl/extensible-optimizing-coerce/blob/master/README.org), [trivial-coerce](https://github.com/ocicl/trivial-coerce/blob/master/README.org)
+
+**ocicl registry names:** `extensible-optimizing-coerce`
 
 ---
 
@@ -155,6 +179,10 @@
 
 **Best For:** Applications needing refined type definitions beyond standard Common Lisp type specifiers.
 
+**ocicl recipes:** [narrowed-types](https://github.com/ocicl/narrowed-types/blob/master/README.org)
+
+**ocicl registry names:** `narrowed-types`
+
 ---
 
 
@@ -176,6 +204,10 @@
 
 **Best For:** Advanced type analysis, compiler optimizations, type-based code generation, or projects requiring sophisticated type system operations.
 
+**ocicl recipes:** [lisp-types](https://github.com/ocicl/lisp-types/blob/master/README.org)
+
+**ocicl registry names:** `lisp-types`
+
 ---
 
 
@@ -194,6 +226,10 @@
 - **LLGPL License**: Free software licensing
 
 **Best For:** Advanced type systems, code generators, or pattern matching systems that need type unification.
+
+**ocicl recipes:** [trivialib.type-unify](https://github.com/ocicl/trivialib.type-unify/blob/master/README.org)
+
+**ocicl registry names:** `trivialib.type-unify`
 
 ---
 
@@ -214,6 +250,10 @@
 
 **Best For:** Advanced metaprogramming, type analysis tools, or code generators working with type specifiers.
 
+**ocicl recipes:** [type-r](https://github.com/ocicl/type-r/blob/master/README.org)
+
+**ocicl registry names:** `type-r`
+
 ---
 
 
@@ -233,6 +273,66 @@
 
 **Best For:** High-performance libraries that need type-specialized code generation without runtime overhead.
 
+**ocicl recipes:** [type-templates](https://github.com/ocicl/type-templates/blob/master/README.org)
+
+**ocicl registry names:** `type-templates`
+
 ---
 
 
+## cl-win32-types
+
+**System Names:** `cl-win32-types`, `cl-win32-types/benchmarks`
+
+**Purpose:** Common Lisp definitions for Win32 types.
+
+**Upstream:** [Project source](https://github.com/ItsMeForLua/cl-win32-types)
+
+**ocicl recipes:** [cl-win32-types](https://github.com/ocicl/cl-win32-types/blob/main/README.org)
+
+**ocicl registry names:** `cl-win32-types`, `cl-win32-types/benchmarks`
+
+---
+
+
+## regular-type-expression
+
+**System Names:** `2d-array-test`, `2d-array`, `adjuvant-test`, `adjuvant`, `cl-robdd-analysis-test`, `cl-robdd-analysis`, `cl-robdd-test`, `cl-robdd`, `dispatch-test`, `dispatch`, `lisp-types-analysis`, `lisp-types-test`, `lisp-types`, `ndfa-test`, `ndfa`, `research`, `rte-regexp-test`, `rte-regexp`, `rte-test`, `rte`, `scrutiny-test`, `scrutiny`
+
+**Purpose:** Regular type expressions for Common Lisp.
+
+**Upstream:** [Project source](https://gitlab.lrde.epita.fr/jnewton/regular-type-expression)
+
+**ocicl recipes:** [regular-type-expression](https://github.com/ocicl/regular-type-expression/blob/master/README.org)
+
+---
+
+
+## restricted-functions
+
+**System Name:** `restricted-functions`
+
+**Purpose:** Reasoning about functions with restricted argument types.
+
+**Upstream:** [Project source](https://github.com/marcoheisig/restricted-functions)
+
+**ocicl recipes:** [restricted-functions](https://github.com/ocicl/restricted-functions/blob/master/README.org)
+
+**ocicl registry names:** `restricted-functions`
+
+---
+
+
+## simplified-types
+
+**System Name:** `simplified-types`
+
+**Purpose:** Simplification of Common Lisp type specifiers.
+
+**Upstream:** [Project source](https://github.com/marcoheisig/simplified-types)
+
+**ocicl recipes:** [simplified-types](https://github.com/ocicl/simplified-types/blob/master/README.org)
+
+**ocicl registry names:** `simplified-types`
+
+---

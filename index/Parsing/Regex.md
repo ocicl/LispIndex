@@ -1,6 +1,6 @@
 # Parsing: Regex
 
-5 libraries
+9 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** Faster than CL-PPCRE for repeated matches. Longer compile time.
 
+**ocicl recipes:** [one-more-re-nightmare](https://github.com/ocicl/one-more-re-nightmare/blob/master/README.org)
+
+**ocicl registry names:** `one-more-re-nightmare`
+
 ---
 
 
@@ -41,6 +45,10 @@
 
 **Note:** Designed as a more maintainable alternative to traditional regular expressions.
 
+**ocicl recipes:** [cl-irregsexp](https://github.com/ocicl/cl-irregsexp/blob/master/README.org)
+
+**ocicl registry names:** `cl-irregsexp`
+
 ---
 
 
@@ -59,6 +67,10 @@
 **Best For:** Regex operations for Clojure developers, pattern matching.
 
 **Note:** Wraps cl-ppcre with Clojure-compatible API.
+
+**ocicl recipes:** [clj-re](https://github.com/ocicl/clj-re/blob/master/README.org)
+
+**ocicl registry names:** `clj-re`
 
 ---
 
@@ -80,6 +92,10 @@
 
 **Best For:** Lispers familiar with Perl regex syntax or porting Perl code that uses regular expressions.
 
+**ocicl recipes:** [perlre](https://github.com/ocicl/perlre/blob/master/README.org)
+
+**ocicl registry names:** `perlre`
+
 ---
 
 
@@ -100,6 +116,68 @@
 
 **Best For:** Projects wanting a pure-Lisp regex engine, educational purposes, or environments where CFFI-based regex libraries are unavailable.
 
+**ocicl recipes:** [regex](https://github.com/ocicl/regex/blob/master/README.org)
+
+**ocicl registry names:** `regex`
+
 ---
 
 
+## cl-re2
+
+**System Name:** `cl-re2`
+
+**Purpose:** A linear-time regular expression engine compatible with RE2 syntax.
+
+**Upstream:** [Project source](https://github.com/atgreen/cl-re2)
+
+**ocicl recipes:** [cl-re2](https://github.com/ocicl/cl-re2/blob/main/README.org)
+
+**ocicl registry names:** `cl-re2`
+
+---
+
+
+## pregexp
+
+**System Name:** `pregexp`
+
+**Purpose:** A portable regular-expression implementation for Scheme and Common Lisp.
+
+**Upstream:** [Project source](https://github.com/uternet/pregexp)
+
+**ocicl recipes:** [pregexp](https://github.com/ocicl/pregexp/blob/master/README.org)
+
+**ocicl registry names:** `pregexp`
+
+---
+
+
+## recursive-regex
+
+**System Name:** `recursive-regex`
+
+**Purpose:** A Common Lisp library that allows CL-PPCRE regexes to call each other recursively and return a parse tree of matching groups.
+
+**Upstream:** [Project source](https://github.com/AccelerationNet/recursive-regex)
+
+**ocicl recipes:** [recursive-regex](https://github.com/ocicl/recursive-regex/blob/master/README.org)
+
+**ocicl registry names:** `recursive-regex`
+
+---
+
+
+## trivial-renamer
+
+**System Name:** `trivial-renamer`
+
+**Purpose:** A library for managing and renaming named objects using rules and regex.
+
+**Upstream:** [Project source](https://github.com/stacksmith/trivial-renamer)
+
+**ocicl recipes:** [trivial-renamer](https://github.com/ocicl/trivial-renamer/blob/master/README.org)
+
+**ocicl registry names:** `trivial-renamer`
+
+---

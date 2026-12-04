@@ -21,6 +21,10 @@
 
 **Note:** Limited but efficient implementation focusing on core OSC features.
 
+**ocicl recipes:** [fosc](https://github.com/ocicl/fosc/blob/master/README.org)
+
+**ocicl registry names:** `fosc`
+
 ---
 
 
@@ -41,6 +45,10 @@
 **Best For:** Music software, live coding, DAW integration, VJ software, interactive installations.
 
 **Note:** GPL v3 by nik gaffney. Version 0.7. Depends on usocket.
+
+**ocicl recipes:** [osc](https://github.com/ocicl/osc/blob/master/README.org)
+
+**ocicl registry names:** `osc`
 
 ---
 
@@ -63,6 +71,6 @@
 
 **Best For:** Music software, live coding, multimedia installations, and applications requiring OSC communication with audio/visual hardware and software.
 
+**ocicl recipes:** [osc-devices](https://github.com/ocicl/osc-devices/blob/master/README.org)
+
 ---
-
-

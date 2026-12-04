@@ -21,6 +21,8 @@
 
 **Best For:** Building macros, code analyzers, compilers, source-to-source transformers, or any tool requiring code analysis.
 
+**ocicl recipes:** [hu.dwim.walker](https://github.com/ocicl/hu.dwim.walker/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.walker`
+
 ---
-
-

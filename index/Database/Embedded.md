@@ -22,6 +22,8 @@
 
 **Note:** Pure Lisp, no SQL. About 250 lines of code.
 
+**ocicl recipes:** [LambdaLite](https://github.com/ocicl/LambdaLite/blob/master/README.org)
+
+**ocicl registry names:** `lambdalite`
+
 ---
-
-

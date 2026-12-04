@@ -20,6 +20,12 @@
 
 **Note:** Requires CLCXX to be installed. Inspired by Julia's libcxxwrap.
 
+**ocicl recipes:** [cl-cxx](https://github.com/ocicl/cl-cxx/blob/master/README.org)
+
+**Additional ASDF systems:** `cxx`
+
+**ocicl registry names:** `cxx`
+
 ---
 
 
@@ -41,6 +47,8 @@
 
 **Note:** Inspired by Spinneret but with function-based approach. MIT license.
 
+**ocicl recipes:** [hiccl](https://github.com/ocicl/hiccl/blob/master/README.org)
+
+**ocicl registry names:** `hiccl`
+
 ---
-
-

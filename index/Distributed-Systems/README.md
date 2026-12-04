@@ -1,9 +1,9 @@
 # Distributed-Systems Libraries
 
-This category contains 3 subcategories with 3 total libraries.
+This category contains 3 subcategories with 5 total libraries.
 
 ## Subcategories
 
-- [Consensus](Consensus.md) (1 library)
-- [IPFS](IPFS.md) (1 library)
+- [Consensus](Consensus.md) (2 libraries)
+- [IPFS](IPFS.md) (2 libraries)
 - [Replication](Replication.md) (1 library)

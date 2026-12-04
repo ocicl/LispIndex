@@ -1,6 +1,6 @@
 # Web: Server-Utilities
 
-7 libraries
+11 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** File sharing servers, remote storage, cloud storage backends.
 
 **Note:** BSD license by Edi Weitz. Production-ready WebDAV implementation.
+
+**ocicl recipes:** [cl-webdav](https://github.com/ocicl/cl-webdav/blob/master/README.org)
+
+**ocicl registry names:** `cl-webdav`
 
 ---
 
@@ -40,6 +44,10 @@
 
 **Note:** Licensed under BSD. Author: Cyrus Harmon. Depends on Hunchentoot and PURI.
 
+**ocicl recipes:** [hunchentoot-cgi](https://github.com/ocicl/hunchentoot-cgi/blob/master/README.org)
+
+**ocicl registry names:** `hunchentoot-cgi`
+
 ---
 
 
@@ -59,6 +67,10 @@
 **Best For:** Multi-tenant web apps, virtual hosting, shared hosting environments.
 
 **Note:** Licensed under Apache 2.0. Author: Arnold Noronha. Modern Interpreters Inc.
+
+**ocicl recipes:** [hunchentoot-multi-acceptor](https://github.com/ocicl/hunchentoot-multi-acceptor/blob/master/README.org)
+
+**ocicl registry names:** `hunchentoot-multi-acceptor`
 
 ---
 
@@ -82,6 +94,10 @@
 
 **Note:** Licensed under BSD. Author: Anton Vodonosov. Addresses Hunchentoot issue #189.
 
+**ocicl recipes:** [hunchentoot-stuck-connection-monitor](https://github.com/ocicl/hunchentoot-stuck-connection-monitor/blob/master/README.org)
+
+**ocicl registry names:** `hunchentoot-stuck-connection-monitor`
+
 ---
 
 
@@ -102,6 +118,10 @@
 - **HTML Parsing**: Uses Plump for HTML manipulation
 
 **Best For:** Building interactive web applications with server-side rendering and minimal client-side JavaScript.
+
+**ocicl recipes:** [hunchenissr](https://github.com/ocicl/hunchenissr/blob/master/README.org)
+
+**ocicl registry names:** `issr`
 
 ---
 
@@ -124,6 +144,10 @@
 
 **Best For:** Hunchentoot web applications needing enhanced session management, CSRF protection, or request handling utilities.
 
+**ocicl recipes:** [hunchentools](https://github.com/ocicl/hunchentools/blob/master/README.org)
+
+**ocicl registry names:** `hunchentools`
+
 ---
 
 
@@ -142,6 +166,68 @@
 
 **Best For:** RESTAS applications needing to serve static assets, CSS, JavaScript, images, or other static content.
 
+**ocicl recipes:** [restas.file-publisher](https://github.com/ocicl/restas.file-publisher/blob/master/README.org)
+
+**ocicl registry names:** `restas.file-publisher`
+
 ---
 
 
+## lc-sse
+
+**System Names:** `lc-sse`, `lc-sse/brotli`, `lc-sse/clack`, `lc-sse/core`, `lc-sse/doc`, `lc-sse/doc-ci`, `lc-sse/hunchentoot`, `lc-sse/registry`, `lc-sse/woo`
+
+**Purpose:** Server-Sent Events library with Hunchentoot and Clack backends.
+
+**Upstream:** [Project source](https://codeberg.org/fsm/lc-sse)
+
+**ocicl recipes:** [lc-sse](https://github.com/ocicl/lc-sse/blob/main/README.org)
+
+**ocicl registry names:** `lc-sse`, `lc-sse/brotli`, `lc-sse/clack`, `lc-sse/core`, `lc-sse/doc`, `lc-sse/doc-ci`, `lc-sse/hunchentoot`, `lc-sse/registry`, `lc-sse/woo`
+
+---
+
+
+## reblocks-file-server
+
+**System Name:** `reblocks-file-server`
+
+**Purpose:** A file server widget for the Reblocks web framework.
+
+**Upstream:** [Project source](https://github.com/40ants/reblocks-file-server)
+
+**ocicl recipes:** [reblocks-file-server](https://github.com/ocicl/reblocks-file-server/blob/master/README.org)
+
+**ocicl registry names:** `reblocks-file-server`
+
+---
+
+
+## restas-directory-publisher
+
+**System Name:** `restas-directory-publisher`
+
+**Purpose:** Publishes directories of static files with RESTAS.
+
+**Upstream:** [Project source](https://github.com/archimag/restas-directory-publisher)
+
+**ocicl recipes:** [restas-directory-publisher](https://github.com/ocicl/restas-directory-publisher/blob/master/README.org)
+
+**ocicl registry names:** `restas-directory-publisher`
+
+---
+
+
+## rock
+
+**System Name:** `rock`
+
+**Purpose:** Asset manager and compiler for Common Lisp web apps.
+
+**Upstream:** [Project source](https://github.com/eudoxia0/rock)
+
+**ocicl recipes:** [rock](https://github.com/ocicl/rock/blob/master/README.org)
+
+**ocicl registry names:** `rock`
+
+---

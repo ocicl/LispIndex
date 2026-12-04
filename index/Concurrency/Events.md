@@ -1,6 +1,6 @@
 # Concurrency: Events
 
-4 libraries
+7 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Applications needing event-driven architecture.
 
 **Note:** Ported from Node.js 'events' module.
+
+**ocicl recipes:** [event-emitter](https://github.com/ocicl/event-emitter/blob/master/README.org)
+
+**ocicl registry names:** `event-emitter`
 
 ---
 
@@ -43,6 +47,10 @@
 
 **Note:** Used in Turtl for app-wide event communication.
 
+**ocicl recipes:** [event-glue](https://github.com/ocicl/event-glue/blob/master/README.org)
+
+**ocicl registry names:** `event-glue`
+
 ---
 
 
@@ -60,6 +68,10 @@
 **Best For:** Event-driven architectures, pub-sub patterns, reactive programming.
 
 **Note:** MIT License.
+
+**ocicl recipes:** [cl-events](https://github.com/ocicl/cl-events/blob/master/README.org)
+
+**ocicl registry names:** `cl-events`
 
 ---
 
@@ -82,6 +94,49 @@
 
 **Note:** Licensed under zlib. Author: Yukari Hafner.
 
+**ocicl recipes:** [deeds](https://github.com/ocicl/deeds/blob/master/README.org)
+
+**ocicl registry names:** `deeds`
+
 ---
 
 
+## eventbus
+
+**System Name:** `eventbus`
+
+**Purpose:** An event bus in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/noloop/eventbus)
+
+**ocicl recipes:** [eventbus](https://github.com/ocicl/eventbus/blob/master/README.org)
+
+---
+
+
+## rt-events
+
+**System Name:** `rt-events`
+
+**Purpose:** A Common Lisp Real-Time (like) event library for multi-threaded applications.
+
+**Upstream:** [Project source](https://github.com/npatrick04/rt-events)
+
+**ocicl recipes:** [rt-events](https://github.com/ocicl/rt-events/blob/master/README.org)
+
+**ocicl registry names:** `rt-events`
+
+---
+
+
+## skitter
+
+**System Name:** `skitter`
+
+**Purpose:** An event system for games.
+
+**Upstream:** [Project source](https://github.com/cbaggers/skitter)
+
+**ocicl recipes:** [skitter](https://github.com/ocicl/skitter/blob/master/README.org)
+
+---

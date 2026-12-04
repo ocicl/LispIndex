@@ -1,6 +1,6 @@
 # Web: Browser-Integration
 
-2 libraries
+4 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Browser extension backends, desktop-browser integration, automation tools, browser-based UIs for Lisp apps.
 
 **Note:** MIT License. Typically uses standard input/output streams for communication.
+
+**ocicl recipes:** [chrome-native-messaging](https://github.com/ocicl/chrome-native-messaging/blob/master/README.org)
+
+**ocicl registry names:** `chrome-native-messaging`
 
 ---
 
@@ -42,3 +46,29 @@
 ---
 
 
+## cl-cdp
+
+**System Names:** `cl-cdp`, `cl-cdp/codegen`
+
+**Purpose:** A Common Lisp library to interact with Chrome using the Developer Tools Protocol.
+
+**Upstream:** [Project source](https://github.com/SkyWriter/cl-cdp)
+
+**ocicl recipes:** [cl-cdp](https://github.com/ocicl/cl-cdp/blob/main/README.org)
+
+**ocicl registry names:** `cl-cdp`, `cl-cdp/codegen`
+
+---
+
+
+## cl-webview
+
+**System Name:** `cl-webview`
+
+**Purpose:** A set of CFFI bindings for webview.
+
+**Upstream:** [Project source](https://github.com/li-yiyang/cl-webview)
+
+**ocicl recipes:** [cl-webview](https://github.com/ocicl/cl-webview/blob/main/README.org)
+
+---

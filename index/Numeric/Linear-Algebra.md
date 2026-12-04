@@ -1,6 +1,6 @@
 # Numeric: Linear-Algebra
 
-7 libraries
+8 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Recommender systems, collaborative filtering, dimensionality reduction.
 
 **Note:** Created by Gabor Melis. Based on Simon Funk's Netflix Prize work.
+
+**ocicl recipes:** [fsvd](https://github.com/ocicl/fsvd/blob/master/README.org)
+
+**ocicl registry names:** `fsvd`
 
 ---
 
@@ -42,8 +46,6 @@
 ---
 
 
-
-
 ## cl-bmas
 
 **System Name:** `cl-bmas`
@@ -59,6 +61,12 @@
 **Best For:** Numerical computing projects requiring matrix operations, scientific computing applications, projects already using numericals library, and applications needing efficient linear algebra operations.
 
 **Note:** Requires BMAS library installation. Part of the digikar99 numerical computing ecosystem. Used in production within numericals library.
+
+**ocicl recipes:** [cl-bmas](https://github.com/ocicl/cl-bmas/blob/master/README.org)
+
+**Additional ASDF systems:** `bmas`
+
+**ocicl registry names:** `bmas`
 
 ---
 
@@ -79,6 +87,12 @@
 
 **Note:** Part of digikar99 numerical ecosystem. Requires ceigen_lite library. Used in production within numericals library. Complements cl-bmas for complete numerical support.
 
+**ocicl recipes:** [cl-ceigen-lite](https://github.com/ocicl/cl-ceigen-lite/blob/master/README.org)
+
+**Additional ASDF systems:** `ceigen-lite`
+
+**ocicl registry names:** `ceigen-lite`
+
 ---
 
 
@@ -97,6 +111,10 @@
 **Best For:** GPU-accelerated linear algebra, high-performance numerical computing, machine learning operations requiring BLAS, scientific computing with GPU resources, and OpenCL-based applications.
 
 **Note:** Apache License 2.0. Requires libclblas-dev (clBLAS 2.10). Tested on SBCL 1.3.16+ with NVIDIA CUDA 8.0.0 and Driver 378.13. Test suite available with prove:run.
+
+**ocicl recipes:** [cl-clblas](https://github.com/ocicl/cl-clblas/blob/master/README.org)
+
+**ocicl registry names:** `cl-clblas`
 
 ---
 
@@ -117,6 +135,10 @@
 **Best For:** Scientific computing, numerical analysis, machine learning, data science.
 
 **Note:** Licensed under MS-PL. Authors: Thomas M. Hermann, Steve Nunez, Brian Eberman. Version 0.3.0.
+
+**ocicl recipes:** [linear-algebra](https://github.com/ocicl/linear-algebra/blob/master/README.org)
+
+**ocicl registry names:** `linear-algebra`
 
 ---
 
@@ -139,6 +161,21 @@
 
 **Best For:** Scientific computing, numerical analysis, machine learning, data science, or any application requiring high-performance linear algebra operations.
 
+**ocicl recipes:** [lla](https://github.com/ocicl/lla/blob/master/README.org)
+
+**ocicl registry names:** `lla`
+
 ---
 
 
+## cl-cblas
+
+**System Name:** `cblas`
+
+**Purpose:** C2FFI based wrapper for CBLAS.
+
+**Upstream:** [Project source](https://github.com/digikar99/cl-cblas)
+
+**ocicl recipes:** [cl-cblas](https://github.com/ocicl/cl-cblas/blob/master/README.org)
+
+---

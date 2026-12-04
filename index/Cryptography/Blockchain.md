@@ -20,6 +20,8 @@
 
 **Best For:** Cryptocurrency and blockchain applications requiring BIP-39 mnemonics.
 
+**ocicl recipes:** [cl-bip39](https://github.com/ocicl/cl-bip39/blob/master/README.org)
+
+**ocicl registry names:** `cl-bip39`
+
 ---
-
-

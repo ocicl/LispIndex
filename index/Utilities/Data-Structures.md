@@ -22,6 +22,8 @@
 
 **Note:** Optimization tested primarily on SBCL. Uses safety 0 declarations in performance-critical sections.
 
+**ocicl recipes:** [bitfield](https://github.com/ocicl/bitfield/blob/master/README.org)
+
+**ocicl registry names:** `bitfield`
+
 ---
-
-

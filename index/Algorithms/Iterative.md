@@ -20,6 +20,8 @@
 
 **Note:** LGPL licensed. Tested on SBCL and ECL.
 
+**ocicl recipes:** [cl-iterative](https://github.com/ocicl/cl-iterative/blob/master/README.org)
+
+**ocicl registry names:** `cl-iterative`
+
 ---
-
-

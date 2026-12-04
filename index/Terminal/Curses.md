@@ -21,6 +21,10 @@
 
 **Note:** Successor to cl-ncurses with better portability.
 
+**ocicl recipes:** [cl-charms](https://github.com/ocicl/cl-charms/blob/master/README.org)
+
+**ocicl registry names:** `cl-charms`
+
 ---
 
 
@@ -43,6 +47,10 @@
 
 **Note:** MIT licensed. Comprehensive ncurses wrapper. Active development. Version 0.3.
 
+**ocicl recipes:** [croatoan](https://github.com/ocicl/croatoan/blob/master/README.org)
+
+**Additional ASDF systems:** `croatoan-ncurses`, `ansi-escape`
+
+**ocicl registry names:** `ansi-escape`, `croatoan`, `croatoan-ncurses`
+
 ---
-
-

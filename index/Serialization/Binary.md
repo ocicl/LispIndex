@@ -22,6 +22,12 @@
 
 **Note:** Use cases demonstrate round-trip serialization for various data types.
 
+**ocicl recipes:** [marshal](https://github.com/ocicl/marshal/blob/master/README.org)
+
+**Additional ASDF systems:** `fmarshal`
+
+**ocicl registry names:** `fmarshal`, `marshal`
+
 ---
 
 
@@ -42,6 +48,10 @@
 **Best For:** Parsing binary file formats, network protocol implementation, reading game data files, working with binary data formats (ELF, image formats, etc.), and low-level file I/O requiring precise byte-level control.
 
 **Note:** BSD-3-Clause License. Original author: Frode Vatvedt Fjeld (1999-2003). Maintainer: Steven Nunez. Dependencies: ieee-floats, array-operations. Based on chapter 24 of "Practical Common Lisp". Performance relies on individual READ-BYTE/WRITE-BYTE operations.
+
+**ocicl recipes:** [binary-types](https://github.com/ocicl/binary-types/blob/master/README.org)
+
+**ocicl registry names:** `binary-types`
 
 ---
 
@@ -64,6 +74,8 @@
 
 **Note:** MIT license. Tested on SBCL. Circular data not supported. Includes playground.lisp for quick testing. Generally faster than JSON with UTF-8 conversion considered.
 
+**ocicl recipes:** [cbor](https://github.com/ocicl/cbor/blob/master/README.org)
+
+**ocicl registry names:** `cbor`
+
 ---
-
-

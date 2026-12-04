@@ -1,6 +1,6 @@
 # Database: Time-Series
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,21 @@
 
 **Note:** MIT license. Also includes cl-influxdb-v8 for older versions.
 
+**ocicl recipes:** [cl-influxdb](https://github.com/ocicl/cl-influxdb/blob/master/README.org)
+
+**ocicl registry names:** `cl-influxdb`
+
 ---
 
 
+## cl-rrd
+
+**System Name:** `cl-rrd`
+
+**Purpose:** RRDtool bindings for Common Lisp via CFFI.
+
+**Upstream:** [Project source](https://github.com/hbock/cl-rrd)
+
+**ocicl recipes:** [cl-rrd](https://github.com/ocicl/cl-rrd/blob/master/README.org)
+
+---

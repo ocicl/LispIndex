@@ -1,6 +1,6 @@
 # Algorithms: Sorting
 
-2 libraries
+3 libraries
 
 ---
 
@@ -38,6 +38,23 @@
 
 **Note:** BSD Simplified license. Version 0.1 alpha. Code based on 'Svante' implementation. Depends on prove.
 
+**ocicl recipes:** [nsort](https://github.com/ocicl/nsort/blob/master/README.org)
+
+**ocicl registry names:** `nsort`
+
 ---
 
 
+## zsort
+
+**System Name:** `zsort`
+
+**Purpose:** Zsort is a collection of portable sorting algorithms in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/jorgetavares/zsort)
+
+**ocicl recipes:** [zsort](https://github.com/ocicl/zsort/blob/master/README.org)
+
+**ocicl registry names:** `zsort`
+
+---

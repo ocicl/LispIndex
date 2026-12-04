@@ -19,6 +19,8 @@
 
 **Best For:** Constraint satisfaction problems, puzzles, and nondeterministic algorithms.
 
+**ocicl recipes:** [amb](https://github.com/ocicl/amb/blob/master/README.org)
+
+**ocicl registry names:** `amb`
+
 ---
-
-

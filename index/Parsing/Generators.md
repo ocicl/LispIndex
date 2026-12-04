@@ -22,6 +22,10 @@
 
 **Note:** Lisp equivalent of yacc/bison for parser generation.
 
+**ocicl recipes:** [cl-yacc](https://github.com/ocicl/cl-yacc/blob/master/README.org)
+
+**ocicl registry names:** `yacc`
+
 ---
 
 
@@ -43,6 +47,8 @@
 
 **Note:** Non-recursive grammars only (cl-ppcre limitation).
 
+**ocicl recipes:** [cl-abnf](https://github.com/ocicl/cl-abnf/blob/master/README.org)
+
+**ocicl registry names:** `abnf`
+
 ---
-
-

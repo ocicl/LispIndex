@@ -1,6 +1,6 @@
 # Numeric: Special-Functions
 
-2 libraries
+3 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** Microsoft Public License. Auto-builds shared library on load. Not all functions overlap with CL numerical tower.
 
+**ocicl recipes:** [cephes.cl](https://github.com/ocicl/cephes.cl/blob/master/README.org)
+
+**ocicl registry names:** `cephes`
+
 ---
 
 
@@ -42,6 +46,21 @@
 
 **Best For:** Scientific computing, statistics, or mathematical applications requiring special mathematical functions.
 
+**ocicl recipes:** [special-functions](https://github.com/ocicl/special-functions/blob/master/README.org)
+
+**ocicl registry names:** `special-functions`
+
 ---
 
 
+## cl-cerf
+
+**System Name:** `cl-cerf`
+
+**Purpose:** Lisp wrapper to the libcerf library for complex error functions.
+
+**Upstream:** [Project source](https://github.com/ghollisjr/cl-cerf)
+
+**ocicl recipes:** [cl-cerf](https://github.com/ocicl/cl-cerf/blob/master/README.org)
+
+---

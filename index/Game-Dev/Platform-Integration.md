@@ -20,6 +20,10 @@
 
 **Note:** Repository moved to Codeberg.
 
+**ocicl recipes:** [cl-steamworks](https://github.com/ocicl/cl-steamworks/blob/master/README.org)
+
+**ocicl registry names:** `cl-steamworks`
+
 ---
 
 
@@ -37,6 +41,10 @@
 **Best For:** Game development, GOG Galaxy integration, game distribution.
 
 **Note:** Repository moved to Codeberg. Apache 2.0 license.
+
+**ocicl recipes:** [cl-gog-galaxy](https://github.com/ocicl/cl-gog-galaxy/blob/master/README.org)
+
+**ocicl registry names:** `cl-gog-galaxy`
 
 ---
 
@@ -58,6 +66,8 @@
 
 **Note:** zlib License. Repository moved to Codeberg.
 
+**ocicl recipes:** [cl-modio](https://github.com/ocicl/cl-modio/blob/master/README.org)
+
+**ocicl registry names:** `cl-modio`
+
 ---
-
-

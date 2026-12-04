@@ -1,6 +1,6 @@
 # Foreign-Interface: Erlang
 
-1 libraries
+2 libraries
 
 ---
 
@@ -18,6 +18,23 @@
 
 **Best For:** Applications interfacing with Erlang/OTP systems.
 
+**ocicl recipes:** [cl-erlang-term](https://github.com/ocicl/cl-erlang-term/blob/master/README.org)
+
+**Additional ASDF systems:** `erlang-term-trivia`
+
+**ocicl registry names:** `erlang-term`, `erlang-term-trivia`
+
 ---
 
 
+## CLERIC
+
+**System Name:** `cleric`
+
+**Purpose:** Common Lisp Erlang Interface - implementation of the Erlang distribution protocol.
+
+**Upstream:** [Project source](https://github.com/flambard/CLERIC)
+
+**ocicl recipes:** [CLERIC](https://github.com/ocicl/CLERIC/blob/main/README.org)
+
+---

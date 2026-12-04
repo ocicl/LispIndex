@@ -1,6 +1,6 @@
 # Finance: Accounting
 
-2 libraries
+4 libraries
 
 ---
 
@@ -22,6 +22,12 @@
 
 **Note:** Part of the ledger ecosystem. Rationals ensure no rounding errors. Not suitable for scientific units (no compound units). Extensive documentation with examples.
 
+**ocicl recipes:** [cambl](https://github.com/ocicl/cambl/blob/main/README.org)
+
+**Additional ASDF systems:** `fprog`
+
+**ocicl registry names:** `cambl`, `fprog`
+
 ---
 
 
@@ -40,6 +46,38 @@
 
 **Note:** Common Lisp port of Ledger accounting tool.
 
+**ocicl recipes:** [cl-ledger](https://github.com/ocicl/cl-ledger/blob/master/README.org)
+
+**ocicl registry names:** `cl-ledger`
+
 ---
 
 
+## cl-peppol
+
+**System Name:** `peppol`
+
+**Purpose:** PEPPOL invoicing code lists for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/mmontone/cl-peppol)
+
+**ocicl recipes:** [cl-peppol](https://github.com/ocicl/cl-peppol/blob/master/README.org)
+
+**ocicl registry names:** `peppol`
+
+---
+
+
+## simple-currency
+
+**System Name:** `simple-currency`
+
+**Purpose:** Simple-currency is a Common Lisp library which converts between currencies using foreign exchange information published daily by the ECB.
+
+**Upstream:** [Project source](https://github.com/a0-prw/simple-currency)
+
+**ocicl recipes:** [simple-currency](https://github.com/ocicl/simple-currency/blob/master/README.org)
+
+**ocicl registry names:** `simple-currency`
+
+---

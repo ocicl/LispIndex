@@ -18,6 +18,8 @@
 
 **Best For:** Running Lisp applications as Unix daemons/services.
 
+**ocicl recipes:** [daemon](https://github.com/ocicl/daemon/blob/master/README.org)
+
+**ocicl registry names:** `daemon`
+
 ---
-
-

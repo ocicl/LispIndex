@@ -19,6 +19,8 @@
 
 **Note:** GPL license. By John A.R. Williams. Simple password hashing utility.
 
+**ocicl recipes:** [cl-crypt](https://github.com/ocicl/cl-crypt/blob/master/README.org)
+
+**ocicl registry names:** `crypt`
+
 ---
-
-

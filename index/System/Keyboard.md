@@ -21,6 +21,10 @@
 
 **Note:** Requires libxkbcommon and libxkbcommon-dev. Designed for ulubis Wayland compositor.
 
+**ocicl recipes:** [cl-xkb](https://github.com/ocicl/cl-xkb/blob/master/README.org)
+
+**ocicl registry names:** `cl-xkb`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Note:** Minimal library focused on keycode/name conversion for X11 systems.
 
+**ocicl recipes:** [cl-xkeysym](https://github.com/ocicl/cl-xkeysym/blob/master/README.org)
+
+**ocicl registry names:** `cl-xkeysym`
+
 ---
-
-

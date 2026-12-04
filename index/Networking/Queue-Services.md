@@ -22,6 +22,10 @@
 
 **Note:** BSD-licensed. Requires usocket, flexi-streams, and split-sequence dependencies. All protocol functions reside in the BEANSTALK package.
 
+**ocicl recipes:** [cl-beanstalk](https://github.com/ocicl/cl-beanstalk/blob/master/README.org)
+
+**ocicl registry names:** `cl-beanstalk`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Note:** MIT License. Based on cl-redis client architecture.
 
+**ocicl recipes:** [cl-disque](https://github.com/ocicl/cl-disque/blob/master/README.org)
+
+**ocicl registry names:** `cl-disque`
+
 ---
-
-

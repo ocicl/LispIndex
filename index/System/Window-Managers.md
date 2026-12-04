@@ -19,6 +19,8 @@
 
 **Note:** No explicit license in README. Based on TinyWM and StumpWM.
 
+**ocicl recipes:** [clfswm](https://github.com/ocicl/clfswm/blob/master/README.org)
+
+**ocicl registry names:** `clfswm`
+
 ---
-
-

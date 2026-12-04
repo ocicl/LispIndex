@@ -1,6 +1,6 @@
 # System: Compiler
 
-1 libraries
+2 libraries
 
 ---
 
@@ -19,6 +19,23 @@
 
 **Best For:** Libraries wanting to report compiler optimization notes.
 
+**ocicl recipes:** [compiler-macro-notes](https://github.com/ocicl/compiler-macro-notes/blob/master/README.org)
+
+**ocicl registry names:** `compiler-macro-notes`
+
 ---
 
 
+## trivial-compile-file
+
+**System Name:** `trivial-compile-file`
+
+**Purpose:** Standardises the behaviour of compile-file around source locations and compiler messages.
+
+**Upstream:** [Project source](https://shinmera.com/projects/trivial-compile-file)
+
+**ocicl recipes:** [trivial-compile-file](https://github.com/ocicl/trivial-compile-file/blob/main/README.org)
+
+**ocicl registry names:** `trivial-compile-file`
+
+---

@@ -1,6 +1,6 @@
 # Meta-Programming: Quasiquote
 
-3 libraries
+4 libraries
 
 ---
 
@@ -22,6 +22,12 @@
 
 **Note:** Recommended for trivia-based pattern matching.
 
+**ocicl recipes:** [fare-quasiquote](https://github.com/ocicl/fare-quasiquote/blob/main/README.org)
+
+**Additional ASDF systems:** `fare-quasiquote-extras`, `fare-quasiquote-readtable`
+
+**ocicl registry names:** `fare-quasiquote`, `fare-quasiquote-extras`, `fare-quasiquote-readtable`
+
 ---
 
 
@@ -42,6 +48,10 @@
 **Best For:** Metaprogramming, macro-writing macros, code generation.
 
 **Note:** Destroys shared structure (uses copy-tree). For code, not data.
+
+**ocicl recipes:** [quasiquote-2.0](https://github.com/ocicl/quasiquote-2.0/blob/master/README.org)
+
+**ocicl registry names:** `quasiquote-2.0`
 
 ---
 
@@ -66,3 +76,16 @@
 ---
 
 
+## hu.dwim.quasi-quote
+
+**System Name:** `hu.dwim.quasi-quote`
+
+**Purpose:** Quasi-quotation framework for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.quasi-quote)
+
+**ocicl recipes:** [hu.dwim.quasi-quote](https://github.com/ocicl/hu.dwim.quasi-quote/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.quasi-quote`
+
+---

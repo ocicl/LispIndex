@@ -1,6 +1,6 @@
 # Meta-Programming: Optimization
 
-4 libraries
+7 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Compiler optimization, DSL implementation, performance-critical code generation.
 
 **Note:** LGPL licensed. Depends on Trivia, Alexandria, iterate, lisp-namespace.
+
+**ocicl recipes:** [constantfold](https://github.com/ocicl/constantfold/blob/master/README.org)
+
+**ocicl registry names:** `constantfold`
 
 ---
 
@@ -40,6 +44,10 @@
 
 **Note:** Licensed under Unlicense (Public Domain). Author: Orivej Desh.
 
+**ocicl recipes:** [defmemo](https://github.com/ocicl/defmemo/blob/master/README.org)
+
+**ocicl registry names:** `defmemo`
+
 ---
 
 
@@ -59,6 +67,10 @@
 **Best For:** Performance optimization, reducing branches, code generation.
 
 **Note:** Licensed under LLGPL. Author: Masataro Asai. Depends on Iterate, Alexandria, cl-syntax-annot, Trivia.
+
+**ocicl recipes:** [inner-conditional](https://github.com/ocicl/inner-conditional/blob/master/README.org)
+
+**ocicl registry names:** `inner-conditional`
 
 ---
 
@@ -80,6 +92,49 @@
 
 **Best For:** Applications requiring guaranteed tail call optimization for recursive algorithms where stack overflow is a concern.
 
+**ocicl recipes:** [tailrec](https://github.com/ocicl/tailrec/blob/master/README.org)
+
+**ocicl registry names:** `tailrec`
+
 ---
 
 
+## hu.dwim.partial-eval
+
+**System Name:** `hu.dwim.partial-eval`
+
+**Purpose:** Partial evaluation framework for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.partial-eval)
+
+**ocicl recipes:** [hu.dwim.partial-eval](https://github.com/ocicl/hu.dwim.partial-eval/blob/master/README.org)
+
+---
+
+
+## Loopus
+
+**System Names:** `loopus`, `loopus.sb-simd`
+
+**Purpose:** A portable loop optimization framework for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/marcoheisig/Loopus)
+
+**ocicl recipes:** [Loopus](https://github.com/ocicl/Loopus/blob/master/README.org)
+
+---
+
+
+## trivial-tco
+
+**System Name:** `trivial-tco`
+
+**Purpose:** A Common Lisp library to assist in ensuring certain code is executed with tail call optimizations enabled.
+
+**Upstream:** [Project source](https://github.com/rmoritz/trivial-tco)
+
+**ocicl recipes:** [trivial-tco](https://github.com/ocicl/trivial-tco/blob/master/README.org)
+
+**ocicl registry names:** `trivial-tco`
+
+---

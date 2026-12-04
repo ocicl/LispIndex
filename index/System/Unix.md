@@ -20,6 +20,8 @@
 
 **Note:** GPL v3. By Keith James. Part of deoxybyte systems suite.
 
+**ocicl recipes:** [deoxybyte-unix](https://github.com/ocicl/deoxybyte-unix/blob/master/README.org)
+
+**ocicl registry names:** `deoxybyte-unix`
+
 ---
-
-

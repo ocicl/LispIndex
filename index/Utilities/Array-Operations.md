@@ -21,5 +21,3 @@
 **Note:** Brings APL's array programming paradigm to Common Lisp.
 
 ---
-
-

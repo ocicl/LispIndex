@@ -23,6 +23,8 @@
 
 **Note:** Avoids floating-point precision issues for known-range values.
 
+**ocicl recipes:** [fixed](https://github.com/ocicl/fixed/blob/master/README.org)
+
+**ocicl registry names:** `fixed`
+
 ---
-
-

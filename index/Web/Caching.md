@@ -20,6 +20,8 @@
 
 **Note:** Simple cache initialization with ensure-path-to-compressed-file function.
 
+**ocicl recipes:** [compression-cache](https://github.com/ocicl/compression-cache/blob/master/README.org)
+
+**ocicl registry names:** `compression-cache`
+
 ---
-
-

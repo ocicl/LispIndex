@@ -1,6 +1,6 @@
 # File-System: Watchers
 
-4 libraries
+5 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** File watchers, auto-reloading, build systems.
 
 **Note:** Repository moved from GitHub to Codeberg in August 2025.
+
+**ocicl recipes:** [file-notify](https://github.com/ocicl/file-notify/blob/master/README.org)
+
+**ocicl registry names:** `file-notify`
 
 ---
 
@@ -41,6 +45,10 @@
 
 **Note:** Simple polling-based implementation. Not inotify/kqueue.
 
+**ocicl recipes:** [fs-watcher](https://github.com/ocicl/fs-watcher/blob/master/README.org)
+
+**ocicl registry names:** `fs-watcher`
+
 ---
 
 
@@ -62,6 +70,10 @@
 
 **Note:** Linux-only. Use iolib or OS-specific alternatives for other platforms.
 
+**ocicl recipes:** [inotify](https://github.com/ocicl/inotify/blob/master/README.org)
+
+**ocicl registry names:** `inotify`
+
 ---
 
 
@@ -81,6 +93,21 @@
 
 **Note:** Linux only. BSD licensed. Uses cffi, binary-types, trivial-utf-8.
 
+**ocicl recipes:** [cl-inotify](https://github.com/ocicl/cl-inotify/blob/master/README.org)
+
+**ocicl registry names:** `cl-inotify`
+
 ---
 
 
+## cl-fam
+
+**System Name:** `cl-fam`
+
+**Purpose:** FAM (File Access Monitor) API wrapper for Common Lisp, works with both fam and gamin.
+
+**Upstream:** [Project source](https://github.com/7max/cl-fam)
+
+**ocicl recipes:** [cl-fam](https://github.com/ocicl/cl-fam/blob/master/README.org)
+
+---

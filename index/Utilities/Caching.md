@@ -20,6 +20,10 @@
 
 **Best For:** Applications needing simple in-memory caching with expiration.
 
+**ocicl recipes:** [cl-cache-tables](https://github.com/ocicl/cl-cache-tables/blob/master/README.org)
+
+**ocicl registry names:** `cl-cache-tables`
+
 ---
 
 
@@ -42,6 +46,10 @@
 
 **Note:** Comprehensive caching with timeout and context support.
 
+**ocicl recipes:** [function-cache](https://github.com/ocicl/function-cache/blob/master/README.org)
+
+**ocicl registry names:** `function-cache`
+
 ---
 
 
@@ -61,6 +69,10 @@
 **Best For:** Simple caching needs, memoization with custom invalidation.
 
 **Note:** Good for caching that depends on changing conditions.
+
+**ocicl recipes:** [cache-while](https://github.com/ocicl/cache-while/blob/master/README.org)
+
+**ocicl registry names:** `cache-while`
 
 ---
 
@@ -84,6 +96,10 @@
 
 **Note:** Comprehensive memoization solution for Common Lisp.
 
+**ocicl recipes:** [fare-memoization](https://github.com/ocicl/fare-memoization/blob/master/README.org)
+
+**ocicl registry names:** `fare-memoization`
+
 ---
 
 
@@ -105,6 +121,10 @@
 
 **Note:** MIT license. Data provider and cleanup functions run unlocked for performance. Cache size doesn't include items pending release or being fetched. Extensive documentation included.
 
+**ocicl recipes:** [cacle](https://github.com/ocicl/cacle/blob/master/README.org)
+
+**ocicl registry names:** `cacle`
+
 ---
 
 
@@ -125,6 +145,10 @@
 
 **Note:** License unspecified. Works on Allegro CL, SBCL, CMUCL, CCL, ECL, and CLISP. Storage values may be type-limited depending on backend.
 
+**ocicl recipes:** [clache](https://github.com/ocicl/clache/blob/master/README.org)
+
+**ocicl registry names:** `clache`
+
 ---
 
 
@@ -143,6 +167,8 @@
 
 **Note:** By Yukari Hafner. zlib license.
 
+**ocicl recipes:** [lru-cache](https://github.com/ocicl/lru-cache/blob/master/README.org)
+
+**ocicl registry names:** `lru-cache`
+
 ---
-
-

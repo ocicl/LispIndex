@@ -1,6 +1,6 @@
 # Web: Static-Site-Generation
 
-4 libraries
+5 libraries
 
 ---
 
@@ -25,6 +25,10 @@
 
 **Note:** Similar to Jekyll, Frog, Hakyll.
 
+**ocicl recipes:** [coleslaw](https://github.com/ocicl/coleslaw/blob/master/README.org)
+
+**ocicl registry names:** `coleslaw`
+
 ---
 
 
@@ -43,6 +47,10 @@
 **Best For:** Building blog platforms, content management systems.
 
 **Note:** Author: Kevin Lynx. Version 0.9.1.
+
+**ocicl recipes:** [ext-blog](https://github.com/ocicl/ext-blog/blob/master/README.org)
+
+**ocicl registry names:** `ext-blog`
 
 ---
 
@@ -87,6 +95,23 @@
 
 **Best For:** Building a blog or content management system with Common Lisp and Hunchentoot.
 
+**ocicl recipes:** [nuclblog](https://github.com/ocicl/nuclblog/blob/master/README.org)
+
+**ocicl registry names:** `nuclblog`
+
 ---
 
 
+## sta6
+
+**System Names:** `docs`, `dynamic-routes`, `hello-world`, `sta6`
+
+**Purpose:** Tiny static site generator that turns `pages/*.lisp` into `build/*.html`, with dynamic routing.
+
+**Upstream:** [Project source](https://github.com/fwttnnn/sta6)
+
+**ocicl recipes:** [sta6](https://github.com/ocicl/sta6/blob/main/README.org)
+
+**ocicl registry names:** `docs`, `dynamic-routes`, `hello-world`, `sta6`
+
+---

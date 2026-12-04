@@ -22,6 +22,10 @@
 
 **Note:** Licensed under LGPL 2.1+. Development on GitHub. Requires kpathsea for file location. Some CLISP compatibility issues with pprint-dispatch and logical blocks. Compatible with SBCL 0.7.9+.
 
+**ocicl recipes:** [cl-bibtex](https://github.com/ocicl/cl-bibtex/blob/master/README.org)
+
+**Additional ASDF systems:** `bibtex`
+
+**ocicl registry names:** `bibtex`
+
 ---
-
-

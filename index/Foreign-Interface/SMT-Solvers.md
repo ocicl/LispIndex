@@ -22,6 +22,10 @@
 
 **Note:** BSD License. Sponsored by AFRL and DARPA.
 
+**ocicl recipes:** [cl-smt-lib](https://github.com/ocicl/cl-smt-lib/blob/master/README.org)
+
+**ocicl registry names:** `cl-smt-lib`
+
 ---
 
 
@@ -41,5 +45,3 @@
 **Note:** Not found in ocicl distribution.
 
 ---
-
-

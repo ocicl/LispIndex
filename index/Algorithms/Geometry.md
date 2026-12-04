@@ -1,6 +1,6 @@
 # Algorithms: Geometry
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,23 @@
 
 **Note:** Zlib licensed. Co-authored by Yukari Hafner and Jan Moringen.
 
+**ocicl recipes:** [convex-covering](https://github.com/ocicl/convex-covering/blob/master/README.org)
+
+**ocicl registry names:** `convex-covering`
+
 ---
 
 
+## point-polygon
+
+**System Name:** `point-polygon`
+
+**Purpose:** Point inside polygon test for Common Lisp.
+
+**Upstream:** [Project source](https://gitlab.com/janduja/point-polygon)
+
+**ocicl recipes:** [point-polygon](https://github.com/ocicl/point-polygon/blob/master/README.org)
+
+**ocicl registry names:** `point-polygon`
+
+---

@@ -19,6 +19,10 @@
 
 **Note:** Apache-2.0 license. Version 1.0.0. By Ben Lambert. Depends on alexandria.
 
+**ocicl recipes:** [cl-dct](https://github.com/ocicl/cl-dct/blob/master/README.org)
+
+**ocicl registry names:** `dct`
+
 ---
 
 
@@ -38,6 +42,8 @@
 
 **Note:** 2-clause BSD license. Version 0.1. Modern wavelet library.
 
+**ocicl recipes:** [cl-wavelets](https://github.com/ocicl/cl-wavelets/blob/master/README.org)
+
+**ocicl registry names:** `cl-wavelets`
+
 ---
-
-

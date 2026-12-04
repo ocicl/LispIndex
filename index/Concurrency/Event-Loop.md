@@ -22,6 +22,12 @@
 
 **Note:** Requires libuv v1.x (not v0.10.x).
 
+**ocicl recipes:** [cl-async](https://github.com/ocicl/cl-async/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-async-ssl`
+
+**ocicl registry names:** `cl-async`, `cl-async-ssl`
+
 ---
 
 
@@ -39,6 +45,8 @@
 **Best For:** Network servers, event-driven applications, async I/O.
 
 **Note:** CFFI bindings to libevent2.
+
+**ocicl recipes:** [cl-libevent2](https://github.com/ocicl/cl-libevent2/blob/master/README.org)
 
 ---
 
@@ -58,6 +66,12 @@
 **Best For:** Network servers, async I/O, event-driven applications.
 
 **Note:** CFFI bindings to libev. Partial API coverage.
+
+**ocicl recipes:** [cl-ev](https://github.com/ocicl/cl-ev/blob/master/README.org)
+
+**Additional ASDF systems:** `ev`
+
+**ocicl registry names:** `ev`
 
 ---
 
@@ -79,6 +93,8 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [laap](https://github.com/ocicl/laap/blob/master/README.org)
+
+**ocicl registry names:** `laap`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Algorithms: Random-Number-Generation
 
-5 libraries
+9 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** MIT License. NOT cryptographically secure.
 
+**ocicl recipes:** [cl-pcg](https://github.com/ocicl/cl-pcg/blob/master/README.org)
+
+**ocicl registry names:** `cl-pcg`
+
 ---
 
 
@@ -40,6 +44,10 @@
 **Best For:** Simulations, testing, and applications requiring quality random numbers.
 
 **Note:** Licensed under Public Domain. Authors: Douglas T. Crosher, Raymond Toy.
+
+**ocicl recipes:** [MT19937](https://github.com/ocicl/MT19937/blob/master/README.org)
+
+**ocicl registry names:** `mt19937`
 
 ---
 
@@ -62,6 +70,10 @@
 
 **Best For:** Games requiring reproducible randomness, Monte Carlo simulations, procedural generation, or applications needing specific RNG algorithms.
 
+**ocicl recipes:** [random-state](https://github.com/ocicl/random-state/blob/master/README.org)
+
+**ocicl registry names:** `random-state`
+
 ---
 
 
@@ -79,6 +91,10 @@
 - **MIT License**: Permissive licensing
 
 **Best For:** Security-sensitive applications requiring cryptographically secure random numbers for keys, tokens, or other security purposes.
+
+**ocicl recipes:** [secure-random](https://github.com/ocicl/secure-random/blob/master/README.org)
+
+**ocicl registry names:** `secure-random`
 
 ---
 
@@ -99,6 +115,68 @@
 
 **Best For:** Simulations, testing, procedural generation, or any application requiring reproducible pseudo-random sequences.
 
+**ocicl recipes:** [seedable-rng](https://github.com/ocicl/seedable-rng/blob/master/README.org)
+
+**ocicl registry names:** `seedable-rng`
+
 ---
 
 
+## acm-random
+
+**System Name:** `acm-random`
+
+**Purpose:** ACM random number generator for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/brown/random)
+
+**ocicl recipes:** [acm-random](https://github.com/ocicl/acm-random/blob/master/README.org)
+
+**ocicl registry names:** `acm-random`
+
+---
+
+
+## prbs
+
+**System Name:** `prbs`
+
+**Purpose:** Pseudo-random binary sequence generators (LFSR-2 and LFSR-4) in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/jlowder/prbs)
+
+**ocicl recipes:** [prbs](https://github.com/ocicl/prbs/blob/master/README.org)
+
+**ocicl registry names:** `prbs`
+
+---
+
+
+## random
+
+**System Name:** `random`
+
+**Purpose:** ACM random number generator.
+
+**Upstream:** [Project source](https://github.com/brown/random)
+
+**ocicl recipes:** [random](https://github.com/ocicl/random/blob/master/README.org)
+
+**ocicl registry names:** `random`
+
+---
+
+
+## random-sample
+
+**System Name:** `random-sample`
+
+**Purpose:** Take a random sample from a sequence.
+
+**Upstream:** [Project source](https://github.com/ruricolist/random-sample)
+
+**ocicl recipes:** [random-sample](https://github.com/ocicl/random-sample/blob/master/README.org)
+
+**ocicl registry names:** `random-sample`
+
+---

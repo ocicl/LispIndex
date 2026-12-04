@@ -22,6 +22,8 @@
 
 **Note:** Similar to chanl; alternative CSP library for Common Lisp.
 
+**ocicl recipes:** [calispel](https://github.com/ocicl/calispel/blob/master/README.org)
+
+**ocicl registry names:** `calispel`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Graphics: 3D-Models
 
-4 libraries
+6 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** MIT license. Requires assimp C library installed. Depends on cffi and split-sequence. Includes sample code for common operations.
 
+**ocicl recipes:** [classimp](https://github.com/ocicl/classimp/blob/master/README.org)
+
+**ocicl registry names:** `classimp`
+
 ---
 
 
@@ -39,6 +43,10 @@
 **Best For:** 3D graphics, game engines, 3D model loading, scene interchange.
 
 **Note:** Supports KHR, EXT, MSFT, and custom extensions.
+
+**ocicl recipes:** [cl-gltf](https://github.com/ocicl/cl-gltf/blob/master/README.org)
+
+**ocicl registry names:** `cl-gltf`
 
 ---
 
@@ -60,6 +68,10 @@
 
 **Note:** LLGPL License. Currently read-only, ASCII format only.
 
+**ocicl recipes:** [cl-ply](https://github.com/ocicl/cl-ply/blob/master/README.org)
+
+**ocicl registry names:** `cl-ply`
+
 ---
 
 
@@ -79,6 +91,38 @@
 
 **Note:** Zlib license. Version 1.0.0. Part of Shirakumo ecosystem.
 
+**ocicl recipes:** [cl-wavefront](https://github.com/ocicl/cl-wavefront/blob/master/README.org)
+
+**ocicl registry names:** `cl-wavefront`
+
 ---
 
 
+## stl
+
+**System Name:** `stl`
+
+**Purpose:** Read binary triangle data from STL files.
+
+**Upstream:** [Project source](https://github.com/jl2/stl)
+
+**ocicl recipes:** [stl](https://github.com/ocicl/stl/blob/master/README.org)
+
+**ocicl registry names:** `stl`
+
+---
+
+
+## terrable
+
+**System Name:** `terrable`
+
+**Purpose:** A file parser library for Terragen TER terrain files.
+
+**Upstream:** [Project source](https://codeberg.org/shirakumo/terrable)
+
+**ocicl recipes:** [terrable](https://github.com/ocicl/terrable/blob/master/README.org)
+
+**ocicl registry names:** `terrable`
+
+---

@@ -1,6 +1,6 @@
 # Audio: Codecs
 
-2 libraries
+3 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Audio playback, game audio, multimedia applications, sound processing.
 
 **Note:** Zlib license. Version 1.0.0. Part of Shirakumo ecosystem.
+
+**ocicl recipes:** [cl-vorbis](https://github.com/ocicl/cl-vorbis/blob/master/README.org)
+
+**ocicl registry names:** `cl-vorbis`
 
 ---
 
@@ -40,6 +44,23 @@
 
 **Note:** Licensed under zlib. Author: Yukari Hafner.
 
+**ocicl recipes:** [cl-opus](https://github.com/ocicl/cl-opus/blob/master/README.org)
+
+**ocicl registry names:** `cl-opus`
+
 ---
 
 
+## cl-wave-file-writer
+
+**System Name:** `cl-wave-file-writer`
+
+**Purpose:** WAV audio file writer for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/Frechmatz/cl-wave-file-writer)
+
+**ocicl recipes:** [cl-wave-file-writer](https://github.com/ocicl/cl-wave-file-writer/blob/master/README.org)
+
+**ocicl registry names:** `cl-wave-file-writer`
+
+---

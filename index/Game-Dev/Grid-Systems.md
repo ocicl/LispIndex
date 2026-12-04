@@ -19,6 +19,8 @@
 
 **Best For:** 2D games or applications using tile-based grids for roguelikes, strategy games, or level editors.
 
+**ocicl recipes:** [tile-grid](https://github.com/ocicl/tile-grid/blob/master/README.org)
+
+**ocicl registry names:** `tile-grid`
+
 ---
-
-

@@ -19,6 +19,8 @@
 
 **Note:** LAS/LAZ file format support.
 
+**ocicl recipes:** [cl-las](https://github.com/ocicl/cl-las/blob/master/README.org)
+
+**ocicl registry names:** `cl-las`
+
 ---
-
-

@@ -19,6 +19,12 @@
 
 **Best For:** Parsers and code generators that need to produce multiple result formats, or libraries wanting flexible result construction.
 
+**ocicl recipes:** [architecture.builder-protocol](https://github.com/ocicl/architecture.builder-protocol/blob/master/README.org)
+
+**Additional ASDF systems:** `architecture.builder-protocol.json`, `architecture.builder-protocol.print-tree`, `architecture.builder-protocol.universal-builder`, `architecture.builder-protocol.xpath`
+
+**ocicl registry names:** `architecture.builder-protocol`, `architecture.builder-protocol.json`, `architecture.builder-protocol.print-tree`, `architecture.builder-protocol.universal-builder`, `architecture.builder-protocol.xpath`
+
 ---
 
 
@@ -38,6 +44,10 @@
 
 **Best For:** Extensible applications and frameworks where multiple independent extensions need to hook into execution flow.
 
+**ocicl recipes:** [architecture.hooks](https://github.com/ocicl/architecture.hooks/blob/main/README.org)
+
+**ocicl registry names:** `cl-hooks`
+
 ---
 
 
@@ -55,6 +65,10 @@
 - **Architecture Pattern**: Implements service locator and provider patterns
 
 **Best For:** Large applications requiring dependency injection or service-oriented architecture.
+
+**ocicl recipes:** [architecture.service-provider](https://github.com/ocicl/architecture.service-provider/blob/master/README.org)
+
+**ocicl registry names:** `architecture.service-provider`
 
 ---
 
@@ -76,6 +90,10 @@
 
 **Note:** MIT License. Minimal and clean singleton implementation.
 
+**ocicl recipes:** [cl-singleton-mixin](https://github.com/ocicl/cl-singleton-mixin/blob/master/README.org)
+
+**ocicl registry names:** `cl-singleton-mixin`
+
 ---
 
 
@@ -96,6 +114,10 @@
 
 **Note:** Inspired by Clojure. Single specialization on first parameter. Used by generic-collection-interface system.
 
+**ocicl recipes:** [com.clearly-useful.protocols](https://github.com/ocicl/com.clearly-useful.protocols/blob/master/README.org)
+
+**ocicl registry names:** `com.clearly-useful.protocols`
+
 ---
 
 
@@ -115,6 +137,10 @@
 
 **Best For:** Applications needing sophisticated, thread-safe hook systems for extensibility points.
 
+**ocicl recipes:** [nhooks](https://github.com/ocicl/nhooks/blob/master/README.org)
+
+**ocicl registry names:** `nhooks`
+
 ---
 
 
@@ -133,6 +159,8 @@
 
 **Best For:** Smalltalk programmers, learning different OOP paradigms, or projects preferring message-passing over CLOS.
 
+**ocicl recipes:** [message-oo](https://github.com/ocicl/message-oo/blob/master/README.org)
+
+**ocicl registry names:** `message-oo`
+
 ---
-
-

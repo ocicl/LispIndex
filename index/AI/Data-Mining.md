@@ -21,6 +21,8 @@
 
 **Note:** MIT license. Depends only on standard CL. Test framework uses prove. Future plans include FP-Growth algorithm.
 
+**ocicl recipes:** [cl-association-rules](https://github.com/ocicl/cl-association-rules/blob/master/README.org)
+
+**ocicl registry names:** `cl-association-rules`
+
 ---
-
-

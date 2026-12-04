@@ -1,6 +1,6 @@
 # Parsing: MIME
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,23 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-mimeparse](https://github.com/ocicl/cl-mimeparse/blob/master/README.org)
+
+**ocicl registry names:** `cl-mimeparse`
+
 ---
 
 
+## rfc2388-binary
+
+**System Name:** `rfc2388-binary`
+
+**Purpose:** Parses RFC 2388 multipart form data with binary input.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/ucw/rfc2388-binary)
+
+**ocicl recipes:** [rfc2388-binary](https://github.com/ocicl/rfc2388-binary/blob/master/README.org)
+
+**ocicl registry names:** `rfc2388-binary`
+
+---

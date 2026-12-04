@@ -1,6 +1,6 @@
 # System: IPC
 
-2 libraries
+3 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **Pure CFFI**: Only requires CFFI
 
 **Best For:** Cross-platform applications requiring efficient inter-process communication.
+
+**ocicl recipes:** [basic-binary-ipc](https://github.com/ocicl/basic-binary-ipc/blob/master/README.org)
+
+**ocicl registry names:** `basic-binary-ipc`
 
 ---
 
@@ -39,6 +43,23 @@
 
 **Note:** Licensed under BSD. Author: death.
 
+**ocicl recipes:** [dbus](https://github.com/ocicl/dbus/blob/master/README.org)
+
+**ocicl registry names:** `dbus`
+
 ---
 
 
+## posix-shm
+
+**System Name:** `posix-shm`
+
+**Purpose:** Common Lisp bindings and wrapper for the POSIX shared memory API.
+
+**Upstream:** [Project source](https://git.sr.ht/~shunter/posix-shm)
+
+**ocicl recipes:** [posix-shm](https://github.com/ocicl/posix-shm/blob/master/README.org)
+
+**ocicl registry names:** `posix-shm`
+
+---

@@ -22,6 +22,8 @@
 
 **Note:** MIT license. Inspired by Java's MyBatis. Depends on CL-DBI. CI workflow badges available. Includes comprehensive examples and tests.
 
+**ocicl recipes:** [cl-batis](https://github.com/ocicl/cl-batis/blob/master/README.org)
+
+**ocicl registry names:** `cl-batis`
+
 ---
-
-

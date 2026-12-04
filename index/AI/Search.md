@@ -21,6 +21,8 @@
 
 **Best For:** Game AI, board game engines, decision making systems, or projects requiring advanced search algorithms and MCMC sampling.
 
+**ocicl recipes:** [micmac](https://github.com/ocicl/micmac/blob/master/README.org)
+
+**ocicl registry names:** `micmac`
+
 ---
-
-

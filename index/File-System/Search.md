@@ -22,6 +22,10 @@
 
 **Note:** Useful for building file management utilities in Common Lisp.
 
+**ocicl recipes:** [file-finder](https://github.com/ocicl/file-finder/blob/master/README.org)
+
+**ocicl registry names:** `file-finder`
+
 ---
 
 
@@ -44,6 +48,8 @@
 
 **Note:** Requires ASDF 3.1+. Media support uses FFmpeg's ffprobe.
 
+**ocicl recipes:** [fof](https://github.com/ocicl/fof/blob/master/README.org)
+
+**ocicl registry names:** `fof`
+
 ---
-
-

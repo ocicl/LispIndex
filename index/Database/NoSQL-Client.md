@@ -1,6 +1,6 @@
 # Database: NoSQL-Client
 
-10 libraries
+11 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **RESTful**: Clean interface to CouchDB's REST API
 
 **Best For:** Applications using CouchDB as a database.
+
+**ocicl recipes:** [chillax](https://github.com/ocicl/chillax/blob/master/README.org)
+
+**ocicl registry names:** `chillax`
 
 ---
 
@@ -39,6 +43,10 @@
 
 **Note:** Requires cl-async and libuv.
 
+**ocicl recipes:** [cl-rethinkdb](https://github.com/ocicl/cl-rethinkdb/blob/master/README.org)
+
+**ocicl registry names:** `cl-rethinkdb`
+
 ---
 
 
@@ -58,6 +66,10 @@
 
 **Best For:** Applications using Redis for caching, pub/sub, or data structures.
 
+**ocicl recipes:** [cl-redis](https://github.com/ocicl/cl-redis/blob/master/README.org)
+
+**ocicl registry names:** `cl-redis`
+
 ---
 
 
@@ -75,6 +87,10 @@
 - **Fast**: Designed for performance
 
 **Best For:** Applications using SSDB for NoSQL storage.
+
+**ocicl recipes:** [cl-ssdb](https://github.com/ocicl/cl-ssdb/blob/master/README.org)
+
+**ocicl registry names:** `cl-ssdb`
 
 ---
 
@@ -95,6 +111,10 @@
 
 **Best For:** Applications using CouchDB, NoSQL document storage, JSON-based data persistence.
 
+**ocicl recipes:** [cl-mango](https://github.com/ocicl/cl-mango/blob/master/README.org)
+
+**ocicl registry names:** `cl-mango`
+
 ---
 
 
@@ -113,6 +133,10 @@
 **Best For:** MarkLogic database administration, cluster optimization, performance tuning.
 
 **Note:** Tested with MarkLogic 8, SBCL and ABCL.
+
+**ocicl recipes:** [cl-marklogic](https://github.com/ocicl/cl-marklogic/blob/master/README.org)
+
+**ocicl registry names:** `cl-marklogic`
 
 ---
 
@@ -135,6 +159,10 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-mongo-id](https://github.com/ocicl/cl-mongo-id/blob/master/README.org)
+
+**ocicl registry names:** `cl-mongo-id`
+
 ---
 
 
@@ -155,6 +183,10 @@
 
 **Note:** BSD licensed. Supports CQL version 2 binary protocol.
 
+**ocicl recipes:** [cqlcl](https://github.com/ocicl/cqlcl/blob/master/README.org)
+
+**ocicl registry names:** `cqlcl`
+
 ---
 
 
@@ -173,6 +205,10 @@
 **Best For:** Caching, session storage, Redis integration, key-value data structures.
 
 **Note:** BSD license.
+
+**ocicl recipes:** [lredis](https://github.com/ocicl/lredis/blob/master/README.org)
+
+**ocicl registry names:** `lredis`
 
 ---
 
@@ -194,6 +230,21 @@
 
 **Note:** Licensed under MIT. Author: Sebastian Christ.
 
+**ocicl recipes:** [cl-ohm](https://github.com/ocicl/cl-ohm/blob/master/README.org)
+
+**ocicl registry names:** `cl-ohm`
+
 ---
 
 
+## cl-mongo
+
+**System Name:** `cl-mongo`
+
+**Purpose:** Lisp interface to mongo db.
+
+**Upstream:** [Project source](https://github.com/fons/cl-mongo)
+
+**ocicl recipes:** [cl-mongo](https://github.com/ocicl/cl-mongo/blob/master/README.org)
+
+---

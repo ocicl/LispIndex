@@ -20,6 +20,8 @@
 
 **Note:** MIT license. Carbon copy of Gavin Andresen's Python implementation. Simple API with encode/decode functions. Tests use proven correct reference data.
 
+**ocicl recipes:** [cl-base58](https://github.com/ocicl/cl-base58/blob/main/README.org)
+
+**ocicl registry names:** `cl-base58`
+
 ---
-
-

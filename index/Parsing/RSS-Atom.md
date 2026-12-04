@@ -1,6 +1,6 @@
 # Parsing: RSS-Atom
 
-1 libraries
+2 libraries
 
 ---
 
@@ -19,6 +19,23 @@
 
 **Note:** No explicit license mentioned.
 
+**ocicl recipes:** [cl-feedparser](https://github.com/ocicl/cl-feedparser/blob/master/README.org)
+
+**ocicl registry names:** `cl-feedparser`
+
 ---
 
 
+## westbrook
+
+**System Name:** `westbrook`
+
+**Purpose:** Generates RSS feeds.
+
+**Upstream:** [Project source](https://github.com/xach/westbrook)
+
+**ocicl recipes:** [westbrook](https://github.com/ocicl/westbrook/blob/master/README.org)
+
+**ocicl registry names:** `westbrook`
+
+---

@@ -19,6 +19,10 @@
 
 **Best For:** Efficient binary serialization, especially for data exchange with non-Lisp systems.
 
+**ocicl recipes:** [cl-messagepack](https://github.com/ocicl/cl-messagepack/blob/master/README.org)
+
+**ocicl registry names:** `cl-messagepack`
+
 ---
 
 
@@ -38,6 +42,8 @@
 
 **Note:** Licensed under MIT. Author: Dirk Esser.
 
+**ocicl recipes:** [DartsCLMessagePack](https://github.com/ocicl/DartsCLMessagePack/blob/master/README.org)
+
+**ocicl registry names:** `darts.lib.message-pack`
+
 ---
-
-

@@ -22,6 +22,8 @@
 
 **Note:** All macros support optional return-form.
 
+**ocicl recipes:** [trivial-do](https://github.com/ocicl/trivial-do/blob/master/README.org)
+
+**ocicl registry names:** `trivial-do`
+
 ---
-
-

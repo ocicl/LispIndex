@@ -1,6 +1,6 @@
 # Data-Structures: Functional
 
-12 libraries
+15 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **cl-algebraic-data-type Integration**: Uses the algebraic data type system
 
 **Best For:** Functional programming in Common Lisp, especially for explicit error handling without exceptions.
+
+**ocicl recipes:** [algebraic-data-library](https://github.com/ocicl/algebraic-data-library/blob/master/README.org)
+
+**ocicl registry names:** `algebraic-data-library`
 
 ---
 
@@ -40,6 +44,10 @@
 
 **Note:** For complete static typing solution, consider Coalton instead.
 
+**ocicl recipes:** [cl-algebraic-data-type](https://github.com/ocicl/cl-algebraic-data-type/blob/master/README.org)
+
+**ocicl registry names:** `cl-algebraic-data-type`
+
 ---
 
 
@@ -61,6 +69,10 @@
 
 **Note:** Essential for functional programming in CL.
 
+**ocicl recipes:** [fset](https://github.com/ocicl/fset/blob/master/README.org)
+
+**ocicl registry names:** `fset`
+
 ---
 
 
@@ -80,6 +92,10 @@
 **Best For:** Functional programming, data structures.
 
 **Note:** Consider using folio2 (successor with expanded API).
+
+**ocicl recipes:** [folio](https://github.com/ocicl/folio/blob/master/README.org)
+
+**ocicl registry names:** `folio`
 
 ---
 
@@ -103,8 +119,11 @@
 
 **Note:** Load full library or individual components as needed.
 
----
+**ocicl recipes:** [folio2](https://github.com/ocicl/folio2/blob/master/README.org)
 
+**ocicl registry names:** `folio2`
+
+---
 
 
 ## functional-trees
@@ -125,6 +144,10 @@
 **Best For:** AST transformations, compiler passes, program analysis, code rewriting.
 
 **Note:** Applicative rather than purely functional (serial numbers).
+
+**ocicl recipes:** [functional-trees](https://github.com/ocicl/functional-trees/blob/master/README.org)
+
+**ocicl registry names:** `functional-trees`
 
 ---
 
@@ -148,6 +171,10 @@
 
 **Note:** Created by Andrew Baine. Alternative to FSet.
 
+**ocicl recipes:** [funds](https://github.com/ocicl/funds/blob/master/README.org)
+
+**ocicl registry names:** `funds`
+
 ---
 
 
@@ -170,6 +197,10 @@
 
 **Note:** Uses sxhash and equal. Local nicknames recommended.
 
+**ocicl recipes:** [hashtrie](https://github.com/ocicl/hashtrie/blob/master/README.org)
+
+**ocicl registry names:** `hashtrie`
+
 ---
 
 
@@ -189,6 +220,10 @@
 **Best For:** Tree manipulation, functional programming, AST traversal, data structure navigation.
 
 **Note:** MIT License. Implements classic zipper data structure for efficient tree operations.
+
+**ocicl recipes:** [cl-zipper](https://github.com/ocicl/cl-zipper/blob/master/README.org)
+
+**ocicl registry names:** `cl-zipper`
 
 ---
 
@@ -210,6 +245,10 @@
 
 **Note:** Licensed under MIT. Author: Francois-Rene Rideau. Requires ASDF 3.1+.
 
+**ocicl recipes:** [lil](https://github.com/ocicl/lil/blob/master/README.org)
+
+**ocicl registry names:** `lil`
+
 ---
 
 
@@ -230,6 +269,10 @@
 
 **Note:** Licensed under LLGPL. Author: Masataro Asai. Depends on Trivia, Alexandria, Closer-MOP.
 
+**ocicl recipes:** [immutable-struct](https://github.com/ocicl/immutable-struct/blob/master/README.org)
+
+**ocicl registry names:** `immutable-struct`
+
 ---
 
 
@@ -246,6 +289,51 @@
 
 **Best For:** Projects using both MODF and FSet that need convenient modification syntax for functional data structures.
 
+**ocicl recipes:** [modf-fset](https://github.com/ocicl/modf-fset/blob/master/README.org)
+
+**ocicl registry names:** `modf-fset`
+
 ---
 
 
+## cl-heresy
+
+**System Name:** `heresy`
+
+**Purpose:** Haskellesque lazy-list and functional tools with a Common Lisp slant.
+
+**Upstream:** [Project source](https://github.com/atgreen/heresy)
+
+**ocicl recipes:** [cl-heresy](https://github.com/ocicl/cl-heresy/blob/master/README.org)
+
+---
+
+
+## random-access-lists
+
+**System Name:** `random-access-lists`
+
+**Purpose:** SRFI-101 For Common Lisp: pure, random access lists.
+
+**Upstream:** [Project source](https://github.com/VincentToups/random-access-lists)
+
+**ocicl recipes:** [random-access-lists](https://github.com/ocicl/random-access-lists/blob/master/README.org)
+
+**ocicl registry names:** `random-access-lists`
+
+---
+
+
+## sycamore
+
+**System Name:** `sycamore`
+
+**Purpose:** A fast, purely functional data structure library in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/ndantam/sycamore)
+
+**ocicl recipes:** [sycamore](https://github.com/ocicl/sycamore/blob/master/README.org)
+
+**ocicl registry names:** `sycamore`
+
+---

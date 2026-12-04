@@ -21,6 +21,8 @@
 
 **Note:** BSD 3-Clause by Atlas Engineer LLC. Version 4 (pre-release). Requires WebKitGTK. Depends on 40+ libraries including njson, nkeymaps, prompter, spinneret.
 
+**ocicl recipes:** [nyxt](https://github.com/ocicl/nyxt/blob/master/README.org)
+
+**ocicl registry names:** `nyxt`
+
 ---
-
-

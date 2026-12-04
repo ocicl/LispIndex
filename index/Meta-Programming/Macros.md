@@ -1,6 +1,6 @@
 # Meta-Programming: Macros
 
-38 libraries
+45 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Note:** Public domain. Extensive use can harm code clarity.
 
+**ocicl recipes:** [anaphora](https://github.com/ocicl/anaphora/blob/master/README.org)
+
+**ocicl registry names:** `anaphora`
+
 ---
 
 
@@ -36,6 +40,10 @@
 - **Clojure Style**: Familiar to Clojure programmers
 
 **Best For:** Code with deep nesting or long chains of transformations that benefit from threading syntax.
+
+**ocicl recipes:** [arrow-macros](https://github.com/ocicl/arrow-macros/blob/master/README.org)
+
+**ocicl registry names:** `arrow-macros`
 
 ---
 
@@ -54,6 +62,10 @@
 - **Well Maintained**: Active development and maintenance
 
 **Best For:** Functional pipelines and data transformation chains, especially complex ones requiring conditional or nested threading.
+
+**ocicl recipes:** [arrows](https://github.com/ocicl/arrows/blob/main/README.org)
+
+**ocicl registry names:** `arrows`
 
 ---
 
@@ -76,6 +88,10 @@
 
 **Note:** Different semantics from classical Clojure threading macros - evaluates intermediate forms.
 
+**ocicl recipes:** [binding-arrows](https://github.com/ocicl/binding-arrows/blob/main/README.org)
+
+**ocicl registry names:** `binding-arrows`
+
 ---
 
 
@@ -93,6 +109,10 @@
 - **DRY**: Don't Repeat Yourself in class definitions
 
 **Best For:** Quick class prototyping and reducing class boilerplate.
+
+**ocicl recipes:** [defclass-std](https://github.com/ocicl/defclass-std/blob/master/README.org)
+
+**ocicl registry names:** `defclass-std`
 
 ---
 
@@ -113,6 +133,10 @@
 
 **Best For:** Type-safe programming with simple contract assertions.
 
+**ocicl recipes:** [defstar](https://github.com/ocicl/defstar/blob/master/README.org)
+
+**ocicl registry names:** `defstar`
+
 ---
 
 
@@ -129,6 +153,10 @@
 - **Recompilation**: Changes don't require recompiling callers
 
 **Best For:** Writing with-* style macros quickly and correctly.
+
+**ocicl recipes:** [easy-macros](https://github.com/ocicl/easy-macros/blob/master/README.org)
+
+**ocicl registry names:** `easy-macros`
 
 ---
 
@@ -152,6 +180,10 @@
 
 **Note:** Small implementation (<300 LOC). Inspired by metabang-bind.
 
+**ocicl recipes:** [let-plus](https://github.com/ocicl/let-plus/blob/master/README.org)
+
+**ocicl registry names:** `let-plus`
+
 ---
 
 
@@ -170,6 +202,10 @@
 **Best For:** Complex destructuring patterns.
 
 **Note:** Unmaintained but still widely used. See let-plus for maintained alternative.
+
+**ocicl recipes:** [metabang-bind](https://github.com/ocicl/metabang-bind/blob/master/README.org)
+
+**ocicl registry names:** `metabang-bind`
 
 ---
 
@@ -192,6 +228,10 @@
 
 **Note:** Similar to Clojure's anonymous function syntax.
 
+**ocicl recipes:** [cl-anonfun](https://github.com/ocicl/cl-anonfun/blob/master/README.org)
+
+**ocicl registry names:** `cl-anonfun`
+
 ---
 
 
@@ -212,6 +252,10 @@
 **Best For:** Accumulating values, functional-style collection operations.
 
 **Note:** Useful standalone extraction from arnesi library.
+
+**ocicl recipes:** [collectors](https://github.com/ocicl/collectors/blob/master/README.org)
+
+**ocicl registry names:** `collectors`
 
 ---
 
@@ -234,6 +278,10 @@
 
 **Note:** Enable reader macro with `(named-readtables:in-readtable :fn.reader)`
 
+**ocicl recipes:** [fn](https://github.com/ocicl/fn/blob/master/README.org)
+
+**ocicl registry names:** `fn`
+
 ---
 
 
@@ -255,6 +303,10 @@
 
 **Note:** By Scott Burson. GMap is extensible with custom arg/result types.
 
+**ocicl recipes:** [devel](https://github.com/ocicl/devel/blob/master/README.org), [misc-extensions](https://github.com/ocicl/misc-extensions/blob/master/README.org)
+
+**ocicl registry names:** `misc-extensions`
+
 ---
 
 
@@ -273,6 +325,10 @@
 **Best For:** Emacs Lisp ports, alternative control flow syntax.
 
 **Note:** Shadow-import to avoid conflicts with CL:IF.
+
+**ocicl recipes:** [cl-emacs-if](https://github.com/ocicl/cl-emacs-if/blob/master/README.org)
+
+**ocicl registry names:** `cl-emacs-if`
 
 ---
 
@@ -293,6 +349,10 @@
 
 **Note:** Comprehensive replacement for individual WITH-* macros.
 
+**ocicl recipes:** [Clith](https://github.com/ocicl/Clith/blob/master/README.org)
+
+**ocicl registry names:** `clith`
+
 ---
 
 
@@ -311,6 +371,10 @@
 **Best For:** Data pipeline transformation, functional composition, Clojure code porting.
 
 **Note:** Provides exact Clojure semantics, unlike some other arrow macro packages.
+
+**ocicl recipes:** [clj-arrows](https://github.com/ocicl/clj-arrows/blob/master/README.org)
+
+**ocicl registry names:** `clj-arrows`
 
 ---
 
@@ -333,6 +397,10 @@
 
 **Note:** MIT License. Simple reader macro for cleaner code.
 
+**ocicl recipes:** [cl-punch](https://github.com/ocicl/cl-punch/blob/master/README.org)
+
+**ocicl registry names:** `cl-punch`
+
 ---
 
 ## cl-with
@@ -350,6 +418,10 @@
 **Best For:** Resource management, CFFI code, automatic cleanup patterns.
 
 **Note:** BSD 3-clause license. Version 0.0.1. Utility macro library.
+
+**ocicl recipes:** [cl-with](https://github.com/ocicl/cl-with/blob/master/README.org)
+
+**ocicl registry names:** `cl-with`
 
 ---
 
@@ -369,6 +441,10 @@
 **Best For:** Mutually recursive algorithms, state machines, interpreters, parsers.
 
 **Note:** By Robert Smith. Enables clean definition of interdependent functions.
+
+**ocicl recipes:** [defrec](https://github.com/ocicl/defrec/blob/master/README.org)
+
+**ocicl registry names:** `defrec`
 
 ---
 
@@ -390,6 +466,10 @@
 
 **Note:** BSD Simplified license. Requires named-readtables, fare-quasiquote-extras.
 
+**ocicl recipes:** [let-over-lambda](https://github.com/ocicl/let-over-lambda/blob/master/README.org)
+
+**ocicl registry names:** `let-over-lambda`
+
 ---
 
 
@@ -406,6 +486,10 @@
 **Best For:** Legacy code maintenance.
 
 **Note:** Deprecated. Peter Seibel recommends using Alexandria instead for new code.
+
+**ocicl recipes:** [monkeylib-macro-utilities](https://github.com/ocicl/monkeylib-macro-utilities/blob/master/README.org)
+
+**ocicl registry names:** `com.gigamonkeys.macro-utilities`
 
 ---
 
@@ -426,6 +510,10 @@
 
 **Note:** Licensed under MIT. Author: Marius Gaarde.
 
+**ocicl recipes:** [Easy-bind](https://github.com/ocicl/Easy-bind/blob/master/README.org)
+
+**ocicl registry names:** `easy-bind`
+
 ---
 
 
@@ -444,6 +532,10 @@
 **Best For:** Functional programming with convenient currying and composition syntax.
 
 **Note:** Licensed under BSD sans advertising clause. Author: Maciej Pasternacki.
+
+**ocicl recipes:** [curly](https://github.com/ocicl/curly/blob/master/README.org)
+
+**ocicl registry names:** `curly`
 
 ---
 
@@ -464,6 +556,10 @@
 
 **Note:** Licensed under BSD. Author: Marco Antoniotti.
 
+**ocicl recipes:** [definer](https://github.com/ocicl/definer/blob/master/README.org)
+
+**ocicl registry names:** `definer`
+
 ---
 
 
@@ -482,6 +578,10 @@
 **Best For:** Macro development, code transformation tools, DSL implementation.
 
 **Note:** Licensed under MIT. Author: Héctor Galbis Sanchis.
+
+**ocicl recipes:** [expanders](https://github.com/ocicl/expanders/blob/master/README.org)
+
+**ocicl registry names:** `expanders`
 
 ---
 
@@ -502,6 +602,10 @@
 
 **Note:** Public Domain. Author: Nick Allen. Version 0.1.
 
+**ocicl recipes:** [f-underscore](https://github.com/ocicl/f-underscore/blob/master/README.org)
+
+**ocicl registry names:** `f-underscore`
+
 ---
 
 
@@ -520,6 +624,12 @@
 **Best For:** Building DSLs, unified definition syntax, macro frameworks.
 
 **Note:** Part of the hu.dwim library collection.
+
+**ocicl recipes:** [hu.dwim.def](https://github.com/ocicl/hu.dwim.def/blob/master/README.org)
+
+**Additional ASDF systems:** `hu.dwim.def+hu.dwim.common`, `hu.dwim.def+contextl`, `hu.dwim.def+cl-l10n`, `hu.dwim.def+swank`
+
+**ocicl registry names:** `hu.dwim.def`, `hu.dwim.def_plus_cl-l10n`, `hu.dwim.def_plus_contextl`, `hu.dwim.def_plus_hu.dwim.common`, `hu.dwim.def_plus_swank`
 
 ---
 
@@ -540,6 +650,10 @@
 
 **Note:** Public Domain. Author: Robert Smith. Uses alexandria.
 
+**ocicl recipes:** [letrec](https://github.com/ocicl/letrec/blob/master/README.org)
+
+**ocicl registry names:** `letrec`
+
 ---
 
 
@@ -559,6 +673,10 @@
 
 **Note:** Licensed under BSD. Author: Marco Antoniotti. Exports LETV and LETV* macros.
 
+**ocicl recipes:** [letv](https://github.com/ocicl/letv/blob/master/README.org)
+
+**ocicl registry names:** `letv`
+
 ---
 
 
@@ -577,6 +695,10 @@
 **Best For:** Macro experimentation, evaluation order control, language research.
 
 **Note:** Licensed under GPLv3. Author: Li Dzangfan. Version 0.0.1.
+
+**ocicl recipes:** [lineva](https://github.com/ocicl/lineva/blob/master/README.org)
+
+**ocicl registry names:** `lineva`
 
 ---
 
@@ -652,6 +774,10 @@
 
 **Best For:** Advanced macro systems, code generation frameworks, or projects requiring sophisticated control over macroexpansion environments.
 
+**ocicl recipes:** [macrodynamics](https://github.com/ocicl/macrodynamics/blob/master/README.org)
+
+**ocicl registry names:** `macrodynamics`
+
 ---
 
 
@@ -670,6 +796,10 @@
 
 **Best For:** Scheme programmers using Common Lisp, learning different macro systems, or projects porting Scheme code to Common Lisp.
 
+**ocicl recipes:** [mbe](https://github.com/ocicl/mbe/blob/master/README.org)
+
+**ocicl registry names:** `mbe`
+
 ---
 
 
@@ -687,6 +817,10 @@
 - **Unlicense**: Public domain
 
 **Best For:** Macro writers, code analysis tools, or any code needing complete macro expansion.
+
+**ocicl recipes:** [trivial-macroexpand-all](https://github.com/ocicl/trivial-macroexpand-all/blob/master/README.org)
+
+**ocicl registry names:** `trivial-macroexpand-all`
 
 ---
 
@@ -707,6 +841,10 @@
 
 **Best For:** Projects using structures that want some CLOS-like conveniences or enhanced accessor syntax.
 
+**ocicl recipes:** [structure-ext](https://github.com/ocicl/structure-ext/blob/master/README.org)
+
+**ocicl registry names:** `structure-ext`
+
 ---
 
 
@@ -726,6 +864,111 @@
 
 **Best For:** Projects wanting a lightweight utility library with essential string, file, and date functions.
 
+**ocicl recipes:** [wu-sugar](https://github.com/ocicl/wu-sugar/blob/master/README.org)
+
+**ocicl registry names:** `wu-sugar`
+
 ---
 
 
+## cl-splicing-macro
+
+**System Name:** `cl-splicing-macro`
+
+**Purpose:** Macro, that actually inject several forms into surrounding macros, not just PROGN.
+
+**Upstream:** [Project source](https://github.com/mabragor/cl-splicing-macro)
+
+**ocicl recipes:** [cl-splicing-macro](https://github.com/ocicl/cl-splicing-macro/blob/master/README.org)
+
+---
+
+
+## defenum
+
+**System Name:** `defenum`
+
+**Purpose:** Macro for defining enumeration types in Common Lisp.
+
+**Upstream:** [Project source](http://git.code.sf.net/p/defenum/code)
+
+**ocicl recipes:** [defenum](https://github.com/ocicl/defenum/blob/master/README.org)
+
+**ocicl registry names:** `defenum`
+
+---
+
+
+## paren-jquery
+
+**System Name:** `paren-jquery`
+
+**Purpose:** Parenscript macros for jQuery.
+
+**Upstream:** [Project source](https://github.com/Junker/paren-jquery/archive/refs/tags/0.2.3.tar.gz)
+
+**ocicl recipes:** [paren-jquery](https://github.com/ocicl/paren-jquery/blob/master/README.org)
+
+**ocicl registry names:** `paren-jquery`
+
+---
+
+
+## poler
+
+**System Name:** `poler`
+
+**Purpose:** An infix notation macro generator for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/carrotflakes/poler)
+
+**ocicl recipes:** [poler](https://github.com/ocicl/poler/blob/master/README.org)
+
+**ocicl registry names:** `poler`
+
+---
+
+
+## trivial-lazy
+
+**System Name:** `trivial-lazy`
+
+**Purpose:** Trivial lazy macros and functions for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/dsorokin/trivial-lazy)
+
+**ocicl recipes:** [trivial-lazy](https://github.com/ocicl/trivial-lazy/blob/master/README.org)
+
+**ocicl registry names:** `trivial-lazy`
+
+---
+
+
+## ugly-tiny-infix-macro
+
+**System Name:** `ugly-tiny-infix-macro`
+
+**Purpose:** A tiny and simple macro to allow writing of binary operations in infix notation.
+
+**Upstream:** [Project source](https://github.com/peey/ugly-tiny-infix-macro)
+
+**ocicl recipes:** [ugly-tiny-infix-macro](https://github.com/ocicl/ugly-tiny-infix-macro/blob/master/README.org)
+
+**ocicl registry names:** `ugly-tiny-infix-macro`
+
+---
+
+
+## x.let-star
+
+**System Name:** `x.let-star`
+
+**Purpose:** Extendible and minimalistic binding and destructuring.
+
+**Upstream:** [Project source](https://github.com/ks/x.let-star)
+
+**ocicl recipes:** [x.let-star](https://github.com/ocicl/x.let-star/blob/master/README.org)
+
+**ocicl registry names:** `x.let-star`
+
+---

@@ -23,6 +23,10 @@
 
 **Note:** Works with secret-values library to automatically redact secrets from backtraces.
 
+**ocicl recipes:** [log4cl-extras](https://github.com/ocicl/log4cl-extras/blob/master/README.org)
+
+**ocicl registry names:** `log4cl-extras`
+
 ---
 
 
@@ -41,6 +45,12 @@
 **Best For:** Centralized logging, log aggregation, production monitoring.
 
 **Note:** Supports Graylog server for log collection and analysis.
+
+**ocicl recipes:** [cl-graylog](https://github.com/ocicl/cl-graylog/blob/master/README.org)
+
+**Additional ASDF systems:** `graylog`
+
+**ocicl registry names:** `graylog`
 
 ---
 
@@ -61,6 +71,8 @@
 
 **Note:** Supports JSON formatting, batching, and custom formatters. Apache v2 license.
 
+**ocicl recipes:** [cl-grip](https://github.com/ocicl/cl-grip/blob/master/README.org)
+
+**ocicl registry names:** `cl-grip`
+
 ---
-
-

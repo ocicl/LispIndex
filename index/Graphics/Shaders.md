@@ -1,6 +1,6 @@
 # Graphics: Shaders
 
-6 libraries
+9 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 - **Reduced Context Switching**: Stay in Lisp while developing graphics applications
 
 **Best For:** Graphics programmers and game developers using OpenGL who want the productivity of interactive Lisp development for shader programming.
+
+**ocicl recipes:** [3bgl-shader](https://github.com/ocicl/3bgl-shader/blob/master/README.org)
+
+**ocicl registry names:** `3bgl-shader`
 
 ---
 
@@ -44,6 +48,10 @@
 
 **Note:** By Shinmera. Normalizes code while preserving semantics.
 
+**ocicl recipes:** [glsl-toolkit](https://github.com/ocicl/glsl-toolkit/blob/master/README.org)
+
+**ocicl registry names:** `glsl-toolkit`
+
 ---
 
 
@@ -63,6 +71,10 @@
 
 **Note:** Licensed under MIT. Author: Michael Fiano.
 
+**ocicl recipes:** [glsl-metadata](https://github.com/ocicl/glsl-metadata/blob/master/README.org)
+
+**ocicl registry names:** `glsl-metadata`
+
 ---
 
 
@@ -81,6 +93,10 @@
 **Best For:** OpenGL development, shader buffer management, graphics programming.
 
 **Note:** Licensed under MIT. Author: Bart Botta.
+
+**ocicl recipes:** [glsl-packing](https://github.com/ocicl/glsl-packing/blob/master/README.org)
+
+**ocicl registry names:** `glsl-packing`
 
 ---
 
@@ -121,3 +137,42 @@
 ---
 
 
+## glsl-spec
+
+**System Name:** `glsl-spec`
+
+**Purpose:** The GLSL Spec as a datastructure.
+
+**Upstream:** [Project source](https://github.com/cbaggers/glsl-spec)
+
+**ocicl recipes:** [glsl-spec](https://github.com/ocicl/glsl-spec/blob/master/README.org)
+
+**ocicl registry names:** `glsl-spec`
+
+---
+
+
+## shadercl
+
+**System Name:** `shaderc`
+
+**Purpose:** Common Lisp bindings to libshaderc for Vulkan shader compilation.
+
+**Upstream:** [Project source](https://github.com/JolifantoBambla/shadercl)
+
+**ocicl recipes:** [shadercl](https://github.com/ocicl/shadercl/blob/master/README.org)
+
+---
+
+
+## varjo
+
+**System Name:** `varjo`
+
+**Purpose:** Common Lisp to GLSL Compiler.
+
+**Upstream:** [Project source](https://github.com/cbaggers/varjo)
+
+**ocicl recipes:** [varjo](https://github.com/ocicl/varjo/blob/master/README.org)
+
+---

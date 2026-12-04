@@ -22,6 +22,8 @@
 
 **Note:** Tested on SBCL, CCL, CMUCL.
 
+**ocicl recipes:** [cl-memcached](https://github.com/ocicl/cl-memcached/blob/master/README.org)
+
+**ocicl registry names:** `cl-memcached`
+
 ---
-
-

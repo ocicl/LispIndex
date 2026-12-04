@@ -1,6 +1,6 @@
 # Utilities: Diff
 
-4 libraries
+5 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** MIT license. Transcription of Python difflib. Portable CL. Available via ASDF-INSTALL.
 
+**ocicl recipes:** [cl-difflib](https://github.com/ocicl/cl-difflib/blob/master/README.org)
+
+**ocicl registry names:** `cl-difflib`
+
 ---
 
 
@@ -44,6 +48,10 @@
 
 **Note:** GPL License. Minimal dependencies (closer-mop only).
 
+**ocicl recipes:** [clos-diff](https://github.com/ocicl/clos-diff/blob/master/README.org)
+
+**ocicl registry names:** `clos-diff`
+
 ---
 
 
@@ -64,6 +72,10 @@
 
 **Note:** By Nathan Froyd. Implements diff, patch, vdelta, and svndiff algorithms.
 
+**ocicl recipes:** [diff](https://github.com/ocicl/diff/blob/master/README.org)
+
+**ocicl registry names:** `diff`
+
 ---
 
 
@@ -83,6 +95,21 @@
 
 **Best For:** Testing frameworks, REPL tools, or debugging utilities that need to display object differences.
 
+**ocicl recipes:** [vivid-diff](https://github.com/ocicl/vivid-diff/blob/master/README.org)
+
+**ocicl registry names:** `vivid-diff`
+
 ---
 
 
+## diff-match-patch
+
+**System Name:** `diff-match-patch`
+
+**Purpose:** A Common Lisp port of Neil Fraser's library of the same name.
+
+**Upstream:** [Project source](https://github.com/agrostis/diff-match-patch)
+
+**ocicl recipes:** [diff-match-patch](https://github.com/ocicl/diff-match-patch/blob/master/README.org)
+
+---

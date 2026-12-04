@@ -21,6 +21,10 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [js-parser](https://github.com/ocicl/js-parser/blob/master/README.org)
+
+**ocicl registry names:** `js-parser`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Best For:** Tools that need to parse, analyze, or transform JavaScript code from Common Lisp.
 
+**ocicl recipes:** [parse-js](https://github.com/ocicl/parse-js/blob/master/README.org)
+
+**ocicl registry names:** `parse-js`
+
 ---
-
-

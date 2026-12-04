@@ -20,6 +20,10 @@
 
 **Best For:** Generating and manipulating XML/XHTML documents programmatically.
 
+**ocicl recipes:** [buildnode](https://github.com/ocicl/buildnode/blob/master/README.org)
+
+**ocicl registry names:** `buildnode`
+
 ---
 
 
@@ -40,6 +44,10 @@
 **Best For:** Strict XML parsing and validation.
 
 **Note:** Use Plump for lenient HTML parsing.
+
+**ocicl recipes:** [cxml](https://github.com/ocicl/cxml/blob/master/README.org)
+
+**ocicl registry names:** `cxml`
 
 ---
 
@@ -92,6 +100,10 @@
 
 **Next Steps:** Continuing documentation in this session...
 
+**ocicl recipes:** [xmls](https://github.com/ocicl/xmls/blob/master/README.org)
+
+**ocicl registry names:** `xmls`
+
 ---
 
 
@@ -114,6 +126,10 @@
 
 **Note:** Good choice for straightforward XML processing needs.
 
+**ocicl recipes:** [s-xml](https://github.com/ocicl/s-xml/blob/master/README.org)
+
+**ocicl registry names:** `s-xml`
+
 ---
 
 
@@ -131,6 +147,10 @@
 **Best For:** XML processing, configuration files, data interchange formats.
 
 **Note:** MIT License by Goheeca.
+
+**ocicl recipes:** [cl-fxml](https://github.com/ocicl/cl-fxml/blob/master/README.org)
+
+**ocicl registry names:** `cl-fxml`
 
 ---
 
@@ -152,6 +172,10 @@
 
 **Note:** Original by Roger Peppe. Functions in xspam package. Alternative to memory-intensive DOM parsing.
 
+**ocicl recipes:** [cl-xmlspam](https://github.com/ocicl/cl-xmlspam/blob/master/README.org)
+
+**ocicl registry names:** `cl-xmlspam`
+
 ---
 
 
@@ -171,6 +195,10 @@
 **Best For:** XML processing, document transformation, XML parsing, web scraping.
 
 **Note:** S-expression approach to XML more natural for Lisp. Preserves all whitespace.
+
+**ocicl recipes:** [cl-sxml](https://github.com/ocicl/cl-sxml/blob/master/README.org)
+
+**ocicl registry names:** `cl-sxml`
 
 ---
 
@@ -192,6 +220,10 @@
 
 **Note:** Licensed under LLGPL. Modernized fork of CXML.
 
+**ocicl recipes:** [FXML](https://github.com/ocicl/FXML/blob/master/README.org)
+
+**ocicl registry names:** `fxml`
+
 ---
 
 
@@ -211,6 +243,10 @@
 **Best For:** XML validation using RELAX NG schema language.
 
 **Note:** No explicit license in .asd file. Depends on CXML.
+
+**ocicl recipes:** [cxml-rng](https://github.com/ocicl/cxml-rng/blob/master/README.org)
+
+**ocicl registry names:** `cxml-rng`
 
 ---
 
@@ -232,6 +268,10 @@
 
 **Note:** No explicit license in .asd file.
 
+**ocicl recipes:** [cxml-stp](https://github.com/ocicl/cxml-stp/blob/master/README.org)
+
+**ocicl registry names:** `cxml-stp`
+
 ---
 
 
@@ -250,6 +290,10 @@
 - **Public Domain**: 0-clause MIT license
 
 **Best For:** Applications generating XML documents, RSS feeds, or configuration files.
+
+**ocicl recipes:** [xml-emitter](https://github.com/ocicl/xml-emitter/blob/master/README.org)
+
+**ocicl registry names:** `xml-emitter`
 
 ---
 
@@ -271,6 +315,10 @@
 
 **Best For:** Applications requiring sophisticated XML manipulation with XPath queries and convenient location-based access.
 
+**ocicl recipes:** [xml.location](https://github.com/ocicl/xml.location/blob/master/README.org)
+
+**ocicl registry names:** `xml.location`
+
 ---
 
 
@@ -289,6 +337,10 @@
 - **2-Clause BSD License**: Permissive licensing
 
 **Best For:** XML processing, XSLT implementations, or any application requiring XPath query capabilities.
+
+**ocicl recipes:** [plexippus-xpath](https://github.com/ocicl/plexippus-xpath/blob/master/README.org), [xpath](https://github.com/ocicl/xpath/blob/master/README.org)
+
+**ocicl registry names:** `xpath`
 
 ---
 
@@ -309,6 +361,8 @@
 
 **Best For:** Applications requiring XSLT transformations, XML pipelines, or document conversion systems.
 
+**ocicl recipes:** [xuriella](https://github.com/ocicl/xuriella/blob/master/README.org)
+
+**ocicl registry names:** `xuriella`
+
 ---
-
-

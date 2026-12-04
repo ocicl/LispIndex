@@ -1,6 +1,6 @@
 # Data-Structures: Lists
 
-5 libraries
+7 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** Some functions shadow CL standard (and, or, break, find, last, map). Use selective import.
 
+**ocicl recipes:** [listopia](https://github.com/ocicl/listopia/blob/master/README.org)
+
+**ocicl registry names:** `listopia`
+
 ---
 
 
@@ -41,6 +45,10 @@
 **Best For:** Data structures, linked lists, sequence operations, algorithms.
 
 **Note:** 3-Clause BSD License. By Krzysztof Drewniak. User-extensible sequences support.
+
+**ocicl recipes:** [dlist](https://github.com/ocicl/dlist/blob/master/README.org)
+
+**ocicl registry names:** `dlist`
 
 ---
 
@@ -61,6 +69,10 @@
 
 **Note:** MIT License. By Michael Fiano. Clean doubly-linked list implementation.
 
+**ocicl recipes:** [doubly-linked-list](https://github.com/ocicl/doubly-linked-list/blob/master/README.org)
+
+**ocicl registry names:** `doubly-linked-list`
+
 ---
 
 
@@ -77,6 +89,10 @@
 - **Utilities**: Built on Alexandria
 
 **Best For:** Applications needing property lists that can store multiple values per key instead of single values.
+
+**ocicl recipes:** [multival-plist](https://github.com/ocicl/multival-plist/blob/master/README.org)
+
+**ocicl registry names:** `multival-plist`
 
 ---
 
@@ -96,6 +112,38 @@
 
 **Best For:** Applications working with tree-structured lists needing simple utility functions for traversal and manipulation.
 
+**ocicl recipes:** [trestrul](https://github.com/ocicl/trestrul/blob/master/README.org)
+
+**ocicl registry names:** `trestrul`
+
 ---
 
 
+## srfi-1
+
+**System Name:** `srfi-1`
+
+**Purpose:** SRFI-1: List Library.
+
+**Upstream:** [Project source](https://github.com/g000001/srfi-1)
+
+**ocicl recipes:** [srfi-1](https://github.com/ocicl/srfi-1/blob/master/README.org)
+
+**ocicl registry names:** `srfi-1`
+
+---
+
+
+## ucons
+
+**System Name:** `ucons`
+
+**Purpose:** Unique cons cells for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/marcoheisig/ucons)
+
+**ocicl recipes:** [ucons](https://github.com/ocicl/ucons/blob/master/README.org)
+
+**ocicl registry names:** `ucons`
+
+---

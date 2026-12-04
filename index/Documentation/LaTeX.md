@@ -1,6 +1,6 @@
 # Documentation: LaTeX
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,23 @@
 
 **Note:** ABANDONED - no longer maintained. Uses dcolumn LaTeX package.
 
+**ocicl recipes:** [latex-table](https://github.com/ocicl/latex-table/blob/master/README.org)
+
+**ocicl registry names:** `latex-table`
+
 ---
 
 
+## texp
+
+**System Name:** `texp`
+
+**Purpose:** TEXP is a domain specific language for producing TeX documents with Common Lisp.
+
+**Upstream:** [Project source](https://github.com/eugeneia/texp)
+
+**ocicl recipes:** [texp](https://github.com/ocicl/texp/blob/master/README.org)
+
+**ocicl registry names:** `texp`
+
+---

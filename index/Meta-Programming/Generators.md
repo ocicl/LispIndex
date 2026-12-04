@@ -19,6 +19,8 @@
 
 **Note:** MIT License by Muromi Ukari.
 
+**ocicl recipes:** [cl-generator](https://github.com/ocicl/cl-generator/blob/master/README.org)
+
+**ocicl registry names:** `cl-generator`
+
 ---
-
-

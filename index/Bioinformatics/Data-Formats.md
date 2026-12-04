@@ -1,6 +1,6 @@
 # Bioinformatics: Data-Formats
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,19 @@
 
 **Note:** Faster than scripting bindings for some operations. Includes LIFT tests.
 
+**ocicl recipes:** [cl-sam](https://github.com/ocicl/cl-sam/blob/master/README.org)
+
 ---
 
 
+## cl-gene-searcher
+
+**System Name:** `cl-gene-searcher`
+
+**Purpose:** Common lisp libraries to search for genes of interest in HG18 or HG19.
+
+**Upstream:** [Project source](https://github.com/TheDarkTrumpet/cl-gene-searcher)
+
+**ocicl recipes:** [cl-gene-searcher](https://github.com/ocicl/cl-gene-searcher/blob/master/README.org)
+
+---

@@ -20,6 +20,8 @@
 
 **Note:** Licensed under GPLv3+. Author: Bruno Cichon. Uses iterate.
 
+**ocicl recipes:** [l-system](https://github.com/ocicl/l-system/blob/master/README.org)
+
+**ocicl registry names:** `l-system`
+
 ---
-
-

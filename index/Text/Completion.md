@@ -21,6 +21,8 @@
 
 **Note:** By Robert Smith.
 
+**ocicl recipes:** [cl-string-complete](https://github.com/ocicl/cl-string-complete/blob/master/README.org)
+
+**ocicl registry names:** `cl-string-complete`
+
 ---
-
-

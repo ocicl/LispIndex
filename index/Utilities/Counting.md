@@ -19,6 +19,8 @@
 
 **Best For:** Jewish religious observance of counting the Omer, or applications requiring Hebrew calendar functionality.
 
+**ocicl recipes:** [omer-count](https://github.com/ocicl/omer-count/blob/master/README.org)
+
+**ocicl registry names:** `eclecticse.omer`
+
 ---
-
-

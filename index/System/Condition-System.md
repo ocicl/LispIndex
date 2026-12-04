@@ -1,6 +1,6 @@
 # System: Condition-System
 
-4 libraries
+10 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **Debugger Integration**: Restarts appear in the debugger automatically
 
 **Best For:** Functions that interact with unreliable resources and need automatic retry logic.
+
+**ocicl recipes:** [auto-restart](https://github.com/ocicl/auto-restart/blob/master/README.org)
+
+**ocicl registry names:** `auto-restart`
 
 ---
 
@@ -39,6 +43,10 @@
 
 **Note:** LLGPLv3 by Jan Moringen. Similar philosophy to alexandria:required-argument but more comprehensive.
 
+**ocicl recipes:** [more-conditions](https://github.com/ocicl/more-conditions/blob/master/README.org)
+
+**ocicl registry names:** `more-conditions`
+
 ---
 
 
@@ -59,6 +67,10 @@
 
 **Best For:** Library authors who want to provide debug-friendly code in development that compiles away in production, or applications with performance-critical sections.
 
+**ocicl recipes:** [policy-cond](https://github.com/ocicl/policy-cond/blob/master/README.org)
+
+**ocicl registry names:** `policy-cond`
+
 ---
 
 
@@ -78,6 +90,98 @@
 
 **Best For:** Standalone binaries, command-line tools, or long-running processes needing graceful Ctrl+C handling.
 
+**ocicl recipes:** [with-user-abort](https://github.com/ocicl/with-user-abort/blob/master/README.org)
+
+**ocicl registry names:** `with-user-abort`
+
 ---
 
 
+## portable-condition-system
+
+**System Name:** `portable-condition-system`
+
+**Purpose:** A portable Common Lisp condition system.
+
+**Upstream:** [Project source](https://github.com/phoe/portable-condition-system)
+
+**ocicl recipes:** [portable-condition-system](https://github.com/ocicl/portable-condition-system/blob/master/README.org)
+
+**ocicl registry names:** `portable-condition-system`
+
+---
+
+
+## recursive-restart
+
+**System Name:** `recursive-restart`
+
+**Purpose:** Utilities for recursive use of Common Lisp restarts.
+
+**Upstream:** [Project source](https://github.com/heegaiximephoomeeghahyaiseekh/recursive-restart)
+
+**ocicl recipes:** [recursive-restart](https://github.com/ocicl/recursive-restart/blob/master/README.org)
+
+**ocicl registry names:** `recursive-restart`
+
+---
+
+
+## resignal-bind
+
+**System Name:** `resignal-bind`
+
+**Purpose:** Tiny signal capturing facility for common lisp.
+
+**Upstream:** [Project source](https://github.com/hyotang666/resignal-bind)
+
+**ocicl recipes:** [resignal-bind](https://github.com/ocicl/resignal-bind/blob/master/README.org)
+
+**ocicl registry names:** `resignal-bind`
+
+---
+
+
+## srfi-23
+
+**System Name:** `srfi-23`
+
+**Purpose:** SRFI 23: Error reporting mechanism.
+
+**Upstream:** [Project source](https://github.com/g000001/srfi-23)
+
+**ocicl recipes:** [srfi-23](https://github.com/ocicl/srfi-23/blob/master/README.org)
+
+**ocicl registry names:** `srfi-23`
+
+---
+
+
+## statusor
+
+**System Name:** `statusor`
+
+**Purpose:** A library for graceful handling of errors in common lisp inspired by absl::StatusOr<T>.
+
+**Upstream:** [Project source](https://github.com/erjoalgo/statusor)
+
+**ocicl recipes:** [statusor](https://github.com/ocicl/statusor/blob/master/README.org)
+
+**ocicl registry names:** `statusor`
+
+---
+
+
+## tclcs-code
+
+**System Name:** `tclcs-code`
+
+**Purpose:** Companion code for the book "The Common Lisp Condition System".
+
+**Upstream:** [Project source](https://github.com/phoe/tclcs-code)
+
+**ocicl recipes:** [tclcs-code](https://github.com/ocicl/tclcs-code/blob/master/README.org)
+
+**ocicl registry names:** `tclcs-code`
+
+---

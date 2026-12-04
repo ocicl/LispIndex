@@ -20,6 +20,8 @@
 
 **Note:** GPL-3.0 license.
 
+**ocicl recipes:** [math](https://github.com/ocicl/math/blob/master/README.org)
+
+**ocicl registry names:** `math`
+
 ---
-
-

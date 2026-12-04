@@ -1,6 +1,6 @@
 # Parsing: DOM
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,23 @@
 
 **Note:** Repository moved to Codeberg.
 
+**ocicl recipes:** [lquery](https://github.com/ocicl/lquery/blob/master/README.org)
+
+**ocicl registry names:** `lquery`
+
 ---
 
 
+## pludeck
+
+**System Name:** `pludeck`
+
+**Purpose:** Practically Lenient and Unimpressive DOM Element Construction Kit.
+
+**Upstream:** [Project source](https://github.com/jorams/pludeck)
+
+**ocicl recipes:** [pludeck](https://github.com/ocicl/pludeck/blob/master/README.org)
+
+**ocicl registry names:** `pludeck`
+
+---

@@ -18,6 +18,8 @@
 
 **Best For:** Logic programming, pattern matching, and symbolic computation.
 
+**ocicl recipes:** [cl-unification](https://github.com/ocicl/cl-unification/blob/master/README.org)
+
+**ocicl registry names:** `cl-unification`
+
 ---
-
-

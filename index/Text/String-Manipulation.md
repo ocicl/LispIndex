@@ -1,6 +1,6 @@
 # Text: String-Manipulation
 
-6 libraries
+12 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **Variable Expansion**: Expand variables with `${var}` syntax
 
 **Best For:** String processing and template generation with embedded expressions.
+
+**ocicl recipes:** [cl-interpol](https://github.com/ocicl/cl-interpol/blob/master/README.org)
+
+**ocicl registry names:** `cl-interpol`
 
 ---
 
@@ -60,6 +64,10 @@
 
 **Note:** Licensed under MIT. Author: Diego A. Mundo.
 
+**ocicl recipes:** [f-string](https://github.com/ocicl/f-string/blob/master/README.org)
+
+**ocicl registry names:** `com.dieggsy.f-string`
+
 ---
 
 
@@ -99,6 +107,10 @@
 
 **Note:** BSD 3-clause license. Inspired by Java's StringBuilder. Can be more efficient than WITH-OUTPUT-TO-STRING for large concatenations.
 
+**ocicl recipes:** [big-string](https://github.com/ocicl/big-string/blob/master/README.org)
+
+**ocicl registry names:** `big-string`
+
 ---
 
 
@@ -121,6 +133,98 @@
 
 **Note:** GNU GPL v3. Multiple subsystems for core, parsing, database, printing, and transliteration features.
 
+**ocicl recipes:** [mnas-string](https://github.com/ocicl/mnas-string/blob/master/README.org)
+
+**ocicl registry names:** `mnas-string`
+
 ---
 
 
+## cl-portmanteau
+
+**System Name:** `portmanteau`
+
+**Purpose:** Common Lisp portmanteau library.
+
+**Upstream:** [Project source](https://github.com/traut/cl-portmanteau)
+
+**ocicl recipes:** [cl-portmanteau](https://github.com/ocicl/cl-portmanteau/blob/master/README.org)
+
+**ocicl registry names:** `portmanteau`
+
+---
+
+
+## cl-text-splitter
+
+**System Name:** `text-splitter`
+
+**Purpose:** A Common Lisp text splitting library.
+
+**Upstream:** [Project source](https://github.com/atgreen/cl-text-splitter)
+
+**ocicl recipes:** [cl-text-splitter](https://github.com/ocicl/cl-text-splitter/blob/master/README.org)
+
+**ocicl registry names:** `text-splitter`
+
+---
+
+
+## petit.string-utils
+
+**System Name:** `petit.string-utils`
+
+**Purpose:** A toolbox Common Lisp about string modification.
+
+**Upstream:** [Project source](https://github.com/ichimal/petit.string-utils)
+
+**ocicl recipes:** [petit.string-utils](https://github.com/ocicl/petit.string-utils/blob/master/README.org)
+
+**ocicl registry names:** `petit.string-utils`
+
+---
+
+
+## quaviver
+
+**System Name:** `quaviver`
+
+**Purpose:** A portable and extensible floating point base conversion and string library.
+
+**Upstream:** [Project source](https://github.com/s-expressionists/Quaviver)
+
+**ocicl recipes:** [quaviver](https://github.com/ocicl/quaviver/blob/master/README.org)
+
+**ocicl registry names:** `quaviver`
+
+---
+
+
+## rexxparse
+
+**System Name:** `rexxparse`
+
+**Purpose:** A string parsing tool inspired by the REXX PARSE construct.
+
+**Upstream:** [Project source](https://github.com/dtenny/rexxparse)
+
+**ocicl recipes:** [rexxparse](https://github.com/ocicl/rexxparse/blob/master/README.org)
+
+**ocicl registry names:** `rexxparse`
+
+---
+
+
+## trivial-left-pad
+
+**System Name:** `trivial-left-pad`
+
+**Purpose:** Left-pads strings to a specified width.
+
+**Upstream:** [Project source](https://gitlab.com/mbabich/trivial-left-pad)
+
+**ocicl recipes:** [trivial-left-pad](https://github.com/ocicl/trivial-left-pad/blob/master/README.org)
+
+**ocicl registry names:** `trivial-left-pad`
+
+---

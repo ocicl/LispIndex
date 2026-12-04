@@ -22,6 +22,8 @@
 
 **Note:** Created by Fernando Borretti.
 
+**ocicl recipes:** [git-file-history](https://github.com/ocicl/git-file-history/blob/master/README.org)
+
+**ocicl registry names:** `git-file-history`
+
 ---
-
-

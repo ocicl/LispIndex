@@ -59,6 +59,8 @@
 
 **Note:** Tested on SBCL, occasionally ECL. Comprehensive tutorials available. MIT license.
 
+**ocicl recipes:** [http2](https://github.com/ocicl/http2/blob/master/README.org)
+
+**ocicl registry names:** `http2`
+
 ---
-
-

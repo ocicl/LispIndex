@@ -21,6 +21,8 @@
 
 **Best For:** Loading image/audio/data files into arrays for machine learning.
 
+**ocicl recipes:** [dataloader](https://github.com/ocicl/dataloader/blob/master/README.org)
+
+**ocicl registry names:** `dataloader`
+
 ---
-
-

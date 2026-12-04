@@ -1,6 +1,6 @@
 # Meta-Programming: CLOS
 
-31 libraries
+35 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** Currently supports SBCL and CCL.
 
+**ocicl recipes:** [adhoc](https://github.com/ocicl/adhoc/blob/master/README.org)
+
+**ocicl registry names:** `adhoc`
+
 ---
 
 
@@ -38,6 +42,10 @@
 - **Methods**: All exports are methods, easily extendable
 
 **Best For:** Portable CLOS instance manipulation across implementations.
+
+**ocicl recipes:** [cl-mop](https://github.com/ocicl/cl-mop/blob/master/README.org)
+
+**ocicl registry names:** `cl-mop`
 
 ---
 
@@ -60,6 +68,10 @@
 
 **Note:** Original COP language extension, well-documented in research papers.
 
+**ocicl recipes:** [contextl](https://github.com/ocicl/contextl/blob/master/README.org)
+
+**ocicl registry names:** `contextl`
+
 ---
 
 
@@ -75,6 +87,10 @@
 **Best For:** Dynamic class manipulation.
 
 **Note:** Unmaintained code.
+
+**ocicl recipes:** [dynamic-classes](https://github.com/ocicl/dynamic-classes/blob/master/README.org)
+
+**ocicl registry names:** `dynamic-classes`
 
 ---
 
@@ -92,6 +108,10 @@
 - **Simple API**: `mix`, `ensure-mix`, `delete-from-mix`
 
 **Best For:** Dynamic object composition without pre-defining all combinations.
+
+**ocicl recipes:** [dynamic-mixins](https://github.com/ocicl/dynamic-mixins/blob/master/README.org)
+
+**ocicl registry names:** `dynamic-mixins`
 
 ---
 
@@ -114,6 +134,12 @@
 
 **Note:** Useful for library authors who want Java/C++-like constraints.
 
+**ocicl recipes:** [cl-abstract-classes](https://github.com/ocicl/cl-abstract-classes/blob/master/README.org)
+
+**Additional ASDF systems:** `abstract-classes`, `singleton-classes`
+
+**ocicl registry names:** `abstract-classes`, `singleton-classes`
+
 ---
 
 
@@ -134,6 +160,10 @@
 **Best For:** MOP utilities, object printing, slot introspection.
 
 **Note:** Handy MOP-based utilities for everyday use.
+
+**ocicl recipes:** [fare-mop](https://github.com/ocicl/fare-mop/blob/main/README.org)
+
+**ocicl registry names:** `fare-mop`
 
 ---
 
@@ -156,8 +186,11 @@
 
 **Note:** Enables generic function optimization without losing flexibility.
 
----
+**ocicl recipes:** [fast-generic-functions](https://github.com/ocicl/fast-generic-functions/blob/master/README.org)
 
+**ocicl registry names:** `fast-generic-functions`
+
+---
 
 
 ## filtered-functions
@@ -176,6 +209,10 @@
 **Best For:** Advanced method dispatch, predicate-based selection, CLOS extension.
 
 **Note:** See "Filtered Dispatch" paper at p-cos.net for details.
+
+**ocicl recipes:** [filtered-functions](https://github.com/ocicl/filtered-functions/blob/master/README.org)
+
+**ocicl registry names:** `filtered-functions`
 
 ---
 
@@ -198,6 +235,10 @@
 **Best For:** AI systems, alternative OOP, metaprogramming research.
 
 **Note:** Alternative to CLOS/MOP with different semantic foundations.
+
+**ocicl recipes:** [fmcs](https://github.com/ocicl/fmcs/blob/master/README.org)
+
+**ocicl registry names:** `fmcs`
 
 ---
 
@@ -238,6 +279,10 @@
 
 **Note:** Standard license. Reimplementation of tfeb-lisp-hax subset for build compatibility.
 
+**ocicl recipes:** [clos-encounters](https://github.com/ocicl/clos-encounters/blob/master/README.org)
+
+**ocicl registry names:** `clos-encounters`
+
 ---
 
 
@@ -257,6 +302,10 @@
 
 **Note:** MIT licensed. Requires closer-mop.
 
+**ocicl recipes:** [context-lite](https://github.com/ocicl/context-lite/blob/master/README.org)
+
+**ocicl registry names:** `context-lite`
+
 ---
 
 
@@ -274,6 +323,10 @@
 - **Known Dispatchers**: Pre-defined dispatch strategies
 
 **Best For:** Plugin systems, extensible applications, event handling.
+
+**ocicl recipes:** [method-hooks](https://github.com/ocicl/method-hooks/blob/master/README.org)
+
+**ocicl registry names:** `method-hooks`
 
 ---
 
@@ -294,6 +347,10 @@
 
 **Note:** Licensed under FreeBSD. Author: Robert Strandh.
 
+**ocicl recipes:** [Stealth-mixin](https://github.com/ocicl/Stealth-mixin/blob/master/README.org)
+
+**ocicl registry names:** `stealth-mixin`
+
 ---
 
 
@@ -312,6 +369,12 @@
 **Best For:** Class-heavy applications, reducing CLOS boilerplate, cleaner code.
 
 **Note:** Part of the hu.dwim library collection.
+
+**ocicl recipes:** [hu.dwim.defclass-star](https://github.com/ocicl/hu.dwim.defclass-star/blob/master/README.org)
+
+**Additional ASDF systems:** `hu.dwim.defclass-star+contextl`, `hu.dwim.defclass-star+hu.dwim.def+contextl`, `hu.dwim.defclass-star+hu.dwim.def`, `hu.dwim.defclass-star+swank`
+
+**ocicl registry names:** `hu.dwim.defclass-star`, `hu.dwim.defclass-star_plus_contextl`, `hu.dwim.defclass-star_plus_hu.dwim.def`, `hu.dwim.defclass-star_plus_hu.dwim.def_plus_contextl`, `hu.dwim.defclass-star_plus_swank`
 
 ---
 
@@ -333,6 +396,10 @@
 
 **Note:** Licensed under LLGPL. Author: Peter von Etter.
 
+**ocicl recipes:** [incongruent-methods](https://github.com/ocicl/incongruent-methods/blob/master/README.org)
+
+**ocicl registry names:** `incongruent-methods`
+
 ---
 
 
@@ -352,6 +419,10 @@
 **Best For:** Performance-critical code, type-specialized algorithms, zero-cost abstraction.
 
 **Note:** Licensed under LLGPL. Author: Masataro Asai. MOP-based compile-time dispatch.
+
+**ocicl recipes:** [inlined-generic-function](https://github.com/ocicl/inlined-generic-function/blob/master/README.org)
+
+**ocicl registry names:** `inlined-generic-function`
 
 ---
 
@@ -373,6 +444,10 @@
 
 **Note:** Licensed under MIT. Author: plkrueger. Depends on bordeaux-threads.
 
+**ocicl recipes:** [instance-tracking](https://github.com/ocicl/instance-tracking/blob/master/README.org)
+
+**ocicl registry names:** `instance-tracking`
+
 ---
 
 
@@ -392,6 +467,10 @@
 **Best For:** Large systems, API contracts, abstract base classes, design by contract.
 
 **Note:** Licensed under BSD 3-clause. Author: Robert Smith.
+
+**ocicl recipes:** [interface](https://github.com/ocicl/interface/blob/master/README.org)
+
+**ocicl registry names:** `interface`
 
 ---
 
@@ -429,6 +508,10 @@
 
 **Best For:** Projects using the Metaobject Protocol that need utility functions for common MOP operations.
 
+**ocicl recipes:** [mop-utils](https://github.com/ocicl/mop-utils/blob/master/README.org)
+
+**ocicl registry names:** `mop-utils`
+
 ---
 
 
@@ -447,6 +530,10 @@
 - **Public Domain**: Unrestricted license
 
 **Best For:** Projects wanting more concise and convenient class definitions than standard DEFCLASS.
+
+**ocicl recipes:** [nclasses](https://github.com/ocicl/nclasses/blob/master/README.org)
+
+**ocicl registry names:** `nclasses`
 
 ---
 
@@ -468,6 +555,10 @@
 
 **Best For:** Projects needing sophisticated class naming schemes, multi-dimensional type systems, or advanced CLOS metaprogramming.
 
+**ocicl recipes:** [list-named-class](https://github.com/ocicl/list-named-class/blob/master/README.org)
+
+**ocicl registry names:** `list-named-class`
+
 ---
 
 
@@ -485,6 +576,10 @@
 - **Inheritance Control**: Control metaclass inheritance
 
 **Best For:** Complex class hierarchies, MOP programming, or frameworks requiring automatic metaclass propagation.
+
+**ocicl recipes:** [metap](https://github.com/ocicl/metap/blob/master/README.org)
+
+**ocicl registry names:** `metap`
 
 ---
 
@@ -504,6 +599,10 @@
 - **Reusable Patterns**: Common method combination patterns
 
 **Best For:** Advanced CLOS programming, framework development, or projects requiring custom method combination semantics.
+
+**ocicl recipes:** [method-combination-utilities](https://github.com/ocicl/method-combination-utilities/blob/master/README.org)
+
+**ocicl registry names:** `method-combination-utilities`
 
 ---
 
@@ -526,6 +625,10 @@
 
 **Best For:** Performance-critical code requiring dispatch on types rather than classes, numeric computing, or generic programming patterns.
 
+**ocicl recipes:** [polymorphic-functions](https://github.com/ocicl/polymorphic-functions/blob/master/README.org)
+
+**ocicl registry names:** `polymorphic-functions`
+
 ---
 
 
@@ -544,6 +647,10 @@
 - **MIT License**: Permissive licensing
 
 **Best For:** Performance-critical CLOS code where you can trade some dynamism for execution speed through sealing.
+
+**ocicl recipes:** [sealable-metaobjects](https://github.com/ocicl/sealable-metaobjects/blob/master/README.org)
+
+**ocicl registry names:** `sealable-metaobjects`
 
 ---
 
@@ -565,6 +672,10 @@
 
 **Best For:** Projects that prefer prototype-based programming or want to explore alternative object-oriented paradigms in Common Lisp.
 
+**ocicl recipes:** [sheeple](https://github.com/ocicl/sheeple/blob/master/README.org)
+
+**ocicl registry names:** `sheeple`
+
 ---
 
 
@@ -585,6 +696,10 @@
 
 **Best For:** Performance-critical code that benefits from type-specific compilation without manual code duplication.
 
+**ocicl recipes:** [specialized-function](https://github.com/ocicl/specialized-function/blob/master/README.org)
+
+**ocicl registry names:** `specialized-function`
+
 ---
 
 
@@ -604,6 +719,68 @@
 
 **Best For:** Applications needing to work with XML as CLOS objects rather than tree structures.
 
+**ocicl recipes:** [xml-mop](https://github.com/ocicl/xml-mop/blob/master/README.org)
+
+**ocicl registry names:** `xml-mop`
+
 ---
 
 
+## serializable-object
+
+**System Name:** `serializable-object`
+
+**Purpose:** An abstract class for serializable CLOS objects.
+
+**Upstream:** [Project source](https://github.com/guicho271828/serializable-object)
+
+**ocicl recipes:** [serializable-object](https://github.com/ocicl/serializable-object/blob/master/README.org)
+
+**ocicl registry names:** `serializable-object`
+
+---
+
+
+## structy-defclass
+
+**System Name:** `structy-defclass`
+
+**Purpose:** Make classes like structs.
+
+**Upstream:** [Project source](https://github.com/cbaggers/structy-defclass)
+
+**ocicl recipes:** [structy-defclass](https://github.com/ocicl/structy-defclass/blob/master/README.org)
+
+**ocicl registry names:** `structy-defclass`
+
+---
+
+
+## water
+
+**System Name:** `water`
+
+**Purpose:** An ES6-compatible class definition for ParenScript.
+
+**Upstream:** [Project source](https://github.com/handicraftsman/water)
+
+**ocicl recipes:** [water](https://github.com/ocicl/water/blob/master/README.org)
+
+**ocicl registry names:** `water`
+
+---
+
+
+## webapi
+
+**System Name:** `webapi`
+
+**Purpose:** CLOS-based wrapper builder for Web APIs.
+
+**Upstream:** [Project source](https://github.com/fukamachi/webapi)
+
+**ocicl recipes:** [webapi](https://github.com/ocicl/webapi/blob/master/README.org)
+
+**ocicl registry names:** `webapi`
+
+---

@@ -20,6 +20,8 @@
 
 **Note:** Licensed under GPLv3+.
 
+**ocicl recipes:** [cl-m4](https://github.com/ocicl/cl-m4/blob/master/README.org)
+
+**ocicl registry names:** `cl-m4`
+
 ---
-
-

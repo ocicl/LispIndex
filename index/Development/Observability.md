@@ -22,6 +22,8 @@
 
 **Note:** MIT License. Tested with Uptrace, requires HTTP client and JSON encoder.
 
+**ocicl recipes:** [cl-opentelemetry](https://github.com/ocicl/cl-opentelemetry/blob/master/README.org)
+
+**ocicl registry names:** `cl-opentelemetry`
+
 ---
-
-

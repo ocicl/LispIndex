@@ -1,6 +1,6 @@
 # Concurrency: Actors
 
-5 libraries
+6 libraries
 
 ---
 
@@ -40,6 +40,12 @@
 
 **Note:** Version 3.4.2, Erlang-inspired actor framework.
 
+**ocicl recipes:** [cl-gserver](https://github.com/ocicl/cl-gserver/blob/main/README.org)
+
+**Additional ASDF systems:** `sento`
+
+**ocicl registry names:** `sento`
+
 ---
 
 
@@ -61,6 +67,10 @@
 
 **Note:** MIT License. Port of Chicken Scheme myriam egg.
 
+**ocicl recipes:** [cl-myriam](https://github.com/ocicl/cl-myriam/blob/master/README.org)
+
+**ocicl registry names:** `cl-myriam`
+
 ---
 
 
@@ -81,6 +91,10 @@
 
 **Note:** Based on actor model. Manual at cs.rpi.edu/~govinn/actors.pdf. Examples include ticker, factorial, print actors.
 
+**ocicl recipes:** [Common-Lisp-Actors](https://github.com/ocicl/Common-Lisp-Actors/blob/master/README.org)
+
+**ocicl registry names:** `cl-actors`
+
 ---
 
 
@@ -100,6 +114,21 @@
 
 **Best For:** Concurrent applications that benefit from the actor model's message-passing approach to concurrency.
 
+**ocicl recipes:** [simple-actors](https://github.com/ocicl/simple-actors/blob/master/README.org)
+
+**ocicl registry names:** `simple-actors`
+
 ---
 
 
+## aether
+
+**System Name:** `aether`
+
+**Purpose:** A framework for emulating an actor-based distributed system on a family of emulated devices.
+
+**Upstream:** [Project source](https://github.com/dtqec/aether)
+
+**ocicl recipes:** [aether](https://github.com/ocicl/aether/blob/master/README.org)
+
+---

@@ -21,6 +21,8 @@
 
 **Note:** MIT License. Makes it easy for users to share error reports via Gist links.
 
+**ocicl recipes:** [cl-tasukete](https://github.com/ocicl/cl-tasukete/blob/master/README.org)
+
+**ocicl registry names:** `cl-tasukete`
+
 ---
-
-

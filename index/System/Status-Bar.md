@@ -21,6 +21,8 @@
 
 **Note:** zlib License. Repository migrated to Codeberg. Includes executable entry point.
 
+**ocicl recipes:** [cari3s](https://github.com/ocicl/cari3s/blob/master/README.org)
+
+**ocicl registry names:** `cari3s`
+
 ---
-
-

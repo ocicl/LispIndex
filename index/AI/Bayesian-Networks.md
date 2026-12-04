@@ -22,6 +22,8 @@
 
 **Note:** LLGPL license. Compilation to C/Java/pure Lisp possible. Depends on S-XML, trivial-shell, and CFFI (optional). Slower compilation but much faster execution than alternatives.
 
+**ocicl recipes:** [cl-bayesnet](https://github.com/ocicl/cl-bayesnet/blob/master/README.org)
+
+**ocicl registry names:** `cl-bayesnet`
+
 ---
-
-

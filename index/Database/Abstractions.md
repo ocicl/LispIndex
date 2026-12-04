@@ -24,6 +24,8 @@
 
 **Note:** More feature-complete than cl-dbi but heavier; predates cl-dbi.
 
+**ocicl recipes:** [clsql](https://github.com/ocicl/clsql/blob/master/README.org)
+
+**ocicl registry names:** `clsql`
+
 ---
-
-

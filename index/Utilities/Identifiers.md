@@ -20,6 +20,10 @@
 
 **Note:** LLGPL licensed.
 
+**ocicl recipes:** [uuid](https://github.com/ocicl/uuid/blob/master/README.org)
+
+**ocicl registry names:** `uuid`
+
 ---
 
 
@@ -39,6 +43,10 @@
 
 **Note:** Compatible with Segment's KSUID specification.
 
+**ocicl recipes:** [cl-ksuid](https://github.com/ocicl/cl-ksuid/blob/master/README.org)
+
+**ocicl registry names:** `cl-ksuid`
+
 ---
 
 
@@ -57,6 +65,10 @@
 **Best For:** Generating and managing UUIDs in applications.
 
 **Note:** Licensed under MIT. Author: Dirk Esser.
+
+**ocicl recipes:** [DartsCLUUID](https://github.com/ocicl/DartsCLUUID/blob/master/README.org)
+
+**ocicl registry names:** `darts.lib.uuid`
 
 ---
 
@@ -79,6 +91,10 @@
 
 **Note:** Licensed under MIT. Author: Michael Fiano.
 
+**ocicl recipes:** [identifier-pool](https://github.com/ocicl/identifier-pool/blob/master/README.org)
+
+**ocicl registry names:** `identifier-pool`
+
 ---
 
 
@@ -97,6 +113,8 @@
 
 **Best For:** Australian government or health sector applications that need to generate SLK-581 codes for statistical linkage.
 
+**ocicl recipes:** [slk-581](https://github.com/ocicl/slk-581/blob/master/README.org)
+
+**ocicl registry names:** `eclecticse.slk-581`
+
 ---
-
-

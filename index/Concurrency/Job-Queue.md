@@ -1,6 +1,6 @@
 # Concurrency: Job-Queue
 
-2 libraries
+5 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** MIT License. Focus on simplicity over advanced features.
 
+**ocicl recipes:** [cl-simple-concurrent-jobs](https://github.com/ocicl/cl-simple-concurrent-jobs/blob/master/README.org)
+
+**ocicl registry names:** `cl-simple-concurrent-jobs`
+
 ---
 
 
@@ -41,6 +45,51 @@
 
 **Note:** Licensed under BSD 3-Clause. Author: Eitaro Fukamachi. Version 0.1.1.
 
+**ocicl recipes:** [legion](https://github.com/ocicl/legion/blob/master/README.org)
+
+**ocicl registry names:** `legion`
+
 ---
 
 
+## cl-work-queue
+
+**System Name:** `cl-work-queue`
+
+**Purpose:** Keyed, lane-limited background work queues for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/atgreen/cl-work-queue)
+
+**ocicl recipes:** [cl-work-queue](https://github.com/ocicl/cl-work-queue/blob/main/README.org)
+
+**ocicl registry names:** `cl-work-queue`
+
+---
+
+
+## cl-workflow
+
+**System Name:** `cl-workflow`
+
+**Purpose:** A Common Lisp durable workflow engine.
+
+**Upstream:** [Project source](https://github.com/atgreen/cl-workflow)
+
+**ocicl recipes:** [cl-workflow](https://github.com/ocicl/cl-workflow/blob/main/README.org)
+
+---
+
+
+## psychiq
+
+**System Name:** `psychiq`
+
+**Purpose:** Background job processing for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/fukamachi/psychiq)
+
+**ocicl recipes:** [psychiq](https://github.com/ocicl/psychiq/blob/master/README.org)
+
+**ocicl registry names:** `psychiq`
+
+---

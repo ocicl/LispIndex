@@ -24,6 +24,10 @@
 
 **Note:** Makes CL feel more modern and consistent.
 
+**ocicl recipes:** [generic-cl](https://github.com/ocicl/generic-cl/blob/master/README.org)
+
+**Additional ASDF systems:** `generic-cl.container`, `generic-cl.lazy-seq`, `generic-cl.map`, `generic-cl.util`, `generic-cl.comparison`, `generic-cl.sequence`, `generic-cl.math`, `generic-cl.iterator`, `generic-cl.set`, `generic-cl.collector`, `generic-cl.arithmetic`
+
+**ocicl registry names:** `generic-cl`, `generic-cl.arithmetic`, `generic-cl.collector`, `generic-cl.comparison`, `generic-cl.container`, `generic-cl.iterator`, `generic-cl.lazy-seq`, `generic-cl.map`, `generic-cl.math`, `generic-cl.sequence`, `generic-cl.set`, `generic-cl.util`
+
 ---
-
-

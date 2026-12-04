@@ -19,6 +19,10 @@
 
 **Note:** Repository moved to Codeberg.
 
+**ocicl recipes:** [clip](https://github.com/ocicl/clip/blob/master/README.org)
+
+**ocicl registry names:** `clip`
+
 ---
 
 
@@ -37,6 +41,8 @@
 
 **Note:** Uses CFFI on Windows.
 
+**ocicl recipes:** [trivial-clipboard](https://github.com/ocicl/trivial-clipboard/blob/master/README.org)
+
+**ocicl registry names:** `trivial-clipboard`
+
 ---
-
-

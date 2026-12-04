@@ -1,45 +1,8 @@
 # Networking: RPC
 
-9 libraries
+11 libraries
 
 ---
-
-## bitcoin-core-rpc
-
-**System Name:** `bitcoin-core-rpc`
-
-**Purpose:** Bitcoin Core RPC client for Common Lisp.
-
-**Why Use It:**
-- **Bitcoin Integration**: Direct RPC communication with Bitcoin Core
-- **Full RPC API**: Access to Bitcoin Core RPC methods
-- **Cryptocurrency**: Build Bitcoin-related applications
-- **Blockchain Access**: Query blockchain data and node status
-- **Transaction Management**: Create and broadcast transactions
-- **Wallet Operations**: Manage wallets via RPC
-
-**Best For:** Bitcoin applications, cryptocurrency trading bots, blockchain analysis tools.
-
----
-
-
-## cl-mcp-server
-
-**System Name:** `cl-mcp-server`
-
-**Purpose:** MCP server providing REPL access with 23 tools for coding agents.
-
-**Why Use It:**
-- **Model Context Protocol**: Implement MCP server for AI agents
-- **REPL Access**: Expose Common Lisp REPL to AI coding assistants
-- **23 Tools**: Comprehensive toolset for code manipulation and execution
-- **Agent Integration**: Enable AI agents to interact with Lisp environments
-- **Development Tools**: Support for modern AI-assisted development workflows
-
-**Best For:** AI-assisted development, integrating Common Lisp with AI coding agents, IDE extensions.
-
----
-
 
 ## cl-messagepack-rpc
 
@@ -57,6 +20,10 @@
 **Best For:** High-performance RPC applications using MessagePack serialization.
 
 **Note:** Requires libuv1-dev for cl-async.
+
+**ocicl recipes:** [cl-messagepack-rpc](https://github.com/ocicl/cl-messagepack-rpc/blob/master/README.org)
+
+**ocicl registry names:** `cl-messagepack-rpc`
 
 ---
 
@@ -80,6 +47,10 @@
 
 **Note:** MIT licensed. Created by Frank James. Production-ready with comprehensive features.
 
+**ocicl recipes:** [frpc](https://github.com/ocicl/frpc/blob/master/README.org)
+
+**ocicl registry names:** `frpc`
+
 ---
 
 
@@ -101,6 +72,12 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-mtgnet](https://github.com/ocicl/cl-mtgnet/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-mtgnet`
+
+**ocicl registry names:** `cl-mtgnet`
+
 ---
 
 
@@ -120,6 +97,10 @@
 **Best For:** RPC services, distributed systems, LSP implementations, remote procedure calls.
 
 **Note:** BSD 2-Clause license.
+
+**ocicl recipes:** [jsonrpc](https://github.com/ocicl/jsonrpc/blob/master/README.org)
+
+**ocicl registry names:** `jsonrpc`
 
 ---
 
@@ -141,6 +122,10 @@
 
 **Note:** No explicit license in .asd file.
 
+**ocicl recipes:** [cxml-rpc](https://github.com/ocicl/cxml-rpc/blob/master/README.org)
+
+**ocicl registry names:** `cxml-rpc`
+
 ---
 
 
@@ -161,6 +146,12 @@
 
 **Best For:** Building JSON-RPC APIs with OpenRPC discovery and documentation capabilities.
 
+**ocicl recipes:** [openrpc](https://github.com/ocicl/openrpc/blob/master/README.org)
+
+**Additional ASDF systems:** `openrpc-client`
+
+**ocicl registry names:** `openrpc-client`, `openrpc-server`
+
 ---
 
 
@@ -180,6 +171,83 @@
 
 **Best For:** Applications that need to communicate using the XML-RPC protocol, either as client or server.
 
+**ocicl recipes:** [s-xml-rpc](https://github.com/ocicl/s-xml-rpc/blob/master/README.org)
+
+**ocicl registry names:** `s-xml-rpc`
+
 ---
 
 
+## ag-gRPC
+
+**System Names:** `ag-http2`, `ag-grpc`, `ag-proto`, `ag-proto-cli`, `ag-grpc-all`
+
+**Purpose:** Pure Common Lisp gRPC with Protocol Buffers serialization and HTTP/2 transport.
+
+**Upstream:** [Project source](https://github.com/atgreen/ag-gRPC)
+
+**ocicl recipes:** [ag-gRPC](https://github.com/ocicl/ag-gRPC/blob/master/README.org)
+
+**ocicl registry names:** `ag-grpc`, `ag-grpc-all`, `ag-http2`, `ag-proto`, `ag-proto-cli`
+
+---
+
+
+## bitcoin-core-rpc
+
+**System Name:** `bitcoin-core-rpc`
+
+**Purpose:** Bitcoin Core RPC client for Common Lisp.
+
+**Why Use It:**
+- **Bitcoin Integration**: Direct RPC communication with Bitcoin Core
+- **Full RPC API**: Access to Bitcoin Core RPC methods
+- **Cryptocurrency**: Build Bitcoin-related applications
+- **Blockchain Access**: Query blockchain data and node status
+- **Transaction Management**: Create and broadcast transactions
+- **Wallet Operations**: Manage wallets via RPC
+
+**Best For:** Bitcoin applications, cryptocurrency trading bots, blockchain analysis tools.
+
+**ocicl recipes:** [bitcoin-core-rpc](https://github.com/ocicl/bitcoin-core-rpc/blob/master/README.org)
+
+**ocicl registry names:** `bitcoin-core-rpc`
+
+---
+
+
+## cl-mcp-server
+
+**System Name:** `cl-mcp-server`
+
+**Purpose:** MCP server providing REPL access with 23 tools for coding agents.
+
+**Why Use It:**
+- **Model Context Protocol**: Implement MCP server for AI agents
+- **REPL Access**: Expose Common Lisp REPL to AI coding assistants
+- **23 Tools**: Comprehensive toolset for code manipulation and execution
+- **Agent Integration**: Enable AI agents to interact with Lisp environments
+- **Development Tools**: Support for modern AI-assisted development workflows
+
+**Best For:** AI-assisted development, integrating Common Lisp with AI coding agents, IDE extensions.
+
+**ocicl recipes:** [cl-mcp-server](https://github.com/ocicl/cl-mcp-server/blob/master/README.org)
+
+**ocicl registry names:** `cl-mcp-server`
+
+---
+
+
+## rpcq
+
+**System Names:** `rpcq-tests`, `rpcq`
+
+**Purpose:** RPC framework and message specification for Rigetti Quantum Cloud Services.
+
+**Upstream:** [Project source](https://github.com/rigetti/rpcq)
+
+**ocicl recipes:** [rpcq](https://github.com/ocicl/rpcq/blob/master/README.org)
+
+**ocicl registry names:** `rpcq`, `rpcq-tests`
+
+---

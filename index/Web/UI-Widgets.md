@@ -1,6 +1,6 @@
 # Web: UI-Widgets
 
-2 libraries
+7 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** LLGPL license. Requires understanding of Caveman2 framework. Automatic JavaScript/CSS dependencies. See caveman2-widgets-bootstrap for Bootstrap integration.
 
+**ocicl recipes:** [caveman2-widgets](https://github.com/ocicl/caveman2-widgets/blob/master/README.org)
+
+**ocicl registry names:** `caveman2-widgets`
+
 ---
 
 
@@ -43,6 +47,81 @@
 
 **Note:** LLGPL License. Requires caveman2-widgets base library. Bootstrap resources are <FILE> objects, not strings.
 
+**ocicl recipes:** [caveman2-widgets-bootstrap](https://github.com/ocicl/caveman2-widgets-bootstrap/blob/master/README.org)
+
+**ocicl registry names:** `caveman2-widgets-bootstrap`
+
 ---
 
 
+## reblocks-navigation-widget
+
+**System Name:** `reblocks-navigation-widget`
+
+**Purpose:** A navigation widget for the Reblocks web framework.
+
+**Upstream:** [Project source](https://github.com/40ants/reblocks-navigation-widget)
+
+**ocicl recipes:** [reblocks-navigation-widget](https://github.com/ocicl/reblocks-navigation-widget/blob/master/README.org)
+
+**ocicl registry names:** `reblocks-navigation-widget`
+
+---
+
+
+## reblocks-typeahead
+
+**System Name:** `reblocks-typeahead`
+
+**Purpose:** A typeahead/autocomplete widget for the Reblocks web framework.
+
+**Upstream:** [Project source](https://github.com/40ants/reblocks-typeahead)
+
+**ocicl recipes:** [reblocks-typeahead](https://github.com/ocicl/reblocks-typeahead/blob/master/README.org)
+
+**ocicl registry names:** `reblocks-typeahead`
+
+---
+
+
+## reblocks-ui
+
+**System Name:** `reblocks-ui`
+
+**Purpose:** A set of UI widgets and utilities for the Reblocks web framework.
+
+**Upstream:** [Project source](https://github.com/40ants/reblocks-ui)
+
+**ocicl recipes:** [reblocks-ui](https://github.com/ocicl/reblocks-ui/blob/master/README.org)
+
+**ocicl registry names:** `reblocks-ui`
+
+---
+
+
+## reblocks-ui2
+
+**System Name:** `reblocks-ui2`
+
+**Purpose:** A new version of UI widgets for the Reblocks web framework.
+
+**Upstream:** [Project source](https://github.com/40ants/reblocks-ui2)
+
+**ocicl recipes:** [reblocks-ui2](https://github.com/ocicl/reblocks-ui2/blob/master/README.org)
+
+**ocicl registry names:** `reblocks-ui2`
+
+---
+
+
+## weblocks-tree-widget
+
+**System Name:** `weblocks-tree-widget`
+
+**Purpose:** A tree widget for Weblocks applications.
+
+**Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-tree-widget)
+
+**ocicl recipes:** [weblocks-tree-widget](https://github.com/ocicl/weblocks-tree-widget/blob/master/README.org)
+
+---

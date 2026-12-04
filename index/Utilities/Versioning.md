@@ -1,6 +1,6 @@
 # Utilities: Versioning
 
-1 libraries
+2 libraries
 
 ---
 
@@ -19,6 +19,23 @@
 
 **Best For:** Applications managing or comparing semantic version numbers.
 
+**ocicl recipes:** [cl-semver](https://github.com/ocicl/cl-semver/blob/master/README.org)
+
+**ocicl registry names:** `cl-semver`
+
 ---
 
 
+## com.djhaskin.svers
+
+**System Name:** `com.djhaskin.svers`
+
+**Purpose:** Version comparison library supporting multiple schemes.
+
+**Upstream:** [Project source](https://github.com/djha-skin/svers)
+
+**ocicl recipes:** [com.djhaskin.svers](https://github.com/ocicl/com.djhaskin.svers/blob/main/README.org)
+
+**ocicl registry names:** `com.djhaskin.svers`
+
+---

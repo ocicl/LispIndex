@@ -19,6 +19,8 @@
 
 **Best For:** Applications requiring fast, cryptographically strong random numbers.
 
+**ocicl recipes:** [cl-isaac](https://github.com/ocicl/cl-isaac/blob/master/README.org)
+
+**ocicl registry names:** `cl-isaac`
+
 ---
-
-

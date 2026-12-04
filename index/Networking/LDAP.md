@@ -21,6 +21,8 @@
 
 **Best For:** Applications needing to query or update LDAP directories for authentication or data access.
 
+**ocicl recipes:** [trivial-ldap](https://github.com/ocicl/trivial-ldap/blob/master/README.org)
+
+**ocicl registry names:** `trivial-ldap`
+
 ---
-
-

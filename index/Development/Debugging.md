@@ -1,6 +1,6 @@
 # Development: Debugging
 
-8 libraries
+11 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Custom debugger implementations, IDE integration, specialized error handling.
 
 **Note:** *debugger-hook* value undefined inside with-debugger. Consequences undefined if *debugger-hook* rebound.
+
+**ocicl recipes:** [trivial-custom-debugger](https://github.com/ocicl/trivial-custom-debugger/blob/master/README.org)
+
+**ocicl registry names:** `trivial-custom-debugger`
 
 ---
 
@@ -42,6 +46,10 @@
 
 **Note:** Experimental project subject to changes. Not thread-safe per se (uses shared state). Use REPORT-BRAKES to view all tagged brake states.
 
+**ocicl recipes:** [brake](https://github.com/ocicl/brake/blob/master/README.org)
+
+**ocicl registry names:** `brake`
+
 ---
 
 
@@ -59,6 +67,10 @@
 **Best For:** Development debugging, troubleshooting, and temporary logging during code exploration.
 
 **Note:** MIT license. Version 0.2.0. By Satoshi Imai. Requires cl-syntax.
+
+**ocicl recipes:** [cl-debug-print](https://github.com/ocicl/cl-debug-print/blob/master/README.org)
+
+**ocicl registry names:** `cl-debug-print`
 
 ---
 
@@ -79,6 +91,10 @@
 
 **Note:** Unlicense. Works as library or command-line tool.
 
+**ocicl recipes:** [cl-info](https://github.com/ocicl/cl-info/blob/master/README.org)
+
+**ocicl registry names:** `cl-info`
+
 ---
 
 
@@ -96,6 +112,10 @@
 - **Web-Based Debugging**: Use in web REPL or debugging interfaces
 
 **Best For:** Web-based REPLs, remote debugging, HTML inspection interfaces, object visualization.
+
+**ocicl recipes:** [html-inspector-views](https://github.com/ocicl/html-inspector-views/blob/master/README.org)
+
+**ocicl registry names:** `html-inspector-views`
 
 ---
 
@@ -116,6 +136,10 @@
 
 **Best For:** Applications needing custom debugger interfaces while maintaining standard Common Lisp debugger protocol.
 
+**ocicl recipes:** [ndebug](https://github.com/ocicl/ndebug/blob/master/README.org)
+
+**ocicl registry names:** `ndebug`
+
 ---
 
 
@@ -132,6 +156,10 @@
 - **Procedural Generation**: Terrain, textures, patterns
 
 **Best For:** Games, procedural generation, and graphics applications needing multi-dimensional Perlin noise.
+
+**ocicl recipes:** [noisy](https://github.com/ocicl/noisy/blob/master/README.org)
+
+**ocicl registry names:** `noisy`
 
 ---
 
@@ -153,6 +181,51 @@
 
 **Best For:** Debugging complex applications, tracing program execution, or development workflows requiring quick insight into variable values.
 
+**ocicl recipes:** [printv](https://github.com/ocicl/printv/blob/master/README.org)
+
+**ocicl registry names:** `printv`
+
 ---
 
 
+## cl-renderdoc
+
+**System Name:** `cl-renderdoc`
+
+**Purpose:** Wrappers for the renderdoc in application api.
+
+**Upstream:** [Project source](https://github.com/djeis97/cl-renderdoc)
+
+**ocicl recipes:** [cl-renderdoc](https://github.com/ocicl/cl-renderdoc/blob/master/README.org)
+
+---
+
+
+## frame-chronicle
+
+**System Name:** `frame-chronicle`
+
+**Purpose:** A small library to help debug game code by recording data on specific frame numbers for later querying.
+
+**Upstream:** [Project source](https://github.com/Jach/frame-chronicle)
+
+**ocicl recipes:** [frame-chronicle](https://github.com/ocicl/frame-chronicle/blob/main/README.org)
+
+**ocicl registry names:** `frame-chronicle`
+
+---
+
+
+## trace-db
+
+**System Name:** `trace-db`
+
+**Purpose:** Writing, reading, storing, and searching of program traces (source and binary).
+
+**Upstream:** [Project source](https://github.com/GrammaTech/trace-db)
+
+**ocicl recipes:** [trace-db](https://github.com/ocicl/trace-db/blob/master/README.org)
+
+**ocicl registry names:** `trace-db`
+
+---

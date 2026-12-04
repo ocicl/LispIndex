@@ -1,6 +1,6 @@
 # Web: OAuth
 
-6 libraries
+8 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 **Best For:** Building Common Lisp applications that need to authenticate with OAuth 2.0 services like Google Drive, Gmail, or other APIs requiring OAuth authentication.
 
 **Note:** LGPL v3 license. Port of Racket's OAuth 2.0 Client library. Requires hunchentoot, dexador, cl-json, and trivial-open-browser dependencies.
+
+**ocicl recipes:** [ciao](https://github.com/ocicl/ciao/blob/main/README.org)
+
+**ocicl registry names:** `ciao`
 
 ---
 
@@ -96,6 +100,10 @@
 
 **Note:** Licensed under GPLv3. Author: Ernesto Alfonso.
 
+**ocicl recipes:** [erjoalgo-webutil](https://github.com/ocicl/erjoalgo-webutil/blob/master/README.org)
+
+**ocicl registry names:** `erjoalgo-webutil`
+
 ---
 
 
@@ -120,3 +128,29 @@
 ---
 
 
+## south
+
+**System Name:** `south`
+
+**Purpose:** Simple OaUTH 1.0 library for Common Lisp.
+
+**Upstream:** [Project source](https://codeberg.org/Shinmera/south)
+
+**ocicl recipes:** [south](https://github.com/ocicl/south/blob/master/README.org)
+
+**ocicl registry names:** `south`
+
+---
+
+
+## usher
+
+**System Names:** `usher`, `usher/core`
+
+**Purpose:** A single-tenant OpenID Connect provider with signed tokens, PKCE, refresh-token rotation, and TOTP support.
+
+**Upstream:** [Project source](https://cave.moxielogic.com/atgreen/usher)
+
+**ocicl recipes:** [usher](https://github.com/ocicl/usher/blob/main/README.org)
+
+---

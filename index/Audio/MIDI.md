@@ -20,6 +20,8 @@
 
 **Note:** Licensed under GPL 2.0 or later. Depends on Incudine.
 
+**ocicl recipes:** [cl-midictl](https://github.com/ocicl/cl-midictl/blob/master/README.org)
+
+**ocicl registry names:** `cl-midictl`
+
 ---
-
-

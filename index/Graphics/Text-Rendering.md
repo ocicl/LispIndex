@@ -20,6 +20,10 @@
 
 **Note:** Formerly part of cl-cffi-gtk library, now independent. Supports both GTK 3 (cl-cffi-gtk3) and GTK 4 (cl-cffi-gtk4) applications. Essential for text-heavy GUI applications.
 
+**ocicl recipes:** [cl-cffi-pango](https://github.com/ocicl/cl-cffi-pango/blob/master/README.org)
+
+**ocicl registry names:** `cl-cffi-pango`
+
 ---
 
 
@@ -37,6 +41,10 @@
 **Best For:** Game development, OpenGL applications, graphical user interfaces.
 
 **Note:** zlib license by Yukari Hafner (Shinmera).
+
+**ocicl recipes:** [cl-fond](https://github.com/ocicl/cl-fond/blob/master/README.org)
+
+**ocicl registry names:** `cl-fond`
 
 ---
 
@@ -58,6 +66,10 @@
 
 **Note:** MIT License. Requires Pango library installed.
 
+**ocicl recipes:** [cl-pango](https://github.com/ocicl/cl-pango/blob/master/README.org)
+
+**ocicl registry names:** `cl-pango`
+
 ---
 
 
@@ -77,6 +89,8 @@
 
 **Note:** Zlib by Yukari Hafner. Version 1.0.0. Depends on documentation-utils.
 
+**ocicl recipes:** [pango-markup](https://github.com/ocicl/pango-markup/blob/master/README.org)
+
+**ocicl registry names:** `pango-markup`
+
 ---
-
-

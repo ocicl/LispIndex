@@ -1,6 +1,6 @@
 # Data-Structures: Binary-Decision-Diagrams
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,23 @@
 
 **Note:** CLOS-based implementation with factory functions for BDD creation.
 
+**ocicl recipes:** [cl-robdd](https://github.com/ocicl/cl-robdd/blob/master/README.org)
+
+**ocicl registry names:** `cl-robdd`
+
 ---
 
 
+## trivialib.bdd
+
+**System Name:** `trivialib.bdd`
+
+**Purpose:** Binary and zero-suppressed decision diagrams.
+
+**Upstream:** [Project source](https://github.com/guicho271828/trivialib.bdd)
+
+**ocicl recipes:** [trivialib.bdd](https://github.com/ocicl/trivialib.bdd/blob/master/README.org)
+
+**ocicl registry names:** `trivialib.bdd`
+
+---

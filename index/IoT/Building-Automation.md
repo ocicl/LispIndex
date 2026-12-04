@@ -1,6 +1,6 @@
 # IoT: Building-Automation
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,21 @@
 
 **Note:** GNU GPL version 3 license.
 
+**ocicl recipes:** [knx-conn](https://github.com/ocicl/knx-conn/blob/master/README.org)
+
+**ocicl registry names:** `knx-conn`
+
 ---
 
 
+## pjlink
+
+**System Name:** `pjlink`
+
+**Purpose:** A Common Lisp library for interfacing with PJLink enabled devices.
+
+**Upstream:** [Project source](https://github.com/Zulu-Inuoe/pjlink)
+
+**ocicl recipes:** [pjlink](https://github.com/ocicl/pjlink/blob/master/README.org)
+
+---

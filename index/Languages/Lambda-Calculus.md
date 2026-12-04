@@ -19,6 +19,8 @@
 
 **Best For:** Computer science education, functional programming exploration, lambda calculus experimentation.
 
+**ocicl recipes:** [cl-lambdacalc](https://github.com/ocicl/cl-lambdacalc/blob/master/README.org)
+
+**ocicl registry names:** `cl-lambdacalc`
+
 ---
-
-

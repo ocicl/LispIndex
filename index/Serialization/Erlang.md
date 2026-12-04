@@ -21,6 +21,10 @@
 
 **Note:** License unspecified. Minimal documentation. Implements BERT specification. Generic functions for extensibility.
 
+**ocicl recipes:** [cl-bert](https://github.com/ocicl/cl-bert/blob/master/README.org)
+
+**Additional ASDF systems:** `bert`
+
+**ocicl registry names:** `bert`
+
 ---
-
-

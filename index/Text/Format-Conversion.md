@@ -19,6 +19,8 @@
 
 **Note:** Version 0.1 by Nick Allen.
 
+**ocicl recipes:** [cl-ffc](https://github.com/ocicl/cl-ffc/blob/master/README.org)
+
+**ocicl registry names:** `cl-ffc`
+
 ---
-
-

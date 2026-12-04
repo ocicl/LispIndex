@@ -1,6 +1,6 @@
 # Parsing: Grammar
 
-9 libraries
+13 libraries
 
 ---
 
@@ -40,6 +40,10 @@
 
 **Note:** MIT licensed. Tested with CI. Alternative compact syntax available (sequence for :and, :/ for :or). Supports string/char matching and functional predicates.
 
+**ocicl recipes:** [cl-bnf](https://github.com/ocicl/cl-bnf/blob/master/README.org)
+
+**ocicl registry names:** `cl-bnf`
+
 ---
 
 
@@ -57,6 +61,10 @@
 **Best For:** Natural language processing, grammar parsing, linguistics applications.
 
 **Note:** No explicit license mentioned in documentation.
+
+**ocicl recipes:** [cl-earley-parser](https://github.com/ocicl/cl-earley-parser/blob/master/README.org)
+
+**ocicl registry names:** `cl-earley-parser`
 
 ---
 
@@ -98,6 +106,10 @@
 
 **Best For:** Custom parsers, DSL implementation, text processing, markup languages.
 
+**ocicl recipes:** [meta-sexp](https://github.com/ocicl/meta-sexp/blob/master/README.org)
+
+**ocicl registry names:** `meta-sexp`
+
 ---
 
 
@@ -115,6 +127,10 @@
 **Best For:** Language parsing, DSL implementation, text processing.
 
 **Note:** Peter Seibel's parser generator. Part of monkeylib collection.
+
+**ocicl recipes:** [monkeylib-parser](https://github.com/ocicl/monkeylib-parser/blob/master/README.org)
+
+**ocicl registry names:** `com.gigamonkeys.parser`
 
 ---
 
@@ -136,6 +152,12 @@
 
 **Note:** MIT by Jan Moringen. Depends on alexandria, split-sequence, let-plus, esrap 0.16+.
 
+**ocicl recipes:** [parser.common-rules](https://github.com/ocicl/parser.common-rules/blob/master/README.org)
+
+**Additional ASDF systems:** `parser.common-rules.operators`
+
+**ocicl registry names:** `parser.common-rules`, `parser.common-rules.operators`
+
 ---
 
 
@@ -155,7 +177,12 @@
 
 **Best For:** Writing parsers, DSL implementation, text processing, or projects requiring custom language parsing.
 
+**ocicl recipes:** [meta](https://github.com/ocicl/meta/blob/master/README.org)
+
+**ocicl registry names:** `meta`
+
 ---
+
 
 ## cl-iparse
 
@@ -175,5 +202,64 @@
 
 **Note:** EPL 1.0 license. Port of instaparse by Mark Engelberg. Dependencies: cl-ppcre, alexandria, fset, closer-mop.
 
+**ocicl recipes:** [cl-iparse](https://github.com/ocicl/cl-iparse/blob/master/README.org)
+
+**ocicl registry names:** `iparse`
+
 ---
 
+
+## cl-treesitter
+
+**System Name:** `cl-treesitter`
+
+**Purpose:** Libtree-sitter bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/garlic0x1/cl-treesitter)
+
+**ocicl recipes:** [cl-treesitter](https://github.com/ocicl/cl-treesitter/blob/master/README.org)
+
+**ocicl registry names:** `cl-treesitter`
+
+---
+
+
+## fucc
+
+**System Name:** `fucc`
+
+**Purpose:** FU Compiler-Compiler - Parser generator for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/monoid/fucc)
+
+**ocicl recipes:** [fucc](https://github.com/ocicl/fucc/blob/master/README.org)
+
+---
+
+
+## tree-sitter-cl
+
+**System Name:** `tree-sitter-cl`
+
+**Purpose:** Common Lisp bindings for tree-sitter.
+
+**Upstream:** [Project source](https://github.com/lem-project/tree-sitter-cl)
+
+**ocicl recipes:** [tree-sitter-cl](https://github.com/ocicl/tree-sitter-cl/blob/main/README.org)
+
+---
+
+
+## uclp
+
+**System Name:** `uclp`
+
+**Purpose:** UCLP is an implementation of Parsing Expression Grammars in Lisp.
+
+**Upstream:** [Project source](https://github.com/ravi-delia/uclp)
+
+**ocicl recipes:** [uclp](https://github.com/ocicl/uclp/blob/main/README.org)
+
+**ocicl registry names:** `uclp`
+
+---

@@ -1,6 +1,6 @@
 # Development: Live-Coding
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,23 @@
 
 **Note:** Call update-repl-link in main loop to handle REPL requests while code runs.
 
+**ocicl recipes:** [livesupport](https://github.com/ocicl/livesupport/blob/master/README.org)
+
+**ocicl registry names:** `livesupport`
+
 ---
 
 
+## swank.live
+
+**System Name:** `swank.live`
+
+**Purpose:** Some helpers for swank in the area of live coding.
+
+**Upstream:** [Project source](https://github.com/cbaggers/swank.live)
+
+**ocicl recipes:** [swank.live](https://github.com/ocicl/swank.live/blob/master/README.org)
+
+**ocicl registry names:** `swank.live`
+
+---

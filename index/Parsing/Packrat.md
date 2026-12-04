@@ -1,6 +1,6 @@
 # Parsing: Packrat
 
-4 libraries
+5 libraries
 
 ---
 
@@ -24,6 +24,10 @@
 
 **Note:** One of the most popular CL parser libraries.
 
+**ocicl recipes:** [esrap](https://github.com/ocicl/esrap/blob/master/README.org)
+
+**ocicl registry names:** `esrap`
+
 ---
 
 
@@ -44,6 +48,10 @@
 
 **Note:** Different from esrap: more flexible but less rigid syntax.
 
+**ocicl recipes:** [esrap-liquid](https://github.com/ocicl/esrap-liquid/blob/master/README.org)
+
+**ocicl registry names:** `esrap-liquid`
+
 ---
 
 
@@ -61,6 +69,10 @@
 **Best For:** Using PEG syntax to generate ESRAP parser rules.
 
 **Note:** Monotone repository mirror.
+
+**ocicl recipes:** [esrap-peg](https://github.com/ocicl/esrap-peg/blob/master/README.org)
+
+**ocicl registry names:** `esrap-peg`
 
 ---
 
@@ -83,4 +95,16 @@
 ---
 
 
+## cl-squirrel
 
+**System Name:** `cl-squirrel`
+
+**Purpose:** A packrat parser with left recursion, bounded error recovery, and customizable syntax trees.
+
+**Upstream:** [Project source](https://github.com/amb007/cl-squirrel)
+
+**ocicl recipes:** [cl-squirrel](https://github.com/ocicl/cl-squirrel/blob/main/README.org)
+
+**ocicl registry names:** `cl-squirrel`
+
+---

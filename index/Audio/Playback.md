@@ -1,6 +1,6 @@
 # Audio: Playback
 
-2 libraries
+4 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** Built on cl-mixed. Zlib license.
 
+**ocicl recipes:** [harmony](https://github.com/ocicl/harmony/blob/master/README.org)
+
+**ocicl registry names:** `harmony`
+
 ---
 
 
@@ -41,6 +45,38 @@
 
 **Best For:** Applications needing low-level audio mixing and playback on Linux systems.
 
+**ocicl recipes:** [mixalot](https://github.com/ocicl/mixalot/blob/master/README.org)
+
+**ocicl registry names:** `mixalot`
+
 ---
 
 
+## shuffletron
+
+**System Name:** `shuffletron`
+
+**Purpose:** A music player based on search and tagging, with a terminal UI, for Linux, written in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/ahefner/shuffletron)
+
+**ocicl recipes:** [shuffletron](https://github.com/ocicl/shuffletron/blob/master/README.org)
+
+**ocicl registry names:** `shuffletron`
+
+---
+
+
+## youtube
+
+**System Name:** `youtube`
+
+**Purpose:** Play songs from youtube given a youtube url or a search string.
+
+**Upstream:** [Project source](https://github.com/mihaiolteanu/youtube)
+
+**ocicl recipes:** [youtube](https://github.com/ocicl/youtube/blob/master/README.org)
+
+**ocicl registry names:** `youtube`
+
+---

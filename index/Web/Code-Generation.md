@@ -1,6 +1,6 @@
 # Web: Code-Generation
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,6 +21,23 @@
 
 **Note:** Fill the gap for Common Lisp in Swagger ecosystem. Uses cl-mustache, drakma, cl-json.
 
+**ocicl recipes:** [cl-swagger-codegen](https://github.com/ocicl/cl-swagger-codegen/blob/master/README.org)
+
+**ocicl registry names:** `cl-swagger`
+
 ---
 
 
+## paren-util
+
+**System Name:** `paren-util`
+
+**Purpose:** Utility library for Parenscript.
+
+**Upstream:** [Project source](https://github.com/gonzojive/paren-util)
+
+**ocicl recipes:** [paren-util](https://github.com/ocicl/paren-util/blob/master/README.org)
+
+**ocicl registry names:** `paren-util`
+
+---

@@ -20,6 +20,8 @@
 
 **Note:** AGPL 3.0 or later. REUSE compliant. Funded by EU ERDF/INTERFACER Project.
 
+**ocicl recipes:** [cl-scribble-subset-parser](https://github.com/ocicl/cl-scribble-subset-parser/blob/master/README.org)
+
+**ocicl registry names:** `cl-scribble-subset-parser`
+
 ---
-
-

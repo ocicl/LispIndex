@@ -19,6 +19,10 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-fixtures](https://github.com/ocicl/cl-fixtures/blob/master/README.org)
+
+**ocicl registry names:** `cl-fixtures`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Note:** MIT License. Requires custom register-fixture method implementation.
 
+**ocicl recipes:** [clos-fixtures](https://github.com/ocicl/clos-fixtures/blob/master/README.org)
+
+**ocicl registry names:** `clos-fixtures`
+
 ---
-
-

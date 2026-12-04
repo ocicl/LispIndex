@@ -20,5 +20,3 @@
 **Note:** Japanese kanji character database.
 
 ---
-
-

@@ -19,6 +19,10 @@
 
 **Best For:** Generating comprehensive test cases from grammars.
 
+**ocicl recipes:** [bnf](https://github.com/ocicl/bnf/blob/master/README.org)
+
+**ocicl registry names:** `bnf`
+
 ---
 
 
@@ -39,6 +43,8 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-string-generator](https://github.com/ocicl/cl-string-generator/blob/master/README.org)
+
+**ocicl registry names:** `cl-string-generator`
+
 ---
-
-

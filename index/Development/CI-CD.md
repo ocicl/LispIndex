@@ -22,9 +22,11 @@
 
 **Note:** BSD License. Generates workflows for 40ants/run-tests and 40ants/build-docs actions. Supports autotag for release automation.
 
+**ocicl recipes:** [ci](https://github.com/ocicl/ci/blob/master/README.org)
+
+**ocicl registry names:** `40ants-ci`
+
 ---
-
-
 
 
 ## cl-coveralls
@@ -41,6 +43,10 @@
 **Best For:** Open source projects using Coveralls, continuous integration pipelines, and code quality tracking.
 
 **Note:** BSD 2-Clause license. Version 0.1. By Eitaro Fukamachi. SBCL support via sb-cover.
+
+**ocicl recipes:** [cl-coveralls](https://github.com/ocicl/cl-coveralls/blob/master/README.org)
+
+**ocicl registry names:** `cl-coveralls`
 
 ---
 
@@ -61,6 +67,8 @@
 
 **Note:** Licensed under MIT. Author: Neil Lindquist.
 
+**ocicl recipes:** [ci-utils](https://github.com/ocicl/ci-utils/blob/master/README.org)
+
+**ocicl registry names:** `ci-utils`
+
 ---
-
-

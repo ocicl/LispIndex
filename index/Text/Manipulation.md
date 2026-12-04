@@ -23,6 +23,10 @@
 
 **Note:** Very popular library, highly recommended.
 
+**ocicl recipes:** [cl-str](https://github.com/ocicl/cl-str/blob/main/README.org)
+
+**ocicl registry names:** `str`
+
 ---
 
 
@@ -42,6 +46,8 @@
 
 **Best For:** Projects needing basic string utilities without dependencies.
 
+**ocicl recipes:** [cl-strings](https://github.com/ocicl/cl-strings/blob/master/README.org)
+
+**ocicl registry names:** `cl-strings`
+
 ---
-
-

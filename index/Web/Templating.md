@@ -1,6 +1,6 @@
 # Web: Templating
 
-9 libraries
+11 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 - **LSP-style**: LispServer Pages functionality
 
 **Best For:** Web templating and text generation from Lisp.
+
+**ocicl recipes:** [cl-emb](https://github.com/ocicl/cl-emb/blob/master/README.org)
+
+**ocicl registry names:** `cl-emb`
 
 ---
 
@@ -40,6 +44,10 @@
 **Best For:** Web applications needing a full-featured template engine.
 
 **Note:** Popular CL template engine.
+
+**ocicl recipes:** [djula](https://github.com/ocicl/djula/blob/master/README.org)
+
+**ocicl registry names:** `djula`
 
 ---
 
@@ -63,6 +71,10 @@
 
 **Note:** Great for teams with non-Lisp designers.
 
+**ocicl recipes:** [eco](https://github.com/ocicl/eco/blob/master/README.org)
+
+**ocicl registry names:** `eco`
+
 ---
 
 
@@ -84,6 +96,10 @@
 **Best For:** Web applications using template-based HTML generation.
 
 **Note:** Very mature, widely-used template system.
+
+**ocicl recipes:** [html-template](https://github.com/ocicl/html-template/blob/master/README.org)
+
+**ocicl registry names:** `html-template`
 
 ---
 
@@ -107,6 +123,10 @@
 
 **Note:** Popular choice for Mustache templating in Common Lisp.
 
+**ocicl recipes:** [cl-mustache](https://github.com/ocicl/cl-mustache/blob/master/README.org)
+
+**ocicl registry names:** `cl-mustache`
+
 ---
 
 
@@ -124,6 +144,10 @@
 **Best For:** Web applications requiring server-side and client-side template rendering with shared template definitions.
 
 **Note:** Lisp-LGPL license. By Moskvitin Andrey. Includes escape handling and standard templates.
+
+**ocicl recipes:** [cl-closure-template](https://github.com/ocicl/cl-closure-template/blob/master/README.org)
+
+**ocicl registry names:** `closure-template`
 
 ---
 
@@ -144,6 +168,10 @@
 
 **Note:** MIT license. Designed for Caveman framework.
 
+**ocicl recipes:** [cl-djula-svg](https://github.com/ocicl/cl-djula-svg/blob/master/README.org)
+
+**ocicl registry names:** `cl-djula-svg`
+
 ---
 
 
@@ -162,6 +190,10 @@
 **Best For:** Caveman web apps, rapid prototyping, utility-first CSS.
 
 **Note:** MIT license. Eliminates JavaScript tooling for Tailwind.
+
+**ocicl recipes:** [cl-djula-tailwind](https://github.com/ocicl/cl-djula-tailwind/blob/master/README.org)
+
+**ocicl registry names:** `cl-djula-tailwind`
 
 ---
 
@@ -182,6 +214,38 @@
 
 **Note:** MIT license. Version 1.0.2. Haml-style indentation-based markup.
 
+**ocicl recipes:** [cl-haml](https://github.com/ocicl/cl-haml/blob/master/README.org)
+
+**ocicl registry names:** `cl-haml`
+
 ---
 
 
+## talcl
+
+**System Name:** `talcl`
+
+**Purpose:** A common lisp library that implements the tal template language (a significant branch of arnesi/ucw tal).
+
+**Upstream:** [Project source](https://github.com/AccelerationNet/talcl)
+
+**ocicl recipes:** [talcl](https://github.com/ocicl/talcl/blob/master/README.org)
+
+**ocicl registry names:** `talcl`
+
+---
+
+
+## ten
+
+**System Name:** `ten`
+
+**Purpose:** The completeness of Djula meets the usability of Eco.
+
+**Upstream:** [Project source](https://github.com/mmontone/ten)
+
+**ocicl recipes:** [ten](https://github.com/ocicl/ten/blob/master/README.org)
+
+**ocicl registry names:** `ten`
+
+---

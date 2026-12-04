@@ -20,6 +20,8 @@
 
 **Note:** Common Lisp version of UglifyJS. Works with parse-js library.
 
+**ocicl recipes:** [cl-uglify-js](https://github.com/ocicl/cl-uglify-js/blob/master/README.org)
+
+**ocicl registry names:** `cl-uglify-js`
+
 ---
-
-

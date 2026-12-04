@@ -19,6 +19,8 @@
 
 **Note:** No explicit license mentioned.
 
+**ocicl recipes:** [cl-ewkb](https://github.com/ocicl/cl-ewkb/blob/master/README.org)
+
+**ocicl registry names:** `cl-ewkb`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Numeric: Floating-Point
 
-3 libraries
+5 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **Simple API**: `encode-float32`, `decode-float32`, etc.
 
 **Best For:** Binary protocols and file formats requiring IEEE 754 floats.
+
+**ocicl recipes:** [ieee-floats](https://github.com/ocicl/ieee-floats/blob/master/README.org)
+
+**ocicl registry names:** `ieee-floats`
 
 ---
 
@@ -40,8 +44,11 @@
 
 **Note:** Provides numerically stable floating-point operations.
 
----
+**ocicl recipes:** [floating-point](https://github.com/ocicl/floating-point/blob/master/README.org)
 
+**ocicl registry names:** `floating-point`
+
+---
 
 
 ## floating-point-contractions
@@ -61,6 +68,38 @@
 
 **Note:** Provides fused operations for better numerical stability.
 
+**ocicl recipes:** [floating-point-contractions](https://github.com/ocicl/floating-point-contractions/blob/master/README.org)
+
+**ocicl registry names:** `floating-point-contractions`
+
 ---
 
 
+## cl-minifloats
+
+**System Name:** `cl-minifloats`
+
+**Purpose:** Minifloats (minifloat < single-float) support for Common Lisp.
+
+**Upstream:** [Project source](https://codeberg.org/aartaka/cl-minifloats)
+
+**ocicl recipes:** [cl-minifloats](https://github.com/ocicl/cl-minifloats/blob/master/README.org)
+
+**ocicl registry names:** `cl-minifloats`
+
+---
+
+
+## cl-unum
+
+**System Name:** `cl-unum`
+
+**Purpose:** A Common Lisp implementation of universal numbers (unums).
+
+**Upstream:** [Project source](https://github.com/amb007/cl-unum)
+
+**ocicl recipes:** [cl-unum](https://github.com/ocicl/cl-unum/blob/main/README.org)
+
+**ocicl registry names:** `cl-unum`
+
+---

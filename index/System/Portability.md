@@ -1,6 +1,6 @@
 # System: Portability
 
-7 libraries
+11 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 **Best For:** Writing portable code that depends on platform features.
 
 **Note:** Standard library for feature detection.
+
+**ocicl recipes:** [trivial-features](https://github.com/ocicl/trivial-features/blob/main/README.org)
+
+**ocicl registry names:** `trivial-features`
 
 ---
 
@@ -43,6 +47,10 @@
 
 **Note:** Repository moved to Codeberg (Shinmera migration).
 
+**ocicl recipes:** [cl-all](https://github.com/ocicl/cl-all/blob/master/README.org)
+
+**ocicl registry names:** `cl-all`
+
 ---
 
 
@@ -61,6 +69,10 @@
 **Best For:** Portable numeric code, float introspection.
 
 **Note:** Repository moved from GitHub to Codeberg in August 2025.
+
+**ocicl recipes:** [float-features](https://github.com/ocicl/float-features/blob/master/README.org)
+
+**ocicl registry names:** `float-features`
 
 ---
 
@@ -99,6 +111,10 @@
 
 **Best For:** Porting LispWorks code to other implementations, or using Closer-MOP-based libraries that depend on LispWorks utilities.
 
+**ocicl recipes:** [lw-compat](https://github.com/ocicl/lw-compat/blob/master/README.org)
+
+**ocicl registry names:** `lw-compat`
+
 ---
 
 
@@ -116,6 +132,10 @@
 - **Build System**: Integration with ASDF build system
 
 **Best For:** Projects requiring enhanced feature-conditional compilation, complex platform-specific code, or custom ASDF file types.
+
+**ocicl recipes:** [madeira-port](https://github.com/ocicl/madeira-port/blob/master/README.org)
+
+**ocicl registry names:** `madeira-port`
 
 ---
 
@@ -135,6 +155,68 @@
 
 **Best For:** Cross-platform applications that need a unified interface for system-dependent operations.
 
+**ocicl recipes:** [s-sysdeps](https://github.com/ocicl/s-sysdeps/blob/master/README.org)
+
+**ocicl registry names:** `s-sysdeps`
+
 ---
 
 
+## single-threaded-ccl
+
+**System Name:** `single-threaded-ccl`
+
+**Purpose:** A simple patch to allow Clozure CL (CCL) to run in single-threaded mode.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/qitab/single-threaded-ccl)
+
+**ocicl recipes:** [single-threaded-ccl](https://github.com/ocicl/single-threaded-ccl/blob/master/README.org)
+
+**ocicl registry names:** `single-threaded-ccl`
+
+---
+
+
+## trivial-method-combinations
+
+**System Name:** `trivial-method-combinations`
+
+**Purpose:** Portability library for accessing method combination objects.
+
+**Upstream:** [Project source](https://github.com/phoe/trivial-method-combinations)
+
+**ocicl recipes:** [trivial-method-combinations](https://github.com/ocicl/trivial-method-combinations/blob/master/README.org)
+
+**ocicl registry names:** `trivial-method-combinations`
+
+---
+
+
+## trivial-raw-io
+
+**System Name:** `trivial-raw-io`
+
+**Purpose:** Trivial portability for raw *nix IO in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/kingcons/trivial-raw-io)
+
+**ocicl recipes:** [trivial-raw-io](https://github.com/ocicl/trivial-raw-io/blob/master/README.org)
+
+**ocicl registry names:** `trivial-raw-io`
+
+---
+
+
+## trivial-toplevel-prompt
+
+**System Name:** `trivial-toplevel-prompt`
+
+**Purpose:** Portability library to customize CL implementations' REPL prompt.
+
+**Upstream:** [Project source](https://github.com/aartaka/trivial-toplevel-prompt)
+
+**ocicl recipes:** [trivial-toplevel-prompt](https://github.com/ocicl/trivial-toplevel-prompt/blob/master/README.org)
+
+**ocicl registry names:** `trivial-toplevel-prompt`
+
+---

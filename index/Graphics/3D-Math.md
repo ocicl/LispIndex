@@ -1,6 +1,6 @@
 # Graphics: 3D-Math
 
-9 libraries
+13 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** New 3D graphics or game development projects that need a complete, modern 3D math library. Prefer this over the older separate 3d-vectors/3d-matrices/3d-quaternions libraries for new projects.
 
 **Note:** Requires at least 4GB of dynamic space to compile on SBCL.
+
+**ocicl recipes:** [3d-math](https://github.com/ocicl/3d-math/blob/master/README.org)
+
+**ocicl registry names:** `3d-math`
 
 ---
 
@@ -42,6 +46,12 @@
 
 **Note:** For new projects, consider using the newer `3d-math` library instead, which includes this functionality.
 
+**ocicl recipes:** [3d-matrices](https://github.com/ocicl/3d-matrices/blob/master/README.org)
+
+**Additional ASDF systems:** `3d-matrices-test`
+
+**ocicl registry names:** `3d-matrices`
+
 ---
 
 
@@ -63,6 +73,12 @@
 
 **Note:** For new projects, consider using the newer `3d-math` library instead, which includes this functionality.
 
+**ocicl recipes:** [3d-quaternions](https://github.com/ocicl/3d-quaternions/blob/master/README.org)
+
+**Additional ASDF systems:** `3d-quaternions-test`
+
+**ocicl registry names:** `3d-quaternions`
+
 ---
 
 
@@ -81,6 +97,12 @@
 **Best For:** Building 3D scene graphs and managing hierarchical transformations in graphics applications. Part of the older Shinmera 3D math suite.
 
 **Note:** For new projects, consider using the newer `3d-math` library which includes this functionality.
+
+**ocicl recipes:** [3d-transforms](https://github.com/ocicl/3d-transforms/blob/master/README.org)
+
+**Additional ASDF systems:** `3d-transforms-test`
+
+**ocicl registry names:** `3d-transforms`
 
 ---
 
@@ -102,6 +124,10 @@
 **Best For:** Any 3D graphics, game development, or scientific computing requiring vector mathematics.
 
 **Note:** Despite the name, supports 2D and 4D vectors as well. For new projects, consider using the newer `3d-math` library.
+
+**ocicl recipes:** [3d-vectors](https://github.com/ocicl/3d-vectors/blob/main/README.org)
+
+**ocicl registry names:** `3d-vectors`
 
 ---
 
@@ -126,6 +152,10 @@
 
 **Note:** MIT licensed. Opinionated design addressing precision issues in graphics chains.
 
+**ocicl recipes:** [gfxmath](https://github.com/ocicl/gfxmath/blob/master/README.org)
+
+**ocicl registry names:** `gfxmath`
+
 ---
 
 
@@ -147,6 +177,10 @@
 
 **Note:** MIT licensed by Dieter Kaiser. Version 0.4.0. Requires cffi and iterate. Test with FiveAM framework. Comprehensive test coverage for all geometric types. Used with cl-cffi-gtk4.
 
+**ocicl recipes:** [cl-cffi-graphene](https://github.com/ocicl/cl-cffi-graphene/blob/master/README.org)
+
+**ocicl registry names:** `cl-cffi-graphene`
+
 ---
 
 
@@ -165,6 +199,10 @@
 **Best For:** Graphics programming, game development, scientific computing, simulations.
 
 **Note:** MIT license. Version 5.1.1. Advanced vector math library.
+
+**ocicl recipes:** [cl-veq](https://github.com/ocicl/cl-veq/blob/master/README.org)
+
+**ocicl registry names:** `veq`
 
 ---
 
@@ -185,6 +223,62 @@
 
 **Best For:** Graphics programming, game development, and any application requiring fast vector and matrix operations.
 
+**ocicl recipes:** [sb-cga](https://github.com/ocicl/sb-cga/blob/master/README.org)
+
+**ocicl registry names:** `sb-cga`
+
 ---
 
 
+## cepl.camera
+
+**System Name:** `cepl.camera`
+
+**Purpose:** Camera utilities for CEPL.
+
+**Upstream:** [Project source](https://github.com/cbaggers/cepl.camera)
+
+**ocicl recipes:** [cepl.camera](https://github.com/ocicl/cepl.camera/blob/master/README.org)
+
+---
+
+
+## cepl.spaces
+
+**System Name:** `cepl.spaces`
+
+**Purpose:** Coordinate space utilities for CEPL.
+
+**Upstream:** [Project source](https://github.com/cbaggers/cepl.spaces)
+
+**ocicl recipes:** [cepl.spaces](https://github.com/ocicl/cepl.spaces/blob/master/README.org)
+
+---
+
+
+## rtg-math
+
+**System Name:** `rtg-math`
+
+**Purpose:** Math routines for realtime graphics in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/cbaggers/rtg-math)
+
+**ocicl recipes:** [rtg-math](https://github.com/ocicl/rtg-math/blob/master/README.org)
+
+---
+
+
+## vectors
+
+**System Name:** `vectors`
+
+**Purpose:** Simple list vector utilities.
+
+**Upstream:** [Project source](https://gitlab.com/porky11/vectors)
+
+**ocicl recipes:** [vectors](https://github.com/ocicl/vectors/blob/master/README.org)
+
+**ocicl registry names:** `vectors`
+
+---

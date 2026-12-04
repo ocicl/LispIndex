@@ -20,6 +20,8 @@
 
 **Note:** Signals specific error type instead of generic ERROR condition.
 
+**ocicl recipes:** [destructuring-bind-star](https://github.com/ocicl/destructuring-bind-star/blob/master/README.org)
+
+**ocicl registry names:** `destructuring-bind-star`
+
 ---
-
-

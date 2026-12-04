@@ -20,6 +20,8 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [http-get-cache](https://github.com/ocicl/http-get-cache/blob/master/README.org)
+
+**ocicl registry names:** `http-get-cache`
+
 ---
-
-

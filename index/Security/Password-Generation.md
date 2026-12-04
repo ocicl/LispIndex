@@ -21,5 +21,3 @@
 **Note:** LessPass algorithm implementation.
 
 ---
-
-

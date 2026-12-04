@@ -1,6 +1,6 @@
 # Meta-Programming: MOP
 
-2 libraries
+4 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Any code using the CLOS Metaobject Protocol portably.
 
 **Note:** One of the most fundamental portability libraries in CL.
+
+**ocicl recipes:** [closer-mop](https://github.com/ocicl/closer-mop/blob/main/README.org)
+
+**ocicl registry names:** `closer-mop`
 
 ---
 
@@ -41,6 +45,38 @@
 
 **Note:** MIT License by Gary Warren King. Depends on closer-mop for cross-implementation compatibility.
 
+**ocicl recipes:** [moptilities](https://github.com/ocicl/moptilities/blob/master/README.org)
+
+**ocicl registry names:** `moptilities`
+
 ---
 
 
+## slot-extra-options
+
+**System Name:** `slot-extra-options`
+
+**Purpose:** Extra options for slots using MOP.
+
+**Upstream:** [Project source](https://github.com/some-mthfka/slot-extra-options)
+
+**ocicl recipes:** [slot-extra-options](https://github.com/ocicl/slot-extra-options/blob/master/README.org)
+
+**ocicl registry names:** `slot-extra-options`
+
+---
+
+
+## trainable-object
+
+**System Name:** `trainable-object`
+
+**Purpose:** Provides an metaclass and APIs for the trainable funcallable instances. (WIP).
+
+**Upstream:** [Project source](https://github.com/guicho271828/trainable-object)
+
+**ocicl recipes:** [trainable-object](https://github.com/ocicl/trainable-object/blob/master/README.org)
+
+**ocicl registry names:** `trainable-object`
+
+---

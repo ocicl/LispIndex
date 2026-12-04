@@ -1,6 +1,6 @@
 # Meta-Programming: Lenses
 
-1 libraries
+2 libraries
 
 ---
 
@@ -22,6 +22,23 @@
 
 **Note:** Not functional lenses/optics - these are bidirectional transformations.
 
+**ocicl recipes:** [fresnel](https://github.com/ocicl/fresnel/blob/master/README.org)
+
+**ocicl registry names:** `fresnel`
+
 ---
 
 
+## picolens
+
+**System Name:** `picolens`
+
+**Purpose:** A tiny library for working with lenses on Common Lisp.
+
+**Upstream:** [Project source](https://github.com/shamazmazum/picolens)
+
+**ocicl recipes:** [picolens](https://github.com/ocicl/picolens/blob/master/README.org)
+
+**ocicl registry names:** `picolens`
+
+---

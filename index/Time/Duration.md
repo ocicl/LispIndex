@@ -1,6 +1,6 @@
 # Time: Duration
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,23 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [local-time-duration](https://github.com/ocicl/local-time-duration/blob/master/README.org)
+
+**ocicl registry names:** `local-time-duration`
+
 ---
 
 
+## workout-timer
+
+**System Name:** `workout-timer`
+
+**Purpose:** Workout-timer is a trivial workout timer written in Common Lisp.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/frideau/workout-timer)
+
+**ocicl recipes:** [workout-timer](https://github.com/ocicl/workout-timer/blob/master/README.org)
+
+**ocicl registry names:** `workout-timer`
+
+---

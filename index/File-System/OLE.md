@@ -20,6 +20,8 @@
 
 **Note:** Licensed under MIT. Author: Tomas Hlavaty.
 
+**ocicl recipes:** [cl-olefs](https://github.com/ocicl/cl-olefs/blob/master/README.org)
+
+**ocicl registry names:** `cl-olefs`
+
 ---
-
-

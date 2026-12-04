@@ -20,6 +20,10 @@
 
 **Note:** BSD licensed. Requires latest ironclad from GitHub.
 
+**ocicl recipes:** [cl-jwk](https://github.com/ocicl/cl-jwk/blob/master/README.org)
+
+**ocicl registry names:** `cl-jwk`
+
 ---
 
 
@@ -41,25 +45,9 @@
 
 **Note:** BSD License. Comprehensive SSH key support with excellent documentation.
 
----
+**ocicl recipes:** [cl-ssh-keys](https://github.com/ocicl/cl-ssh-keys/blob/master/README.org)
 
-## cl-x509
-
-**System Name:** `cl-x509`
-
-**Purpose:** X.509 certificate generation in pure Common Lisp. No OpenSSL dependency.
-
-**Why Use It:**
-- **RSA Key Generation**: Configurable bit size key pair generation
-- **Self-Signed Certificates**: X.509 v3 CA certificates
-- **CA-Signed Certificates**: Issue server and client certificates
-- **X.509 Extensions**: BasicConstraints, KeyUsage, ExtendedKeyUsage, SubjectAltName
-- **PEM I/O**: Read and write PKCS#1 PEM keys and PEM certificates
-- **Pure Lisp**: No foreign libraries required
-
-**Best For:** TLS certificate generation, internal PKI, test infrastructure, any project needing certificates without OpenSSL CLI.
-
-**Note:** MIT license. Dependencies: ironclad, cl-base64, flexi-streams, asn1, pem.
+**ocicl registry names:** `cl-ssh-keys`
 
 ---
 
@@ -82,6 +70,33 @@
 
 **Best For:** Implementing OpenID Connect authentication and JWT verification in Common Lisp web applications.
 
+**ocicl recipes:** [openid-key](https://github.com/ocicl/openid-key/blob/master/README.org)
+
+**ocicl registry names:** `openid-key`
+
 ---
 
 
+## cl-x509
+
+**System Name:** `cl-x509`
+
+**Purpose:** X.509 certificate generation in pure Common Lisp. No OpenSSL dependency.
+
+**Why Use It:**
+- **RSA Key Generation**: Configurable bit size key pair generation
+- **Self-Signed Certificates**: X.509 v3 CA certificates
+- **CA-Signed Certificates**: Issue server and client certificates
+- **X.509 Extensions**: BasicConstraints, KeyUsage, ExtendedKeyUsage, SubjectAltName
+- **PEM I/O**: Read and write PKCS#1 PEM keys and PEM certificates
+- **Pure Lisp**: No foreign libraries required
+
+**Best For:** TLS certificate generation, internal PKI, test infrastructure, any project needing certificates without OpenSSL CLI.
+
+**Note:** MIT license. Dependencies: ironclad, cl-base64, flexi-streams, asn1, pem.
+
+**ocicl recipes:** [cl-x509](https://github.com/ocicl/cl-x509/blob/master/README.org)
+
+**ocicl registry names:** `cl-x509`
+
+---

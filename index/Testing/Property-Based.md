@@ -22,6 +22,10 @@
 
 **Note:** API may change as features evolve.
 
+**ocicl recipes:** [check-it](https://github.com/ocicl/check-it/blob/master/README.org)
+
+**ocicl registry names:** `check-it`
+
 ---
 
 
@@ -38,6 +42,10 @@
 - **Random Testing**: Automatic test case generation
 
 **Best For:** Property-based testing and finding edge cases.
+
+**ocicl recipes:** [cl-quickcheck](https://github.com/ocicl/cl-quickcheck/blob/master/README.org)
+
+**ocicl registry names:** `cl-quickcheck`
 
 ---
 
@@ -57,6 +65,8 @@
 
 **Note:** API documentation at ndantam.github.com/cl-fuzz.
 
+**ocicl recipes:** [cl-fuzz](https://github.com/ocicl/cl-fuzz/blob/master/README.org)
+
+**ocicl registry names:** `cl-fuzz`
+
 ---
-
-

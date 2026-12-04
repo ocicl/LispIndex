@@ -22,6 +22,8 @@
 
 **Note:** Licensed under GNU GPLv3.
 
+**ocicl recipes:** [cl-logic](https://github.com/ocicl/cl-logic/blob/master/README.org)
+
+**ocicl registry names:** `cl-logic`
+
 ---
-
-

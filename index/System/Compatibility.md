@@ -19,6 +19,10 @@
 
 **Note:** Minimal library primarily for CCLDOC compatibility. Very specific use case - most projects won't need this directly.
 
+**ocicl recipes:** [ccl-compat](https://github.com/ocicl/ccl-compat/blob/master/README.org)
+
+**ocicl registry names:** `ccl-compat`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Note:** MIT licensed. Particularly useful for GNU CLISP which supports case-sensitive packages. Uses trivial-types package. Functions work with string designators but symbol usage deprecated.
 
+**ocicl recipes:** [cl-case-control](https://github.com/ocicl/cl-case-control/blob/master/README.org)
+
+**ocicl registry names:** `cl-case-control`
+
 ---
-
-

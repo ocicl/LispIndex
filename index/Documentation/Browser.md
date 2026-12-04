@@ -18,6 +18,10 @@
 
 **Best For:** Browsing Common Lisp documentation interactively.
 
+**ocicl recipes:** [docbrowser](https://github.com/ocicl/docbrowser/blob/master/README.org)
+
+**ocicl registry names:** `docbrowser`
+
 ---
 
 
@@ -38,6 +42,8 @@
 
 **Note:** Licensed under LLGPLv3+. Author: Matt Novenstern.
 
+**ocicl recipes:** [hyperspec](https://github.com/ocicl/hyperspec/blob/master/README.org)
+
+**ocicl registry names:** `hyperspec`
+
 ---
-
-

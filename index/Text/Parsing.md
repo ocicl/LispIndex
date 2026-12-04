@@ -21,6 +21,8 @@
 
 **Note:** MIT License. Port of Ruby's shellwords library.
 
+**ocicl recipes:** [cl-shellwords](https://github.com/ocicl/cl-shellwords/blob/master/README.org)
+
+**ocicl registry names:** `cl-shellwords`
+
 ---
-
-

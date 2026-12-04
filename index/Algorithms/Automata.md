@@ -1,6 +1,6 @@
 # Algorithms: Automata
 
-2 libraries
+3 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** License unspecified. Depends on rt test framework. More actively maintained version exists in McCLIM's Drei library.
 
+**ocicl recipes:** [cl-automaton](https://github.com/ocicl/cl-automaton/blob/master/README.org)
+
+**ocicl registry names:** `automaton`
+
 ---
 
 
@@ -40,6 +44,23 @@
 
 **Best For:** Compiler construction, pattern matching, or formal language applications needing finite automata.
 
+**ocicl recipes:** [ndfa](https://github.com/ocicl/ndfa/blob/master/README.org)
+
+**ocicl registry names:** `ndfa`
+
 ---
 
 
+## petri
+
+**System Name:** `petri`
+
+**Purpose:** Implementation of Petri nets in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/phoe/petri)
+
+**ocicl recipes:** [petri](https://github.com/ocicl/petri/blob/master/README.org)
+
+**ocicl registry names:** `petri`
+
+---

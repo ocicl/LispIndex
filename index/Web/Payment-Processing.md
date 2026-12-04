@@ -21,6 +21,10 @@
 
 **Note:** ISC (BSD) License. Tests in public domain.
 
+**ocicl recipes:** [cl-moneris](https://github.com/ocicl/cl-moneris/blob/master/README.org)
+
+**ocicl registry names:** `cl-moneris`
+
 ---
 
 
@@ -42,6 +46,10 @@
 
 **Note:** Use at your own risk. Requires Drakma, ST-JSON, CL+SSL. Test with test keys.
 
+**ocicl recipes:** [cl-paymill](https://github.com/ocicl/cl-paymill/blob/master/README.org)
+
+**ocicl registry names:** `cl-paymill`
+
 ---
 
 
@@ -61,6 +69,8 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [lisp-pay](https://github.com/ocicl/lisp-pay/blob/master/README.org)
+
+**ocicl registry names:** `lisp-pay`
+
 ---
-
-

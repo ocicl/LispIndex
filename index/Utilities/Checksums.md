@@ -19,6 +19,8 @@
 
 **Note:** BSD license. Version 0.1. By Rob Blackwell. Lightweight single-file implementation.
 
+**ocicl recipes:** [cl-crc64](https://github.com/ocicl/cl-crc64/blob/master/README.org)
+
+**ocicl registry names:** `cl-crc64`
+
 ---
-
-

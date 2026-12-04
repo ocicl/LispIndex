@@ -23,5 +23,10 @@
 
 **Note:** MIT license. Requires SBCL and Linux kernel 5.3+. Emits valid ELF .bpf.o files.
 
----
+**ocicl recipes:** [whistler](https://github.com/ocicl/whistler/blob/main/README.org)
 
+**Additional ASDF systems:** `whistler/loader`
+
+**ocicl registry names:** `whistler`, `whistler/loader`
+
+---

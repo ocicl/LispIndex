@@ -20,6 +20,8 @@
 
 **Note:** License unspecified. Known to work on CCL and SBCL on Mac OS X. Home page at haphazardhouse.net. Report portability issues to maintainer.
 
+**ocicl recipes:** [cl-base32](https://github.com/ocicl/cl-base32/blob/master/README.org)
+
+**ocicl registry names:** `cl-base32`
+
 ---
-
-

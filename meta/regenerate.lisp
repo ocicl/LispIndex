@@ -19,34 +19,32 @@
                       (cat (second parts))
                       (subcat (third parts)))
                  (when (and lib cat subcat)
-                   (setf (gethash lib map) (cons cat subcat))))))
+                   (pushnew (format nil "~A/~A" cat subcat)
+                            (gethash lib map) :test #'equal)))))
     map))
 
 (defun parse-library-content (filepath mapping)
-  (let ((cat-subcat-libs (make-hash-table :test 'equal)))
+  (let ((cat-subcat-libs (make-hash-table :test 'equal))
+        (indexed-libs (make-hash-table :test 'equal)))
     (with-open-file (in filepath)
       (let ((current-lib nil) (current-content nil))
-        (loop for line = (read-line in nil nil)
-              while line
-              do (cond
-                   ((and (>= (length line) 3) (string= (subseq line 0 3) "## "))
-                    (when current-lib
-                      (let ((cat-info (gethash current-lib mapping)))
-                        (when cat-info
-                          (let ((key (format nil "~A/~A" (car cat-info) (cdr cat-info))))
-                            (push (cons current-lib (reverse current-content))
-                                  (gethash key cat-subcat-libs))))))
-                    (setf current-lib (string-trim '(#\Space) (subseq line 3)))
-                    (setf current-content (list line)))
-                   ((search "**Progress:**" line) nil)
-                   (t (when current-lib (push line current-content)))))
-        (when current-lib
-          (let ((cat-info (gethash current-lib mapping)))
-            (when cat-info
-              (let ((key (format nil "~A/~A" (car cat-info) (cdr cat-info))))
-                (push (cons current-lib (reverse current-content))
-                      (gethash key cat-subcat-libs))))))))
-    cat-subcat-libs))
+        (flet ((store-entry ()
+                 (when current-lib
+                   (let ((entry (cons current-lib (reverse current-content))))
+                     (dolist (key (gethash current-lib mapping))
+                       (setf (gethash current-lib indexed-libs) t)
+                       (push entry (gethash key cat-subcat-libs)))))))
+          (loop for line = (read-line in nil nil)
+                while line
+                do (cond
+                     ((and (>= (length line) 3) (string= (subseq line 0 3) "## "))
+                      (store-entry)
+                      (setf current-lib (string-trim '(#\Space) (subseq line 3))
+                            current-content (list line)))
+                     ((search "**Progress:**" line) nil)
+                     (current-lib (push line current-content))))
+          (store-entry))))
+    (values cat-subcat-libs (hash-table-count indexed-libs))))
 
 (defun write-subcategory-files (cat-subcat-libs output-dir)
   (maphash (lambda (key libs)
@@ -60,9 +58,15 @@
                                    :if-exists :supersede :if-does-not-exist :create)
                  (format out "# ~A: ~A~%~%~A libraries~%~%---~%~%"
                          category subcategory (length libs))
-                 (dolist (lib (reverse libs))
-                   (dolist (line (cdr lib)) (write-line line out))
-                   (terpri out)))
+                 (loop for (lib . remaining) on (reverse libs)
+                       for content = (cdr lib)
+                       do (dolist (line (if remaining
+                                            content
+                                            (reverse (member-if #'plusp
+                                                                (reverse content)
+                                                                :key #'length))))
+                            (write-line line out))
+                          (when remaining (terpri out))))
                (format t "Updated: ~A (~A libraries)~%" filepath (length libs))))
            cat-subcat-libs))
 
@@ -76,7 +80,7 @@
              cat-subcat-libs)
     stats))
 
-(defun update-readmes (stats output-dir total-libs)
+(defun update-readmes (stats output-dir)
   (maphash (lambda (category subcats)
              (let ((filepath (merge-pathnames (format nil "~A/README.md" category) output-dir)))
                (with-open-file (out filepath :direction :output :if-exists :supersede :if-does-not-exist :create)
@@ -103,13 +107,13 @@
                     (car subcat) category (car subcat) (cdr subcat)
                     (if (= 1 (cdr subcat)) "library" "libraries")))
           (terpri out)))
-      (format out "~%## Usage for LLMs~%~%To find libraries efficiently:~%~%1. Start here - scan category names~%2. Click relevant category README~%3. Choose specific subcategory~%4. Read only that subcategory file~%~%**Example:** Need HTTP client? → Web/README.md → Web/HTTP-Client.md → see specific libraries~%~%## Source~%~%Generated from library READMEs and ASDF definitions.~%"))))
+      (format out "~%## Usage for LLMs~%~%To find libraries efficiently:~%~%1. Start here - scan category names~%2. Click relevant category README~%3. Choose specific subcategory~%4. Read only that subcategory file~%~%**Example:** Need HTTP client? → Web/README.md → Web/HTTP-Client.md → see specific libraries~%~%## Source~%~%Generated from library READMEs, ASDF definitions, and ocicl package metadata.~%"))))
 
 (defun update-root-readme (stats total-libs)
   (let ((filepath #P"README.md")
         (categories (sort (loop for k being the hash-keys of stats collect k) #'string<)))
     (with-open-file (out filepath :direction :output :if-exists :supersede :if-does-not-exist :create)
-      (format out "# LispIndex~%> A structured index of Common Lisp systems, packages, and code examples — organized for LLM-assisted discovery.~%~%This catalog contains ~A libraries organized into ~A categories with focused subcategories.~%~%## Quick Navigation~%~%Browse by category, then drill down to specific subcategories:~%~%"
+      (format out "# LispIndex~%> A structured index of Common Lisp systems, packages, and code examples — organized for LLM-assisted discovery.~%~%This catalog contains ~A libraries organized into ~A categories with focused subcategories.~%~%Entries include package names from the [published ocicl system list](https://github.com/ocicl/request-system-additions-here/blob/main/all-ocicl-systems.txt).~%~%## Quick Navigation~%~%Browse by category, then drill down to specific subcategories:~%~%"
               total-libs (length categories))
       (dolist (category categories)
         (let* ((subcats (gethash category stats))
@@ -123,13 +127,13 @@
           (terpri out)))
       (format out "~%## Usage for LLMs~%~%To find libraries efficiently:~%~%1. Start here - scan category names~%2. Click relevant category README~%3. Choose specific subcategory~%4. Read only that subcategory file~%~%**Example:** Need HTTP client? → index/Web/README.md → index/Web/HTTP-Client.md → see specific libraries~%~%"))))
 
-(let* ((mapping (read-category-mapping #P"meta/library-categories.txt"))
-       (cat-subcat-libs (parse-library-content #P"meta/lisp-libraries.md" mapping))
-       (stats (get-stats cat-subcat-libs))
-       (total-libs (hash-table-count mapping)))
-  (format t "Processing ~A libraries...~%~%" total-libs)
-  (write-subcategory-files cat-subcat-libs #P"index/")
-  (terpri)
-  (update-readmes stats #P"index/" total-libs)
-  (update-root-readme stats total-libs)
-  (format t "~%Complete!~%"))
+(let ((mapping (read-category-mapping #P"meta/library-categories.txt")))
+  (multiple-value-bind (cat-subcat-libs total-libs)
+      (parse-library-content #P"meta/lisp-libraries.md" mapping)
+    (let ((stats (get-stats cat-subcat-libs)))
+      (format t "Processing ~A libraries...~%~%" total-libs)
+      (write-subcategory-files cat-subcat-libs #P"index/")
+      (terpri)
+      (update-readmes stats #P"index/")
+      (update-root-readme stats total-libs)
+      (format t "~%Complete!~%"))))

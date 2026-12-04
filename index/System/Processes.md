@@ -1,6 +1,6 @@
 # System: Processes
 
-9 libraries
+11 libraries
 
 ---
 
@@ -17,6 +17,10 @@
 - **Bidirectional Communication**: Send input and receive output asynchronously
 
 **Best For:** Applications needing to interact with external processes (shells, interpreters) asynchronously.
+
+**ocicl recipes:** [async-process](https://github.com/ocicl/async-process/blob/main/README.org)
+
+**ocicl registry names:** `async-process`
 
 ---
 
@@ -36,6 +40,10 @@
 - **Redirection**: Handles I/O redirection operators
 
 **Best For:** Running external programs safely and portably.
+
+**ocicl recipes:** [cmd](https://github.com/ocicl/cmd/blob/master/README.org)
+
+**ocicl registry names:** `cmd`
 
 ---
 
@@ -59,6 +67,10 @@
 
 **Note:** Simpler API than run-program, removes some features for clarity.
 
+**ocicl recipes:** [eazy-process](https://github.com/ocicl/eazy-process/blob/master/README.org)
+
+**ocicl registry names:** `eazy-process`
+
 ---
 
 
@@ -78,6 +90,10 @@
 **Best For:** Running external programs portably across CL implementations.
 
 **Note:** Some implementations only support blocking calls.
+
+**ocicl recipes:** [external-program](https://github.com/ocicl/external-program/blob/master/README.org)
+
+**ocicl registry names:** `external-program`
 
 ---
 
@@ -101,6 +117,10 @@
 
 **Note:** Synchronous only. Uses uiop:run-program. Better than shell scripts in many cases.
 
+**ocicl recipes:** [inferior-shell](https://github.com/ocicl/inferior-shell/blob/main/README.org)
+
+**ocicl registry names:** `inferior-shell`
+
 ---
 
 
@@ -121,6 +141,12 @@
 
 **Note:** MIT License. Currently SBCL-only. Documentation available in PDF, HTML, and INFO formats.
 
+**ocicl recipes:** [cl-rashell](https://github.com/ocicl/cl-rashell/blob/master/README.org)
+
+**Additional ASDF systems:** `org.melusina.rashell`
+
+**ocicl registry names:** `org.melusina.rashell`
+
 ---
 
 
@@ -140,6 +166,10 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [lisp-invocation](https://github.com/ocicl/lisp-invocation/blob/master/README.org)
+
+**ocicl registry names:** `lisp-invocation`
+
 ---
 
 
@@ -158,6 +188,10 @@
 - **MIT License**: Permissive license
 
 **Best For:** Applications needing to execute external shell commands portably across operating systems and implementations.
+
+**ocicl recipes:** [trivial-shell](https://github.com/ocicl/trivial-shell/blob/master/README.org)
+
+**ocicl registry names:** `trivial-shell`
 
 ---
 
@@ -179,6 +213,38 @@
 
 **Best For:** Applications that need to spawn and communicate with external processes with a simpler API than raw UIOP.
 
+**ocicl recipes:** [simple-inferiors](https://github.com/ocicl/simple-inferiors/blob/master/README.org)
+
+**ocicl registry names:** `simple-inferiors`
+
 ---
 
 
+## shellpool
+
+**System Name:** `shellpool`
+
+**Purpose:** Running external programs from Common Lisp.
+
+**Upstream:** [Project source](https://github.com/jaredcdavis/shellpool)
+
+**ocicl recipes:** [shellpool](https://github.com/ocicl/shellpool/blob/master/README.org)
+
+**ocicl registry names:** `shellpool`
+
+---
+
+
+## trivial-dump-core
+
+**System Name:** `trivial-dump-core`
+
+**Purpose:** Trivial-dump-core is a small wrapper that provides a common interface between Lisp implementations for the creation of Lisp cores and executables.
+
+**Upstream:** [Project source](https://github.com/rolpereira/trivial-dump-core)
+
+**ocicl recipes:** [trivial-dump-core](https://github.com/ocicl/trivial-dump-core/blob/master/README.org)
+
+**ocicl registry names:** `trivial-dump-core`
+
+---

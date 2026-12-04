@@ -1,6 +1,6 @@
 # Cloud: AWS
 
-6 libraries
+8 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 **Best For:** AWS applications requiring user authentication, identity management, and secure API access with Cognito.
 
 **Note:** BSD license. Version 2.4. Depends on aws-foundation and ironclad.
+
+**ocicl recipes:** [cl-cognito](https://github.com/ocicl/cl-cognito/blob/master/README.org)
+
+**ocicl registry names:** `cl-cognito`
 
 ---
 
@@ -40,6 +44,10 @@
 
 **Note:** Licensed under MIT. Author: David E. Young.
 
+**ocicl recipes:** [ec2](https://github.com/ocicl/ec2/blob/master/README.org)
+
+**ocicl registry names:** `ec2`
+
 ---
 
 
@@ -59,6 +67,10 @@
 
 **Note:** Licensed under BSD-3-Clause. Author: Chaitanya Gupta.
 
+**ocicl recipes:** [ec2-price-finder](https://github.com/ocicl/ec2-price-finder/blob/master/README.org)
+
+**ocicl registry names:** `ec2-price-finder`
+
 ---
 
 
@@ -77,6 +89,10 @@
 **Best For:** AWS infrastructure monitoring, ELB log analysis and processing.
 
 **Note:** Licensed under MIT. Author: Rudolph Miller.
+
+**ocicl recipes:** [elb-log](https://github.com/ocicl/elb-log/blob/master/README.org)
+
+**ocicl registry names:** `elb-log`
 
 ---
 
@@ -119,3 +135,29 @@
 ---
 
 
+## dyna
+
+**System Name:** `dyna`
+
+**Purpose:** Dyna is an AWS DynamoDB ORM for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/Rudolph-Miller/dyna)
+
+**ocicl recipes:** [dyna](https://github.com/ocicl/dyna/blob/master/README.org)
+
+---
+
+
+## zaws
+
+**System Name:** `zaws`
+
+**Purpose:** Amazon Web Service access from Common Lisp.
+
+**Upstream:** [Project source](https://github.com/xach/zaws)
+
+**ocicl recipes:** [zaws](https://github.com/ocicl/zaws/blob/master/README.org)
+
+**ocicl registry names:** `zaws`
+
+---

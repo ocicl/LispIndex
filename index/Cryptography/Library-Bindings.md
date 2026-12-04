@@ -19,6 +19,8 @@
 
 **Note:** LGPLv2.1 by Mikhail Gorozhin.
 
+**ocicl recipes:** [cl-gcrypt](https://github.com/ocicl/cl-gcrypt/blob/master/README.org)
+
+**ocicl registry names:** `cl-gcrypt`
+
 ---
-
-

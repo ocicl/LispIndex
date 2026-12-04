@@ -1,6 +1,6 @@
 # Graphics: Visualization
 
-2 libraries
+3 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Graph visualization, network analysis, data visualization, graph research.
 
 **Note:** LLGPL license. By Eugene Zaikonnikov. Outputs graphs for Tulip visualization tool.
+
+**ocicl recipes:** [cl-tulip-graph](https://github.com/ocicl/cl-tulip-graph/blob/master/README.org)
+
+**ocicl registry names:** `cl-tulip-graph`
 
 ---
 
@@ -40,6 +44,23 @@
 
 **Note:** Licensed under MIT. Author: Tarn W. Burton.
 
+**ocicl recipes:** [cytoscape-clj](https://github.com/ocicl/cytoscape-clj/blob/master/README.org)
+
+**ocicl registry names:** `cytoscape-clj`
+
 ---
 
 
+## mandelascii
+
+**System Name:** `mandelascii`
+
+**Purpose:** A fast, multithreaded ascii art mandelbrot zoomer in common lisp.
+
+**Upstream:** [Project source](https://github.com/bonkzwonil/mandelascii)
+
+**ocicl recipes:** [mandelascii](https://github.com/ocicl/mandelascii/blob/main/README.org)
+
+**ocicl registry names:** `mandelascii`
+
+---

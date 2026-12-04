@@ -21,6 +21,10 @@
 
 **Note:** Licensed under LLGPL. Author: Marc Kuo.
 
+**ocicl recipes:** [Open-VRP](https://github.com/ocicl/Open-VRP/blob/master/README.org)
+
+**Additional ASDF systems:** `open-vrp-lib`
+
+**ocicl registry names:** `open-vrp`, `open-vrp-lib`
+
 ---
-
-

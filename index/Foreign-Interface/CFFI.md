@@ -1,6 +1,6 @@
 # Foreign-Interface: CFFI
 
-4 libraries
+9 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 **Best For:** CFFI projects, cross-platform development, keeping sources clean.
 
 **Note:** Intentionally builds locally - avoid if that's undesirable.
+
+**ocicl recipes:** [grovel-locally](https://github.com/ocicl/grovel-locally/blob/master/README.org)
+
+**ocicl registry names:** `grovel-locally`
 
 ---
 
@@ -43,6 +47,10 @@
 
 **Note:** Works with any CFFI and trivial-garbage supporting implementation. Integrates with cffi-ops for compile-time optimization.
 
+**ocicl recipes:** [cffi-object](https://github.com/ocicl/cffi-object/blob/master/README.org)
+
+**ocicl registry names:** `cffi-object`
+
 ---
 
 
@@ -63,6 +71,10 @@
 **Best For:** FFI-intensive applications, C library bindings, performance-critical foreign function calls, reducing CFFI boilerplate.
 
 **Note:** Requires implementations providing macroexpand-all. Compile-time only, no runtime overhead.
+
+**ocicl recipes:** [cffi-ops](https://github.com/ocicl/cffi-ops/blob/master/README.org)
+
+**ocicl registry names:** `cffi-ops`
 
 ---
 
@@ -85,6 +97,77 @@
 
 **Note:** MIT License by Hector Galbis Sanchis. Work in progress - API may change. Prioritizes ease of use over efficiency.
 
+**ocicl recipes:** [more-cffi](https://github.com/ocicl/more-cffi/blob/master/README.org)
+
+**ocicl registry names:** `affinity`, `more-cffi`
+
 ---
 
 
+## c2ffi-blob
+
+**System Name:** `c2ffi-blob`
+
+**Purpose:** Precompiled c2ffi binaries for Common Lisp FFI generation.
+
+**Upstream:** [Project source](https://github.com/borodust/c2ffi-blob)
+
+**ocicl recipes:** [c2ffi-blob](https://github.com/ocicl/c2ffi-blob/blob/master/README.org)
+
+---
+
+
+## cl-isl
+
+**System Name:** `cl-isl`
+
+**Purpose:** Integer Set Library (ISL) Common Lisp ffi bindings.
+
+**Upstream:** [Project source](https://github.com/guillaume-michel/cl-isl)
+
+**ocicl recipes:** [cl-isl](https://github.com/ocicl/cl-isl/blob/master/README.org)
+
+---
+
+
+## cl-slp
+
+**System Name:** `cl-slp`
+
+**Purpose:** Common Lisp FFI bindings to OpenSLP library.
+
+**Upstream:** [Project source](https://github.com/fjames86/cl-slp)
+
+**ocicl recipes:** [cl-slp](https://github.com/ocicl/cl-slp/blob/master/README.org)
+
+---
+
+
+## claw-support
+
+**System Name:** `claw-support`
+
+**Purpose:** Support utilities for CLAW (Common Lisp Autowrap).
+
+**Upstream:** [Project source](https://github.com/borodust/claw-support)
+
+**ocicl recipes:** [claw-support](https://github.com/ocicl/claw-support/blob/master/README.org)
+
+**ocicl registry names:** `claw-support`
+
+---
+
+
+## verrazano
+
+**System Names:** `verrazano`, `verrazano-runtime`
+
+**Purpose:** A program will be created to automatically generate foreign function interface (FFI) bindings directly from C++ header files.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/fetter/verrazano)
+
+**ocicl recipes:** [verrazano](https://github.com/ocicl/verrazano/blob/master/README.org)
+
+**ocicl registry names:** `verrazano`, `verrazano-runtime`
+
+---

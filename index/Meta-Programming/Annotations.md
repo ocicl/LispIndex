@@ -22,6 +22,10 @@
 
 **Note:** Popular for exporting symbols: `@export (defun foo () ...)`.
 
+**ocicl recipes:** [cl-annot](https://github.com/ocicl/cl-annot/blob/master/README.org)
+
+**ocicl registry names:** `cl-annot`
+
 ---
 
 
@@ -43,6 +47,8 @@
 
 **Note:** WTFPL license. Read warnings about eval-always and reader macro considerations before using. Depends only on alexandria and named-readtables.
 
+**ocicl recipes:** [cl-annot-revisit](https://github.com/ocicl/cl-annot-revisit/blob/master/README.org)
+
+**ocicl registry names:** `cl-annot-revisit`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Numeric: General
 
-5 libraries
+11 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** Licensed under GPLv3 with Classpath Exception. Author: Rudolph Neeser.
 
+**ocicl recipes:** [L-MATH](https://github.com/ocicl/L-MATH/blob/master/README.org)
+
+**ocicl registry names:** `l-math`
+
 ---
 
 
@@ -39,6 +43,10 @@
 - **Alexandria**: Built on Alexandria
 
 **Best For:** 3D graphics, game development, physics simulations, or any project requiring vector and quaternion mathematics.
+
+**ocicl recipes:** [mathkit](https://github.com/ocicl/mathkit/blob/master/README.org)
+
+**ocicl registry names:** `mathkit`
 
 ---
 
@@ -61,6 +69,8 @@
 
 **Best For:** Scientific computing, numerical analysis, matrix mathematics, and polynomial calculations in Common Lisp.
 
+**ocicl recipes:** [numerical-utilities](https://github.com/ocicl/numerical-utilities/blob/master/README.org)
+
 ---
 
 
@@ -81,6 +91,12 @@
 - **Parallel**: Uses lparallel for parallel computations
 
 **Best For:** High-performance numerical computing tasks requiring fast array operations, linear algebra, and statistical computations.
+
+**ocicl recipes:** [numericals](https://github.com/ocicl/numericals/blob/master/README.org)
+
+**Additional ASDF systems:** `dense-numericals`
+
+**ocicl registry names:** `dense-numericals`, `numericals`
 
 ---
 
@@ -103,6 +119,92 @@
 
 **Best For:** Scientific computing requiring precision beyond standard double-float arithmetic.
 
+**ocicl recipes:** [oct](https://github.com/ocicl/oct/blob/master/README.org)
+
+**Additional ASDF systems:** `octi`
+
+**ocicl registry names:** `oct`, `octi`
+
 ---
 
 
+## bodge-math
+
+**System Name:** `bodge-math`
+
+**Purpose:** Core math utilities of `bodge` library collection.
+
+**Upstream:** [Project source](https://github.com/borodust/bodge-math)
+
+**ocicl recipes:** [bodge-math](https://github.com/ocicl/bodge-math/blob/master/README.org)
+
+---
+
+
+## cl-generic-arithmetic
+
+**System Name:** `cl-generic-arithmetic`
+
+**Purpose:** Generic arithmetic operators for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/stylewarning/cl-generic-arithmetic)
+
+**ocicl recipes:** [cl-generic-arithmetic](https://github.com/ocicl/cl-generic-arithmetic/blob/master/README.org)
+
+---
+
+
+## generic-arithmetic
+
+**System Name:** `generic-arithmetic`
+
+**Purpose:** Generic arithmetic operations for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/jrm-code-project/generic-arithmetic)
+
+**ocicl recipes:** [generic-arithmetic](https://github.com/ocicl/generic-arithmetic/blob/master/README.org)
+
+---
+
+
+## num-utils
+
+**System Name:** `num-utils`
+
+**Purpose:** Numerical utilities for array operations, statistics, and other Lisp-Stat calculations.
+
+**Upstream:** [Project source](https://github.com/Lisp-Stat/numerical-utilities)
+
+**ocicl registry names:** [`num-utils`](https://github.com/orgs/ocicl/packages/container/package/num-utils)
+
+---
+
+
+## physical-quantities
+
+**System Name:** `physical-quantities`
+
+**Purpose:** A common lisp library that provides a numeric type with optional unit and/or uncertainty for computations with automatic error propagation.
+
+**Upstream:** [Project source](https://github.com/mrossini-ethz/physical-quantities)
+
+**ocicl recipes:** [physical-quantities](https://github.com/ocicl/physical-quantities/blob/master/README.org)
+
+**ocicl registry names:** `physical-quantities`
+
+---
+
+
+## ratmath
+
+**System Name:** `ratmath`
+
+**Purpose:** Utilities for Rational Numbers in Common Lisp (rational approximations and interval arithmetic) Available in quicklisp (ql:quickload :ratmath).
+
+**Upstream:** [Project source](https://github.com/jesseoff/ratmath)
+
+**ocicl recipes:** [ratmath](https://github.com/ocicl/ratmath/blob/master/README.org)
+
+**ocicl registry names:** `ratmath`
+
+---

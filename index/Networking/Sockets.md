@@ -1,6 +1,6 @@
 # Networking: Sockets
 
-2 libraries
+4 libraries
 
 ---
 
@@ -21,6 +21,12 @@
 **Best For:** Portable socket programming across CL implementations.
 
 **Note:** For external-format, layer flexi-streams on top.
+
+**ocicl recipes:** [usocket](https://github.com/ocicl/usocket/blob/main/README.org)
+
+**Additional ASDF systems:** `usocket-server`
+
+**ocicl registry names:** `usocket`, `usocket-server`
 
 ---
 
@@ -45,6 +51,38 @@
 
 **Note:** MIT licensed. Like writing C socket code but in Lisp.
 
+**ocicl recipes:** [fsocket](https://github.com/ocicl/fsocket/blob/master/README.org)
+
+**ocicl registry names:** `fsocket`
+
 ---
 
 
+## cl-unix-sockets
+
+**System Name:** `unix-sockets`
+
+**Purpose:** Unix domain sockets for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/tdrhq/cl-unix-sockets)
+
+**ocicl recipes:** [cl-unix-sockets](https://github.com/ocicl/cl-unix-sockets/blob/master/README.org)
+
+**ocicl registry names:** `unix-sockets`
+
+---
+
+
+## trivial-sockets
+
+**System Name:** `trivial-sockets`
+
+**Purpose:** A trivial networking library for undemanding Internet applications.
+
+**Upstream:** [Project source](https://github.com/usocket/trivial-sockets)
+
+**ocicl recipes:** [trivial-sockets](https://github.com/ocicl/trivial-sockets/blob/master/README.org)
+
+**ocicl registry names:** `trivial-sockets`
+
+---

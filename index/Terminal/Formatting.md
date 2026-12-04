@@ -1,6 +1,6 @@
 # Terminal: Formatting
 
-4 libraries
+6 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Best For:** Applications needing flexible terminal colorization with multiple color models.
 
+**ocicl recipes:** [cl-ansi-text](https://github.com/ocicl/cl-ansi-text/blob/master/README.org)
+
+**ocicl registry names:** `cl-ansi-text`
+
 ---
 
 
@@ -37,6 +41,10 @@
 - **Flexible Output**: Output to any stream
 
 **Best For:** Command-line tools displaying tabular data.
+
+**ocicl recipes:** [cl-ascii-table](https://github.com/ocicl/cl-ascii-table/blob/master/README.org)
+
+**ocicl registry names:** `cl-ascii-table`
 
 ---
 
@@ -58,6 +66,10 @@
 
 **Note:** Requires UTF-8 encoding.
 
+**ocicl recipes:** [cl-spark](https://github.com/ocicl/cl-spark/blob/master/README.org)
+
+**ocicl registry names:** `cl-spark`
+
 ---
 
 
@@ -78,6 +90,36 @@
 
 **Note:** Fun library for making terminal output more interesting.
 
+**ocicl recipes:** [cl-ascii-art](https://github.com/ocicl/cl-ascii-art/blob/master/README.org)
+
+**ocicl registry names:** `cl-ascii-art`
+
 ---
 
 
+## charmed
+
+**System Name:** `charmed`
+
+**Purpose:** Pure-Lisp ANSI terminal control library.
+
+**Upstream:** [Project source](https://github.com/parenworks/charmed)
+
+**ocicl recipes:** [charmed](https://github.com/ocicl/charmed/blob/main/README.org)
+
+---
+
+
+## format-ansi
+
+**System Name:** `format-ansi`
+
+**Purpose:** Basic functionality to format text with ANSI colors and styles for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/renatoathaydes/format-ansi)
+
+**ocicl recipes:** [format-ansi](https://github.com/ocicl/format-ansi/blob/main/README.org)
+
+**ocicl registry names:** `format-ansi`
+
+---

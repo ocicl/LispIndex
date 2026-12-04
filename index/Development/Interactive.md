@@ -19,6 +19,10 @@
 
 **Note:** Check Shinmera's projects page on Codeberg for current version.
 
+**ocicl recipes:** [lambda-fiddle](https://github.com/ocicl/lambda-fiddle/blob/master/README.org)
+
+**ocicl registry names:** `lambda-fiddle`
+
 ---
 
 
@@ -39,6 +43,10 @@
 **Best For:** Interactive development, literate programming, teaching, data exploration.
 
 **Note:** AGPL3 License.
+
+**ocicl recipes:** [cl-notebook](https://github.com/ocicl/cl-notebook/blob/master/README.org)
+
+**ocicl registry names:** `cl-notebook`
 
 ---
 
@@ -61,6 +69,10 @@
 
 **Note:** Based on Maxima-Jupyter and cl-jupyter. MIT licensed. Requires Jupyter installation.
 
+**ocicl recipes:** [common-lisp-jupyter](https://github.com/ocicl/common-lisp-jupyter/blob/master/README.org)
+
+**Additional ASDF systems:** `jupyter-lab-extension`
+
+**ocicl registry names:** `common-lisp-jupyter`, `jupyter-lab-extension`
+
 ---
-
-

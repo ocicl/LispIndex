@@ -1,6 +1,6 @@
 # Graphics: Generative-Art
 
-2 libraries
+4 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Generative art, creative coding, and algorithmic art projects.
 
 **Note:** Code likely to change; not for production use.
+
+**ocicl recipes:** [auxin](https://github.com/ocicl/auxin/blob/master/README.org)
+
+**ocicl registry names:** `auxin`
 
 ---
 
@@ -39,6 +43,36 @@
 
 **Note:** Named after Aristid Lindenmayer who invented L-systems.
 
+**ocicl recipes:** [cl-aristid](https://github.com/ocicl/cl-aristid/blob/master/README.org)
+
+**ocicl registry names:** `cl-aristid`
+
 ---
 
 
+## sketch
+
+**System Names:** `sketch`, `sketch-examples`
+
+**Purpose:** A framework for creative coding, including visual design, interactive graphics, and game prototyping.
+
+**Upstream:** [Project source](https://github.com/vydd/sketch/archive/refs/tags/2023-11.tar.gz)
+
+**ocicl recipes:** [sketch](https://github.com/ocicl/sketch/blob/master/README.org)
+
+**ocicl registry names:** `sketch`, `sketch-examples`
+
+---
+
+
+## weird
+
+**System Name:** `weird`
+
+**Purpose:** Generative art in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/inconvergent/weird)
+
+**ocicl recipes:** [weird](https://github.com/ocicl/weird/blob/master/README.org)
+
+---

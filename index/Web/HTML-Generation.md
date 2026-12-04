@@ -1,6 +1,6 @@
 # Web: HTML-Generation
 
-13 libraries
+16 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Generating HTML with Lisp syntax.
 
 **Note:** Classic library, predates many modern template systems.
+
+**ocicl recipes:** [cl-who](https://github.com/ocicl/cl-who/blob/master/README.org)
+
+**ocicl registry names:** `cl-who`
 
 ---
 
@@ -44,6 +48,10 @@
 
 **Note:** Aggressive interpretation of HTML syntax.
 
+**ocicl recipes:** [spinneret](https://github.com/ocicl/spinneret/blob/master/README.org)
+
+**ocicl registry names:** `spinneret`
+
 ---
 
 
@@ -66,6 +74,10 @@
 
 **Note:** Modern alternative to CL-WHO with composable components.
 
+**ocicl recipes:** [flute](https://github.com/ocicl/flute/blob/master/README.org)
+
+**ocicl registry names:** `flute`
+
 ---
 
 
@@ -85,6 +97,10 @@
 
 **Note:** Simple and lightweight HTML generation.
 
+**ocicl recipes:** [cl-durian](https://github.com/ocicl/cl-durian/blob/master/README.org)
+
+**ocicl registry names:** `cl-durian`
+
 ---
 
 
@@ -103,6 +119,10 @@
 **Best For:** Web templating, HTML generation, JSX-style markup in Lisp.
 
 **Note:** MIT licensed. Experimental JSX implementation for Common Lisp.
+
+**ocicl recipes:** [cl-jsx](https://github.com/ocicl/cl-jsx/blob/master/README.org)
+
+**ocicl registry names:** `cl-jsx`
 
 ---
 
@@ -125,6 +145,10 @@
 
 **Note:** Licensed under LLGPL.
 
+**ocicl recipes:** [cl-markup](https://github.com/ocicl/cl-markup/blob/master/README.org)
+
+**ocicl registry names:** `cl-markup`
+
 ---
 
 
@@ -145,6 +169,10 @@
 **Best For:** ParenScript web apps, client-side DOM generation, React-like component patterns without frameworks.
 
 **Note:** Replacement for WHO-PS-HTML. MIT license.
+
+**ocicl recipes:** [horse-html](https://github.com/ocicl/horse-html/blob/master/README.org)
+
+**ocicl registry names:** `horse-html`
 
 ---
 
@@ -167,6 +195,10 @@
 
 **Note:** Beta software - API may change. See release notes. MIT license.
 
+**ocicl recipes:** [hsx](https://github.com/ocicl/hsx/blob/master/README.org)
+
+**ocicl registry names:** `hsx`, `piccolo`
+
 ---
 
 
@@ -184,6 +216,10 @@
 **Best For:** Web templating, HTML generation, modern web apps.
 
 **Note:** By Eitaro Fukamachi. BSD 2-Clause license.
+
+**ocicl recipes:** [lsx](https://github.com/ocicl/lsx/blob/master/README.org)
+
+**ocicl registry names:** `lsx`
 
 ---
 
@@ -203,6 +239,10 @@
 **Best For:** High-performance web apps, server-side rendering, HTML generation.
 
 **Note:** By Max Rottenkolber. GNU AGPL license.
+
+**ocicl recipes:** [macro-html](https://github.com/ocicl/macro-html/blob/master/README.org)
+
+**ocicl registry names:** `macro-html`
 
 ---
 
@@ -224,6 +264,10 @@
 
 **Note:** BSD License by Peter Seibel. Part of monkeylib ecosystem.
 
+**ocicl recipes:** [monkeylib-html](https://github.com/ocicl/monkeylib-html/blob/master/README.org)
+
+**ocicl registry names:** `monkeylib-html`
+
 ---
 
 
@@ -241,6 +285,10 @@
 - **Markup Parser**: Built on com.gigamonkeys.markup
 
 **Best For:** Converting Markup-formatted text documents to HTML for web publishing.
+
+**ocicl recipes:** [monkeylib-markup-html](https://github.com/ocicl/monkeylib-markup-html/blob/master/README.org)
+
+**ocicl registry names:** `monkeylib-markup-html`
 
 ---
 
@@ -260,6 +308,53 @@
 
 **Best For:** Web applications using Spinneret that want to leverage Semantic UI components for consistent, attractive interfaces.
 
+**ocicl recipes:** [semantic-spinneret](https://github.com/ocicl/semantic-spinneret/blob/master/README.org)
+
+**ocicl registry names:** `semantic-spinneret`
+
 ---
 
 
+## print-html
+
+**System Name:** `print-html`
+
+**Purpose:** Utilities for emitting HTML from Common Lisp.
+
+**Upstream:** [Project source](https://github.com/oruppert/print-html)
+
+**ocicl recipes:** [print-html](https://github.com/ocicl/print-html/blob/master/README.org)
+
+**ocicl registry names:** `print-html`
+
+---
+
+
+## xhtmlgen
+
+**System Name:** `xhtmlgen`
+
+**Purpose:** XHTML generation macros, derivative of Franz Inc.'s net.htmlgen.
+
+**Upstream:** [Project source](https://github.com/hanshuebner/xhtmlgen)
+
+**ocicl recipes:** [xhtmlgen](https://github.com/ocicl/xhtmlgen/blob/master/README.org)
+
+**ocicl registry names:** `xhtmlgen`
+
+---
+
+
+## yaclml
+
+**System Name:** `yaclml`
+
+**Purpose:** Yet Another Common Lisp Markup Language, originally by Edward Marco Baringer.
+
+**Upstream:** [Project source](https://github.com/sharplispers/yaclml)
+
+**ocicl recipes:** [yaclml](https://github.com/ocicl/yaclml/blob/master/README.org)
+
+**ocicl registry names:** `yaclml`
+
+---

@@ -22,6 +22,8 @@
 
 **Note:** Licensed under MIT. Author: Colin J.E. Lupton (the Phoeron).
 
+**ocicl recipes:** [hyperlattices](https://github.com/ocicl/hyperlattices/blob/master/README.org)
+
+**ocicl registry names:** `hyperlattices`
+
 ---
-
-

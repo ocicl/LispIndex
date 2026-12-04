@@ -1,6 +1,6 @@
 # Compression: Compression
 
-8 libraries
+13 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Creating compressed zlib/deflate data.
 
 **Note:** Complement to chipz (compression vs decompression).
+
+**ocicl recipes:** [salza2](https://github.com/ocicl/salza2/blob/master/README.org)
+
+**ocicl registry names:** `salza2`
 
 ---
 
@@ -41,6 +45,37 @@
 
 **Note:** Very simple implementation. Returns huffman-coding object with bit-vector.
 
+**ocicl recipes:** [huffman](https://github.com/ocicl/huffman/blob/master/README.org)
+
+**ocicl registry names:** `huffman`
+
+---
+
+
+## cl-lzlib
+
+**System Name:** `lzlib`
+
+**Purpose:** LZMA compression/decompression using bindings to lzlib C library.
+
+**Why Use It:**
+- **LZMA Compression**: High compression ratio lzip format support
+- **Parallel Compression**: Multi-threaded compression for improved performance
+- **Streaming Interface**: Gray streams for compression/decompression
+- **Flexible API**: File, stream, and buffer operations
+- **Compression Levels**: 0-9 compression levels with customizable parameters
+- **Trailing Data Handling**: Options for handling archives with trailing data
+
+**Best For:** File compression, backup systems, data archival requiring high compression ratios.
+
+**Note:** Licensed under GPL-3. Requires lzlib C library.
+
+**ocicl recipes:** [cl-lzlib](https://github.com/ocicl/cl-lzlib/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-lzlib`
+
+**ocicl registry names:** `lzlib`
+
 ---
 
 
@@ -61,6 +96,10 @@
 
 **Note:** GPL v3. By Keith James. Fractionally slower than gzip but 3x slower than gunzip.
 
+**ocicl recipes:** [deoxybyte-gzip](https://github.com/ocicl/deoxybyte-gzip/blob/master/README.org)
+
+**ocicl registry names:** `deoxybyte-gzip`
+
 ---
 
 
@@ -79,6 +118,10 @@
 **Best For:** File compression, HTTP gzip handling, data archiving.
 
 **Note:** Version 0.2.8.
+
+**ocicl recipes:** [gzip-stream](https://github.com/ocicl/gzip-stream/blob/master/README.org)
+
+**ocicl registry names:** `gzip-stream`
 
 ---
 
@@ -102,19 +145,40 @@
 ---
 
 
-## cl-lzlib
+## trivial-compress
 
-**System Name:** `cl-lzlib`
+**System Name:** `trivial-compress`
 
-**Purpose:** Common Lisp bindings to the lzlib compression library.
+**Purpose:** Compress a directory.
 
 **Why Use It:**
-- **LZMA Compression**: Access to lzip/lzma compression algorithm
-- **CFFI Bindings**: Native library integration for performance
-- **Lossless**: High compression ratios with perfect reconstruction
-- **Industry Standard**: Lzip is widely used for data archival
+- **Directory Compression**: Compress entire directories
+- **Archive**: Archive library support
+- **ZIP**: Zip format support
+- **Native Tools**: Falls back to system tools
+- **Alexandria**: Utility support
+- **MIT License**: Permissive license
 
-**Best For:** Applications requiring high compression ratios for data archival, file compression, or data storage optimization.
+**Best For:** Applications needing to create compressed archives of directories for distribution or backup.
+
+**ocicl recipes:** [trivial-compress](https://github.com/ocicl/trivial-compress/blob/master/README.org)
+
+**ocicl registry names:** `trivial-compress`
+
+---
+
+
+## cl-brotli
+
+**System Name:** `cl-brotli`
+
+**Purpose:** Cl-brotli is a library with Common Lisp bindings for the brotli compression library, providing Gray-stream-based compression and decompression.
+
+**Upstream:** [Project source](https://codeberg.org/fsm/cl-brotli)
+
+**ocicl recipes:** [cl-brotli](https://github.com/ocicl/cl-brotli/blob/main/README.org)
+
+**ocicl registry names:** `cl-brotli`
 
 ---
 
@@ -134,25 +198,66 @@
 
 **Best For:** Applications needing fast compression/decompression for network protocols, databases, or real-time data processing.
 
----
+**ocicl recipes:** [cl-zstd](https://github.com/ocicl/cl-zstd/blob/master/README.org)
 
-
-## trivial-compress
-
-**System Name:** `trivial-compress`
-
-**Purpose:** Compress a directory.
-
-**Why Use It:**
-- **Directory Compression**: Compress entire directories
-- **Archive**: Archive library support
-- **ZIP**: Zip format support
-- **Native Tools**: Falls back to system tools
-- **Alexandria**: Utility support
-- **MIT License**: Permissive license
-
-**Best For:** Applications needing to create compressed archives of directories for distribution or backup.
+**ocicl registry names:** `zstd`
 
 ---
 
 
+## hu.dwim.zlib
+
+**System Name:** `hu.dwim.zlib`
+
+**Purpose:** Zlib compression bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.zlib)
+
+**ocicl recipes:** [hu.dwim.zlib](https://github.com/ocicl/hu.dwim.zlib/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.zlib`
+
+---
+
+
+## salza
+
+**System Name:** `salza`
+
+**Purpose:** Salza is a Common Lisp compression library that provides an FFI-less interface to the ZLIB and DEFLATE compressed data formats.
+
+**Upstream:** [Project source](http://www.xach.com/lisp/salza/salza-0.7.4.tar.gz)
+
+**ocicl recipes:** [salza](https://github.com/ocicl/salza/blob/master/README.org)
+
+**ocicl registry names:** `salza`
+
+---
+
+
+## snappy
+
+**System Name:** `snappy`
+
+**Purpose:** Common Lisp implementation of Google's Snappy data compression library.
+
+**Upstream:** [Project source](https://github.com/brown/snappy)
+
+**ocicl recipes:** [snappy](https://github.com/ocicl/snappy/blob/master/README.org)
+
+**ocicl registry names:** `snappy`
+
+---
+
+
+## thnappy
+
+**System Name:** `thnappy`
+
+**Purpose:** Common Lisp bindings to Google's Snappy compression library.
+
+**Upstream:** [Project source](https://github.com/flambard/thnappy)
+
+**ocicl recipes:** [thnappy](https://github.com/ocicl/thnappy/blob/master/README.org)
+
+---

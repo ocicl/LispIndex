@@ -1,6 +1,6 @@
 # Graphics: Animation
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,23 @@
 
 **Note:** Licensed under MIT. Author: Danilo Vidovic (vydd).
 
+**ocicl recipes:** [easing](https://github.com/ocicl/easing/blob/master/README.org)
+
+**ocicl registry names:** `easing`
+
 ---
 
 
+## cl-universal-tween-engine
+
+**System Name:** `universal-tween-engine`
+
+**Purpose:** Common Lisp port of Universal Tween Engine for animation timelines.
+
+**Upstream:** [Project source](https://github.com/bohonghuang/cl-universal-tween-engine)
+
+**ocicl recipes:** [cl-universal-tween-engine](https://github.com/ocicl/cl-universal-tween-engine/blob/master/README.org)
+
+**ocicl registry names:** `universal-tween-engine`
+
+---

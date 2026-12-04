@@ -21,6 +21,8 @@
 
 **Note:** Licensed under MIT. Author: death.
 
+**ocicl recipes:** [dweet](https://github.com/ocicl/dweet/blob/master/README.org)
+
+**ocicl registry names:** `dweet`
+
 ---
-
-

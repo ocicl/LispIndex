@@ -1,6 +1,6 @@
 # Networking: TLS
 
-4 libraries
+6 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Experimental TLS applications or learning TLS internals.
 
 **Note:** Early development phase, experimental only. Not for production use.
+
+**ocicl recipes:** [cl-tls](https://github.com/ocicl/cl-tls/blob/main/README.org)
+
+**ocicl registry names:** `cl-tls`
 
 ---
 
@@ -43,6 +47,12 @@
 
 **Note:** MIT-style license. Requires OpenSSL or LibreSSL installed.
 
+**ocicl recipes:** [cl-plus-ssl](https://github.com/ocicl/cl-plus-ssl/blob/main/README.org)
+
+**ocicl registry names:** `cl-plus-ssl`, `cl_plus_ssl`, `clpppssl`
+
+**Registry note:** Use `cl_plus_ssl` as the ocicl package name for the `cl+ssl` ASDF system. The published inventory also lists `cl-plus-ssl` and `clpppssl`. A live registry lookup returned no versions for those two names.
+
 ---
 
 
@@ -63,7 +73,12 @@
 
 **Note:** Part of 40ants ecosystem. Addresses platform-specific path issues.
 
+**ocicl recipes:** [cl-plus-ssl-osx-fix](https://github.com/ocicl/cl-plus-ssl-osx-fix/blob/master/README.org)
+
+**ocicl registry names:** `cl-plus-ssl-osx-fix`
+
 ---
+
 
 ## pure-tls
 
@@ -87,5 +102,36 @@
 
 **Note:** MIT license. Supports ChaCha20-Poly1305, AES-256-GCM, AES-128-GCM. Key exchange: X25519MLKEM768, X25519, secp256r1, secp384r1. Signatures: Ed25519, Ed448, RSA-PSS, ECDSA.
 
+**ocicl recipes:** [pure-tls](https://github.com/ocicl/pure-tls/blob/master/README.org)
+
+**ocicl registry names:** `pure-tls`
+
 ---
 
+
+## schannel
+
+**System Name:** `schannel`
+
+**Purpose:** Common Lisp Windows SChannel API.
+
+**Upstream:** [Project source](https://github.com/fjames86/schannel)
+
+**ocicl recipes:** [schannel](https://github.com/ocicl/schannel/blob/master/README.org)
+
+**ocicl registry names:** `schannel`
+
+---
+
+
+## tls1.3
+
+**System Name:** `tls-1.3`
+
+**Purpose:** A Common Lisp implementation of TLS1.3.
+
+**Upstream:** [Project source](https://github.com/mateuszb/tls1.3)
+
+**ocicl recipes:** [tls1.3](https://github.com/ocicl/tls1.3/blob/master/README.org)
+
+---

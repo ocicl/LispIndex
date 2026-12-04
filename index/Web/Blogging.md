@@ -21,6 +21,8 @@
 
 **Note:** README needs rewrite. In production use at k1d77a.com/blog/main with default theme. Requires Hunchentoot web server.
 
+**ocicl recipes:** [cl-bloggy](https://github.com/ocicl/cl-bloggy/blob/master/README.org)
+
+**ocicl registry names:** `cl-bloggy`
+
 ---
-
-

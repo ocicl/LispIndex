@@ -22,6 +22,10 @@
 
 **Note:** Public domain (CC0 license in jurisdictions without public domain). Includes SDL1-backed graphical example. Test suite available. Tested with Jenkins CI. Example usage: construct Spline, add knots, query next point.
 
+**ocicl recipes:** [cl-catmull-rom-spline](https://github.com/ocicl/cl-catmull-rom-spline/blob/master/README.org)
+
+**ocicl registry names:** `cl-catmull-rom-spline`
+
 ---
 
 
@@ -40,6 +44,10 @@
 **Best For:** Graphics applications requiring smooth curve interpolation.
 
 **Note:** Licensed under MIT. Author: Michael Fiano.
+
+**ocicl recipes:** [cubic-bezier](https://github.com/ocicl/cubic-bezier/blob/master/README.org)
+
+**ocicl registry names:** `cubic-bezier`
 
 ---
 
@@ -61,6 +69,8 @@
 
 **Note:** Licensed under GPLv3. Author: Ben Deane.
 
+**ocicl recipes:** [curve](https://github.com/ocicl/curve/blob/master/README.org)
+
+**ocicl registry names:** `com.elbeno.curve`
+
 ---
-
-

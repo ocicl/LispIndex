@@ -21,6 +21,8 @@
 
 **Note:** License unspecified. Slow due to DNS/HTTP queries - cache results. Similar to cl-gravatar but supports multiple services. Depends on puri.
 
+**ocicl recipes:** [clavatar](https://github.com/ocicl/clavatar/blob/master/README.org)
+
+**ocicl registry names:** `clavatar`
+
 ---
-
-

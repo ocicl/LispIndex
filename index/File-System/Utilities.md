@@ -1,6 +1,6 @@
 # File-System: Utilities
 
-5 libraries
+7 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Note:** Repository moved from GitHub to Codeberg in August 2025.
 
+**ocicl recipes:** [filesystem-utils](https://github.com/ocicl/filesystem-utils/blob/master/README.org)
+
+**ocicl registry names:** `filesystem-utils`
+
 ---
 
 
@@ -37,6 +41,10 @@
 **Best For:** Build systems, deployment scripts, file management utilities.
 
 **Note:** MIT licensed. Simple but essential file system utility.
+
+**ocicl recipes:** [copy-directory](https://github.com/ocicl/copy-directory/blob/master/README.org)
+
+**ocicl registry names:** `copy-directory`
 
 ---
 
@@ -58,6 +66,10 @@
 
 **Best For:** Applications needing sophisticated file persistence with encryption, profiles, and automatic loading.
 
+**ocicl recipes:** [nfiles](https://github.com/ocicl/nfiles/blob/master/README.org)
+
+**ocicl registry names:** `nfiles`
+
 ---
 
 
@@ -75,6 +87,10 @@
 - **MIT License**: Permissive license
 
 **Best For:** Applications needing to create temporary directories for testing, caching, or temporary file storage.
+
+**ocicl recipes:** [tmpdir](https://github.com/ocicl/tmpdir/blob/master/README.org)
+
+**ocicl registry names:** `tmpdir`
 
 ---
 
@@ -95,6 +111,36 @@
 
 **Best For:** Applications needing efficient file size queries without reading entire files.
 
+**ocicl recipes:** [trivial-file-size](https://github.com/ocicl/trivial-file-size/blob/master/README.org)
+
+**ocicl registry names:** `trivial-file-size`
+
 ---
 
 
+## temporary-file
+
+**System Name:** `temporary-file`
+
+**Purpose:** Common Lisp temporary file creation library.
+
+**Upstream:** [Project source](https://github.com/hanshuebner/temporary-file)
+
+**ocicl recipes:** [temporary-file](https://github.com/ocicl/temporary-file/blob/master/README.org)
+
+**ocicl registry names:** `temporary-file`
+
+---
+
+
+## torta
+
+**System Name:** `torta`
+
+**Purpose:** A terminal tool for exploring disk usage.
+
+**Upstream:** [Project source](https://github.com/sgarciac/torta)
+
+**ocicl recipes:** [torta](https://github.com/ocicl/torta/blob/master/README.org)
+
+---

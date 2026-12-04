@@ -24,6 +24,10 @@
 
 **Note:** Alternative to lparallel for CSP-style concurrency.
 
+**ocicl recipes:** [chanl](https://github.com/ocicl/chanl/blob/master/README.org)
+
+**ocicl registry names:** `chanl`
+
 ---
 
 
@@ -43,6 +47,8 @@
 
 **Best For:** Concurrent applications needing thread-safe communication channels and queues.
 
+**ocicl recipes:** [trivial-channels](https://github.com/ocicl/trivial-channels/blob/master/README.org)
+
+**ocicl registry names:** `trivial-channels`
+
 ---
-
-

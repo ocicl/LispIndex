@@ -21,6 +21,8 @@
 
 **Note:** ARFF is the standard format for Weka ML tool.
 
+**ocicl recipes:** [cl-arff-parser](https://github.com/ocicl/cl-arff-parser/blob/master/README.org)
+
+**ocicl registry names:** `cl-arff-parser`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # File-System: Pathnames
 
-6 libraries
+8 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** Essential for cross-platform filesystem operations.
 
+**ocicl recipes:** [cl-fad](https://github.com/ocicl/cl-fad/blob/main/README.org)
+
+**ocicl registry names:** `cl-fad`
+
 ---
 
 
@@ -39,6 +43,10 @@
 **Best For:** Pathname manipulation, file path utilities.
 
 **Note:** This repository no longer receives updates. Use Codeberg instead.
+
+**ocicl recipes:** [pathname-utils](https://github.com/ocicl/pathname-utils/blob/master/README.org)
+
+**ocicl registry names:** `pathname-utils`
 
 ---
 
@@ -58,6 +66,10 @@
 
 **Note:** GNU GPL v3. Depends on cl-fad and mnas-string.
 
+**ocicl recipes:** [mnas-path](https://github.com/ocicl/mnas-path/blob/master/README.org)
+
+**ocicl registry names:** `mnas-path`
+
 ---
 
 
@@ -75,6 +87,10 @@
 **Best For:** Portable pathname handling, cross-implementation compatibility.
 
 **Note:** Peter Seibel's pathname utilities. Addresses CL implementation differences.
+
+**ocicl recipes:** [monkeylib-pathnames](https://github.com/ocicl/monkeylib-pathnames/blob/master/README.org)
+
+**ocicl registry names:** `com.gigamonkeys.pathnames`
 
 ---
 
@@ -96,6 +112,10 @@
 
 **Note:** Licensed under BSD 3-clause. Author: Robert Smith.
 
+**ocicl recipes:** [illogical-pathnames](https://github.com/ocicl/illogical-pathnames/blob/master/README.org)
+
+**ocicl registry names:** `illogical-pathnames`
+
 ---
 
 
@@ -115,6 +135,38 @@
 
 **Best For:** Applications that need to locate executables or parse the system PATH variable portably.
 
+**ocicl recipes:** [path-parse](https://github.com/ocicl/path-parse/blob/master/README.org)
+
+**ocicl registry names:** `path-parse`
+
 ---
 
 
+## path-string
+
+**System Name:** `path-string`
+
+**Purpose:** String pathname utilities.
+
+**Upstream:** [Project source](https://github.com/wemeetagain/path-string)
+
+**ocicl recipes:** [path-string](https://github.com/ocicl/path-string/blob/master/README.org)
+
+**ocicl registry names:** `path-string`
+
+---
+
+
+## ppath
+
+**System Name:** `ppath`
+
+**Purpose:** Common Lisp's implementation of the Python's os.path module.
+
+**Upstream:** [Project source](https://github.com/fourier/ppath)
+
+**ocicl recipes:** [ppath](https://github.com/ocicl/ppath/blob/master/README.org)
+
+**ocicl registry names:** `ppath`
+
+---

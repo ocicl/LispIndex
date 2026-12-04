@@ -19,6 +19,8 @@
 
 **Note:** LLGPL license. Version 0.1. By Masayuki Takagi. Requires cl-cont and alexandria.
 
+**ocicl recipes:** [cl-coroutine](https://github.com/ocicl/cl-coroutine/blob/master/README.org)
+
+**ocicl registry names:** `cl-coroutine`
+
 ---
-
-

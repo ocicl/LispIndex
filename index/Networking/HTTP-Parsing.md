@@ -1,6 +1,6 @@
 # Networking: HTTP-Parsing
 
-2 libraries
+3 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** Similar to http-parse but faster with some API differences.
 
+**ocicl recipes:** [fast-http](https://github.com/ocicl/fast-http/blob/master/README.org)
+
+**ocicl registry names:** `fast-http`
+
 ---
 
 
@@ -43,6 +47,23 @@
 
 **Note:** DEPRECATED - use fast-http instead (superseded by better library). MIT license.
 
+**ocicl recipes:** [http-parse](https://github.com/ocicl/http-parse/blob/master/README.org)
+
+**ocicl registry names:** `http-parse`
+
 ---
 
 
+## cl-sse
+
+**System Names:** `sse-client`, `sse-server`
+
+**Purpose:** Server Side Events (SSE) support/demo in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/dtenny/cl-sse)
+
+**ocicl recipes:** [cl-sse](https://github.com/ocicl/cl-sse/blob/master/README.org)
+
+**ocicl registry names:** `sse-client`, `sse-server`
+
+---

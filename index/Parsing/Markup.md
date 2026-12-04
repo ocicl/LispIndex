@@ -22,6 +22,12 @@
 
 **Note:** Requires LF (Unix-style) line endings.
 
+**ocicl recipes:** [cl-markless](https://github.com/ocicl/cl-markless/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-markless-standalone`, `cl-markless-latex`, `cl-markless-markdown`, `cl-markless-epub`, `cl-markless-plump`
+
+**ocicl registry names:** `cl-markless`, `cl-markless-epub`, `cl-markless-latex`, `cl-markless-markdown`, `cl-markless-plump`, `cl-markless-standalone`
+
 ---
 
 
@@ -42,6 +48,10 @@
 
 **Note:** MIT by Fernando Borretti. Version 0.1. Depends on plump, common-doc-plump, esrap.
 
+**ocicl recipes:** [parenml](https://github.com/ocicl/parenml/blob/master/README.org)
+
+**ocicl registry names:** `parenml`
+
 ---
 
 
@@ -60,6 +70,8 @@
 
 **Best For:** Projects needing to parse and process Peter Seibel's Markup text format.
 
+**ocicl recipes:** [monkeylib-markup](https://github.com/ocicl/monkeylib-markup/blob/master/README.org)
+
+**ocicl registry names:** `com.gigamonkeys.markup`
+
 ---
-
-

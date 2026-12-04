@@ -1,6 +1,6 @@
 # Development: Benchmarking
 
-1 libraries
+4 libraries
 
 ---
 
@@ -23,3 +23,46 @@
 ---
 
 
+## the-cost-of-nothing
+
+**System Name:** `the-cost-of-nothing`
+
+**Purpose:** Determine the cost of things in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/marcoheisig/the-cost-of-nothing)
+
+**ocicl recipes:** [the-cost-of-nothing](https://github.com/ocicl/the-cost-of-nothing/blob/master/README.org)
+
+**ocicl registry names:** `the-cost-of-nothing`
+
+---
+
+
+## trivial-benchmark
+
+**System Name:** `trivial-benchmark`
+
+**Purpose:** Tiny Common Lisp library to do some quick benchmark tests.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/trivial-benchmark)
+
+**ocicl recipes:** [trivial-benchmark](https://github.com/ocicl/trivial-benchmark/blob/master/README.org)
+
+**ocicl registry names:** `trivial-benchmark`
+
+---
+
+
+## trivial-time
+
+**System Name:** `trivial-time`
+
+**Purpose:** Portable timing and benchmarking for CL code.
+
+**Upstream:** [Project source](https://github.com/aartaka/trivial-time)
+
+**ocicl recipes:** [trivial-time](https://github.com/ocicl/trivial-time/blob/master/README.org)
+
+**ocicl registry names:** `trivial-time`
+
+---

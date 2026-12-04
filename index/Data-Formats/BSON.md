@@ -19,6 +19,8 @@
 
 **Best For:** MongoDB applications and BSON data processing.
 
+**ocicl recipes:** [cl-bson](https://github.com/ocicl/cl-bson/blob/master/README.org)
+
+**ocicl registry names:** `cl-bson`
+
 ---
-
-

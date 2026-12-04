@@ -25,6 +25,10 @@
 
 **Note:** BSD 3-Clause license. Tooter objects throughout API.
 
+**ocicl recipes:** [glacier](https://github.com/ocicl/glacier/blob/master/README.org)
+
+**ocicl registry names:** `glacier`
+
 ---
 
 
@@ -41,6 +45,10 @@
 **Best For:** Social media posting, cross-posting.
 
 **Note:** This repository no longer receives updates. Use Codeberg instead.
+
+**ocicl recipes:** [multiposter](https://github.com/ocicl/multiposter/blob/master/README.org)
+
+**ocicl registry names:** `multiposter`
 
 ---
 
@@ -59,6 +67,12 @@
 **Best For:** Unknown - library not documented.
 
 **Note:** Not found in ocicl distribution.
+
+**ocicl recipes:** [oxenfurt](https://github.com/ocicl/oxenfurt/blob/master/README.org)
+
+**Additional ASDF systems:** `oxenfurt`
+
+**ocicl registry names:** `oxenfurt`
 
 ---
 
@@ -79,6 +93,10 @@
 - **BSD License**: Permissive license
 
 **Best For:** Projects needing a minimal, lightweight HTTP server without the full feature set of Hunchentoot.
+
+**ocicl recipes:** [toot](https://github.com/ocicl/toot/blob/master/README.org)
+
+**ocicl registry names:** `toot`
 
 ---
 
@@ -101,6 +119,8 @@
 
 **Best For:** Applications needing to interact with Mastodon social network, post content, or build Mastodon bots.
 
+**ocicl recipes:** [tooter](https://github.com/ocicl/tooter/blob/master/README.org)
+
+**ocicl registry names:** `tooter`
+
 ---
-
-

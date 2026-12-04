@@ -1,6 +1,6 @@
 # Compression: Decompression
 
-6 libraries
+7 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** Stream API is currently very slow and may be rewritten; vector/pointer API is recommended for performance.
 
+**ocicl recipes:** [3bz](https://github.com/ocicl/3bz/blob/master/README.org)
+
+**ocicl registry names:** `3bz`
+
 ---
 
 
@@ -41,6 +45,10 @@
 **Best For:** Decompressing gzip/zlib/deflate data.
 
 **Note:** By Nathan Froyd. Version 0.8.
+
+**ocicl recipes:** [chipz](https://github.com/ocicl/chipz/blob/main/README.org)
+
+**ocicl registry names:** `chipz`
 
 ---
 
@@ -63,6 +71,12 @@
 
 **Note:** Licensed under GPL-3. Requires lzlib C library.
 
+**ocicl recipes:** [cl-lzlib](https://github.com/ocicl/cl-lzlib/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-lzlib`
+
+**ocicl registry names:** `lzlib`
+
 ---
 
 
@@ -81,6 +95,10 @@
 **Best For:** Applications requiring LZMA compression when cl-lzlib isn't suitable.
 
 **Note:** Based on official LZMA SDK from Igor Pavlov.
+
+**ocicl recipes:** [cl-lzma](https://github.com/ocicl/cl-lzma/blob/master/README.org)
+
+**ocicl registry names:** `cl-lzma`
 
 ---
 
@@ -101,6 +119,10 @@
 
 **Note:** Licensed under MIT. Author: Pierre R. Mai.
 
+**ocicl recipes:** [Deflate](https://github.com/ocicl/Deflate/blob/master/README.org)
+
+**ocicl registry names:** `deflate`
+
 ---
 
 
@@ -119,6 +141,23 @@
 
 **Best For:** Applications needing zlib compression without heavyweight dependencies.
 
+**ocicl recipes:** [zlib](https://github.com/ocicl/zlib/blob/master/README.org)
+
+**ocicl registry names:** `zlib`
+
 ---
 
 
+## decompress
+
+**System Name:** `semz.decompress`
+
+**Purpose:** A pure Common Lisp decompression library.
+
+**Upstream:** [Project source](https://github.com/se-mz/decompress)
+
+**ocicl recipes:** [decompress](https://github.com/ocicl/decompress/blob/master/README.org)
+
+**ocicl registry names:** `semz.decompress`
+
+---

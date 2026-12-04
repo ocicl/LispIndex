@@ -1,6 +1,6 @@
 # Web: HTTP-Client
 
-10 libraries
+11 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 - **Drakma-Async Alternative**: Lighter-weight than drakma-async
 
 **Best For:** Async HTTP requests with streaming support, especially for lightweight applications.
+
+**ocicl recipes:** [carrier](https://github.com/ocicl/carrier/blob/master/README.org)
+
+**ocicl registry names:** `carrier`
 
 ---
 
@@ -41,6 +45,10 @@
 
 **Note:** Standard CL HTTP client library.
 
+**ocicl recipes:** [drakma](https://github.com/ocicl/drakma/blob/main/README.org)
+
+**ocicl registry names:** `drakma`
+
 ---
 
 
@@ -58,6 +66,10 @@
 - **Same Behavior**: Attempts exact same behavior as drakma
 
 **Best For:** Async HTTP requests with familiar drakma API.
+
+**ocicl recipes:** [drakma-async](https://github.com/ocicl/drakma-async/blob/master/README.org)
+
+**ocicl registry names:** `drakma-async`
 
 ---
 
@@ -81,6 +93,10 @@
 **Best For:** Modern HTTP client needs with performance focus.
 
 **Note:** BETA quality. Faster than Drakma.
+
+**ocicl recipes:** [dexador](https://github.com/ocicl/dexador/blob/master/README.org)
+
+**ocicl registry names:** `dexador`
 
 ---
 
@@ -120,6 +136,10 @@
 
 **Note:** Early development stage. Read source before using.
 
+**ocicl recipes:** [cl-mechanize](https://github.com/ocicl/cl-mechanize/blob/master/README.org)
+
+**ocicl registry names:** `cl-mechanize`
+
 ---
 
 
@@ -136,6 +156,10 @@
 - **MIT License**: Permissive license
 
 **Best For:** Applications needing simple file download capabilities without complex HTTP client configuration.
+
+**ocicl recipes:** [trivial-download](https://github.com/ocicl/trivial-download/blob/master/README.org)
+
+**ocicl registry names:** `trivial-download`
 
 ---
 
@@ -156,6 +180,10 @@
 
 **Best For:** Simple applications needing basic HTTP client functionality without heavy dependencies.
 
+**ocicl recipes:** [trivial-http](https://github.com/ocicl/trivial-http/blob/master/README.org)
+
+**ocicl registry names:** `trivial-http`
+
 ---
 
 
@@ -173,6 +201,10 @@
 - **LLGPL License**: Permissive Lisp licensing
 
 **Best For:** Simple HTTP client operations when you need a lightweight solution without the complexity of larger HTTP libraries.
+
+**ocicl recipes:** [s-http-client](https://github.com/ocicl/s-http-client/blob/master/README.org)
+
+**ocicl registry names:** `s-http-client`
 
 ---
 
@@ -193,6 +225,23 @@
 
 **Best For:** Windows applications needing native HTTP functionality without cross-platform HTTP libraries.
 
+**ocicl recipes:** [winhttp](https://github.com/ocicl/winhttp/blob/master/README.org)
+
+**ocicl registry names:** `winhttp`
+
 ---
 
 
+## curlcl
+
+**System Names:** `curlcl`, `curlcl/cli`, `curlcl/generator`
+
+**Purpose:** Comprehensive libcurl bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/lispnik/curlcl)
+
+**ocicl recipes:** [curlcl](https://github.com/ocicl/curlcl/blob/main/README.org)
+
+**ocicl registry names:** `curlcl`, `curlcl/cli`, `curlcl/generator`
+
+---

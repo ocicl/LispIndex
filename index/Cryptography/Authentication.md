@@ -1,6 +1,6 @@
 # Cryptography: Authentication
 
-4 libraries
+6 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 - **GSS Support**: Wrap AP-REQ messages with KRB5 OID for GSS
 
 **Best For:** Enterprise applications requiring Kerberos authentication, especially in Windows/AD environments.
+
+**ocicl recipes:** [cerberus](https://github.com/ocicl/cerberus/blob/master/README.org)
+
+**ocicl registry names:** `cerberus`
 
 ---
 
@@ -43,6 +47,10 @@
 
 **Note:** Created by Frank James. Works with cerberus, ntlm, and spnego libraries.
 
+**ocicl recipes:** [glass](https://github.com/ocicl/glass/blob/master/README.org)
+
+**ocicl registry names:** `glass`
+
 ---
 
 
@@ -63,6 +71,10 @@
 
 **Note:** Depends on Ironclad. Supports standard SASL mechanisms for client authentication.
 
+**ocicl recipes:** [cl-sasl](https://github.com/ocicl/cl-sasl/blob/master/README.org)
+
+**ocicl registry names:** `cl-sasl`
+
 ---
 
 
@@ -82,6 +94,34 @@
 
 **Note:** Licensed under BSD 2-Clause. Author: Eitaro Fukamachi. Version 0.1.0.
 
+**ocicl recipes:** [jose](https://github.com/ocicl/jose/blob/master/README.org)
+
+**ocicl registry names:** `jose`
+
 ---
 
 
+## cl-scram
+
+**System Name:** `cl-scram`
+
+**Purpose:** Implements SCRAM-SHA-1 authentication in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/mprelude/cl-scram)
+
+**ocicl recipes:** [cl-scram](https://github.com/ocicl/cl-scram/blob/master/README.org)
+
+---
+
+
+## cose-sign1
+
+**System Name:** `cose`
+
+**Purpose:** COSE_Sign1 implementation (Ed25519/ECDSA) for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/nathanvy/cose-sign1)
+
+**ocicl recipes:** [cose-sign1](https://github.com/ocicl/cose-sign1/blob/main/README.org)
+
+---

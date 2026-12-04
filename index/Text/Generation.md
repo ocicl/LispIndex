@@ -22,6 +22,10 @@
 
 **Note:** Novelty/creative tool for generating phrases from acronyms.
 
+**ocicl recipes:** [cl-acronyms](https://github.com/ocicl/cl-acronyms/blob/master/README.org)
+
+**ocicl registry names:** `cl-acronyms`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Best For:** Testing user interfaces, generating placeholder text, mockups, or any application needing dummy text generation.
 
+**ocicl recipes:** [lorem-ipsum](https://github.com/ocicl/lorem-ipsum/blob/master/README.org)
+
+**ocicl registry names:** `lorem-ipsum`
+
 ---
-
-

@@ -20,6 +20,8 @@
 
 **Note:** Unlicense. Requires libunac system library installed.
 
+**ocicl recipes:** [cl-unac](https://github.com/ocicl/cl-unac/blob/master/README.org)
+
+**ocicl registry names:** `cl-unac`
+
 ---
-
-

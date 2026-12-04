@@ -1,6 +1,6 @@
 # Text: Templating
 
-3 libraries
+6 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **No Dependencies**: Standalone library
 
 **Best For:** Template-based text generation for any format.
+
+**ocicl recipes:** [cl-template](https://github.com/ocicl/cl-template/blob/master/README.org)
+
+**ocicl registry names:** `cl-template`
 
 ---
 
@@ -38,6 +42,10 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [lisp-preprocessor](https://github.com/ocicl/lisp-preprocessor/blob/master/README.org)
+
+**ocicl registry names:** `lisp-preprocessor`
+
 ---
 
 
@@ -57,6 +65,51 @@
 
 **Note:** Licensed under BSD-3-Clause. Author: Boris Smilga. Uses cl-ppcre and cl-fad.
 
+**ocicl recipes:** [linewise-template](https://github.com/ocicl/linewise-template/blob/master/README.org)
+
+**ocicl registry names:** `linewise-template`
+
 ---
 
 
+## cl-json-template
+
+**System Name:** `json-template`
+
+**Purpose:** A Common Lisp implementation of the JSON Template language.
+
+**Upstream:** [Project source](https://git.benkard.de/mulk/cl-json-template)
+
+**ocicl recipes:** [cl-json-template](https://github.com/ocicl/cl-json-template/blob/master/README.org)
+
+---
+
+
+## textery
+
+**System Name:** `textery`
+
+**Purpose:** Lisp tracery implementation.
+
+**Upstream:** [Project source](https://github.com/compufox/textery)
+
+**ocicl recipes:** [textery](https://github.com/ocicl/textery/blob/master/README.org)
+
+**ocicl registry names:** `textery`
+
+---
+
+
+## zenekindarl
+
+**System Name:** `zenekindarl`
+
+**Purpose:** A fast template engine for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/KeenS/zenekindarl)
+
+**ocicl recipes:** [zenekindarl](https://github.com/ocicl/zenekindarl/blob/master/README.org)
+
+**ocicl registry names:** `zenekindarl`
+
+---

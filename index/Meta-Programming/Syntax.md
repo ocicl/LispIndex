@@ -23,6 +23,10 @@
 
 **Note:** In development (v0.50) - transitioning from experimental to stable.
 
+**ocicl recipes:** [binfix](https://github.com/ocicl/binfix/blob/master/README.org)
+
+**ocicl registry names:** `binfix`
+
 ---
 
 
@@ -44,6 +48,10 @@
 **Best For:** Concise functional-style programming, pattern matching.
 
 **Note:** Inspired by BODOL. Requires Unicode support.
+
+**ocicl recipes:** [glyphs](https://github.com/ocicl/glyphs/blob/master/README.org)
+
+**ocicl registry names:** `glyphs`
 
 ---
 
@@ -68,6 +76,10 @@
 
 **Note:** Makes screen formulas match paper formulas. Prevents transcription errors.
 
+**ocicl recipes:** [infix-math](https://github.com/ocicl/infix-math/blob/master/README.org)
+
+**ocicl registry names:** `infix-math`
+
 ---
 
 
@@ -88,6 +100,10 @@
 
 **Note:** Uses #I reader macro. Stewardship by Rigetti Computing. Includes comprehensive examples and tests.
 
+**ocicl recipes:** [cmu-infix](https://github.com/ocicl/cmu-infix/blob/master/README.org)
+
+**ocicl registry names:** `cmu-infix`
+
 ---
 
 
@@ -107,6 +123,8 @@
 
 **Best For:** Mathematical computations, scientific applications, educational code, or improving readability of complex mathematical expressions.
 
+**ocicl recipes:** [mexpr](https://github.com/ocicl/mexpr/blob/master/README.org)
+
+**ocicl registry names:** `mexpr`
+
 ---
-
-

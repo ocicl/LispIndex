@@ -1,6 +1,6 @@
 # Meta-Programming: Control-Flow
 
-4 libraries
+11 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Control flow, continuations, flow-based programming.
 
 **Note:** Repository moved from GitHub to Codeberg in August 2025.
+
+**ocicl recipes:** [flow](https://github.com/ocicl/flow/blob/master/README.org)
+
+**ocicl registry names:** `flow`
 
 ---
 
@@ -39,6 +43,10 @@
 
 **Note:** Public domain.
 
+**ocicl recipes:** [matrix-case](https://github.com/ocicl/matrix-case/blob/master/README.org)
+
+**ocicl registry names:** `matrix-case`
+
 ---
 
 
@@ -57,6 +65,10 @@
 **Best For:** Advanced error handling, resource cleanup requiring exit type awareness.
 
 **Note:** Licensed under Unlicense (Public Domain). Author: Jean-Philippe Paradis.
+
+**ocicl recipes:** [enhanced-unwind-protect](https://github.com/ocicl/enhanced-unwind-protect/blob/master/README.org)
+
+**ocicl registry names:** `enhanced-unwind-protect`
 
 ---
 
@@ -79,3 +91,104 @@
 ---
 
 
+## cl-rail
+
+**System Name:** `rail`
+
+**Purpose:** Common Lisp functions for railway-oriented programming.
+
+**Upstream:** [Project source](https://github.com/marad/cl-rail)
+
+**ocicl recipes:** [cl-rail](https://github.com/ocicl/cl-rail/blob/master/README.org)
+
+**ocicl registry names:** `rail`
+
+---
+
+
+## named-let
+
+**System Name:** `named-let`
+
+**Purpose:** Named LET special form for Common Lisp -- a Scheme-style named let.
+
+**Upstream:** [Project source](https://github.com/jrm-code-project/named-let)
+
+**ocicl recipes:** [named-let](https://github.com/ocicl/named-let/blob/main/README.org)
+
+---
+
+
+## recur
+
+**System Name:** `recur`
+
+**Purpose:** A recursion utility for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/stylewarning/recur)
+
+**ocicl recipes:** [recur](https://github.com/ocicl/recur/blob/master/README.org)
+
+**ocicl registry names:** `recur`
+
+---
+
+
+## simple-flow-dispatcher
+
+**System Name:** `simple-flow-dispatcher`
+
+**Purpose:** Trivial dispatcher for cl-flow system.
+
+**Upstream:** [Project source](https://github.com/borodust/simple-flow-dispatcher)
+
+**ocicl recipes:** [simple-flow-dispatcher](https://github.com/ocicl/simple-flow-dispatcher/blob/master/README.org)
+
+**ocicl registry names:** `simple-flow-dispatcher`
+
+---
+
+
+## trivial-with
+
+**System Name:** `trivial-with`
+
+**Purpose:** Replace nested with-xxx invocations with a single with:all form.
+
+**Upstream:** [Project source](https://github.com/stacksmith/trivial-with)
+
+**ocicl recipes:** [trivial-with](https://github.com/ocicl/trivial-with/blob/master/README.org)
+
+**ocicl registry names:** `trivial-with`
+
+---
+
+
+## with-branching
+
+**System Name:** `with-branching`
+
+**Purpose:** An implementation of macroexpand-time conditionalization.
+
+**Upstream:** [Project source](https://github.com/phoe/with-branching)
+
+**ocicl recipes:** [with-branching](https://github.com/ocicl/with-branching/blob/master/README.org)
+
+**ocicl registry names:** `with-branching`
+
+---
+
+
+## with-contexts
+
+**System Name:** `with-contexts`
+
+**Purpose:** A WITH macro for context management inspired by Python.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/mantoniotti/with-contexts)
+
+**ocicl recipes:** [with-contexts](https://github.com/ocicl/with-contexts/blob/master/README.org)
+
+**ocicl registry names:** `with-contexts`
+
+---

@@ -21,6 +21,8 @@
 
 **Note:** Member of Common Lisp Utilities family.
 
+**ocicl recipes:** [split-sequence](https://github.com/ocicl/split-sequence/blob/main/README.org)
+
+**ocicl registry names:** `split-sequence`
+
 ---
-
-

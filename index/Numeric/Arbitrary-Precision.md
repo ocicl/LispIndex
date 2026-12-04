@@ -21,6 +21,10 @@
 
 **Note:** Comparison not always decidable in finite time.
 
+**ocicl recipes:** [computable-reals](https://github.com/ocicl/computable-reals/blob/master/README.org)
+
+**ocicl registry names:** `computable-reals`
+
 ---
 
 
@@ -39,6 +43,10 @@
 **Best For:** Mathematical computations, interval arithmetic, numerical analysis.
 
 **Note:** Licensed under Boost Software License - Version 1.0. Author: Tamas K Papp.
+
+**ocicl recipes:** [extended-reals](https://github.com/ocicl/extended-reals/blob/master/README.org)
+
+**ocicl registry names:** `extended-reals`
 
 ---
 
@@ -60,5 +68,3 @@
 **Best For:** Mathematical computations, optimization algorithms, and numerical analysis requiring representation of infinity.
 
 ---
-
-

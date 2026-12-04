@@ -1,6 +1,6 @@
 # Database: Query-Builder
 
-6 libraries
+7 libraries
 
 ---
 
@@ -16,6 +16,10 @@
 - **Documentation**: See docs directory
 
 **Best For:** Applications using OpenSearch or Elasticsearch.
+
+**ocicl recipes:** [cl-opensearch-query-builder](https://github.com/ocicl/cl-opensearch-query-builder/blob/master/README.org)
+
+**ocicl registry names:** `cl-opensearch-query-builder`
 
 ---
 
@@ -35,6 +39,10 @@
 - **SQL Tools**: Use any SQL tools with your queries
 
 **Best For:** Projects preferring SQL over query DSLs.
+
+**ocicl recipes:** [cl-yesql](https://github.com/ocicl/cl-yesql/blob/main/README.org)
+
+**ocicl registry names:** `cl-yesql`
 
 ---
 
@@ -59,6 +67,10 @@
 
 **Note:** Popular SQL DSL for Common Lisp database applications.
 
+**ocicl recipes:** [sxql](https://github.com/ocicl/sxql/blob/master/README.org)
+
+**ocicl registry names:** `sxql`
+
 ---
 
 
@@ -80,9 +92,11 @@
 
 **Note:** MIT License. Clever use of parser-combinators on Lisp lists.
 
+**ocicl recipes:** [cl-sparql](https://github.com/ocicl/cl-sparql/blob/master/README.org)
+
+**ocicl registry names:** `cl-sparql`
+
 ---
-
-
 
 
 ## datafly
@@ -103,6 +117,10 @@
 **Best For:** Lightweight database access with ORM features for web applications.
 
 **Note:** Licensed under BSD 3-Clause. Author: Eitaro Fukamachi.
+
+**ocicl recipes:** [datafly](https://github.com/ocicl/datafly/blob/master/README.org)
+
+**ocicl registry names:** `datafly`
 
 ---
 
@@ -125,6 +143,23 @@
 
 **Best For:** Data querying, filtering, and transformation; data processing pipelines; or projects needing a query DSL.
 
+**ocicl recipes:** [lqn](https://github.com/ocicl/lqn/blob/master/README.org)
+
+**ocicl registry names:** `lqn`
+
 ---
 
 
+## sxql-composer
+
+**System Name:** `sxql-composer`
+
+**Purpose:** Build and compose SXQL queries dynamically.
+
+**Upstream:** [Project source](https://github.com/mmontone/sxql-composer)
+
+**ocicl recipes:** [sxql-composer](https://github.com/ocicl/sxql-composer/blob/master/README.org)
+
+**ocicl registry names:** `sxql-composer`
+
+---

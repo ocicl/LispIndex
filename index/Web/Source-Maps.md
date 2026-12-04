@@ -20,6 +20,8 @@
 
 **Note:** Useful for any CL project that generates JavaScript and needs browser debugging support.
 
+**ocicl recipes:** [cl-source-map](https://github.com/ocicl/cl-source-map/blob/master/README.org)
+
+**ocicl registry names:** `cl-source-map`
+
 ---
-
-

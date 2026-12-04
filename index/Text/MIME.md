@@ -1,6 +1,6 @@
 # Text: MIME
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,23 @@
 
 **Note:** Original repository no longer maintained; maintained fork available at github.com/40ants/cl-mime. MIT License.
 
+**ocicl recipes:** [cl-mime](https://github.com/ocicl/cl-mime/blob/master/README.org)
+
+**ocicl registry names:** `cl-mime`
+
 ---
 
 
+## trivial-yenc
+
+**System Name:** `trivial-yenc`
+
+**Purpose:** Common lisp tools for decoding yenc messages.
+
+**Upstream:** [Project source](https://github.com/stacksmith/trivial-yenc)
+
+**ocicl recipes:** [trivial-yenc](https://github.com/ocicl/trivial-yenc/blob/master/README.org)
+
+**ocicl registry names:** `trivial-yenc`
+
+---

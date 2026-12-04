@@ -1,6 +1,6 @@
 # Graphics: Color
 
-6 libraries
+8 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 - **Exact**: Precise color science calculations
 
 **Best For:** Color science, color manipulation, accurate color conversion.
+
+**ocicl recipes:** [dufy](https://github.com/ocicl/dufy/blob/master/README.org)
+
+**ocicl registry names:** `dufy`
 
 ---
 
@@ -42,6 +46,10 @@
 
 **Note:** Common choice for color handling in Common Lisp graphics.
 
+**ocicl recipes:** [cl-colors](https://github.com/ocicl/cl-colors/blob/master/README.org)
+
+**ocicl registry names:** `cl-colors`
+
 ---
 
 
@@ -59,6 +67,10 @@
 **Best For:** Graphics applications, UI toolkits, data visualization, and any color manipulation tasks.
 
 **Note:** Boost Software License 1.0. Version 0.5.3. By Tamas K Papp, cage, Artyom Bologov.
+
+**ocicl recipes:** [cl-colors2](https://github.com/ocicl/cl-colors2/blob/master/README.org)
+
+**ocicl registry names:** `cl-colors2`
 
 ---
 
@@ -78,6 +90,10 @@
 **Best For:** Graphics programming, UI design, color manipulation.
 
 **Note:** Fork of cl-colors2 with improved functionality.
+
+**ocicl recipes:** [cl-colors-ng](https://github.com/ocicl/cl-colors-ng/blob/master/README.org)
+
+**ocicl registry names:** `cl-colors-ng`
 
 ---
 
@@ -99,6 +115,12 @@
 
 **Note:** Zlib license. Shinmera project. Repository moved to Codeberg in August 2025. Part of Alloy UI toolkit.
 
+**ocicl recipes:** [colored](https://github.com/ocicl/colored/blob/master/README.org)
+
+**Additional ASDF systems:** `chroma`
+
+**ocicl registry names:** `chroma`, `colored`
+
 ---
 
 
@@ -119,6 +141,40 @@
 
 **Best For:** REPL enhancements, debugging output, or any application wanting colorful terminal output.
 
+**ocicl recipes:** [vivid-colors](https://github.com/ocicl/vivid-colors/blob/master/README.org)
+
+**Additional ASDF systems:** `vivid-colors.shared`, `vivid-colors.queue`, `vivid-colors.content`, `vivid-colors.stream`
+
+**ocicl registry names:** `vivid-colors`, `vivid-colors.content`, `vivid-colors.queue`, `vivid-colors.shared`, `vivid-colors.stream`
+
 ---
 
 
+## rs-colors
+
+**System Name:** `rs-colors`
+
+**Purpose:** A color data type for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/ralph-schleicher/rs-colors)
+
+**ocicl recipes:** [rs-colors](https://github.com/ocicl/rs-colors/blob/master/README.org)
+
+**ocicl registry names:** `rs-colors`
+
+---
+
+
+## simple-rgb
+
+**System Name:** `simple-rgb`
+
+**Purpose:** A Common Lisp library for manipulating colors in RGB format.
+
+**Upstream:** [Project source](https://github.com/wmannis/simple-rgb)
+
+**ocicl recipes:** [simple-rgb](https://github.com/ocicl/simple-rgb/blob/master/README.org)
+
+**ocicl registry names:** `simple-rgb`
+
+---

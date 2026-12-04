@@ -1,6 +1,6 @@
 # File-System: Locking
 
-1 libraries
+2 libraries
 
 ---
 
@@ -22,6 +22,23 @@
 
 **Note:** POSIX only (no Windows). Gracefully degrades to noop on unsupported platforms.
 
+**ocicl recipes:** [file-lock](https://github.com/ocicl/file-lock/blob/master/README.org)
+
+**ocicl registry names:** `file-lock`
+
 ---
 
 
+## winlock
+
+**System Name:** `winlock`
+
+**Purpose:** File locking on Windows for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/ruricolist/winlock)
+
+**ocicl recipes:** [winlock](https://github.com/ocicl/winlock/blob/master/README.org)
+
+**ocicl registry names:** `winlock`
+
+---

@@ -20,6 +20,8 @@
 
 **Note:** Apache License 2.0. Simple and unambitious design. Works with Lack middleware system. No complex routing or transformation features.
 
+**ocicl recipes:** [claxy](https://github.com/ocicl/claxy/blob/master/README.org)
+
+**ocicl registry names:** `claxy`
+
 ---
-
-

@@ -17,6 +17,8 @@
 
 **Best For:** Cross-platform graphics applications requiring backend flexibility.
 
+**ocicl recipes:** [agnostic-lizard](https://github.com/ocicl/agnostic-lizard/blob/master/README.org)
+
+**ocicl registry names:** `agnostic-lizard`
+
 ---
-
-

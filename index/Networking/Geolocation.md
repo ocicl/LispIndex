@@ -22,6 +22,8 @@
 
 **Note:** Licensed under LGPL v3.
 
+**ocicl recipes:** [cl-maxminddb](https://github.com/ocicl/cl-maxminddb/blob/master/README.org)
+
+**ocicl registry names:** `cl-maxminddb`
+
 ---
-
-

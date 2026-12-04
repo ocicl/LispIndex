@@ -19,6 +19,8 @@
 
 **Note:** WTFPL license. By Xach. Lightweight reader-only implementation.
 
+**ocicl recipes:** [cl-db3](https://github.com/ocicl/cl-db3/blob/master/README.org)
+
+**ocicl registry names:** `db3`
+
 ---
-
-

@@ -19,6 +19,8 @@
 
 **Note:** MIT License. Supports SBCL, CCL, ECL on Linux/macOS/Windows.
 
+**ocicl recipes:** [cl-duckdb](https://github.com/ocicl/cl-duckdb/blob/master/README.org)
+
+**ocicl registry names:** `duckdb`
+
 ---
-
-

@@ -23,6 +23,8 @@
 
 **Note:** Beta quality but running in production. Requires understanding of actors and DSL. KNX binding and basic UI available. Can integrate Python libraries via py4cl.
 
+**ocicl recipes:** [chipi](https://github.com/ocicl/chipi/blob/master/README.org)
+
+**ocicl registry names:** `chipi`
+
 ---
-
-

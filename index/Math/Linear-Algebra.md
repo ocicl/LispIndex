@@ -23,6 +23,10 @@
 
 **Note:** Created by Rigetti Computing. Fork of CL-BLAPACK with major improvements.
 
+**ocicl recipes:** [magicl](https://github.com/ocicl/magicl/blob/master/README.org)
+
+**Additional ASDF systems:** `magicl-gen`, `magicl-transcendental`
+
+**ocicl registry names:** `magicl`, `magicl-gen`, `magicl-transcendental`
+
 ---
-
-

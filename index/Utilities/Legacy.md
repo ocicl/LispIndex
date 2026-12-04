@@ -19,6 +19,8 @@
 
 **Note:** For new projects, use more modern alternatives like Alexandria. Arnesi is primarily maintained for legacy support.
 
+**ocicl recipes:** [arnesi](https://github.com/ocicl/arnesi/blob/master/README.org)
+
+**ocicl registry names:** `arnesi`
+
 ---
-
-

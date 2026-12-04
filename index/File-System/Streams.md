@@ -1,6 +1,6 @@
 # File-System: Streams
 
-3 libraries
+4 libraries
 
 ---
 
@@ -17,6 +17,10 @@
 - **Alternative**: Different from line/s-exp oriented UIOP/stream
 
 **Best For:** Low-level character stream reading operations.
+
+**ocicl recipes:** [core-reader](https://github.com/ocicl/core-reader/blob/master/README.org)
+
+**ocicl registry names:** `core-reader`
 
 ---
 
@@ -39,6 +43,10 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-octet-streams](https://github.com/ocicl/cl-octet-streams/blob/master/README.org)
+
+**ocicl registry names:** `cl-octet-streams`
+
 ---
 
 
@@ -58,6 +66,23 @@
 
 **Note:** Standard license. Potential future ZeroMQ integration.
 
+**ocicl recipes:** [cl-plumbing](https://github.com/ocicl/cl-plumbing/blob/master/README.org)
+
+**ocicl registry names:** `cl-plumbing`
+
 ---
 
 
+## purgatory
+
+**System Name:** `purgatory`
+
+**Purpose:** A client implementation of the 9P file protocol.
+
+**Upstream:** [Project source](https://notabug.org/cage/purgatory)
+
+**ocicl recipes:** [purgatory](https://github.com/ocicl/purgatory/blob/master/README.org)
+
+**ocicl registry names:** `purgatory`
+
+---

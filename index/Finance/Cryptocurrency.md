@@ -19,6 +19,8 @@
 
 **Note:** MIT license. Version 1.0.1. By K1D77A. Handles old coinpayments API version.
 
+**ocicl recipes:** [cl-coinpayments](https://github.com/ocicl/cl-coinpayments/blob/master/README.org)
+
+**ocicl registry names:** `cl-coinpayments`
+
 ---
-
-

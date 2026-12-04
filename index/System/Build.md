@@ -1,6 +1,6 @@
 # System: Build
 
-29 libraries
+37 libraries
 
 ---
 
@@ -17,6 +17,10 @@
 - **ASDF Integration**: Seamlessly integrates with ASDF's system definition mechanism
 
 **Best For:** Projects following the 40Ants project structure conventions, especially when using other 40Ants libraries.
+
+**ocicl recipes:** [40ants-asdf-system](https://github.com/ocicl/40ants-asdf-system/blob/master/README.org)
+
+**ocicl registry names:** `40ants-asdf-system`
 
 ---
 
@@ -35,6 +39,10 @@
 - **Load Order**: Manages dependencies of connections in appropriate order
 
 **Best For:** Libraries that want to provide optional integration with other libraries without hard dependencies.
+
+**ocicl recipes:** [alternate-asdf-system-connections](https://github.com/ocicl/alternate-asdf-system-connections/blob/master/README.org)
+
+**ocicl registry names:** `alternate-asdf-system-connections`
 
 ---
 
@@ -56,6 +64,10 @@
 
 **Note:** Usually comes with your Lisp implementation; this is the standalone version.
 
+**ocicl recipes:** [asdf](https://github.com/ocicl/asdf/blob/master/README.org)
+
+**ocicl registry names:** `asdf`
+
 ---
 
 
@@ -76,6 +88,10 @@
 
 **Note:** Requires external `dot` command from Graphviz.
 
+**ocicl recipes:** [asdf-dependency-graph](https://github.com/ocicl/asdf-dependency-graph/blob/master/README.org)
+
+**ocicl registry names:** `asdf-dependency-graph`
+
 ---
 
 
@@ -92,6 +108,12 @@
 - **Genera Compatibility**: Has a Genera-compatible branch for portability
 
 **Best For:** Projects needing file-specific variable bindings during compilation and loading.
+
+**ocicl recipes:** [asdf-flv](https://github.com/ocicl/asdf-flv/blob/master/README.org)
+
+**Additional ASDF systems:** `net.didierverna.asdf-flv`
+
+**ocicl registry names:** `net.didierverna.asdf-flv`
 
 ---
 
@@ -112,6 +134,10 @@
 
 **Best For:** Projects mixing Common Lisp with other languages or requiring CSS/JS preprocessing in the build.
 
+**ocicl recipes:** [asdf-linguist](https://github.com/ocicl/asdf-linguist/blob/master/README.org)
+
+**ocicl registry names:** `asdf-linguist`
+
 ---
 
 
@@ -128,6 +154,10 @@
 - **Roswell Integration**: Designed to work with Roswell and ql-manager
 
 **Best For:** Managing multiple ASDF versions for testing or development, particularly as part of Roswell workflow.
+
+**ocicl recipes:** [asdf-manager](https://github.com/ocicl/asdf-manager/blob/master/README.org)
+
+**ocicl registry names:** `asdf-manager`
 
 ---
 
@@ -147,6 +177,10 @@
 **Best For:** Projects with many files where manually maintaining .asd files is tedious.
 
 **Note:** Alpha status. Requires valid .asd and asd-generator-data.asd files.
+
+**ocicl recipes:** [asd-generator](https://github.com/ocicl/asd-generator/blob/master/README.org)
+
+**ocicl registry names:** `asd-generator`
 
 ---
 
@@ -170,6 +204,10 @@
 
 **Note:** Like Make + Lisp macros. Requires Clozure or SBCL. By Paul Ruricolist.
 
+**ocicl recipes:** [overlord](https://github.com/ocicl/overlord/blob/master/README.org)
+
+**ocicl registry names:** `overlord`
+
 ---
 
 
@@ -188,6 +226,10 @@
 **Best For:** Library integration, optional features, modular system design, plugin architectures.
 
 **Note:** Original version - see also alternate-asdf-system-connections.
+
+**ocicl recipes:** [asdf-system-connections](https://github.com/ocicl/asdf-system-connections/blob/master/README.org)
+
+**ocicl registry names:** `asdf-system-connections`
 
 ---
 
@@ -208,8 +250,11 @@
 
 **Note:** ASDF extension for package definition convenience.
 
----
+**ocicl recipes:** [asdf-package-system](https://github.com/ocicl/asdf-package-system/blob/master/README.org)
 
+**ocicl registry names:** `asdf-package-system`
+
+---
 
 
 ## asdf-dependency-grovel
@@ -228,6 +273,10 @@
 **Best For:** Large Common Lisp codebases with complex interdependencies, build optimization projects, refactoring efforts to eliminate dependency cycles, and systems requiring parallel compilation strategies.
 
 **Note:** Requires ASDF 3. SBCL-specific implementation (unportable). Authors: Andreas Fuchs, Matthew Steele, Francois-Rene Rideau. Analysis may have false positives/negatives - balancing these requires careful tuning for specific codebases.
+
+**ocicl recipes:** [asdf-dependency-grovel](https://github.com/ocicl/asdf-dependency-grovel/blob/master/README.org)
+
+**ocicl registry names:** `asdf-dependency-grovel`
 
 ---
 
@@ -249,6 +298,10 @@
 
 **Note:** Requires ASDF 2.21 or later (2.20.18+). Author: Francois-Rene Rideau. Implementation support varies by Lisp implementation.
 
+**ocicl recipes:** [asdf-encodings](https://github.com/ocicl/asdf-encodings/blob/master/README.org)
+
+**ocicl registry names:** `asdf-encodings`
+
 ---
 
 
@@ -267,6 +320,10 @@
 **Best For:** Projects requiring automated documentation generation, ASDF system extensions, documentation workflow automation.
 
 **Note:** Provides two packages: bytecurry.asdf-ext/doc-op and bytecurry.asdf-ext/atdoc.
+
+**ocicl recipes:** [bytecurry.asdf-ext](https://github.com/ocicl/bytecurry.asdf-ext/blob/master/README.org)
+
+**ocicl registry names:** `bytecurry.asdf-ext`
 
 ---
 
@@ -287,6 +344,10 @@
 
 **Note:** BSD License. By Keith James. Foundation for deoxybyte library suite.
 
+**ocicl recipes:** [deoxybyte-systems](https://github.com/ocicl/deoxybyte-systems/blob/master/README.org)
+
+**ocicl registry names:** `deoxybyte-systems`
+
 ---
 
 
@@ -306,6 +367,10 @@
 
 **Note:** MIT License. By Eugene Zaikonnikov. For ASDF dependency management.
 
+**ocicl recipes:** [deptree](https://github.com/ocicl/deptree/blob/master/README.org)
+
+**ocicl registry names:** `deptree`
+
 ---
 
 
@@ -323,6 +388,10 @@
 **Best For:** Projects using hu.dwim libraries, advanced ASDF customization.
 
 **Note:** Part of hu.dwim.hu project. See http://dwim.hu/project/hu.dwim.asdf
+
+**ocicl recipes:** [hu.dwim.asdf](https://github.com/ocicl/hu.dwim.asdf/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.asdf`
 
 ---
 
@@ -344,6 +413,10 @@
 
 **Note:** Licensed under BSD-2-Clause.
 
+**ocicl recipes:** [asdf-release-ops](https://github.com/ocicl/asdf-release-ops/blob/master/README.org)
+
+**ocicl registry names:** `asdf-release-ops`
+
 ---
 
 
@@ -364,6 +437,10 @@
 
 **Note:** Licensed under LLGPL. Author: Masataro Asai.
 
+**ocicl recipes:** [asdf-viz](https://github.com/ocicl/asdf-viz/blob/master/README.org)
+
+**ocicl registry names:** `asdf-viz`
+
 ---
 
 
@@ -382,6 +459,10 @@
 **Best For:** Complex build processes, project automation, compilation pipelines.
 
 **Note:** Licensed under GPLv3+. Author: Alexander Kahl. Version 0.0.1.
+
+**ocicl recipes:** [evol](https://github.com/ocicl/evol/blob/master/README.org)
+
+**ocicl registry names:** `evol`
 
 ---
 
@@ -458,6 +539,10 @@
 
 **Best For:** Maintaining legacy Common Lisp projects that use MK-DEFSYSTEM, or studying historical build systems.
 
+**ocicl recipes:** [mk-defsystem](https://github.com/ocicl/mk-defsystem/blob/master/README.org)
+
+**ocicl registry names:** `mk-defsystem`
+
 ---
 
 
@@ -475,6 +560,10 @@
 - **MIT License**: Permissive license
 
 **Best For:** Projects needing to build standalone executables from Common Lisp systems.
+
+**ocicl recipes:** [trivial-build](https://github.com/ocicl/trivial-build/blob/master/README.org)
+
+**ocicl registry names:** `trivial-build`
 
 ---
 
@@ -494,6 +583,10 @@
 - **Modified BSD License**: Permissive licensing
 
 **Best For:** Creating command-line applications, prototyping, or developers who want to quickly bootstrap new projects.
+
+**ocicl recipes:** [quickapp](https://github.com/ocicl/quickapp/blob/master/README.org)
+
+**ocicl registry names:** `quickapp`
 
 ---
 
@@ -515,6 +608,10 @@
 
 **Best For:** Starting new Common Lisp projects, creating library skeletons, or developers wanting standardized project structures.
 
+**ocicl recipes:** [quickproject](https://github.com/ocicl/quickproject/blob/master/README.org)
+
+**ocicl registry names:** `quickproject`
+
 ---
 
 
@@ -533,6 +630,10 @@
 - **MIT License**: Permissive licensing
 
 **Best For:** Build tools, deployment scripts, or applications that need programmatic control over system loading and installation.
+
+**ocicl recipes:** [trivial-system-loader](https://github.com/ocicl/trivial-system-loader/blob/master/README.org)
+
+**ocicl registry names:** `trivial-system-loader`
 
 ---
 
@@ -553,6 +654,118 @@
 
 **Best For:** Projects using package-inferred-system wanting more flexible wildcard-based dependency specification.
 
+**ocicl recipes:** [wild-package-inferred-system](https://github.com/ocicl/wild-package-inferred-system/blob/master/README.org)
+
+**ocicl registry names:** `wild-package-inferred-system`
+
 ---
 
 
+## asdf-macos-app
+
+**System Name:** `asdf-macos-app`
+
+**Purpose:** ASDF extension that builds macOS .app bundles from SBCL images.
+
+**Upstream:** [Project source](https://github.com/lispnik/asdf-macos-app)
+
+**ocicl recipes:** [asdf-macos-app](https://github.com/ocicl/asdf-macos-app/blob/main/README.org)
+
+**ocicl registry names:** `asdf-macos-app`
+
+---
+
+
+## asdf-project-helper
+
+**System Name:** `asdf-project-helper`
+
+**Purpose:** A project maintenance helper utilities with ASDF.
+
+**Upstream:** [Project source](https://github.com/ichimal/asdf-project-helper)
+
+**ocicl recipes:** [asdf-project-helper](https://github.com/ocicl/asdf-project-helper/blob/master/README.org)
+
+---
+
+
+## base-blobs
+
+**System Name:** `base-blobs`
+
+**Purpose:** ASDF system containing compiled foreign libraries for standard C++.
+
+**Upstream:** [Project source](https://github.com/borodust/base-blobs)
+
+**ocicl recipes:** [base-blobs](https://github.com/ocicl/base-blobs/blob/master/README.org)
+
+---
+
+
+## CLAD
+
+**System Name:** `clad`
+
+**Purpose:** Common Lisp Application/Library Descriptor.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/mantoniotti/CLAD)
+
+**ocicl recipes:** [CLAD](https://github.com/ocicl/CLAD/blob/main/README.org)
+
+---
+
+
+## fiveam-asdf
+
+**System Name:** `fiveam-asdf`
+
+**Purpose:** ASDF plug-in for defining test systems based on the FiveAM test library.
+
+**Upstream:** [Project source](https://github.com/rpgoldman/fiveam-asdf)
+
+**ocicl recipes:** [fiveam-asdf](https://github.com/ocicl/fiveam-asdf/blob/master/README.org)
+
+**ocicl registry names:** `fiveam-asdf`
+
+---
+
+
+## ocicl-sandbox
+
+**Purpose:** Container image used by the ocicl package builder.
+
+**Upstream:** [Project source](https://github.com/ocicl/ocicl-sandbox)
+
+**ocicl registry names:** [`ocicl-sandbox`](https://github.com/orgs/ocicl/packages/container/package/ocicl-sandbox)
+
+---
+
+
+## paren-files
+
+**System Name:** `paren-files`
+
+**Purpose:** Load and compile ASDF systems of Parenscript files. (or individual files).
+
+**Upstream:** [Project source](https://github.com/gonzojive/paren-files)
+
+**ocicl recipes:** [paren-files](https://github.com/ocicl/paren-files/blob/master/README.org)
+
+**ocicl registry names:** `paren-files`
+
+---
+
+
+## sly-asdf
+
+**System Name:** `slynk-asdf`
+
+**Purpose:** ASDF contrib for SLY.
+
+**Upstream:** [Project source](https://github.com/mmgeorge/sly-asdf)
+
+**ocicl recipes:** [sly-asdf](https://github.com/ocicl/sly-asdf/blob/master/README.org)
+
+**ocicl registry names:** `slynk-asdf`
+
+---

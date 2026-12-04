@@ -1,6 +1,6 @@
 # Distributed-Systems: IPFS
 
-1 libraries
+2 libraries
 
 ---
 
@@ -19,6 +19,23 @@
 
 **Note:** Version 2 of IPFS API client for Common Lisp.
 
+**ocicl recipes:** [cl-ipfs-api2](https://github.com/ocicl/cl-ipfs-api2/blob/master/README.org)
+
+**ocicl registry names:** `cl-ipfs-api2`
+
 ---
 
 
+## cl-dasl
+
+**System Name:** `cl-dasl`
+
+**Purpose:** A Common Lisp based implementation of DASL (Data-Addressed Structures & Links), a subset of IPLD for IPFS.
+
+**Upstream:** [Project source](https://gitlab.chise.org/CHISE/cl-dasl)
+
+**ocicl recipes:** [cl-dasl](https://github.com/ocicl/cl-dasl/blob/main/README.org)
+
+**ocicl registry names:** `cl-dasl`
+
+---

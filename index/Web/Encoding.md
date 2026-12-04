@@ -20,6 +20,10 @@
 
 **Note:** By Daniel Rebelo de Oliveira. Percent encoding per RFC specifications.
 
+**ocicl recipes:** [do-urlencode](https://github.com/ocicl/do-urlencode/blob/main/README.org)
+
+**ocicl registry names:** `do-urlencode`
+
 ---
 
 
@@ -39,6 +43,8 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [html-encode](https://github.com/ocicl/html-encode/blob/master/README.org)
+
+**ocicl registry names:** `html-encode`
+
 ---
-
-

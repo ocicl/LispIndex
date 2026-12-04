@@ -20,6 +20,8 @@
 
 **Note:** Public domain. By Eric Schulte. Implements Zeller's delta debugging.
 
+**ocicl recipes:** [delta-debug](https://github.com/ocicl/delta-debug/blob/master/README.org)
+
+**ocicl registry names:** `delta-debug`
+
 ---
-
-

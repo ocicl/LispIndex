@@ -19,6 +19,8 @@
 
 **Note:** Check Shinmera's projects page on Codeberg for current version.
 
+**ocicl recipes:** [legit](https://github.com/ocicl/legit/blob/master/README.org)
+
+**ocicl registry names:** `legit`
+
 ---
-
-

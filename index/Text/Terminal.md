@@ -40,6 +40,8 @@
 
 **Note:** Minimal dependencies.
 
+**ocicl recipes:** [chlorophyll](https://github.com/ocicl/chlorophyll/blob/main/README.org)
+
+**ocicl registry names:** `chlorophyll`
+
 ---
-
-

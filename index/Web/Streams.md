@@ -21,6 +21,8 @@
 
 **Note:** Essential HTTP library component.
 
+**ocicl recipes:** [chunga](https://github.com/ocicl/chunga/blob/main/README.org)
+
+**ocicl registry names:** `chunga`
+
 ---
-
-

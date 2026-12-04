@@ -19,6 +19,10 @@
 
 **Note:** MIT License. Alpha quality, API subject to change.
 
+**ocicl recipes:** [cl-fast-ecs](https://github.com/ocicl/cl-fast-ecs/blob/master/README.org)
+
+**ocicl registry names:** `cl-fast-ecs`
+
 ---
 
 
@@ -37,6 +41,10 @@
 **Best For:** Game development, entity-component-system architectures.
 
 **Note:** Licensed under MIT. Author: Elliott Slaughter.
+
+**ocicl recipes:** [escalator](https://github.com/ocicl/escalator/blob/master/README.org)
+
+**ocicl registry names:** `escalator`
 
 ---
 
@@ -58,5 +66,3 @@
 **Best For:** Game developers needing a high-performance entity-component system as an alternative to traditional CLOS for game objects.
 
 ---
-
-

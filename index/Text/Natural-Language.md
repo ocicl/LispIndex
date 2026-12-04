@@ -21,6 +21,10 @@
 
 **Best For:** Natural language processing and text analysis applications.
 
+**ocicl recipes:** [cl-langutils](https://github.com/ocicl/cl-langutils/blob/master/README.org)
+
+**ocicl registry names:** `langutils`
+
 ---
 
 
@@ -40,6 +44,10 @@
 **Best For:** Japanese language processing, text analysis, NLP applications, kanji reading extraction.
 
 **Note:** Requires MeCab to be installed. Licensed under LLGPL.
+
+**ocicl recipes:** [cl-mecab](https://github.com/ocicl/cl-mecab/blob/master/README.org)
+
+**ocicl registry names:** `cl-mecab`
 
 ---
 
@@ -61,6 +69,10 @@
 
 **Note:** AFINN data under ODbL v1.0. Library itself is public domain.
 
+**ocicl recipes:** [cl-sentiment](https://github.com/ocicl/cl-sentiment/blob/master/README.org)
+
+**ocicl registry names:** `cl-sentiment`
+
 ---
 
 
@@ -81,6 +93,8 @@
 
 **Note:** Essential for processing Thai, Lao, and Khmer text which lack explicit word separators.
 
+**ocicl recipes:** [cl-wordcut](https://github.com/ocicl/cl-wordcut/blob/master/README.org)
+
+**ocicl registry names:** `cl-wordcut`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Development: Profiling
 
-3 libraries
+4 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 **Best For:** Performance profiling, optimization, bottleneck identification.
 
 **Note:** No explicit license in README.
+
+**ocicl recipes:** [cl-flamegraph](https://github.com/ocicl/cl-flamegraph/blob/master/README.org)
+
+**ocicl registry names:** `flamegraph`
 
 ---
 
@@ -40,6 +44,10 @@
 
 **Note:** MIT License. Simple but effective tuning utilities.
 
+**ocicl recipes:** [cl-performance-tuning-helper](https://github.com/ocicl/cl-performance-tuning-helper/blob/master/README.org)
+
+**ocicl registry names:** `cl-performance-tuning-helper`
+
 ---
 
 
@@ -60,6 +68,23 @@
 
 **Best For:** Performance profiling, identifying bottlenecks, optimization work, or understanding code execution patterns.
 
+**ocicl recipes:** [metering](https://github.com/ocicl/metering/blob/master/README.org)
+
+**ocicl registry names:** `metering`
+
 ---
 
 
+## tracer
+
+**System Name:** `tracer`
+
+**Purpose:** Tracing profiler for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/TeMPOraL/tracer)
+
+**ocicl recipes:** [tracer](https://github.com/ocicl/tracer/blob/master/README.org)
+
+**ocicl registry names:** `tracer`
+
+---

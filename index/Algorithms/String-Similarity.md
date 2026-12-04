@@ -1,6 +1,6 @@
 # Algorithms: String-Similarity
 
-3 libraries
+4 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 
 **Note:** Creative Commons Attribution 4.0 License.
 
+**ocicl recipes:** [cl-editdistance](https://github.com/ocicl/cl-editdistance/blob/master/README.org)
+
+**ocicl registry names:** `edit-distance`
+
 ---
 
 
@@ -35,6 +39,10 @@
 - **Fuzzy Matching**: Find similar strings
 
 **Best For:** Spell checking, fuzzy search, string matching, autocomplete.
+
+**ocicl recipes:** [mk-string-metrics](https://github.com/ocicl/mk-string-metrics/blob/master/README.org)
+
+**ocicl registry names:** `mk-string-metrics`
 
 ---
 
@@ -55,6 +63,23 @@
 
 **Note:** Licensed under MIT. Author: Dirk Esser.
 
+**ocicl recipes:** [DartsCLSequenceMetrics](https://github.com/ocicl/DartsCLSequenceMetrics/blob/master/README.org)
+
+**ocicl registry names:** `darts.lib.sequence-metrics`
+
 ---
 
 
+## vas-string-metrics
+
+**System Name:** `vas-string-metrics`
+
+**Purpose:** Jaro-Winkler and Levenshtein string distance algorithms for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/vsedach/vas-string-metrics)
+
+**ocicl recipes:** [vas-string-metrics](https://github.com/ocicl/vas-string-metrics/blob/master/README.org)
+
+**ocicl registry names:** `vas-string-metrics`
+
+---

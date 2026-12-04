@@ -21,6 +21,8 @@
 
 **Note:** Licensed under BSD. Author: Bike.
 
+**ocicl recipes:** [ctype](https://github.com/ocicl/ctype/blob/master/README.org)
+
+**ocicl registry names:** `ctype`
+
 ---
-
-

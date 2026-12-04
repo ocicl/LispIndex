@@ -1,6 +1,6 @@
 # Documentation: Conversion
 
-2 libraries
+4 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** HTML processing, document conversion, web scraping to documents, VerTeX integration.
 
 **Note:** MIT License. By Fernando Borretti. Bridge between HTML parsing and document object model.
+
+**ocicl recipes:** [common-doc-plump](https://github.com/ocicl/common-doc-plump/blob/master/README.org)
+
+**ocicl registry names:** `common-doc-plump`
 
 ---
 
@@ -41,6 +45,38 @@
 
 **Best For:** Converting documentation between different markup formats in Common Lisp build systems or documentation pipelines.
 
+**ocicl recipes:** [pandocl](https://github.com/ocicl/pandocl/blob/master/README.org)
+
+**ocicl registry names:** `pandocl`
+
 ---
 
 
+## cl-adoc
+
+**System Name:** `cl-adoc`
+
+**Purpose:** An AsciiDoc parser for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/chrismecca/cl-adoc)
+
+**ocicl recipes:** [cl-adoc](https://github.com/ocicl/cl-adoc/blob/main/README.org)
+
+**ocicl registry names:** `cl-adoc`
+
+---
+
+
+## cl-docx
+
+**System Name:** `cl-docx`
+
+**Purpose:** A library providing functions to read data from and manipulate data (such as texts or table rows or cells) inside a docx file.
+
+**Upstream:** [Project source](https://github.com/kagetora66/cl-docx)
+
+**ocicl recipes:** [cl-docx](https://github.com/ocicl/cl-docx/blob/main/README.org)
+
+**ocicl registry names:** `cl-docx`
+
+---

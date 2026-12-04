@@ -20,6 +20,8 @@
 
 **Note:** Licensed under GPL 2.0. Author: George P. W. Williams, Jr.
 
+**ocicl recipes:** [GECO](https://github.com/ocicl/GECO/blob/master/README.org)
+
+**ocicl registry names:** `geco`
+
 ---
-
-

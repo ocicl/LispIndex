@@ -21,6 +21,10 @@
 
 **Note:** Useful for interfacing with different language conventions.
 
+**ocicl recipes:** [kebab](https://github.com/ocicl/kebab/blob/master/README.org)
+
+**ocicl registry names:** `kebab`
+
 ---
 
 
@@ -42,6 +46,10 @@
 
 **Note:** Port of JavaScript's change-case library.
 
+**ocicl recipes:** [cl-change-case](https://github.com/ocicl/cl-change-case/blob/main/README.org)
+
+**ocicl registry names:** `cl-change-case`
+
 ---
 
 
@@ -61,6 +69,10 @@
 
 **Note:** Unlicense (Public Domain). Uses cl-unac for character normalization.
 
+**ocicl recipes:** [cl-slugify](https://github.com/ocicl/cl-slugify/blob/master/README.org)
+
+**ocicl registry names:** `cl-slugify`
+
 ---
 
 
@@ -79,6 +91,8 @@
 
 **Best For:** Applications with many string-based dispatch cases (parsers, command processors) where performance matters.
 
+**ocicl recipes:** [string-case](https://github.com/ocicl/string-case/blob/master/README.org)
+
+**ocicl registry names:** `string-case`
+
 ---
-
-

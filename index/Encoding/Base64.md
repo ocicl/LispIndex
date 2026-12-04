@@ -21,8 +21,8 @@
 
 **Note:** BSD-style License. Author: Nathan Froyd. No external dependencies. Version 1.0. Each encoding has corresponding encode/decode functions. Suitable for both streaming and one-shot conversions.
 
+**ocicl recipes:** [binascii](https://github.com/ocicl/binascii/blob/master/README.org)
+
+**ocicl registry names:** `binascii`
+
 ---
-
-
-
-

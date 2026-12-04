@@ -21,6 +21,10 @@
 
 **Note:** Clean API for timing and progress indication. By Robert Smith.
 
+**ocicl recipes:** [cl-stopwatch](https://github.com/ocicl/cl-stopwatch/blob/master/README.org)
+
+**ocicl registry names:** `cl-stopwatch`
+
 ---
 
 
@@ -39,6 +43,8 @@
 
 **Best For:** Applications needing efficient management of large numbers of timers or scheduled callbacks.
 
+**ocicl recipes:** [timer-wheel](https://github.com/ocicl/timer-wheel/blob/main/README.org)
+
+**ocicl registry names:** `timer-wheel`
+
 ---
-
-

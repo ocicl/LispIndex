@@ -1,6 +1,6 @@
 # Meta-Programming: Variables
 
-1 libraries
+3 libraries
 
 ---
 
@@ -22,6 +22,38 @@
 
 **Note:** Compiler-supported true globals where available.
 
+**ocicl recipes:** [global-vars](https://github.com/ocicl/global-vars/blob/main/README.org)
+
+**ocicl registry names:** `global-vars`
+
 ---
 
 
+## trivial-update
+
+**System Name:** `trivial-update`
+
+**Purpose:** Easy modification of places with any given function.
+
+**Upstream:** [Project source](https://github.com/cbaggers/trivial-update)
+
+**ocicl recipes:** [trivial-update](https://github.com/ocicl/trivial-update/blob/master/README.org)
+
+**ocicl registry names:** `trivial-update`
+
+---
+
+
+## trivial-variable-bindings
+
+**System Name:** `trivial-variable-bindings`
+
+**Purpose:** A Common Lisp library that offers a way to handle associations between a place-holder (aka. variable) and a value.
+
+**Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-variable-bindings)
+
+**ocicl recipes:** [trivial-variable-bindings](https://github.com/ocicl/trivial-variable-bindings/blob/master/README.org)
+
+**ocicl registry names:** `trivial-variable-bindings`
+
+---

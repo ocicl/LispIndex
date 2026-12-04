@@ -22,6 +22,12 @@
 
 **Note:** MIT licensed. Requires cffi, iterate, bordeaux-threads, closer-mop, trivial-garbage, trivial-features. Documentation in GTK 4 API docs. Based on cl-gtk2 by Kalyanov Dmitry. Test with asdf:test-system.
 
+**ocicl recipes:** [cl-cffi-glib](https://github.com/ocicl/cl-cffi-glib/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-cffi-glib-init`
+
+**ocicl registry names:** `cl-cffi-glib`, `cl-cffi-glib-init`
+
 ---
 
 
@@ -41,6 +47,8 @@
 
 **Note:** Requires GLib and GObject Introspection installed on system.
 
+**ocicl recipes:** [cl-glib](https://github.com/ocicl/cl-glib/blob/master/README.org)
+
+**ocicl registry names:** `cl-glib`
+
 ---
-
-

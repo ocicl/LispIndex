@@ -21,6 +21,8 @@
 
 **Note:** Licensed under GPLv3. Author: Pavel Kaygorodov.
 
+**ocicl recipes:** [OMGlib](https://github.com/ocicl/OMGlib/blob/master/README.org)
+
+**ocicl registry names:** `omg`
+
 ---
-
-

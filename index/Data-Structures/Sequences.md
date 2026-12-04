@@ -1,6 +1,6 @@
 # Data-Structures: Sequences
 
-5 libraries
+9 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 **Best For:** Text editors, sequence editing, undo/redo systems.
 
 **Note:** Classic CL data structure for editor implementations.
+
+**ocicl recipes:** [Flexichain](https://github.com/ocicl/Flexichain/blob/master/README.org)
+
+**ocicl registry names:** `flexichain`
 
 ---
 
@@ -44,6 +48,10 @@
 
 **Note:** Allocates many short-lived objects but modern GCs handle it well.
 
+**ocicl recipes:** [generic-sequences](https://github.com/ocicl/generic-sequences/blob/master/README.org)
+
+**ocicl registry names:** `generic-sequences`
+
 ---
 
 
@@ -61,6 +69,10 @@
 - **Serapeum Integration**: Uses serapeum utilities
 
 **Best For:** Applications needing lazy evaluation of sequences with standard Common Lisp sequence operations.
+
+**ocicl recipes:** [native-lazy-seq](https://github.com/ocicl/native-lazy-seq/blob/master/README.org)
+
+**ocicl registry names:** `native-lazy-seq`
 
 ---
 
@@ -81,6 +93,10 @@
 
 **Best For:** Libraries implementing custom sequence types that work like built-in sequences.
 
+**ocicl recipes:** [trivial-extensible-sequences](https://github.com/ocicl/trivial-extensible-sequences/blob/master/README.org)
+
+**ocicl registry names:** `trivial-extensible-sequences`
+
 ---
 
 
@@ -100,6 +116,68 @@
 
 **Best For:** Performance-critical code working with large sequences where subseq copying is a bottleneck.
 
+**ocicl recipes:** [xsubseq](https://github.com/ocicl/xsubseq/blob/master/README.org)
+
+**ocicl registry names:** `xsubseq`
+
 ---
 
 
+## cl-enumeration
+
+**System Name:** `enumerations`
+
+**Purpose:** An enumeration protocol and implementations for traversing Common Lisp collections.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/cl-enumeration/enumerations)
+
+**ocicl recipes:** [cl-enumeration](https://github.com/ocicl/cl-enumeration/blob/master/README.org)
+
+**ocicl registry names:** `enumerations`
+
+---
+
+
+## fold
+
+**System Name:** `fold`
+
+**Purpose:** FOLD-LEFT and FOLD-RIGHT for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/jrm-code-project/fold)
+
+**ocicl recipes:** [fold](https://github.com/ocicl/fold/blob/master/README.org)
+
+**ocicl registry names:** `fold`
+
+---
+
+
+## picl
+
+**System Name:** `picl`
+
+**Purpose:** A port of Python's itertools with lazy sequence operations where applicable.
+
+**Upstream:** [Project source](https://github.com/anlsh/picl)
+
+**ocicl recipes:** [picl](https://github.com/ocicl/picl/blob/master/README.org)
+
+**ocicl registry names:** `picl`
+
+---
+
+
+## sequence-iterators
+
+**System Name:** `sequence-iterators`
+
+**Purpose:** Provides DOSEQUENCE and related sequence iteration utilities.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/sequence-iterators/sequence-iterators)
+
+**ocicl recipes:** [sequence-iterators](https://github.com/ocicl/sequence-iterators/blob/master/README.org)
+
+**ocicl registry names:** `sequence-iterators`
+
+---

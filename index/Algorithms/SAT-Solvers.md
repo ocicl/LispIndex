@@ -22,6 +22,10 @@
 
 **Note:** Licensed under LGPL. Some solvers require IBM CPLEX.
 
+**ocicl recipes:** [cl-maxsat](https://github.com/ocicl/cl-maxsat/blob/master/README.org)
+
+**ocicl registry names:** `cl-maxsat`
+
 ---
 
 
@@ -40,6 +44,10 @@
 **Best For:** Boolean satisfiability problems, constraint solving, logic verification.
 
 **Note:** LLGPL License. Requires make and g++ for building MiniSat.
+
+**ocicl recipes:** [cl-sat.minisat](https://github.com/ocicl/cl-sat.minisat/blob/master/README.org)
+
+**ocicl registry names:** `cl-sat.minisat`
 
 ---
 
@@ -61,6 +69,10 @@
 
 **Note:** Requires separate solver implementations like cl-sat.minisat or cl-sat.glucose.
 
+**ocicl recipes:** [cl-sat](https://github.com/ocicl/cl-sat/blob/master/README.org)
+
+**ocicl registry names:** `cl-sat`
+
 ---
 
 
@@ -80,6 +92,8 @@
 
 **Note:** Requires cURL and Make for download and build. See cl-sat for API details.
 
+**ocicl recipes:** [cl-sat.glucose](https://github.com/ocicl/cl-sat.glucose/blob/master/README.org)
+
+**ocicl registry names:** `cl-sat.glucose`
+
 ---
-
-

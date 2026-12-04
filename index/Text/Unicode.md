@@ -1,6 +1,6 @@
 # Text: Unicode
 
-4 libraries
+6 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** Fork of Takeru Ohta's 2010 work. Future RFC 8264/7564 support planned.
 
+**ocicl recipes:** [uax-15](https://github.com/ocicl/uax-15/blob/master/README.org)
+
+**ocicl registry names:** `uax-15`
+
 ---
 
 
@@ -38,6 +42,10 @@
 **Best For:** Chat applications, social media tools, text processing with emoji.
 
 **Note:** MIT License (src), Unicode License (data).
+
+**ocicl recipes:** [cl-emoji](https://github.com/ocicl/cl-emoji/blob/master/README.org)
+
+**ocicl registry names:** `cl-emoji`
 
 ---
 
@@ -58,6 +66,10 @@
 
 **Note:** BSD license by Edi Weitz. Comprehensive Unicode utilities.
 
+**ocicl recipes:** [cl-unicode](https://github.com/ocicl/cl-unicode/blob/main/README.org)
+
+**ocicl registry names:** `cl-unicode`
+
 ---
 
 
@@ -77,6 +89,38 @@
 
 **Best For:** Text rendering systems, terminal emulators, or any application requiring proper Unicode line breaking.
 
+**ocicl recipes:** [uax-14](https://github.com/ocicl/uax-14/blob/master/README.org)
+
+**ocicl registry names:** `uax-14`
+
 ---
 
 
+## reckless-utf8
+
+**System Name:** `reckless-utf8`
+
+**Purpose:** Reckless-utf8 is about the only way to encode/decode UTF-8 (strictly according to RFC-3629) without memory allocation (or calling into babel's internals).
+
+**Upstream:** [Project source](https://github.com/hckiang/reckless-utf8)
+
+**ocicl recipes:** [reckless-utf8](https://github.com/ocicl/reckless-utf8/blob/main/README.org)
+
+**ocicl registry names:** `reckless-utf8`
+
+---
+
+
+## uax-9
+
+**System Name:** `uax-9`
+
+**Purpose:** Implementation of the Unicode Standards Annex #9's bidirectional text algorithm.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/uax-9)
+
+**ocicl recipes:** [uax-9](https://github.com/ocicl/uax-9/blob/master/README.org)
+
+**ocicl registry names:** `uax-9`
+
+---

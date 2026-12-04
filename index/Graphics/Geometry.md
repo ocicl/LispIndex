@@ -23,6 +23,10 @@
 
 **Note:** Requires GLU to be installed on the system.
 
+**ocicl recipes:** [glu-tessellate](https://github.com/ocicl/glu-tessellate/blob/master/README.org)
+
+**ocicl registry names:** `glu-tessellate`
+
 ---
 
 
@@ -41,6 +45,10 @@
 - **Documentation**: Comprehensive documentation
 
 **Best For:** 3D graphics applications, mesh processing, computational geometry, or game development requiring mesh algorithms.
+
+**ocicl recipes:** [manifolds](https://github.com/ocicl/manifolds/blob/master/README.org)
+
+**ocicl registry names:** `manifolds`
 
 ---
 
@@ -62,6 +70,8 @@
 
 **Best For:** Game development, computational geometry, physics simulations, or 3D graphics applications requiring convex hull operations.
 
+**ocicl recipes:** [quickhull](https://github.com/ocicl/quickhull/blob/master/README.org)
+
+**ocicl registry names:** `quickhull`
+
 ---
-
-

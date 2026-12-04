@@ -19,6 +19,8 @@
 
 **Note:** MIT License. Part of AI/ML toolkit ecosystem.
 
+**ocicl recipes:** [cl-embeddings](https://github.com/ocicl/cl-embeddings/blob/master/README.org)
+
+**ocicl registry names:** `embeddings`
+
 ---
-
-

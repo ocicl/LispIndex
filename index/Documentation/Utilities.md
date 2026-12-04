@@ -1,6 +1,6 @@
 # Documentation: Utilities
 
-2 libraries
+5 libraries
 
 ---
 
@@ -19,6 +19,8 @@
 - **Verification**: Check that documentation is set
 
 **Best For:** Managing documentation systematically in libraries.
+
+**ocicl registry names:** `documentation-utils`
 
 ---
 
@@ -40,6 +42,51 @@
 
 **Note:** Works on SBCL and CCL. See src/documentation.lisp for examples.
 
+**ocicl recipes:** [documentation-utils-extensions](https://github.com/ocicl/documentation-utils-extensions/blob/master/README.org)
+
+**ocicl registry names:** `documentation-utils-extensions`
+
 ---
 
 
+## practical-cl
+
+**System Names:** `pcl-html`, `pcl-mp3-browser`, `pcl-shoutcast`, `pcl-mp3-database`, `pcl-url-function`, `pcl-id3v2`, `pcl-binary-data`, `pcl-spam`, `pcl-pathnames`, `pcl-macro-utilities`, `pcl-simple-database`, `practical-cl`
+
+**Purpose:** Source code for 'Practical Common Lisp' by Peter Seibel.
+
+**Upstream:** [Project source](https://github.com/snmsts/practical-cl)
+
+**ocicl recipes:** [practical-cl](https://github.com/ocicl/practical-cl/blob/master/README.org)
+
+**ocicl registry names:** `pathnames`
+
+---
+
+
+## print-licenses
+
+**System Name:** `print-licenses`
+
+**Purpose:** Print licenses used by the given project and its dependencies.
+
+**Upstream:** [Project source](https://github.com/vindarel/print-licenses)
+
+**ocicl recipes:** [print-licenses](https://github.com/ocicl/print-licenses/blob/master/README.org)
+
+**ocicl registry names:** `print-licenses`
+
+---
+
+
+## quickdocs
+
+**System Name:** `NIL`
+
+**Purpose:** Library Documentation Hosting for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/fukamachi/quickdocs)
+
+**ocicl recipes:** [quickdocs](https://github.com/ocicl/quickdocs/blob/master/README.org)
+
+---

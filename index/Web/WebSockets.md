@@ -21,6 +21,8 @@
 
 **Best For:** Adding WebSocket support to Hunchentoot web applications for real-time features like chat, notifications, or live updates.
 
+**ocicl recipes:** [hunchensocket](https://github.com/ocicl/hunchensocket/blob/master/README.org)
+
+**ocicl registry names:** `hunchensocket`
+
 ---
-
-

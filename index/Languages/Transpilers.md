@@ -1,6 +1,6 @@
 # Languages: Transpilers
 
-2 libraries
+3 libraries
 
 ---
 
@@ -24,6 +24,10 @@
 
 **Note:** BSD license. Widely used for web development.
 
+**ocicl recipes:** [parenscript](https://github.com/ocicl/parenscript/blob/master/README.org)
+
+**ocicl registry names:** `parenscript`
+
 ---
 
 
@@ -43,6 +47,23 @@
 
 **Note:** Licensed under MIT. Author: Marijn Haverbeke. Uses parse-js library.
 
+**ocicl recipes:** [js](https://github.com/ocicl/js/blob/master/README.org)
+
+**ocicl registry names:** `cl-js`
+
 ---
 
 
+## Vacietis
+
+**System Names:** `vacietis`, `vacietis.vcc`
+
+**Purpose:** C to Common Lisp compiler.
+
+**Upstream:** [Project source](https://github.com/vsedach/Vacietis)
+
+**ocicl recipes:** [Vacietis](https://github.com/ocicl/Vacietis/blob/master/README.org)
+
+**ocicl registry names:** `vacietis`, `vacietis.vcc`
+
+---

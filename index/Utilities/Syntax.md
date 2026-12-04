@@ -18,6 +18,8 @@
 
 **Best For:** Teaching environments or projects prioritizing English-word readability over symbols.
 
+**ocicl recipes:** [arithmetic-operators-as-words](https://github.com/ocicl/arithmetic-operators-as-words/blob/master/README.org)
+
+**ocicl registry names:** `arithmetic-operators-as-words`
+
 ---
-
-

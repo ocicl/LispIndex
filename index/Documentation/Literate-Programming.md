@@ -20,6 +20,10 @@
 
 **Note:** MIT license. Version 1.0. Requires ASDF 3.1.2+.
 
+**ocicl recipes:** [clweb](https://github.com/ocicl/clweb/blob/master/README.org)
+
+**ocicl registry names:** `clweb`
+
 ---
 
 
@@ -39,6 +43,10 @@
 
 **Note:** MIT by TANIGUCHI Masaya. Version 2.0.0. Depends on named-readtables.
 
+**ocicl recipes:** [papyrus](https://github.com/ocicl/papyrus/blob/master/README.org)
+
+**ocicl registry names:** `papyrus`
+
 ---
 
 
@@ -57,6 +65,10 @@
 **Best For:** Literate programming, generating documentation from annotated source code.
 
 **Note:** Licensed under MIT. Author: Mariano Montone.
+
+**ocicl recipes:** [erudite](https://github.com/ocicl/erudite/blob/master/README.org)
+
+**ocicl registry names:** `erudite`
 
 ---
 
@@ -98,6 +110,8 @@
 
 **Best For:** Literate programming, documentation-heavy projects, academic code, tutorial writing, or maintaining complex codebases with extensive documentation.
 
+**ocicl recipes:** [literate-lisp](https://github.com/ocicl/literate-lisp/blob/master/README.org)
+
+**ocicl registry names:** `literate-lisp`
+
 ---
-
-

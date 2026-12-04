@@ -20,6 +20,10 @@
 
 **Note:** MIT license by John Wiseman. Depends on cl-difflib.
 
+**ocicl recipes:** [cl-html-diff](https://github.com/ocicl/cl-html-diff/blob/master/README.org)
+
+**ocicl registry names:** `cl-html-diff`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Note:** Peter Seibel's prose diff tool. Uses cl-ppcre and markup libraries.
 
+**ocicl recipes:** [monkeylib-prose-diff](https://github.com/ocicl/monkeylib-prose-diff/blob/master/README.org)
+
+**ocicl registry names:** `com.gigamonkeys.prose-diff`
+
 ---
-
-

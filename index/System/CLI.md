@@ -1,6 +1,6 @@
 # System: CLI
 
-17 libraries
+25 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 
 **Best For:** Command-line tools requiring argument parsing with professional help output.
 
+**ocicl recipes:** [adopt](https://github.com/ocicl/adopt/blob/master/README.org)
+
+**ocicl registry names:** `adopt`
+
 ---
 
 
@@ -34,6 +38,10 @@
 - **Lightweight**: No heavy dependencies
 
 **Best For:** Simple scripts and tools with basic argument parsing needs.
+
+**ocicl recipes:** [apply-argv](https://github.com/ocicl/apply-argv/blob/master/README.org)
+
+**ocicl registry names:** `apply-argv`
 
 ---
 
@@ -54,6 +62,10 @@
 
 **Best For:** Command-line tools requiring Python argparse-style argument parsing.
 
+**ocicl recipes:** [cl-argparse](https://github.com/ocicl/cl-argparse/blob/master/README.org)
+
+**ocicl registry names:** `cl-argparse`
+
 ---
 
 
@@ -72,6 +84,10 @@
 - **cl-launch Compatible**: Integrates with cl-launch
 
 **Best For:** Building command-line applications with argument parsing.
+
+**ocicl recipes:** [command-line-arguments](https://github.com/ocicl/command-line-arguments/blob/master/README.org)
+
+**ocicl registry names:** `command-line-arguments`
 
 ---
 
@@ -92,6 +108,10 @@
 **Best For:** CLI applications, command-line tools, scripts.
 
 **Note:** Created by Kevin Rosenberg. Available at kpe.io/files/getopt/.
+
+**ocicl recipes:** [getopt](https://github.com/ocicl/getopt/blob/master/README.org)
+
+**ocicl registry names:** `getopt`
 
 ---
 
@@ -114,9 +134,11 @@
 
 **Note:** WTFPL licensed by Sébastien Gross. Simple API with parse-cli, with-environment, run-command, and help functions. Supports type conversion for options. Returns multiple values suitable for progv binding.
 
+**ocicl recipes:** [cl-cli](https://github.com/ocicl/cl-cli/blob/master/README.org)
+
+**ocicl registry names:** `cl-cli`
+
 ---
-
-
 
 
 ## cl-cli-parser
@@ -133,6 +155,10 @@
 **Best For:** Command-line tools requiring argument parsing, flag handling, and option validation.
 
 **Note:** Copyright 2005 Denis Bueno. Version 0.1.
+
+**ocicl recipes:** [cl-cli-parser](https://github.com/ocicl/cl-cli-parser/blob/master/README.org)
+
+**ocicl registry names:** `cli-parser`
 
 ---
 
@@ -152,6 +178,10 @@
 
 **Note:** Public Domain by Gary Hollis.
 
+**ocicl recipes:** [cl-getopt](https://github.com/ocicl/cl-getopt/blob/master/README.org)
+
+**ocicl registry names:** `cl-getopt`
+
 ---
 
 
@@ -170,6 +200,12 @@
 **Best For:** CLI applications, command-line tools, 12-factor apps.
 
 **Note:** Uses NRDL (JSON superset) for config. Supports Roswell integration.
+
+**ocicl recipes:** [CLIFF](https://github.com/ocicl/CLIFF/blob/master/README.org)
+
+**Additional ASDF systems:** `com.djhaskin.cliff`
+
+**ocicl registry names:** `com.djhaskin.cliff`
 
 ---
 
@@ -191,6 +227,10 @@
 
 **Note:** BSD 2-Clause license. Extensible with custom option types.
 
+**ocicl recipes:** [clingon](https://github.com/ocicl/clingon/blob/master/README.org)
+
+**ocicl registry names:** `clingon`
+
 ---
 
 
@@ -210,6 +250,10 @@
 **Best For:** Command-line applications, option parsing, Unix-style CLIs.
 
 **Note:** CC0 public domain. Pure parser with no additional framework.
+
+**ocicl recipes:** [cl-just-getopt-parser](https://github.com/ocicl/cl-just-getopt-parser/blob/master/README.org)
+
+**ocicl registry names:** `just-getopt-parser`
 
 ---
 
@@ -232,6 +276,12 @@
 
 **Note:** LRDE License. Feature-complete command-line parsing solution.
 
+**ocicl recipes:** [clon](https://github.com/ocicl/clon/blob/master/README.org)
+
+**Additional ASDF systems:** `net.didierverna.clon`, `net.didierverna.clon.core`
+
+**ocicl registry names:** `net.didierverna.clon.core`
+
 ---
 
 
@@ -251,6 +301,10 @@
 
 **Note:** New BSD license.
 
+**ocicl recipes:** [lisp-gflags](https://github.com/ocicl/lisp-gflags/blob/master/README.org)
+
+**ocicl registry names:** `com.google.flag`
+
 ---
 
 
@@ -269,6 +323,10 @@
 **Best For:** Standalone applications, command-line tools, CLI utilities.
 
 **Note:** BSD licensed by Didier Verna. CLON = "The Command-Line Options Nuker". Full name highlights its comprehensive approach.
+
+**ocicl recipes:** [cl-clon](https://github.com/ocicl/cl-clon/blob/master/README.org)
+
+**ocicl registry names:** `net.didierverna.clon`
 
 ---
 
@@ -307,6 +365,10 @@
 
 **Best For:** Command-line applications needing standard Unix-style option parsing.
 
+**ocicl recipes:** [unix-options](https://github.com/ocicl/unix-options/blob/master/README.org)
+
+**ocicl registry names:** `unix-options`
+
 ---
 
 
@@ -327,6 +389,120 @@
 
 **Best For:** Command-line applications wanting automatic argument parsing derived from function signatures.
 
+**ocicl recipes:** [whereiseveryone.command-line-args](https://github.com/ocicl/whereiseveryone.command-line-args/blob/master/README.org)
+
+**ocicl registry names:** `whereiseveryone.command-line-args`
+
 ---
 
 
+## adopt-subcommands
+
+**System Name:** `adopt-subcommands`
+
+**Purpose:** An extension of the Adopt CLI options parser library that adds support for nested subcommands.
+
+**Upstream:** [Project source](https://gitlab.com/daewok/adopt-subcommands)
+
+**ocicl recipes:** [adopt-subcommands](https://github.com/ocicl/adopt-subcommands/blob/master/README.org)
+
+**ocicl registry names:** `adopt-subcommands`
+
+---
+
+
+## asdf-cli
+
+**System Name:** `asdf-cli`
+
+**Purpose:** Command Line Interface for ASDF Common Lisp build system.
+
+**Upstream:** [Project source](https://git.sr.ht/~charje/asdf-cli)
+
+**ocicl recipes:** [asdf-cli](https://github.com/ocicl/asdf-cli/blob/master/README.org)
+
+---
+
+
+## cl-launch
+
+**System Name:** `cl-launch`
+
+**Purpose:** A portable command-line launcher for Common Lisp programs.
+
+**Upstream:** [Project source](https://common-lisp.net/project/xcvb/cl-launch/cl-launch.tar.gz)
+
+**ocicl recipes:** [cl-launch](https://github.com/ocicl/cl-launch/blob/master/README.org)
+
+---
+
+
+## cleopter
+
+**System Name:** `cleopter`
+
+**Purpose:** A minimalist command-line parser for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/aadcg/cleopter)
+
+**ocicl recipes:** [cleopter](https://github.com/ocicl/cleopter/blob/master/README.org)
+
+**ocicl registry names:** `cleopter`
+
+---
+
+
+## defmain
+
+**System Name:** `defmain`
+
+**Purpose:** A helper to simplify command line arguments usage in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/40ants/defmain)
+
+**ocicl recipes:** [defmain](https://github.com/ocicl/defmain/blob/master/README.org)
+
+---
+
+
+## deploy-command-line
+
+**System Name:** `deploy-command-line`
+
+**Purpose:** Command line option interface for Deploy deployment system.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/deploy-command-line)
+
+**ocicl recipes:** [deploy-command-line](https://github.com/ocicl/deploy-command-line/blob/master/README.org)
+
+---
+
+
+## unix-opts
+
+**System Name:** `unix-opts`
+
+**Purpose:** Unix-style command line options parser.
+
+**Upstream:** [Project source](https://github.com/libre-man/unix-opts)
+
+**ocicl recipes:** [unix-opts](https://github.com/ocicl/unix-opts/blob/main/README.org)
+
+**ocicl registry names:** `unix-opts`
+
+---
+
+
+## utility-arguments
+
+**System Name:** `utility-arguments`
+
+**Purpose:** Common Lisp utility to handle command-line arguments.
+
+**Upstream:** [Project source](https://gitlab.com/fau/utility-arguments)
+
+**ocicl recipes:** [utility-arguments](https://github.com/ocicl/utility-arguments/blob/master/README.org)
+
+**ocicl registry names:** `utility-arguments`
+
+---

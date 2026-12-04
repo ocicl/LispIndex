@@ -20,6 +20,10 @@
 
 **Best For:** Projects using CLSQL that want easier date handling and query building.
 
+**ocicl recipes:** [clsql-helper](https://github.com/ocicl/clsql-helper/blob/master/README.org)
+
+**ocicl registry names:** `clsql-helper`
+
 ---
 
 
@@ -36,6 +40,10 @@
 - **Queries**: Query by timestamp fields
 
 **Best For:** CLSQL projects using local-time for date/time handling.
+
+**ocicl recipes:** [clsql-local-time](https://github.com/ocicl/clsql-local-time/blob/master/README.org)
+
+**ocicl registry names:** `clsql-local-time`
 
 ---
 
@@ -57,6 +65,10 @@
 
 **Note:** Originally clsql-postgres-introspect.
 
+**ocicl recipes:** [clsql-orm](https://github.com/ocicl/clsql-orm/blob/master/README.org)
+
+**ocicl registry names:** `clsql-orm`
+
 ---
 
 
@@ -74,6 +86,10 @@
 - **ALTER TABLE**: Automatic ALTER TABLE generation
 
 **Best For:** Projects needing simple ORM with automatic migrations.
+
+**ocicl recipes:** [crane](https://github.com/ocicl/crane/blob/master/README.org)
+
+**ocicl registry names:** `crane`
 
 ---
 
@@ -97,6 +113,10 @@
 
 **Note:** ALPHA quality. Aims to replace Integral.
 
+**ocicl recipes:** [mito](https://github.com/ocicl/mito/blob/master/README.org)
+
+**ocicl registry names:** `mito`
+
 ---
 
 
@@ -113,6 +133,10 @@
 - **Encoding Support**: Babel for character encoding
 
 **Best For:** Web application authentication, user management.
+
+**ocicl recipes:** [mito-auth](https://github.com/ocicl/mito-auth/blob/master/README.org)
+
+**ocicl registry names:** `mito-auth`
 
 ---
 
@@ -133,6 +157,10 @@
 
 **Best For:** Web applications with file uploads, user-generated content, cloud storage.
 
+**ocicl recipes:** [mito-attachment](https://github.com/ocicl/mito-attachment/blob/master/README.org)
+
+**ocicl registry names:** `mito-attachment`
+
 ---
 
 
@@ -152,6 +180,10 @@
 **Best For:** Web applications with databases, REST APIs, rapid CRUD interfaces, admin dashboards.
 
 **Note:** MIT by Ric da Silva. Version 0.2.0. Depends on clsql, jonathan, semantic-spinneret, spinneret.
+
+**ocicl recipes:** [oook](https://github.com/ocicl/oook/blob/master/README.org)
+
+**ocicl registry names:** `oook`
 
 ---
 
@@ -176,6 +208,10 @@
 
 **Note:** Licensed under BSD 3-Clause. Author: Eitaro Fukamachi. Modern ORM for CL.
 
+**ocicl recipes:** [integral](https://github.com/ocicl/integral/blob/master/README.org)
+
+**ocicl registry names:** `integral`
+
 ---
 
 
@@ -198,6 +234,10 @@
 
 **Best For:** PostgreSQL-backed Common Lisp applications requiring object-relational mapping and database abstraction.
 
+**ocicl recipes:** [orizuru-orm](https://github.com/ocicl/orizuru-orm/blob/master/README.org)
+
+**ocicl registry names:** `orizuru-orm`
+
 ---
 
 
@@ -217,6 +257,8 @@
 
 **Best For:** General Lisp development with file operations, pattern matching, and MOP-based programming.
 
+**ocicl recipes:** [orm-utils](https://github.com/ocicl/orm-utils/blob/master/README.org)
+
+**ocicl registry names:** `orm-utils`
+
 ---
-
-

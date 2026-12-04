@@ -22,6 +22,8 @@
 
 **Note:** MIT License. Author: modula t. Dependencies: alexandria, mutility, parse-float, closer-mop, jsown, eager-future2. Optional subsystems for cl-patterns, cl-collider, and Incudine. Loads mono files as stereo by default.
 
+**ocicl recipes:** [bdef](https://github.com/ocicl/bdef/blob/master/README.org)
+
+**ocicl registry names:** `bdef`
+
 ---
-
-

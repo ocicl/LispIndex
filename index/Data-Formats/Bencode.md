@@ -23,6 +23,8 @@
 
 **Note:** Essential for any BitTorrent-related applications.
 
+**ocicl recipes:** [cl-bencode](https://github.com/ocicl/cl-bencode/blob/master/README.org)
+
+**ocicl registry names:** `bencode`
+
 ---
-
-

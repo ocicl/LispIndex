@@ -20,6 +20,10 @@
 
 **Note:** Licensed under BSD. Author: Bo Yao.
 
+**ocicl recipes:** [exit-hooks](https://github.com/ocicl/exit-hooks/blob/master/README.org)
+
+**ocicl registry names:** `exit-hooks`
+
 ---
 
 
@@ -39,5 +43,3 @@
 **Best For:** Applications that need to perform cleanup actions (closing files, network connections, etc.) when the program terminates.
 
 ---
-
-

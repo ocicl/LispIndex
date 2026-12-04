@@ -21,6 +21,8 @@
 
 **Note:** Licensed under zlib. Author: Yukari Hafner.
 
+**ocicl recipes:** [cl-out123](https://github.com/ocicl/cl-out123/blob/master/README.org)
+
+**ocicl registry names:** `cl-out123`
+
 ---
-
-

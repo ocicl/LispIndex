@@ -22,6 +22,10 @@
 
 **Note:** Useful for reporting and data organization.
 
+**ocicl recipes:** [group-by](https://github.com/ocicl/group-by/blob/master/README.org)
+
+**ocicl registry names:** `group-by`
+
 ---
 
 
@@ -43,6 +47,10 @@
 
 **Note:** Brings lens-like functional patterns to Common Lisp.
 
+**ocicl recipes:** [data-lens](https://github.com/ocicl/data-lens/blob/master/README.org)
+
+**ocicl registry names:** `data-lens`
+
 ---
 
 
@@ -61,6 +69,12 @@
 **Best For:** Data processing, collection manipulation, performance-critical grouping.
 
 **Note:** Standalone utility function. MIT license.
+
+**ocicl recipes:** [cl-groupby](https://github.com/ocicl/cl-groupby/blob/master/README.org)
+
+**Additional ASDF systems:** `groupby`
+
+**ocicl registry names:** `groupby`
 
 ---
 
@@ -82,6 +96,8 @@
 
 **Best For:** Data analysis, scientific computing, or any application requiring sophisticated array slicing and data frame operations.
 
+**ocicl recipes:** [select](https://github.com/ocicl/select/blob/master/README.org)
+
+**ocicl registry names:** `select`
+
 ---
-
-

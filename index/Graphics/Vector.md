@@ -1,6 +1,6 @@
 # Graphics: Vector
 
-6 libraries
+12 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Best For:** Developers who need to generate Flash/SWF files programmatically, particularly for tooling, asset pipelines, or legacy Flash content generation.
 
+**ocicl recipes:** [3b-swf](https://github.com/ocicl/3b-swf/blob/master/README.org)
+
+**ocicl registry names:** `3b-swf`
+
 ---
 
 
@@ -36,6 +40,10 @@
 - **Unit Tests**: Has test suite
 
 **Best For:** Applications generating vector graphics programmatically.
+
+**ocicl recipes:** [cl-svg](https://github.com/ocicl/cl-svg/blob/master/README.org)
+
+**ocicl registry names:** `cl-svg`
 
 ---
 
@@ -58,6 +66,12 @@
 **Best For:** Generating graphics programmatically, font rendering, diagrams.
 
 **Note:** Used by vecto for 2D graphics generation.
+
+**ocicl recipes:** [cl-vectors](https://github.com/ocicl/cl-vectors/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-aa`, `cl-aa-misc`, `cl-paths`, `cl-paths-ttf`
+
+**ocicl registry names:** `cl-aa`, `cl-aa-misc`, `cl-paths`, `cl-paths-ttf`, `cl-vectors`
 
 ---
 
@@ -83,6 +97,10 @@
 
 **Note:** Popular choice for server-side graphics generation.
 
+**ocicl recipes:** [vecto](https://github.com/ocicl/vecto/blob/master/README.org)
+
+**ocicl registry names:** `vecto`
+
 ---
 
 
@@ -100,6 +118,10 @@
 **Best For:** Vector drawing, ink effects.
 
 **Note:** Repository moved to Codeberg in August 2025. Check Shinmera's projects page.
+
+**ocicl recipes:** [inkwell](https://github.com/ocicl/inkwell/blob/master/README.org)
+
+**ocicl registry names:** `inkwell`
 
 ---
 
@@ -121,6 +143,94 @@
 
 **Note:** Requires initialization and cleanup. Use with-image macro for convenience.
 
+**ocicl recipes:** [cl-resvg](https://github.com/ocicl/cl-resvg/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-resvg`
+
+**ocicl registry names:** `cl-resvg`
+
 ---
 
 
+## bodge-nanovg
+
+**System Name:** `bodge-nanovg`
+
+**Purpose:** NanoVG bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/borodust/bodge-nanovg)
+
+**ocicl recipes:** [bodge-nanovg](https://github.com/ocicl/bodge-nanovg/blob/master/README.org)
+
+**ocicl registry names:** `bodge-nanovg`
+
+---
+
+
+## cl-pixman
+
+**System Name:** `pixman`
+
+**Purpose:** Common Lisp bindings for Pixman using CFFI.
+
+**Upstream:** [Project source](https://github.com/ReinUsesLisp/cl-pixman)
+
+**ocicl recipes:** [cl-pixman](https://github.com/ocicl/cl-pixman/blob/master/README.org)
+
+**ocicl registry names:** `pixman`
+
+---
+
+
+## cl-pslib
+
+**System Name:** `cl-pslib`
+
+**Purpose:** Bindings to pslib for generating PostScript documents.
+
+**Upstream:** [Project source](https://notabug.org/cage/cl-pslib)
+
+**ocicl recipes:** [cl-pslib](https://github.com/ocicl/cl-pslib/blob/master/README.org)
+
+---
+
+
+## cl-rsvg2
+
+**System Name:** `cl-rsvg2`
+
+**Purpose:** Common Lisp binding to the RSVG Library for rendering SVGs onto Cairo surfaces (fork of cl-rsvg).
+
+**Upstream:** [Project source](https://github.com/roerd/cl-rsvg2)
+
+**ocicl recipes:** [cl-rsvg2](https://github.com/ocicl/cl-rsvg2/blob/master/README.org)
+
+---
+
+
+## nanovg-blob
+
+**System Name:** `nanovg-blob`
+
+**Purpose:** Precompiled NanoVG library binaries.
+
+**Upstream:** [Project source](https://github.com/borodust/nanovg-blob)
+
+**ocicl recipes:** [nanovg-blob](https://github.com/ocicl/nanovg-blob/blob/master/README.org)
+
+**ocicl registry names:** `nanovg-blob`
+
+---
+
+
+## trivial-svg
+
+**System Name:** `trivial-svg`
+
+**Purpose:** Pure Lisp SVG renderer.
+
+**Upstream:** [Project source](https://github.com/calsys456/trivial-svg)
+
+**ocicl recipes:** [trivial-svg](https://github.com/ocicl/trivial-svg/blob/main/README.org)
+
+---

@@ -23,6 +23,10 @@
 
 **Note:** Implements the CDR-8 standard for equality and comparison.
 
+**ocicl recipes:** [generic-comparability](https://github.com/ocicl/generic-comparability/blob/master/README.org)
+
+**ocicl registry names:** `generic-comparability`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Best For:** Applications needing sophisticated, extensible object comparison beyond Common Lisp's standard equality predicates.
 
+**ocicl recipes:** [code](https://github.com/ocicl/code/blob/master/README.org), [mw-equiv](https://github.com/ocicl/mw-equiv/blob/master/README.org)
+
+**ocicl registry names:** `mw-equiv`
+
 ---
-
-

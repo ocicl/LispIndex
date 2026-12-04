@@ -1,6 +1,6 @@
 # Meta-Programming: Reflection
 
-2 libraries
+5 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Domain modeling, MVC frameworks, form generation, data validation.
 
 **Note:** MIT License. By Mariano Montone. Inspired by Smalltalk Magritte and Lisp On Lines.
+
+**ocicl recipes:** [descriptions](https://github.com/ocicl/descriptions/blob/master/README.org)
+
+**ocicl registry names:** `descriptions`
 
 ---
 
@@ -41,6 +45,51 @@
 
 **Note:** Licensed under zlib. Author: Yukari Hafner.
 
+**ocicl recipes:** [definitions](https://github.com/ocicl/definitions/blob/master/README.org)
+
+**ocicl registry names:** `definitions`
+
 ---
 
 
+## dref
+
+**System Names:** `-depends-on`, `dref`, `dref/full`
+
+**Purpose:** DRef is a library for definition introspection, a bit like sb-introspect, but portable.
+
+**Upstream:** [Project source](https://github.com/melisgl/dref)
+
+**ocicl recipes:** [dref](https://github.com/ocicl/dref/blob/main/README.org)
+
+---
+
+
+## sandalphon.lambda-list
+
+**System Name:** `sandalphon.lambda-list`
+
+**Purpose:** CL Lambda list parsing and usage.
+
+**Upstream:** [Project source](https://github.com/Bike/sandalphon.lambda-list)
+
+**ocicl recipes:** [sandalphon.lambda-list](https://github.com/ocicl/sandalphon.lambda-list/blob/master/README.org)
+
+**ocicl registry names:** `sandalphon.lambda-list`
+
+---
+
+
+## telos
+
+**System Name:** `telos`
+
+**Purpose:** Intent introspection for Common Lisp — make the WHY queryable.
+
+**Upstream:** [Project source](https://github.com/quasi/telos)
+
+**ocicl recipes:** [telos](https://github.com/ocicl/telos/blob/main/README.org)
+
+**ocicl registry names:** `telos`
+
+---

@@ -1,6 +1,6 @@
 # Concurrency: Threading
 
-3 libraries
+8 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** One of the most fundamental portable libraries in the CL ecosystem.
 
+**ocicl recipes:** [bordeaux-threads](https://github.com/ocicl/bordeaux-threads/blob/main/README.org)
+
+**ocicl registry names:** `bordeaux-threads`
+
 ---
 
 
@@ -39,6 +43,10 @@
 - **Zlib License**: Very permissive
 
 **Best For:** GUI applications or libraries requiring specific operations to run on the main thread.
+
+**ocicl recipes:** [trivial-main-thread](https://github.com/ocicl/trivial-main-thread/blob/master/README.org)
+
+**ocicl registry names:** `trivial-main-thread`
 
 ---
 
@@ -59,6 +67,83 @@
 
 **Best For:** Multi-threaded applications needing to detect and handle thread crashes for reliability.
 
+**ocicl recipes:** [trivial-monitored-thread](https://github.com/ocicl/trivial-monitored-thread/blob/master/README.org)
+
+**ocicl registry names:** `trivial-monitored-thread`
+
 ---
 
 
+## cl-muth
+
+**System Name:** `cl-muth`
+
+**Purpose:** Multithreading utilities for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/borodust/cl-muth)
+
+**ocicl recipes:** [cl-muth](https://github.com/ocicl/cl-muth/blob/master/README.org)
+
+**ocicl registry names:** `cl-muth`
+
+---
+
+
+## cl-threadpool
+
+**System Name:** `cl-threadpool`
+
+**Purpose:** Thread pool implementation for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/Frechmatz/cl-threadpool)
+
+**ocicl recipes:** [cl-threadpool](https://github.com/ocicl/cl-threadpool/blob/master/README.org)
+
+**ocicl registry names:** `cl-threadpool`
+
+---
+
+
+## faster
+
+**System Name:** `faster`
+
+**Purpose:** Pure Common Lisp library for parsing FASTQ files and multithreading their processing.
+
+**Upstream:** [Project source](https://github.com/sjl/faster)
+
+**ocicl recipes:** [faster](https://github.com/ocicl/faster/blob/main/README.org)
+
+**ocicl registry names:** `faster`
+
+---
+
+
+## portable-threads
+
+**System Name:** `portable-threads`
+
+**Purpose:** Portable threads API for Common Lisp (from GBBopen project).
+
+**Upstream:** [Project source](https://github.com/binghe/portable-threads)
+
+**ocicl recipes:** [portable-threads](https://github.com/ocicl/portable-threads/blob/master/README.org)
+
+**ocicl registry names:** `portable-threads`
+
+---
+
+
+## thread-pool
+
+**System Name:** `thread-pool`
+
+**Purpose:** A simple Common Lisp thread pool.
+
+**Upstream:** [Project source](https://github.com/kiuma/thread-pool)
+
+**ocicl recipes:** [thread-pool](https://github.com/ocicl/thread-pool/blob/master/README.org)
+
+**ocicl registry names:** `thread-pool`
+
+---

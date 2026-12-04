@@ -19,6 +19,8 @@
 
 **Note:** Repository moved from GitHub to Codeberg in August 2025.
 
+**ocicl recipes:** [feeder](https://github.com/ocicl/feeder/blob/master/README.org)
+
+**ocicl registry names:** `feeder`
+
 ---
-
-

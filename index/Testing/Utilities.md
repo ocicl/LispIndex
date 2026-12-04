@@ -18,6 +18,10 @@
 
 **Best For:** Building custom testing and assertion libraries with proper error reporting.
 
+**ocicl recipes:** [assertion-error](https://github.com/ocicl/assertion-error/blob/main/README.org)
+
+**ocicl registry names:** `assertion-error`
+
 ---
 
 
@@ -38,6 +42,8 @@
 
 **Note:** By cddr. Simple solution for time-based testing scenarios.
 
+**ocicl recipes:** [delorean](https://github.com/ocicl/delorean/blob/master/README.org)
+
+**ocicl registry names:** `delorean`
+
 ---
-
-

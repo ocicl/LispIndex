@@ -19,6 +19,8 @@
 
 **Best For:** Threaded applications wanting async/await style programming.
 
+**ocicl recipes:** [cl-async-await](https://github.com/ocicl/cl-async-await/blob/master/README.org)
+
+**ocicl registry names:** `cl-async-await`
+
 ---
-
-

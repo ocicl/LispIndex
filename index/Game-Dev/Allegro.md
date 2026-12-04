@@ -19,6 +19,8 @@
 
 **Note:** Bindings to Allegro 5 via CFFI.
 
+**ocicl recipes:** [cl-liballegro](https://github.com/ocicl/cl-liballegro/blob/master/README.org)
+
+**ocicl registry names:** `cl-liballegro`
+
 ---
-
-

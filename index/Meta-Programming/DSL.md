@@ -1,6 +1,6 @@
 # Meta-Programming: DSL
 
-3 libraries
+4 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 **Best For:** Creating custom syntaxes, building domain-specific languages, extending Lisp syntax.
 
 **Note:** GPL license by Alexander Popolitov.
+
+**ocicl recipes:** [cl-dsl](https://github.com/ocicl/cl-dsl/blob/master/README.org)
+
+**ocicl registry names:** `cl-dsl`
 
 ---
 
@@ -39,6 +43,10 @@
 
 **Note:** MIT License. Useful when logic changes frequently without code deployment.
 
+**ocicl recipes:** [cl-rules](https://github.com/ocicl/cl-rules/blob/master/README.org)
+
+**ocicl registry names:** `cl-rules`
+
 ---
 
 
@@ -58,6 +66,23 @@
 
 **Note:** BSD License by Peter Seibel. Version 1.0.
 
+**ocicl recipes:** [monkeylib-text-languages](https://github.com/ocicl/monkeylib-text-languages/blob/master/README.org)
+
+**ocicl registry names:** `monkeylib-text-languages`
+
 ---
 
 
+## dsl-quote
+
+**System Name:** `dsl-quote`
+
+**Purpose:** Quotation forms for controlling nested DSL expansion and resolving names across DSLs.
+
+**Upstream:** [Project source](https://github.com/cppnb2023/dsl-quote)
+
+**ocicl recipes:** [dsl-quote](https://github.com/ocicl/dsl-quote/blob/main/README.org)
+
+**ocicl registry names:** `dsl-quote`
+
+---

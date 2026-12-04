@@ -1,6 +1,6 @@
 # Meta-Programming: Pattern-Matching
 
-7 libraries
+11 libraries
 
 ---
 
@@ -23,6 +23,12 @@
 
 **Note:** Successor to Optima with better performance.
 
+**ocicl recipes:** [trivia](https://github.com/ocicl/trivia/blob/main/README.org)
+
+**Additional ASDF systems:** `trivia.quasiquote`, `trivia.trivial`, `trivia.cffi`, `trivia.ppcre`, `trivia.balland2006`, `trivia.level0`, `trivia.level1`, `trivia.fset`
+
+**ocicl registry names:** `trivia`, `trivia.balland2006`, `trivia.cffi`, `trivia.fset`, `trivia.level0`, `trivia.level1`, `trivia.ppcre`, `trivia.quasiquote`, `trivia.trivial`
+
 ---
 
 
@@ -44,6 +50,12 @@
 
 **Note:** Trivia is the recommended successor with better performance.
 
+**ocicl recipes:** [optima](https://github.com/ocicl/optima/blob/master/README.org)
+
+**Additional ASDF systems:** `optima.ppcre`
+
+**ocicl registry names:** `optima`, `optima.ppcre`
+
 ---
 
 
@@ -60,6 +72,10 @@
 **Best For:** Legacy code requiring pattern matching.
 
 **Note:** SUPERSEDED by Optima (https://github.com/m2ym/optima). Use Optima for new projects. Licensed under LLGPL.
+
+**ocicl recipes:** [cl-match](https://github.com/ocicl/cl-match/blob/master/README.org)
+
+**ocicl registry names:** `cl-match`
 
 ---
 
@@ -83,6 +99,10 @@
 
 **Note:** Standard license. Much faster than destructuring-bind on some implementations.
 
+**ocicl recipes:** [cl-pattern](https://github.com/ocicl/cl-pattern/blob/master/README.org)
+
+**ocicl registry names:** `cl-pattern`
+
 ---
 
 
@@ -103,6 +123,10 @@
 **Best For:** Macro development, pattern matching, DSL implementation, code analysis.
 
 **Note:** By Tim Bradshaw. Pattern matching for lambda lists and source code structures.
+
+**ocicl recipes:** [dsm](https://github.com/ocicl/dsm/blob/master/README.org)
+
+**ocicl registry names:** `org.tfeb.dsm`
 
 ---
 
@@ -141,6 +165,68 @@
 
 **Best For:** Projects requiring exhaustive pattern matching, type-safe case handling, or compile-time case coverage verification.
 
+**ocicl recipes:** [mcase](https://github.com/ocicl/mcase/blob/master/README.org)
+
+**ocicl registry names:** `mcase`
+
 ---
 
 
+## re
+
+**System Name:** `re`
+
+**Purpose:** Lua-style Pattern Matching for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/massung/re)
+
+**ocicl recipes:** [re](https://github.com/ocicl/re/blob/master/README.org)
+
+**ocicl registry names:** `re`
+
+---
+
+
+## shadchen
+
+**System Name:** `shadchen`
+
+**Purpose:** Shadchen is a common lisp pattern matching library.
+
+**Upstream:** [Project source](https://github.com/VincentToups/shadchen)
+
+**ocicl recipes:** [shadchen](https://github.com/ocicl/shadchen/blob/master/README.org)
+
+**ocicl registry names:** `shadchen`
+
+---
+
+
+## toadstool
+
+**System Name:** `toadstool`
+
+**Purpose:** Toadstool is a library for pattern matching.
+
+**Upstream:** [Project source](https://github.com/kisp/toadstool)
+
+**ocicl recipes:** [toadstool](https://github.com/ocicl/toadstool/blob/master/README.org)
+
+**ocicl registry names:** `toadstool`
+
+---
+
+
+## trivial-glob
+
+**System Name:** `trivial-glob`
+
+**Purpose:** Shell-style glob pattern matching and filesystem globbing for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/fukamachi/trivial-glob)
+
+**ocicl recipes:** [trivial-glob](https://github.com/ocicl/trivial-glob/blob/master/README.org)
+
+**ocicl registry names:** `trivial-glob`
+
+---

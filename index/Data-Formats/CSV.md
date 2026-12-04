@@ -1,6 +1,6 @@
 # Data-Formats: CSV
 
-8 libraries
+10 libraries
 
 ---
 
@@ -21,25 +21,11 @@
 
 **Best For:** Any application needing robust CSV processing.
 
----
+**ocicl recipes:** [cl-csv](https://github.com/ocicl/cl-csv/blob/master/README.org)
 
+**Additional ASDF systems:** `cl-csv-clsql`, `cl-csv-data-table`
 
-## fast-csv
-
-**System Name:** `fast-csv`
-
-**Purpose:** Fast, RFC 4180 compliant CSV parser/writer for Common Lisp.
-
-**Why Use It:**
-- **RFC 4180 Compliant**: Strict adherence to CSV standard
-- **High Performance**: Optimized for speed
-- **Read and Write**: Both parsing and generation
-- **Standards Compliant**: Follows official CSV specification
-- **Efficient**: Fast processing of large CSV files
-
-**Best For:** Applications requiring high-performance, standards-compliant CSV processing.
-
-**Note:** Focuses on performance while maintaining strict RFC 4180 compliance.
+**ocicl registry names:** `cl-csv`, `cl-csv-clsql`, `cl-csv-data-table`
 
 ---
 
@@ -62,6 +48,10 @@
 
 **Note:** Handles the CSV "standard" chaos comprehensively.
 
+**ocicl recipes:** [fare-csv](https://github.com/ocicl/fare-csv/blob/master/README.org)
+
+**ocicl registry names:** `fare-csv`
+
 ---
 
 
@@ -81,6 +71,10 @@
 **Best For:** Log file processing, structured data exchange, web server log analysis.
 
 **Note:** Licensed under LLGPL.
+
+**ocicl recipes:** [cl-ltsv](https://github.com/ocicl/cl-ltsv/blob/master/README.org)
+
+**ocicl registry names:** `cl-ltsv`
 
 ---
 
@@ -102,6 +96,10 @@
 
 **Note:** MS-PL License. By Steve Nunez. Part of Lisp-Stat project.
 
+**ocicl recipes:** [dfio](https://github.com/ocicl/dfio/blob/master/README.org)
+
+**ocicl registry names:** `dfio`
+
 ---
 
 
@@ -119,6 +117,10 @@
 **Best For:** Reading CSV files into Lisp data structures for processing and analysis.
 
 **Note:** Licensed under GNU GPL, version 3.
+
+**ocicl recipes:** [CSV](https://github.com/ocicl/CSV/blob/master/README.org)
+
+**ocicl registry names:** `csv`
 
 ---
 
@@ -139,6 +141,10 @@
 
 **Note:** Licensed under LLGPL. Author: Alain Picard.
 
+**ocicl recipes:** [csv-parser](https://github.com/ocicl/csv-parser/blob/master/README.org)
+
+**ocicl registry names:** `csv-parser`
+
 ---
 
 
@@ -158,6 +164,62 @@
 
 **Best For:** Data import, processing CSV files, reading spreadsheet exports, or any application requiring CSV parsing.
 
+**ocicl recipes:** [read-csv](https://github.com/ocicl/read-csv/blob/master/README.org)
+
+**ocicl registry names:** `read-csv`
+
 ---
 
 
+## conserve
+
+**System Name:** `conserve`
+
+**Purpose:** A tiny library for reading and writing RFC 4180 CSV data.
+
+**Upstream:** [Project source](https://github.com/sjl/conserve)
+
+**ocicl recipes:** [conserve](https://github.com/ocicl/conserve/blob/main/README.org)
+
+**ocicl registry names:** `conserve`
+
+---
+
+
+## fast-csv
+
+**System Name:** `fast-csv`
+
+**Purpose:** Fast, RFC 4180 compliant CSV parser/writer for Common Lisp.
+
+**Why Use It:**
+- **RFC 4180 Compliant**: Strict adherence to CSV standard
+- **High Performance**: Optimized for speed
+- **Read and Write**: Both parsing and generation
+- **Standards Compliant**: Follows official CSV specification
+- **Efficient**: Fast processing of large CSV files
+
+**Best For:** Applications requiring high-performance, standards-compliant CSV processing.
+
+**Note:** Focuses on performance while maintaining strict RFC 4180 compliance.
+
+**ocicl recipes:** [fast-csv](https://github.com/ocicl/fast-csv/blob/master/README.org)
+
+**ocicl registry names:** `fast-csv`
+
+---
+
+
+## vellum-csv
+
+**System Name:** `vellum-csv`
+
+**Purpose:** CSV integration for Vellum tables.
+
+**Upstream:** [Project source](https://github.com/sirherrbatka/vellum-csv)
+
+**ocicl recipes:** [vellum-csv](https://github.com/ocicl/vellum-csv/blob/master/README.org)
+
+**ocicl registry names:** `vellum-csv`
+
+---

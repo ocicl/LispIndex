@@ -21,6 +21,8 @@
 
 **Best For:** Retro gaming enthusiasts, emulator developers, or educational projects exploring computer architecture and emulation techniques.
 
+**ocicl recipes:** [potential-disco](https://github.com/ocicl/potential-disco/blob/master/README.org)
+
+**ocicl registry names:** `console`
+
 ---
-
-

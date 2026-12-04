@@ -22,6 +22,10 @@
 
 **Note:** More accurate than simpler great circle calculations.
 
+**ocicl recipes:** [geodesic](https://github.com/ocicl/geodesic/blob/master/README.org)
+
+**ocicl registry names:** `geodesic`
+
 ---
 
 
@@ -43,6 +47,10 @@
 
 **Note:** Eliminates network dependency for CRS lookups.
 
+**ocicl recipes:** [geowkt](https://github.com/ocicl/geowkt/blob/master/README.org)
+
+**ocicl registry names:** `geowkt`
+
 ---
 
 
@@ -62,6 +70,8 @@
 
 **Best For:** Military applications, mapping systems, geospatial analysis, or applications requiring MGRS coordinate support.
 
+**ocicl recipes:** [mgrs](https://github.com/ocicl/mgrs/blob/master/README.org)
+
+**ocicl registry names:** `mgrs`
+
 ---
-
-

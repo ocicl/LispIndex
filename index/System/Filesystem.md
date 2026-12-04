@@ -19,6 +19,8 @@
 
 **Note:** ISC License. Supports CCL and SBCL.
 
+**ocicl recipes:** [cl-fsnotify](https://github.com/ocicl/cl-fsnotify/blob/master/README.org)
+
+**ocicl registry names:** `cl-fsnotify`
+
 ---
-
-

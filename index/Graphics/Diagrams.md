@@ -1,6 +1,6 @@
 # Graphics: Diagrams
 
-2 libraries
+3 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** UML diagrams, sequence diagrams, graph visualization, documentation.
 
 **Note:** MIT License. By cuic. Uses donuts and cl-cairo2.
+
+**ocicl recipes:** [dml](https://github.com/ocicl/dml/blob/master/README.org)
+
+**ocicl registry names:** `dml`
 
 ---
 
@@ -42,6 +46,23 @@
 
 **Note:** MIT License. By Takaya OCHIAI. Requires Graphviz system installed.
 
+**ocicl recipes:** [donuts](https://github.com/ocicl/donuts/blob/master/README.org)
+
+**ocicl registry names:** `donuts`
+
 ---
 
 
+## s-graphviz
+
+**System Name:** `s-graphviz`
+
+**Purpose:** An s-expression representation of GraphViz DOT Language.
+
+**Upstream:** [Project source](https://github.com/jingtaozf/s-graphviz)
+
+**ocicl recipes:** [s-graphviz](https://github.com/ocicl/s-graphviz/blob/master/README.org)
+
+**ocicl registry names:** `s-graphviz`
+
+---

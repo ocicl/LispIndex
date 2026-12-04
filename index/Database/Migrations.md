@@ -18,6 +18,12 @@
 
 **Note:** This repository no longer receives updates. Use Codeberg instead.
 
+**ocicl recipes:** [north](https://github.com/ocicl/north/blob/master/README.org)
+
+**Additional ASDF systems:** `north-core`, `north-dexador`, `north-drakma`
+
+**ocicl registry names:** `north`, `north-core`, `north-dexador`, `north-drakma`
+
 ---
 
 
@@ -40,6 +46,10 @@
 
 **Note:** Licensed under BSD License.
 
+**ocicl recipes:** [cl-migratum](https://github.com/ocicl/cl-migratum/blob/master/README.org)
+
+**ocicl registry names:** `cl-migratum`
+
 ---
 
 
@@ -60,6 +70,8 @@
 
 **Note:** Licensed under MIT. Author: Aad Versteden.
 
+**ocicl recipes:** [database-migrations](https://github.com/ocicl/database-migrations/blob/master/README.org)
+
+**ocicl registry names:** `database-migrations`
+
 ---
-
-

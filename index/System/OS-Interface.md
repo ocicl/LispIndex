@@ -1,6 +1,6 @@
 # System: OS-Interface
 
-9 libraries
+16 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** Complements ANSI CL with OS-specific operations.
 
+**ocicl recipes:** [osicat](https://github.com/ocicl/osicat/blob/master/README.org)
+
+**ocicl registry names:** `osicat`
+
 ---
 
 
@@ -41,6 +45,10 @@
 **Best For:** Internationalization, terminal applications, locale-aware programs.
 
 **Note:** MIT License. Minimal wrapper for POSIX locale functionality.
+
+**ocicl recipes:** [cl-setlocale](https://github.com/ocicl/cl-setlocale/blob/master/README.org)
+
+**ocicl registry names:** `cl-setlocale`
 
 ---
 
@@ -61,6 +69,10 @@
 
 **Note:** Provides constants for all standard rlimit resources. Returns rusage structures.
 
+**ocicl recipes:** [cl-rlimit](https://github.com/ocicl/cl-rlimit/blob/master/README.org)
+
+**ocicl registry names:** `cl-rlimit`
+
 ---
 
 
@@ -79,6 +91,10 @@
 **Best For:** Linux system programming, event-driven I/O applications.
 
 **Note:** Licensed under MIT. Author: Ilya Khaprov. Version 0.3.
+
+**ocicl recipes:** [eventfd](https://github.com/ocicl/eventfd/blob/master/README.org)
+
+**ocicl registry names:** `eventfd`
 
 ---
 
@@ -99,6 +115,10 @@
 **Best For:** Input handling, game development, Wayland/X11 clients, device drivers.
 
 **Note:** Licensed under MIT. Author: Samuel Hunter. Part of Wayflan project.
+
+**ocicl recipes:** [input-event-codes](https://github.com/ocicl/input-event-codes/blob/master/README.org)
+
+**ocicl registry names:** `input-event-codes`
 
 ---
 
@@ -137,6 +157,10 @@
 
 **Best For:** Applications needing to open URLs in the user's default web browser.
 
+**ocicl recipes:** [trivial-open-browser](https://github.com/ocicl/trivial-open-browser/blob/master/README.org)
+
+**ocicl registry names:** `trivial-open-browser`
+
 ---
 
 
@@ -157,6 +181,10 @@
 
 **Best For:** Internationalized applications that need to detect and respect system locale and language settings.
 
+**ocicl recipes:** [system-locale](https://github.com/ocicl/system-locale/blob/master/README.org)
+
+**ocicl registry names:** `system-locale`
+
 ---
 
 
@@ -176,6 +204,107 @@
 
 **Best For:** Applications needing to locate system executables or verify command availability.
 
+**ocicl recipes:** [which](https://github.com/ocicl/which/blob/master/README.org)
+
+**ocicl registry names:** `which`
+
 ---
 
 
+## cl-sysexits
+
+**System Name:** `sysexits`
+
+**Purpose:** Exit codes defined in sysexits.h for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/teddywing/cl-sysexits)
+
+**ocicl recipes:** [cl-sysexits](https://github.com/ocicl/cl-sysexits/blob/master/README.org)
+
+**ocicl registry names:** `sysexits`
+
+---
+
+
+## cl-win32-errors
+
+**System Name:** `cl-win32-errors`
+
+**Purpose:** A library for translating Windows API error codes.
+
+**Upstream:** [Project source](https://github.com/ItsMeForLua/cl-win32-errors)
+
+**ocicl recipes:** [cl-win32-errors](https://github.com/ocicl/cl-win32-errors/blob/master/README.org)
+
+**ocicl registry names:** `cl-win32-errors`
+
+---
+
+
+## clsd
+
+**System Name:** `clsd`
+
+**Purpose:** Libsystemd bindings for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/calsys456/clsd)
+
+**ocicl recipes:** [clsd](https://github.com/ocicl/clsd/blob/main/README.org)
+
+---
+
+
+## freebsd-ffi
+
+**System Name:** `freebsd-ffi`
+
+**Purpose:** Foreign interfaces to FreeBSD system facilities.
+
+**Upstream:** [Project source](https://git.mfiano.net/mfiano/freebsd-ffi)
+
+**ocicl recipes:** [freebsd-ffi](https://github.com/ocicl/freebsd-ffi/blob/master/README.org)
+
+---
+
+
+## freebsd-sysctl
+
+**System Name:** `freebsd-sysctl`
+
+**Purpose:** FreeBSD's sysctl interface to common lisp.
+
+**Upstream:** [Project source](https://github.com/shamazmazum/freebsd-sysctl)
+
+**ocicl recipes:** [freebsd-sysctl](https://github.com/ocicl/freebsd-sysctl/blob/master/README.org)
+
+---
+
+
+## native-handles
+
+**System Name:** `native-handles`
+
+**Purpose:** A portability layer for accessing native handles of implementation-backed objects.
+
+**Upstream:** [Project source](https://shinmera.com/projects/native-handles)
+
+**ocicl recipes:** [native-handles](https://github.com/ocicl/native-handles/blob/main/README.org)
+
+**ocicl registry names:** `native-handles`
+
+---
+
+
+## trivial-signal
+
+**System Name:** `trivial-signal`
+
+**Purpose:** UNIX signal handling library for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/guicho271828/trivial-signal)
+
+**ocicl recipes:** [trivial-signal](https://github.com/ocicl/trivial-signal/blob/master/README.org)
+
+**ocicl registry names:** `trivial-signal`
+
+---

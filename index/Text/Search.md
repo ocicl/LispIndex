@@ -21,6 +21,10 @@
 
 **Note:** Port from Ruby's Ferret and Java's Lucene. Tutorial available.
 
+**ocicl recipes:** [montezuma](https://github.com/ocicl/montezuma/blob/master/README.org)
+
+**ocicl registry names:** `montezuma`
+
 ---
 
 
@@ -38,6 +42,10 @@
 **Best For:** Japanese text editors, search applications, Japanese text processing tools.
 
 **Note:** Requires libmigemo to be installed. Licensed under MIT.
+
+**ocicl recipes:** [cl-migemo](https://github.com/ocicl/cl-migemo/blob/master/README.org)
+
+**ocicl registry names:** `cl-migemo`
 
 ---
 
@@ -58,6 +66,8 @@
 
 **Note:** Licensed under MIT. Author: Gabor Melis. Version 0.0.1.
 
+**ocicl recipes:** [lassie](https://github.com/ocicl/lassie/blob/master/README.org)
+
+**ocicl registry names:** `lassie`
+
 ---
-
-

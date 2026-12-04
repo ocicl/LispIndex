@@ -19,6 +19,10 @@
 
 **Best For:** Applications requiring graph data structures and algorithms.
 
+**ocicl recipes:** [com.danielkeogh.graph](https://github.com/ocicl/com.danielkeogh.graph/blob/master/README.org)
+
+**ocicl registry names:** `com.danielkeogh.graph`
+
 ---
 
 
@@ -40,6 +44,10 @@
 
 **Note:** By Eric Schulte. Docs at eschulte.github.com/graph.
 
+**ocicl recipes:** [graph](https://github.com/ocicl/graph/blob/master/README.org)
+
+**ocicl registry names:** `graph`
+
 ---
 
 
@@ -58,9 +66,13 @@
 
 **Note:** MIT/X11 license. Version 1.4.0. By Steve Losh. Documentation at docs.stevelosh.com/cl-digraph/.
 
+**ocicl recipes:** [cl-digraph](https://github.com/ocicl/cl-digraph/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-digraph.dot`
+
+**ocicl registry names:** `cl-digraph`, `cl-digraph.dot`
+
 ---
-
-
 
 
 ## cl-graph
@@ -78,6 +90,10 @@
 **Best For:** Graph algorithms, network analysis, data structures.
 
 **Note:** Supports integration with hu.dwim.graphviz for visualization.
+
+**ocicl recipes:** [cl-graph](https://github.com/ocicl/cl-graph/blob/master/README.org)
+
+**ocicl registry names:** `cl-graph`
 
 ---
 
@@ -98,6 +114,12 @@
 
 **Note:** Includes xgrph for spatial information. Supports fixed-point iteration.
 
+**ocicl recipes:** [cl-grph](https://github.com/ocicl/cl-grph/blob/master/README.org)
+
+**Additional ASDF systems:** `grph`
+
+**ocicl registry names:** `grph`
+
 ---
 
 
@@ -115,6 +137,10 @@
 - **Hash Table Based**: Uses mnas-hash-table for storage
 
 **Best For:** Graph algorithms, network analysis, workflow visualization.
+
+**ocicl recipes:** [mnas-graph](https://github.com/ocicl/mnas-graph/blob/master/README.org)
+
+**ocicl registry names:** `mnas-graph`
 
 ---
 
@@ -134,6 +160,10 @@
 **Best For:** Graph algorithms, network analysis, data structure implementation.
 
 **Note:** Licensed under BSD. Author: Cyrus Harmon. Version 0.0.2.
+
+**ocicl recipes:** [epigraph](https://github.com/ocicl/epigraph/blob/master/README.org)
+
+**ocicl registry names:** `epigraph`
 
 ---
 
@@ -155,5 +185,3 @@
 **Best For:** Applications requiring graph data structures and algorithms, including network analysis, routing, dependency graphs, and social networks.
 
 ---
-
-

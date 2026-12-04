@@ -20,6 +20,10 @@
 
 **Best For:** Applications needing space-efficient probabilistic set membership testing.
 
+**ocicl recipes:** [cl-bloom](https://github.com/ocicl/cl-bloom/blob/master/README.org)
+
+**ocicl registry names:** `cl-bloom`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Note:** MIT licensed. Tested with CI workflow. Returns T/NIL for membership queries with configurable precision tradeoff.
 
+**ocicl recipes:** [cl-bloom-filter](https://github.com/ocicl/cl-bloom-filter/blob/master/README.org)
+
+**ocicl registry names:** `cl-bloom-filter`
+
 ---
-
-

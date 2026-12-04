@@ -20,6 +20,8 @@
 
 **Best For:** Implementing or executing Ook! esoteric language programs, or learning about compiler implementation for fun.
 
+**ocicl recipes:** [ook](https://github.com/ocicl/ook/blob/master/README.org)
+
+**ocicl registry names:** `ook`
+
 ---
-
-

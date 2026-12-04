@@ -21,5 +21,3 @@
 **Note:** Platform-specific. Part of more-cffi utilities. Unix/Linux focused.
 
 ---
-
-

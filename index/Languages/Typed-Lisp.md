@@ -23,6 +23,8 @@
 
 **Note:** Major innovation bringing ML-style typing to Common Lisp.
 
+**ocicl recipes:** [coalton](https://github.com/ocicl/coalton/blob/master/README.org)
+
+**ocicl registry names:** `coalton`
+
 ---
-
-

@@ -19,6 +19,8 @@
 
 **Note:** Repository moved from GitHub to Codeberg as of August 2025. Zlib licensed.
 
+**ocicl recipes:** [com-on](https://github.com/ocicl/com-on/blob/master/README.org)
+
+**ocicl registry names:** `com-on`
+
 ---
-
-

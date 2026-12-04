@@ -1,6 +1,6 @@
 # Web: Frameworks
 
-13 libraries
+28 libraries
 
 ---
 
@@ -22,6 +22,12 @@
 **Best For:** Building web applications with middleware.
 
 **Note:** Built on top of Lack for middleware support.
+
+**ocicl recipes:** [clack](https://github.com/ocicl/clack/blob/master/README.org)
+
+**Additional ASDF systems:** `clack-handler-hunchentoot`, `clack-handler-wookie`, `clack-socket`, `clack-handler-toot`
+
+**ocicl registry names:** `clack`, `clack-handler-hunchentoot`, `clack-handler-toot`, `clack-handler-wookie`, `clack-socket`
 
 ---
 
@@ -45,6 +51,10 @@
 
 **Note:** Caveman2 is a complete rewrite. No longer "micro" framework.
 
+**ocicl recipes:** [caveman](https://github.com/ocicl/caveman/blob/master/README.org)
+
+**Additional ASDF systems:** `caveman`
+
 ---
 
 
@@ -67,6 +77,10 @@
 
 **Note:** Base for Caveman2. Great for learning or simple apps.
 
+**ocicl recipes:** [ningle](https://github.com/ocicl/ningle/blob/master/README.org)
+
+**ocicl registry names:** `ningle`
+
 ---
 
 
@@ -85,6 +99,10 @@
 **Best For:** REST API development, web services, OpenAPI-first development.
 
 **Note:** BSD licensed. Built on Ningle, Lack, and Hunchentoot.
+
+**ocicl recipes:** [cl-jingle](https://github.com/ocicl/cl-jingle/blob/master/README.org)
+
+**ocicl registry names:** `jingle`
 
 ---
 
@@ -105,6 +123,10 @@
 
 **Note:** LLGPL licensed. Depends on Plump, global-vars, str, tailrec.
 
+**ocicl recipes:** [core](https://github.com/ocicl/core/blob/master/README.org)
+
+**ocicl registry names:** `issr-core`
+
 ---
 
 
@@ -123,6 +145,10 @@
 **Best For:** RESTful web services, HTTP APIs, resource-oriented applications.
 
 **Note:** MIT license. Brings Webmachine pattern to Common Lisp.
+
+**ocicl recipes:** [cl-webmachine](https://github.com/ocicl/cl-webmachine/blob/master/README.org)
+
+**ocicl registry names:** `org.melusina.webmachine`
 
 ---
 
@@ -145,6 +171,10 @@
 
 **Note:** By Mathias Menzel-Nielsen. Formerly called defajax.
 
+**ocicl recipes:** [defrest](https://github.com/ocicl/defrest/blob/master/README.org)
+
+**ocicl registry names:** `defrest`
+
 ---
 
 
@@ -165,6 +195,10 @@
 **Best For:** Web applications, template-driven sites, component-based UIs, rapid prototyping.
 
 **Note:** Tested on SBCL, CCL, LispWorks, ABCL. MIT license.
+
+**ocicl recipes:** [hh-web](https://github.com/ocicl/hh-web/blob/master/README.org)
+
+**ocicl registry names:** `hh-web`
 
 ---
 
@@ -204,6 +238,10 @@
 
 **Best For:** Learning how web servers work or simple applications needing a lightweight HTTP server.
 
+**ocicl recipes:** [myweb](https://github.com/ocicl/myweb/blob/master/README.org)
+
+**ocicl registry names:** `myweb`
+
 ---
 
 
@@ -220,6 +258,10 @@
 - **Convention over Configuration**: Automatic routing from files
 
 **Best For:** Ningle web applications wanting file-system based routing similar to modern web frameworks.
+
+**ocicl recipes:** [ningle-fbr](https://github.com/ocicl/ningle-fbr/blob/master/README.org)
+
+**ocicl registry names:** `ningle-fbr`
 
 ---
 
@@ -242,6 +284,10 @@
 
 **Best For:** Applications requiring concurrent task processing with controlled thread usage and resource management.
 
+**ocicl recipes:** [patron](https://github.com/ocicl/patron/blob/master/README.org)
+
+**ocicl registry names:** `patron`
+
 ---
 
 
@@ -263,6 +309,215 @@
 
 **Best For:** Building RESTful web services, web APIs, or web applications following REST principles.
 
+**ocicl recipes:** [restas](https://github.com/ocicl/restas/blob/master/README.org)
+
+**ocicl registry names:** `restas`
+
 ---
 
 
+## bknr-web
+
+**System Name:** `bknr-web`
+
+**Purpose:** A web framework based on the BKNR object datastore.
+
+**Upstream:** [Project source](https://github.com/hanshuebner/bknr-web)
+
+**ocicl recipes:** [bknr-web](https://github.com/ocicl/bknr-web/blob/master/README.org)
+
+---
+
+
+## caveman2
+
+**System Names:** `caveman2`, `caveman2-db`
+
+**Purpose:** A Common Lisp web framework with routing and Clack middleware for managing database connections.
+
+**Upstream:** [Project source](https://github.com/fukamachi/caveman)
+
+**ocicl registry names:** [`caveman2`](https://github.com/orgs/ocicl/packages/container/package/caveman2), [`caveman2-db`](https://github.com/orgs/ocicl/packages/container/package/caveman2-db)
+
+---
+
+
+## datastar-cl
+
+**System Names:** `datastar-cl`, `datastar-cl/brotli`, `datastar-cl/clack`, `datastar-cl/core`, `datastar-cl/hunchentoot`, `datastar-cl/profile`, `datastar-cl/registry`, `datastar-cl/snooze`, `datastar-cl/snooze-doc`, `datastar-cl/woo`, `glitch-demo`, `glitch-demo/clack`, `glitch-demo/hunchentoot`, `glitch-simple-demo`, `horizons-demo`, `rep-detect-demo`, `rep-detect-demo/clack`, `rep-detect-demo/hunchentoot`
+
+**Purpose:** A Common Lisp SDK for the Datastar hypermedia framework.
+
+**Upstream:** [Project source](https://github.com/fsmunoz/datastar-cl)
+
+**ocicl recipes:** [datastar-cl](https://github.com/ocicl/datastar-cl/blob/main/README.org)
+
+**ocicl registry names:** `datastar-cl`, `datastar-cl/brotli`, `datastar-cl/clack`, `datastar-cl/core`, `datastar-cl/hunchentoot`, `datastar-cl/profile`, `datastar-cl/registry`, `datastar-cl/snooze`, `datastar-cl/snooze-doc`, `datastar-cl/woo`, `glitch-demo`, `glitch-demo/clack`, `glitch-demo/hunchentoot`, `glitch-simple-demo`, `horizons-demo`, `rep-detect-demo`, `rep-detect-demo/clack`, `rep-detect-demo/hunchentoot`
+
+---
+
+
+## lucerne
+
+**System Name:** `lucerne`
+
+**Purpose:** A web framework for Common Lisp, built on Clack.
+
+**Upstream:** [Project source](https://github.com/eudoxia0/lucerne)
+
+**ocicl recipes:** [lucerne](https://github.com/ocicl/lucerne/blob/master/README.org)
+
+---
+
+
+## qooxlisp
+
+**System Name:** `qooxlisp`
+
+**Purpose:** The Last Web App Framework You Will Ever Evaluate: qooxdoo, Lisp, and Cells.
+
+**Upstream:** [Project source](https://github.com/kennytilton/qooxlisp)
+
+**ocicl recipes:** [qooxlisp](https://github.com/ocicl/qooxlisp/blob/master/README.org)
+
+---
+
+
+## radiance
+
+**System Names:** `radiance`, `radiance-core`
+
+**Purpose:** A Common Lisp web application environment.
+
+**Upstream:** [Project source](https://codeberg.org/shirakumo/radiance)
+
+**ocicl recipes:** [radiance](https://github.com/ocicl/radiance/blob/master/README.org)
+
+**ocicl registry names:** `radiance`, `radiance-core`
+
+---
+
+
+## reblocks
+
+**System Name:** `reblocks`
+
+**Purpose:** A fork of Weblocks Common Lisp web framework.
+
+**Upstream:** [Project source](https://github.com/40ants/reblocks)
+
+**ocicl recipes:** [reblocks](https://github.com/ocicl/reblocks/blob/master/README.org)
+
+**ocicl registry names:** `reblocks`
+
+---
+
+
+## restful
+
+**System Name:** `restful`
+
+**Purpose:** Utilities for implementing REST APIs.
+
+**Upstream:** [Project source](https://github.com/Ralt/restful)
+
+**ocicl recipes:** [restful](https://github.com/ocicl/restful/blob/master/README.org)
+
+**ocicl registry names:** `restful`
+
+---
+
+
+## snooze
+
+**System Name:** `snooze`
+
+**Purpose:** Common Lisp RESTful web development.
+
+**Upstream:** [Project source](https://github.com/joaotavora/snooze)
+
+**ocicl recipes:** [snooze](https://github.com/ocicl/snooze/blob/master/README.org)
+
+**ocicl registry names:** `snooze`
+
+---
+
+
+## ucw-core
+
+**System Names:** `ucw-core`, `ucw`
+
+**Purpose:** Core features of UnCommon Web.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/ucw/ucw-core)
+
+**ocicl recipes:** [ucw-core](https://github.com/ocicl/ucw-core/blob/master/README.org)
+
+**ocicl registry names:** `ucw`, `ucw-core`
+
+---
+
+
+## vinland
+
+**System Name:** `foo.lisp.vinland`
+
+**Purpose:** Common Lisp web framework.
+
+**Upstream:** [Project source](https://github.com/lisplizards/vinland)
+
+**ocicl recipes:** [vinland](https://github.com/ocicl/vinland/blob/master/README.org)
+
+---
+
+
+## weblocks
+
+**System Name:** `weblocks`
+
+**Purpose:** A Common Lisp web framework for building stateful web applications.
+
+**Upstream:** [Project source](https://github.com/skypher/weblocks)
+
+**ocicl recipes:** [weblocks](https://github.com/ocicl/weblocks/blob/master/README.org)
+
+---
+
+
+## weblocks-examples
+
+**System Names:** `weblocks-elephant-demo`, `weblocks-demo`, `weblocks-clsql-demo`, `simple-blog`
+
+**Purpose:** Example applications for Weblocks framework.
+
+**Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-examples)
+
+**ocicl recipes:** [weblocks-examples](https://github.com/ocicl/weblocks-examples/blob/master/README.org)
+
+---
+
+
+## weblocks-stores
+
+**System Name:** `weblocks-stores`
+
+**Purpose:** Different stores for weblocks.
+
+**Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-stores)
+
+**ocicl recipes:** [weblocks-stores](https://github.com/ocicl/weblocks-stores/blob/master/README.org)
+
+---
+
+
+## weblocks-utils
+
+**System Name:** `weblocks-utils`
+
+**Purpose:** Collection of utilities that I use in my weblocks projects.
+
+**Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-utils)
+
+**ocicl recipes:** [weblocks-utils](https://github.com/ocicl/weblocks-utils/blob/master/README.org)
+
+---

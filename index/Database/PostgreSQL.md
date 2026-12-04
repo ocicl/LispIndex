@@ -1,6 +1,6 @@
 # Database: PostgreSQL
 
-1 libraries
+9 libraries
 
 ---
 
@@ -24,6 +24,128 @@
 
 **Note:** Not portable across SQL implementations (PostgreSQL only).
 
+**ocicl recipes:** [postmodern](https://github.com/ocicl/postmodern/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-postgres`, `s-sql`, `simple-date`
+
+**ocicl registry names:** `cl-postgres`, `postmodern`, `s-sql`, `simple-date`
+
 ---
 
 
+## cl-postgres-client
+
+**System Name:** `cl-postgres-client`
+
+**Purpose:** A high-level PostgreSQL client for Common Lisp offering named parameters, row mapping, transactions, and result streaming, built on cl-postgres.
+
+**Upstream:** [Project source](https://github.com/making/cl-postgres-client)
+
+**ocicl recipes:** [cl-postgres-client](https://github.com/ocicl/cl-postgres-client/blob/main/README.org)
+
+**ocicl registry names:** `cl-postgres-client`
+
+---
+
+
+## pg
+
+**System Name:** `pg`
+
+**Purpose:** Socket level interface to the PostgreSQL RDBMS for Common Lisp.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/pg/pg)
+
+**ocicl recipes:** [pg](https://github.com/ocicl/pg/blob/master/README.org)
+
+**ocicl registry names:** `pg`
+
+---
+
+
+## pgloader
+
+**System Name:** `pgloader`
+
+**Purpose:** Migrate to PostgreSQL in a single command!
+
+**Upstream:** [Project source](https://github.com/dimitri/pgloader/archive/refs/tags/v3.6.9.tar.gz)
+
+**ocicl recipes:** [pgloader](https://github.com/ocicl/pgloader/blob/master/README.org)
+
+**ocicl registry names:** `pgloader`
+
+---
+
+
+## postmodern-localtime
+
+**System Name:** `postmodern-localtime`
+
+**Purpose:** Add local-time handlers for postmodern.
+
+**Upstream:** [Project source](https://github.com/radisb/postmodern-localtime)
+
+**ocicl recipes:** [postmodern-localtime](https://github.com/ocicl/postmodern-localtime/blob/master/README.org)
+
+**ocicl registry names:** `postmodern-localtime`
+
+---
+
+
+## postmodern-passenger-pigeon
+
+**System Name:** `postmodern-passenger-pigeon`
+
+**Purpose:** Migrations for postmodern.
+
+**Upstream:** [Project source](https://github.com/fisxoj/postmodern-passenger-pigeon)
+
+**ocicl recipes:** [postmodern-passenger-pigeon](https://github.com/ocicl/postmodern-passenger-pigeon/blob/master/README.org)
+
+**ocicl registry names:** `postmodern-passenger-pigeon`
+
+---
+
+
+## postmodernity
+
+**System Name:** `postmodernity`
+
+**Purpose:** Utility library for the Common Lisp Postmodern library.
+
+**Upstream:** [Project source](https://github.com/michaeljforster/postmodernity)
+
+**ocicl recipes:** [postmodernity](https://github.com/ocicl/postmodernity/blob/master/README.org)
+
+**ocicl registry names:** `postmodernity`
+
+---
+
+
+## submarine
+
+**System Name:** `submarine`
+
+**Purpose:** Submarine is a Common Lisp library that's somewhere between a PostgreSQL library an an object persistency system.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/submarine/submarine)
+
+**ocicl recipes:** [submarine](https://github.com/ocicl/submarine/blob/master/README.org)
+
+---
+
+
+## vellum-postmodern
+
+**System Name:** `vellum-postmodern`
+
+**Purpose:** Postmodern integration for Vellum tables.
+
+**Upstream:** [Project source](https://github.com/sirherrbatka/vellum-postmodern)
+
+**ocicl recipes:** [vellum-postmodern](https://github.com/ocicl/vellum-postmodern/blob/master/README.org)
+
+**ocicl registry names:** `vellum-postmodern`
+
+---

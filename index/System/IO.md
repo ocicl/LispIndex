@@ -22,6 +22,10 @@
 
 **Note:** Includes comprehensive benchmarks. Major performance improvement.
 
+**ocicl recipes:** [fast-io](https://github.com/ocicl/fast-io/blob/master/README.org)
+
+**ocicl registry names:** `fast-io`
+
 ---
 
 
@@ -41,6 +45,8 @@
 
 **Note:** GPL v3. By Keith James. Part of deoxybyte systems suite.
 
+**ocicl recipes:** [deoxybyte-io](https://github.com/ocicl/deoxybyte-io/blob/master/README.org)
+
+**ocicl registry names:** `deoxybyte-io`
+
 ---
-
-

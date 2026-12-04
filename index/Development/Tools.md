@@ -20,6 +20,10 @@
 
 **Note:** Licensed under MIT. Author: Fernando Borretti.
 
+**ocicl recipes:** [electron-tools](https://github.com/ocicl/electron-tools/blob/master/README.org)
+
+**ocicl registry names:** `electron-tools`
+
 ---
 
 
@@ -59,6 +63,8 @@
 
 **Note:** Enhances Quicklisp with modern HTTPS support via Dexador.
 
+**ocicl recipes:** [quicklisp-https](https://github.com/ocicl/quicklisp-https/blob/master/README.org)
+
+**ocicl registry names:** `quicklisp-https`
+
 ---
-
-

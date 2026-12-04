@@ -1,6 +1,6 @@
 # Networking: Message-Queue
 
-6 libraries
+11 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Message queuing, job queues, async task processing.
 
 **Note:** Client for HTTPSQS message queue system.
+
+**ocicl recipes:** [cl-httpsqs](https://github.com/ocicl/cl-httpsqs/blob/master/README.org)
+
+**ocicl registry names:** `cl-httpsqs`
 
 ---
 
@@ -40,6 +44,10 @@
 
 **Note:** GPL v3. Wraps librdkafka. Provides both cl-rdkafka/ll and kf packages.
 
+**ocicl recipes:** [cl-rdkafka](https://github.com/ocicl/cl-rdkafka/blob/master/README.org)
+
+**ocicl registry names:** `cl-rdkafka`
+
 ---
 
 
@@ -59,6 +67,10 @@
 
 **Note:** MIT License. Based on original code by Keith Irwin, maintained by ITA Software.
 
+**ocicl recipes:** [cl-stomp](https://github.com/ocicl/cl-stomp/blob/master/README.org)
+
+**ocicl registry names:** `cl-stomp`
+
 ---
 
 
@@ -77,6 +89,12 @@
 **Best For:** Distributed systems, message queues, inter-process communication, microservices.
 
 **Note:** Unlicense (public domain).
+
+**ocicl recipes:** [lisp-zmq](https://github.com/ocicl/lisp-zmq/blob/master/README.org)
+
+**Additional ASDF systems:** `zmq`, `zmq-examples`
+
+**ocicl registry names:** `zmq`, `zmq-examples`
 
 ---
 
@@ -98,7 +116,40 @@
 
 **Best For:** Distributed systems, microservices, message queues, or any application requiring high-performance asynchronous messaging.
 
+**ocicl recipes:** [pzmq](https://github.com/ocicl/pzmq/blob/master/README.org)
+
+**ocicl registry names:** `pzmq`
+
 ---
+
+
+## cl-amqp
+
+**System Name:** `cl-amqp`
+
+**Purpose:** AMQP 0.9.1 with RabbitMQ extensions in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/cl-rabbit/cl-amqp)
+
+**ocicl recipes:** [cl-amqp](https://github.com/ocicl/cl-amqp/blob/master/README.org)
+
+**ocicl registry names:** `cl-amqp`
+
+---
+
+
+## cl-bunny
+
+**System Name:** `cl-bunny`
+
+**Purpose:** AMQP client library for Common Lisp, compatible with RabbitMQ.
+
+**Upstream:** [Project source](https://github.com/cl-rabbit/cl-bunny)
+
+**ocicl recipes:** [cl-bunny](https://github.com/ocicl/cl-bunny/blob/master/README.org)
+
+---
+
 
 ## cl-nats
 
@@ -121,3 +172,43 @@
 
 ---
 
+
+## cl-rabbit
+
+**System Name:** `cl-rabbit`
+
+**Purpose:** RabbitMQ interface to Common Lisp.
+
+**Upstream:** [Project source](https://github.com/lokedhs/cl-rabbit)
+
+**ocicl recipes:** [cl-rabbit](https://github.com/ocicl/cl-rabbit/blob/master/README.org)
+
+---
+
+
+## cl-zmq
+
+**System Name:** `zeromq`
+
+**Purpose:** Common Lisp bindings to 0mq. Port to 0mq 3.
+
+**Upstream:** [Project source](https://github.com/freiksenet/cl-zmq)
+
+**ocicl recipes:** [cl-zmq](https://github.com/ocicl/cl-zmq/blob/master/README.org)
+
+**ocicl registry names:** `zeromq`
+
+---
+
+
+## cl-zyre
+
+**System Name:** `zyre`
+
+**Purpose:** Zyre and ZeroMQ for Common Lisp. Zyre is for cluster messaging and LAN service discovery. Available in quicklisp (ql:quickload :zyre).
+
+**Upstream:** [Project source](https://github.com/jesseoff/cl-zyre)
+
+**ocicl recipes:** [cl-zyre](https://github.com/ocicl/cl-zyre/blob/master/README.org)
+
+---

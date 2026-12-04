@@ -21,6 +21,12 @@
 
 **Note:** Fork of CL Selenium WebDriver.
 
+**ocicl recipes:** [cl-webdriver-client](https://github.com/ocicl/cl-webdriver-client/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-webdriver-client`
+
+**ocicl registry names:** `cl-webdriver-client`
+
 ---
 
 
@@ -42,6 +48,10 @@
 
 **Note:** MIT License. Requires selenium-server-standalone to be running.
 
+**ocicl recipes:** [cl-selenium-webdriver](https://github.com/ocicl/cl-selenium-webdriver/blob/master/README.org), [cl-selenium](https://github.com/ocicl/cl-selenium/blob/master/README.org)
+
+**Additional ASDF systems:** `selenium`
+
+**ocicl registry names:** `cl-selenium`, `selenium`
+
 ---
-
-

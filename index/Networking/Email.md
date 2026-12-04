@@ -1,6 +1,6 @@
 # Networking: Email
 
-1 libraries
+3 libraries
 
 ---
 
@@ -23,6 +23,36 @@
 
 **Best For:** Email clients, mail processing systems, automated email handling, or applications requiring comprehensive email protocol support.
 
+**ocicl recipes:** [mel-base](https://github.com/ocicl/mel-base/blob/master/README.org)
+
+**ocicl registry names:** `mel-base`
+
 ---
 
 
+## copimap
+
+**System Name:** `copimap`
+
+**Purpose:** IMAP client library for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/mishoo/copimap.lisp)
+
+**ocicl recipes:** [copimap](https://github.com/ocicl/copimap/blob/master/README.org)
+
+**ocicl registry names:** `copimap`
+
+---
+
+
+## imap
+
+**System Name:** `imap`
+
+**Purpose:** POP, IMAP and SMTP client support for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/franzinc/imap)
+
+**ocicl recipes:** [imap](https://github.com/ocicl/imap/blob/master/README.org)
+
+---

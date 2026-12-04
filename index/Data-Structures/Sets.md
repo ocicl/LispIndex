@@ -1,6 +1,6 @@
 # Data-Structures: Sets
 
-4 libraries
+5 libraries
 
 ---
 
@@ -23,6 +23,10 @@
 
 **Note:** Inspired by Robert Smith's map-set and Takaya Ochiai's cl-intset.
 
+**ocicl recipes:** [hash-set](https://github.com/ocicl/hash-set/blob/master/README.org)
+
+**ocicl registry names:** `hash-set`
+
 ---
 
 
@@ -41,6 +45,10 @@
 **Best For:** Sets needing random selection, sampling, efficient set operations.
 
 **Note:** By Robert Smith. Useful when you need to randomly pick from a set.
+
+**ocicl recipes:** [map-set](https://github.com/ocicl/map-set/blob/master/README.org)
+
+**ocicl registry names:** `map-set`
 
 ---
 
@@ -61,6 +69,10 @@
 
 **Note:** LGPL license. Fundamental data structure for disjoint set operations.
 
+**ocicl recipes:** [cl-union-find](https://github.com/ocicl/cl-union-find/blob/master/README.org)
+
+**ocicl registry names:** `cl-union-find`
+
 ---
 
 
@@ -80,6 +92,23 @@
 
 **Note:** MIT license. Specialized for clustered integer data.
 
+**ocicl recipes:** [clustered-intset](https://github.com/ocicl/clustered-intset/blob/master/README.org)
+
+**ocicl registry names:** `clustered-intset`
+
 ---
 
 
+## sparse-set
+
+**System Name:** `sparse-set`
+
+**Purpose:** Mirror of https://git.mfiano.net/mfiano/sparse-set.
+
+**Upstream:** [Project source](https://github.com/mfiano/sparse-set)
+
+**ocicl recipes:** [sparse-set](https://github.com/ocicl/sparse-set/blob/master/README.org)
+
+**ocicl registry names:** `sparse-set`
+
+---

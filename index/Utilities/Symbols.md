@@ -1,6 +1,6 @@
 # Utilities: Symbols
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,5 +20,22 @@
 
 **Best For:** Development tools, REPLs, and introspection utilities needing to query and categorize symbols in packages.
 
+**ocicl recipes:** [nsymbols](https://github.com/ocicl/nsymbols/blob/master/README.org)
+
+**ocicl registry names:** `nsymbols`
+
 ---
 
+## vault
+
+**System Names:** `-depends-on`, `vault`, `vault/docs`
+
+**Purpose:** A small Common Lisp utility that maps symbols to functions.
+
+**Upstream:** [Project source](https://github.com/HectareaGalbis/vault)
+
+**ocicl recipes:** [vault](https://github.com/ocicl/vault/blob/main/README.org)
+
+**ocicl registry names:** `-depends-on`, `vault`, `vault/docs`
+
+---

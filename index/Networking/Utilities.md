@@ -1,6 +1,6 @@
 # Networking: Utilities
 
-6 libraries
+8 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **Simple API**: Easy `get-tld` and `get-domain-suffix` functions
 
 **Best For:** URL parsing and domain name processing.
+
+**ocicl recipes:** [cl-tld](https://github.com/ocicl/cl-tld/blob/master/README.org)
+
+**ocicl registry names:** `cl-tld`
 
 ---
 
@@ -41,8 +45,11 @@
 
 **Note:** Essential for test suites that need temporary servers.
 
----
+**ocicl recipes:** [find-port](https://github.com/ocicl/find-port/blob/master/README.org)
 
+**ocicl registry names:** `find-port`
+
+---
 
 
 ## cl-wol
@@ -61,6 +68,12 @@
 **Best For:** Remote system management, network administration, data center automation, home automation.
 
 **Note:** BSD License. CLI application supports host database with names and MAC addresses.
+
+**ocicl recipes:** [cl-wol](https://github.com/ocicl/cl-wol/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-wol.cli`
+
+**ocicl registry names:** `cl-wol.cli`, `cl-wol.core`
 
 ---
 
@@ -82,6 +95,10 @@
 
 **Note:** Maintainer: FMF. Depends on IOLib. Uses system ip/ifconfig commands.
 
+**ocicl recipes:** [ip-management](https://github.com/ocicl/ip-management/blob/master/README.org)
+
+**ocicl registry names:** `ip-management`
+
 ---
 
 
@@ -102,6 +119,10 @@
 
 **Best For:** Network applications needing sophisticated IP address manipulation, subnet calculations, and range operations.
 
+**ocicl recipes:** [netaddr](https://github.com/ocicl/netaddr/blob/master/README.org)
+
+**ocicl registry names:** `netaddr`
+
 ---
 
 
@@ -120,6 +141,38 @@
 
 **Best For:** Network applications needing IP address parsing, validation, and manipulation.
 
+**ocicl recipes:** [network-addresses](https://github.com/ocicl/network-addresses/blob/master/README.org)
+
+**ocicl registry names:** `network-addresses`
+
 ---
 
 
+## weft
+
+**System Name:** `weft`
+
+**Purpose:** A simple network server framework.
+
+**Upstream:** [Project source](https://github.com/mtstickney/weft)
+
+**ocicl recipes:** [weft](https://github.com/ocicl/weft/blob/master/README.org)
+
+**ocicl registry names:** `weft`
+
+---
+
+
+## xcat
+
+**System Name:** `xcat`
+
+**Purpose:** XCAT is a system to avoid overloading a single server when large files are downloaded simultaneously by multiple clients.
+
+**Upstream:** [Project source](https://github.com/jesseoff/xcat)
+
+**ocicl recipes:** [xcat](https://github.com/ocicl/xcat/blob/master/README.org)
+
+**ocicl registry names:** `xcat`
+
+---

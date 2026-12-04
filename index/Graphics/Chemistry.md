@@ -21,6 +21,8 @@
 
 **Note:** Requires jupyter-labextension installation.
 
+**ocicl recipes:** [kekule-clj](https://github.com/ocicl/kekule-clj/blob/master/README.org)
+
+**ocicl registry names:** `kekule-clj`
+
 ---
-
-

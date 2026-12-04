@@ -18,6 +18,10 @@
 
 **Best For:** Projects needing specific utilities for macro writing and package management.
 
+**ocicl recipes:** [agutil](https://github.com/ocicl/agutil/blob/main/README.org)
+
+**ocicl registry names:** `agutil`
+
 ---
 
 
@@ -39,6 +43,10 @@
 
 **Note:** BSD-3 License. Migrated to Codeberg. Different from typical threading macros, uses explicit <> placeholder.
 
+**ocicl recipes:** [chain](https://github.com/ocicl/chain/blob/master/README.org)
+
+**ocicl registry names:** `chain`
+
 ---
 
 
@@ -58,6 +66,8 @@
 
 **Best For:** Applications that need to process data through multiple transformation stages, ETL operations, or functional programming patterns with data flow pipelines.
 
+**ocicl recipes:** [piping](https://github.com/ocicl/piping/blob/master/README.org)
+
+**ocicl registry names:** `piping`
+
 ---
-
-

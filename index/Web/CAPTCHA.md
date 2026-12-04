@@ -1,6 +1,6 @@
 # Web: CAPTCHA
 
-1 libraries
+2 libraries
 
 ---
 
@@ -19,6 +19,23 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [kl-verify](https://github.com/ocicl/kl-verify/blob/master/README.org)
+
+**ocicl registry names:** `kl-verify`
+
 ---
 
 
+## cl-recaptcha
+
+**System Name:** `cl-recaptcha`
+
+**Purpose:** Google reCAPTCHA integration for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/madnificent/cl-recaptcha)
+
+**ocicl recipes:** [cl-recaptcha](https://github.com/ocicl/cl-recaptcha/blob/master/README.org)
+
+**ocicl registry names:** `cl-recaptcha`
+
+---

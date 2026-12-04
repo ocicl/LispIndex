@@ -1,28 +1,8 @@
 # Meta-Programming: Iteration
 
-12 libraries
+18 libraries
 
 ---
-
-## charje.loop
-
-**System Name:** `charje.loop`
-
-**Purpose:** Ergonomic, extensible, efficient loop library for Common Lisp.
-
-**Why Use It:**
-- **Ergonomic Syntax**: Clean and intuitive iteration syntax
-- **Extensible**: Easy to add custom iteration patterns
-- **Efficient**: Compiles to performant code
-- **Modern Design**: Contemporary approach to iteration
-- **Alternative to LOOP**: Modern replacement for CL:LOOP
-
-**Best For:** Projects wanting a modern, ergonomic iteration facility with good extensibility.
-
-**Note:** Hosted on SourceHut, actively maintained.
-
----
-
 
 ## iterate
 
@@ -41,6 +21,10 @@
 **Best For:** Iteration when you want something more Lispy than LOOP.
 
 **Note:** Version 1.6.0. Preferred by many over LOOP.
+
+**ocicl recipes:** [iterate](https://github.com/ocicl/iterate/blob/main/README.org)
+
+**ocicl registry names:** `iterate`
 
 ---
 
@@ -63,6 +47,10 @@
 
 **Note:** Classic CL library. See http://series.sourceforge.net/
 
+**ocicl recipes:** [series](https://github.com/ocicl/series/blob/master/README.org)
+
+**ocicl registry names:** `series`
+
 ---
 
 
@@ -81,6 +69,10 @@
 **Best For:** Custom iteration patterns, alternative to LOOP/ITERATE.
 
 **Note:** Repository moved from GitHub to Codeberg in August 2025.
+
+**ocicl recipes:** [for](https://github.com/ocicl/for/blob/master/README.org)
+
+**ocicl registry names:** `for`
 
 ---
 
@@ -101,6 +93,10 @@
 
 **Note:** Prefix "i" added to function names to avoid CL name collisions.
 
+**ocicl recipes:** [cl-itertools](https://github.com/ocicl/cl-itertools/blob/master/README.org)
+
+**ocicl registry names:** `cl-itertools`
+
 ---
 
 
@@ -119,6 +115,10 @@
 - **Extensible**: Inherits Iterate's extensibility for custom iteration patterns
 
 **Best For:** Developers familiar with list comprehensions from Python/Haskell, data processing tasks.
+
+**ocicl recipes:** [cl-lc](https://github.com/ocicl/cl-lc/blob/master/README.org)
+
+**ocicl registry names:** `cl-lc`
 
 ---
 
@@ -140,6 +140,10 @@
 
 **Note:** Must :use package for symbol equality with iterate. Requires generic-collection-interface protocols.
 
+**ocicl recipes:** [com.clearly-useful.iterate-plus](https://github.com/ocicl/com.clearly-useful.iterate-plus/blob/master/README.org)
+
+**ocicl registry names:** `com.clearly-useful.iterate_plus`
+
 ---
 
 
@@ -160,6 +164,10 @@
 
 **Note:** Intentionally minimal. Do-iterator macro like dolist. Iterators are stateful and should have dynamic extent.
 
+**ocicl recipes:** [com.clearly-useful.iterator-protocol](https://github.com/ocicl/com.clearly-useful.iterator-protocol/blob/master/README.org)
+
+**ocicl registry names:** `com.clearly-useful.iterator-protocol`
+
 ---
 
 
@@ -178,6 +186,10 @@
 - **Memory Efficient**: Generate large sequences (permutations, Cartesian products) without storing all values
 
 **Best For:** Lazy evaluation, infinite sequences, memory-constrained iteration, functional programming, streaming data.
+
+**ocicl recipes:** [gtwiwtg](https://github.com/ocicl/gtwiwtg/blob/master/README.org)
+
+**ocicl registry names:** `gtwiwtg`
 
 ---
 
@@ -199,6 +211,12 @@
 
 **Note:** BSD license. Originally from SICL.
 
+**ocicl recipes:** [Khazern](https://github.com/ocicl/Khazern/blob/master/README.org)
+
+**Additional ASDF systems:** `khazern-extension`, `khazern-extension-extrinsic`, `khazern-extension-intrinsic`
+
+**ocicl registry names:** `khazern`, `khazern-extension`, `khazern-extension-extrinsic`, `khazern-extension-intrinsic`, `khazern-extrinsic`, `khazern-intrinsic`, `khazern-sequence-intrinsic`
+
 ---
 
 
@@ -218,6 +236,10 @@
 
 **Best For:** Complex loop logic requiring early continuation, labeled jumps, or enhanced control flow within LOOP constructs.
 
+**ocicl recipes:** [loop-continue](https://github.com/ocicl/loop-continue/blob/master/README.org)
+
+**ocicl registry names:** `loop-continue`
+
 ---
 
 
@@ -236,6 +258,118 @@
 
 **Best For:** Functional programming projects that prefer stateless iteration patterns over stateful iteration.
 
+**ocicl recipes:** [stateless-iterators](https://github.com/ocicl/stateless-iterators/blob/master/README.org)
+
+**ocicl registry names:** `stateless-iterators`
+
 ---
 
 
+## charje.loop
+
+**System Name:** `charje.loop`
+
+**Purpose:** Ergonomic, extensible, efficient loop library for Common Lisp.
+
+**Why Use It:**
+- **Ergonomic Syntax**: Clean and intuitive iteration syntax
+- **Extensible**: Easy to add custom iteration patterns
+- **Efficient**: Compiles to performant code
+- **Modern Design**: Contemporary approach to iteration
+- **Alternative to LOOP**: Modern replacement for CL:LOOP
+
+**Best For:** Projects wanting a modern, ergonomic iteration facility with good extensibility.
+
+**Note:** Hosted on SourceHut, actively maintained.
+
+**ocicl recipes:** [charje.loop](https://github.com/ocicl/charje.loop/blob/master/README.org)
+
+**ocicl registry names:** `charje.loop`
+
+---
+
+
+## cl-transducers
+
+**System Name:** `transducers`
+
+**Purpose:** Ergonomic, efficient data processing.
+
+**Upstream:** [Project source](https://github.com/fosskers/cl-transducers)
+
+**ocicl recipes:** [cl-transducers](https://github.com/ocicl/cl-transducers/blob/master/README.org)
+
+**ocicl registry names:** `transducers`
+
+---
+
+
+## doplus
+
+**System Name:** `doplus`
+
+**Purpose:** Extended DO iteration macro for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/alessiostalla/doplus)
+
+**ocicl recipes:** [doplus](https://github.com/ocicl/doplus/blob/master/README.org)
+
+**ocicl registry names:** `doplus`
+
+---
+
+
+## hu.dwim.reiterate
+
+**System Name:** `hu.dwim.reiterate`
+
+**Purpose:** Iteration framework for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.reiterate)
+
+**ocicl recipes:** [hu.dwim.reiterate](https://github.com/ocicl/hu.dwim.reiterate/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.reiterate`
+
+---
+
+
+## pdfparse
+
+**System Name:** `pdfparse`
+
+**Purpose:** Port of Python's pdfminer to Lisp.
+
+**Upstream:** [Project source](https://github.com/jasom/pdfparse)
+
+**ocicl recipes:** [pdfparse](https://github.com/ocicl/pdfparse/blob/master/README.org)
+
+---
+
+
+## star
+
+**System Name:** `org.tfeb.star`
+
+**Purpose:** Štar: an iteration construct for Common Lisp.
+
+**Upstream:** [Project source](https://tfeb.org/computer/repos/star)
+
+**ocicl recipes:** [star](https://github.com/ocicl/star/blob/master/README.org)
+
+**ocicl registry names:** `org.tfeb.star`
+
+---
+
+
+## tm
+
+**System Name:** `tm`
+
+**Purpose:** Common Lisp formalized iteration library.
+
+**Upstream:** [Project source](https://github.com/Antigonus/tm)
+
+**ocicl recipes:** [tm](https://github.com/ocicl/tm/blob/master/README.org)
+
+---

@@ -22,6 +22,8 @@
 
 **Note:** Inspired by Julia's @evalpoly. MIT license.
 
+**ocicl recipes:** [horner](https://github.com/ocicl/horner/blob/master/README.org)
+
+**ocicl registry names:** `horner`
+
 ---
-
-

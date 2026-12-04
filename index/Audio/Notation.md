@@ -1,6 +1,6 @@
 # Audio: Notation
 
-3 libraries
+4 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Algorithmic composition, computer music, generating sheet music from code.
 
 **Note:** Requires LilyPond installation. Modified fork with enhancements.
+
+**ocicl recipes:** [fomus](https://github.com/ocicl/fomus/blob/master/README.org)
+
+**ocicl registry names:** `fomus`
 
 ---
 
@@ -41,6 +45,10 @@
 
 **Note:** Requires separate installation of CM and FOMUS. Enhances modularity by keeping concerns separate.
 
+**ocicl recipes:** [cm-fomus](https://github.com/ocicl/cm-fomus/blob/master/README.org)
+
+**ocicl registry names:** `cm-fomus`
+
 ---
 
 
@@ -59,6 +67,21 @@
 
 **Best For:** Music software needing automatic conversion of MIDI-style pitches and durations to proper musical notation.
 
+**ocicl recipes:** [music-spelling](https://github.com/ocicl/music-spelling/blob/master/README.org)
+
+**ocicl registry names:** `music-spelling`
+
 ---
 
 
+## gsharp
+
+**System Name:** `gsharp`
+
+**Purpose:** A graphical editor for music notation.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/gsharp/gsharp)
+
+**ocicl recipes:** [gsharp](https://github.com/ocicl/gsharp/blob/master/README.org)
+
+---

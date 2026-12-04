@@ -1,6 +1,6 @@
 # Numeric: Scientific
 
-5 libraries
+6 libraries
 
 ---
 
@@ -17,6 +17,12 @@
 - **Mathematical Functions**: Extended mathematical function library
 
 **Best For:** Scientific computing applications requiring unit awareness and engineering calculations.
+
+**ocicl recipes:** [antik](https://github.com/ocicl/antik/blob/master/README.org)
+
+**Additional ASDF systems:** `antik-base`, `foreign-array`, `physical-dimension`, `science-data`
+
+**ocicl registry names:** `antik`, `antik-base`, `foreign-array`, `physical-dimension`, `science-data`
 
 ---
 
@@ -38,6 +44,10 @@
 
 **Note:** Full-featured finite element analysis system in Common Lisp.
 
+**ocicl recipes:** [femlisp](https://github.com/ocicl/femlisp/blob/master/README.org)
+
+**ocicl registry names:** `femlisp`
+
 ---
 
 
@@ -58,6 +68,10 @@
 
 **Note:** Standard license. Requires native libraries (FANN, GLPK, GSL).
 
+**ocicl recipes:** [cl-opsresearch](https://github.com/ocicl/cl-opsresearch/blob/master/README.org)
+
+**ocicl registry names:** `cl-opsresearch`
+
 ---
 
 
@@ -77,6 +91,10 @@
 **Best For:** Scientific computing, physics simulations, unit conversions, educational software.
 
 **Note:** All constants defined as both constant and function. Latest values in main package, historical in year-specific packages.
+
+**ocicl recipes:** [codata-recommended-values](https://github.com/ocicl/codata-recommended-values/blob/master/README.org)
+
+**ocicl registry names:** `codata-recommended-values`
 
 ---
 
@@ -100,6 +118,23 @@
 
 **Note:** Requires GSL C library installed. GPLv3 license.
 
+**ocicl recipes:** [gsll](https://github.com/ocicl/gsll/blob/master/README.org)
+
+**ocicl registry names:** `gsll`
+
 ---
 
 
+## unit-formula
+
+**System Name:** `unit-formulas`
+
+**Purpose:** Common Lisp library for unit conversions and unit verified formulas.
+
+**Upstream:** [Project source](https://github.com/Ramarren/unit-formula)
+
+**ocicl recipes:** [unit-formula](https://github.com/ocicl/unit-formula/blob/master/README.org)
+
+**ocicl registry names:** `unit-formulas`
+
+---

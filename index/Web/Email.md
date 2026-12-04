@@ -1,6 +1,6 @@
 # Web: Email
 
-1 libraries
+3 libraries
 
 ---
 
@@ -21,6 +21,36 @@
 
 **Note:** By Alexander Artemenko. Easier than SMTP for modern web apps.
 
+**ocicl recipes:** [mailgun](https://github.com/ocicl/mailgun/blob/master/README.org)
+
+**ocicl registry names:** `mailgun`
+
 ---
 
 
+## cl-sendgrid
+
+**System Name:** `sendgrid`
+
+**Purpose:** Send emails with SendGrid's API.
+
+**Upstream:** [Project source](https://github.com/vindarel/cl-sendgrid)
+
+**ocicl recipes:** [cl-sendgrid](https://github.com/ocicl/cl-sendgrid/blob/master/README.org)
+
+**ocicl registry names:** `sendgrid`
+
+---
+
+
+## dartsclemailaddress
+
+**System Name:** `dartsclemailaddress`
+
+**Purpose:** Email address parsing and validation for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/deterministic-arts/DartsCLEmailAddress)
+
+**ocicl recipes:** [dartsclemailaddress](https://github.com/ocicl/dartsclemailaddress/blob/master/README.org)
+
+---

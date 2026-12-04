@@ -1,6 +1,6 @@
 # Web: Server
 
-5 libraries
+12 libraries
 
 ---
 
@@ -26,6 +26,10 @@
 
 **Note:** BSD license. Works with LispWorks, SBCL, CCL, and others.
 
+**ocicl recipes:** [hunchentoot](https://github.com/ocicl/hunchentoot/blob/master/README.org)
+
+**ocicl registry names:** `hunchentoot`
+
 ---
 
 
@@ -47,6 +51,10 @@
 **Best For:** High-performance web applications requiring maximum speed.
 
 **Note:** BETA quality but very stable. Requires debug nil in production.
+
+**ocicl recipes:** [woo](https://github.com/ocicl/woo/blob/master/README.org)
+
+**ocicl registry names:** `woo`
 
 ---
 
@@ -71,6 +79,10 @@
 
 **Note:** NOT for high performance - use woo or nginx for production.
 
+**ocicl recipes:** [house](https://github.com/ocicl/house/blob/master/README.org)
+
+**ocicl registry names:** `house`
+
 ---
 
 
@@ -90,6 +102,10 @@
 **Best For:** Reverse proxying, load balancing, API gateways, SSL termination, request routing.
 
 **Note:** AGPL3. Name is "proxy" spelled backwards. Full programmatic control over HTTP processing.
+
+**ocicl recipes:** [cl-yxorp](https://github.com/ocicl/cl-yxorp/blob/master/README.org)
+
+**ocicl registry names:** `yxorp`
 
 ---
 
@@ -112,6 +128,107 @@
 
 **Best For:** High-performance web applications, REST APIs, or real-time services requiring asynchronous request handling.
 
+**ocicl recipes:** [wookie](https://github.com/ocicl/wookie/blob/master/README.org)
+
+**ocicl registry names:** `wookie`
+
 ---
 
 
+## aserve
+
+**System Name:** `aserve`
+
+**Purpose:** AllegroServe, a web server written in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/sharplispers/portableaserve)
+
+**ocicl recipes:** [aserve](https://github.com/ocicl/aserve/blob/master/README.org)
+
+---
+
+
+## cl-fastcgi
+
+**System Name:** `cl-fastcgi`
+
+**Purpose:** A Generic Version of SB-FastCGI, runs on mostly Common Lisp implementations.
+
+**Upstream:** [Project source](https://github.com/KDr2/cl-fastcgi)
+
+**ocicl recipes:** [cl-fastcgi](https://github.com/ocicl/cl-fastcgi/blob/master/README.org)
+
+---
+
+
+## hunchentoot-recycling-taskmaster
+
+**System Names:** `hunchentoot-recycling-taskmaster`, `hunchentoot-atomic-op-taskmaster`
+
+**Purpose:** Improved multithreading taskmasters for Hunchentoot that recycle threads.
+
+**Upstream:** [Project source](https://github.com/y2q-actionman/hunchentoot-recycling-taskmaster)
+
+**ocicl recipes:** [hunchentoot-recycling-taskmaster](https://github.com/ocicl/hunchentoot-recycling-taskmaster/blob/main/README.org)
+
+---
+
+
+## quux-hunchentoot
+
+**System Name:** `quux-hunchentoot`
+
+**Purpose:** Thread pooling for hunchentoot.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/qitab/quux-hunchentoot)
+
+**ocicl recipes:** [quux-hunchentoot](https://github.com/ocicl/quux-hunchentoot/blob/master/README.org)
+
+**ocicl registry names:** `quux-hunchentoot`
+
+---
+
+
+## s-http-server
+
+**System Name:** `s-http-server`
+
+**Purpose:** A Common Lisp HTTP Server.
+
+**Upstream:** [Project source](https://github.com/svenvc/s-http-server)
+
+**ocicl recipes:** [s-http-server](https://github.com/ocicl/s-http-server/blob/master/README.org)
+
+**ocicl registry names:** `s-http-server`
+
+---
+
+
+## sb-fastcgi
+
+**System Name:** `sb-fastcgi`
+
+**Purpose:** FastCGI low-level API and WSGI-Style API for SBCL.
+
+**Upstream:** [Project source](https://github.com/KDr2/sb-fastcgi)
+
+**ocicl recipes:** [sb-fastcgi](https://github.com/ocicl/sb-fastcgi/blob/master/README.org)
+
+**ocicl registry names:** `sb-fastcgi`
+
+---
+
+
+## teepeedee2
+
+**System Name:** `teepeedee2`
+
+**Purpose:** Fast webserver for dynamic pages.
+
+**Upstream:** [Project source](https://github.com/vii/teepeedee2)
+
+**ocicl recipes:** [teepeedee2](https://github.com/ocicl/teepeedee2/blob/master/README.org)
+
+**ocicl registry names:** `teepeedee2`
+
+---

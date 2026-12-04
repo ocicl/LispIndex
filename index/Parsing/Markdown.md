@@ -1,6 +1,6 @@
 # Parsing: Markdown
 
-4 libraries
+6 libraries
 
 ---
 
@@ -22,6 +22,12 @@
 
 **Note:** This library processes original Markdown, not CommonMark. See the library documentation if CommonMark compatibility is required.
 
+**ocicl recipes:** [3bmd](https://github.com/ocicl/3bmd/blob/master/README.org)
+
+**Additional ASDF systems:** `3bmd-ext-code-blocks`
+
+**ocicl registry names:** `3bmd`, `3bmd-ext-code-blocks`
+
 ---
 
 
@@ -41,6 +47,10 @@
 **Best For:** Projects using CommonDoc that need Markdown support.
 
 **Note:** Not CommonMark compatible yet.
+
+**ocicl recipes:** [commondoc-markdown](https://github.com/ocicl/commondoc-markdown/blob/master/README.org)
+
+**ocicl registry names:** `commondoc-markdown`
 
 ---
 
@@ -63,6 +73,10 @@
 
 **Note:** Good choice for Markdown processing in Lisp applications.
 
+**ocicl recipes:** [cl-markdown](https://github.com/ocicl/cl-markdown/blob/master/README.org)
+
+**ocicl registry names:** `cl-markdown`
+
 ---
 
 
@@ -81,6 +95,38 @@
 
 **Note:** BSD-2-Clause license. By HiPhish. Requires libcmark library installed.
 
+**ocicl recipes:** [cl-cmark](https://github.com/ocicl/cl-cmark/blob/master/README.org)
+
+**ocicl registry names:** `cmark`
+
 ---
 
 
+## cl-commonmark
+
+**System Name:** `cl-commonmark`
+
+**Purpose:** A CommonMark 0.31.2 parser and HTML renderer for Common Lisp, with an optional GFM tables extension.
+
+**Upstream:** [Project source](https://cave.moxielogic.com/atgreen/cl-commonmark)
+
+**ocicl recipes:** [cl-commonmark](https://github.com/ocicl/cl-commonmark/blob/main/README.org)
+
+**ocicl registry names:** `cl-commonmark`
+
+---
+
+
+## cl-commonmark-gfm
+
+**System Name:** `cl-commonmark-gfm`
+
+**Purpose:** Common Lisp bindings to cmark-gfm, GitHub's Markdown parser. Renders Markdown to HTML, an HTML tree or plain text, and parses it to an AST.
+
+**Upstream:** [Project source](https://github.com/Kiyomi-Computation-Systems/cl-commonmark-gfm/archive/refs/tags/v0.1.0.tar.gz)
+
+**ocicl recipes:** [cl-commonmark-gfm](https://github.com/ocicl/cl-commonmark-gfm/blob/main/README.org)
+
+**ocicl registry names:** `cl-commonmark-gfm`
+
+---

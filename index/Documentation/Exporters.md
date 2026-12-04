@@ -19,6 +19,10 @@
 
 **Best For:** Projects using ADP that want to generate GitHub README files and documentation.
 
+**ocicl recipes:** [adp-github](https://github.com/ocicl/adp-github/blob/master/README.org)
+
+**ocicl registry names:** `adp-github`
+
 ---
 
 
@@ -36,6 +40,8 @@
 
 **Best For:** Projects needing custom documentation output formats not provided by other ADP exporters.
 
+**ocicl recipes:** [adp-plain](https://github.com/ocicl/adp-plain/blob/master/README.org)
+
+**ocicl registry names:** `adp-plain`
+
 ---
-
-

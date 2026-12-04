@@ -1,6 +1,6 @@
 # Web: API-Client
 
-40 libraries
+50 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Note:** Amazon's Product Advertising API requires approval and has usage limits.
 
+**ocicl recipes:** [amazon-ecs](https://github.com/ocicl/amazon-ecs/blob/master/README.org)
+
+**ocicl registry names:** `amazon-ecs`
+
 ---
 
 
@@ -37,6 +41,10 @@
 
 **Best For:** Web applications needing to display user avatars from external services.
 
+**ocicl recipes:** [avatar-api](https://github.com/ocicl/avatar-api/blob/master/README.org)
+
+**ocicl registry names:** `avatar-api`
+
 ---
 
 
@@ -53,6 +61,10 @@
 - **Lisp-Stat Ecosystem**: Part of the Lisp-Stat project family
 
 **Best For:** Applications needing to programmatically create or manage GitHub Gists.
+
+**ocicl recipes:** [cl-gists](https://github.com/ocicl/cl-gists/blob/master/README.org)
+
+**ocicl registry names:** `cl-gists`
 
 ---
 
@@ -72,6 +84,10 @@
 
 **Note:** Incomplete - only covers listing/creating repositories currently.
 
+**ocicl recipes:** [cl-github-v3](https://github.com/ocicl/cl-github-v3/blob/master/README.org)
+
+**ocicl registry names:** `cl-github-v3`
+
 ---
 
 
@@ -90,6 +106,10 @@
 
 **Best For:** Cryptocurrency trading applications using Kraken.
 
+**ocicl recipes:** [cl-kraken](https://github.com/ocicl/cl-kraken/blob/master/README.org)
+
+**ocicl registry names:** `cl-kraken`
+
 ---
 
 
@@ -104,6 +124,10 @@
 - **Bot API**: Interface to Telegram Bot API
 
 **Best For:** Building Telegram bots.
+
+**ocicl recipes:** [cl-telegram-bot](https://github.com/ocicl/cl-telegram-bot/blob/master/README.org)
+
+**ocicl registry names:** `cl-telegram-bot`
 
 ---
 
@@ -121,6 +145,10 @@
 - **Database Store**: Optional database storage
 
 **Best For:** Twitter integration and bot development.
+
+**ocicl recipes:** [cl-twitter](https://github.com/ocicl/cl-twitter/blob/master/README.org)
+
+**ocicl registry names:** `cl-twitter`
 
 ---
 
@@ -143,6 +171,10 @@
 
 **Note:** Good for using Airtable as a lightweight database backend.
 
+**ocicl recipes:** [cl-airtable](https://github.com/ocicl/cl-airtable/blob/master/README.org)
+
+**ocicl registry names:** `cl-airtable`
+
 ---
 
 
@@ -163,6 +195,10 @@
 **Best For:** Academic research tools, citation management, paper discovery.
 
 **Note:** Essential for programmatic access to arXiv preprint archive.
+
+**ocicl recipes:** [cl-arxiv-api](https://github.com/ocicl/cl-arxiv-api/blob/master/README.org)
+
+**ocicl registry names:** `cl-arxiv-api`
 
 ---
 
@@ -186,6 +222,10 @@
 
 **Note:** MIT licensed. Created by Nuno Trocado.
 
+**ocicl recipes:** [freesound](https://github.com/ocicl/freesound/blob/master/README.org)
+
+**ocicl registry names:** `freesound`
+
 ---
 
 
@@ -207,6 +247,10 @@
 
 **Note:** Alpha quality - APIs likely to change.
 
+**ocicl recipes:** [gapi](https://github.com/ocicl/gapi/blob/master/README.org)
+
+**ocicl registry names:** `gapi`
+
 ---
 
 
@@ -226,6 +270,10 @@
 **Best For:** Mobile app backends, notification systems.
 
 **Note:** GCM is deprecated - consider using Firebase Cloud Messaging instead.
+
+**ocicl recipes:** [gcm](https://github.com/ocicl/gcm/blob/master/README.org)
+
+**ocicl registry names:** `gcm`
 
 ---
 
@@ -249,6 +297,10 @@
 
 **Note:** Requires GeoNames API username. Beta quality software.
 
+**ocicl recipes:** [geonames](https://github.com/ocicl/geonames/blob/master/README.org)
+
+**ocicl registry names:** `geonames`
+
 ---
 
 
@@ -266,6 +318,10 @@
 **Best For:** GitHub automation, CI/CD tools, repository management.
 
 **Note:** Work in progress - API likely incomplete.
+
+**ocicl recipes:** [githappy](https://github.com/ocicl/githappy/blob/master/README.org)
+
+**ocicl registry names:** `githappy`
 
 ---
 
@@ -286,6 +342,10 @@
 
 **Note:** Repository moved to Codeberg. By Shinmera.
 
+**ocicl recipes:** [humbler](https://github.com/ocicl/humbler/blob/master/README.org)
+
+**ocicl registry names:** `humbler`
+
 ---
 
 
@@ -304,6 +364,12 @@
 **Best For:** Web applications, user profiles, avatar management.
 
 **Note:** Supports all Gravatar API features including profiles and QR codes.
+
+**ocicl recipes:** [cl-gravatar](https://github.com/ocicl/cl-gravatar/blob/master/README.org)
+
+**Additional ASDF systems:** `gravatar`
+
+**ocicl registry names:** `gravatar`
 
 ---
 
@@ -324,6 +390,10 @@
 
 **Note:** Apache 2.0 license. Backup of original repository.
 
+**ocicl recipes:** [cl-hue](https://github.com/ocicl/cl-hue/blob/master/README.org)
+
+**ocicl registry names:** `cl-hue`
+
 ---
 
 
@@ -342,6 +412,10 @@
 **Best For:** Photo applications, Flickr integration, photo automation.
 
 **Note:** GPL license. Includes Automatr automation framework. Requires Flickr API key.
+
+**ocicl recipes:** [clickr](https://github.com/ocicl/clickr/blob/master/README.org)
+
+**ocicl registry names:** `clickr`
 
 ---
 
@@ -362,6 +436,10 @@
 
 **Note:** MIT license. Supports Incognia location identity platform.
 
+**ocicl recipes:** [cl-incognia](https://github.com/ocicl/cl-incognia/blob/master/README.org)
+
+**ocicl registry names:** `cl-incognia`
+
 ---
 
 
@@ -380,6 +458,10 @@
 **Best For:** Algorithmic trading, financial analysis, Japanese stock market research.
 
 **Note:** MIT licensed. Tested on SBCL and LispWorks.
+
+**ocicl recipes:** [cl-jquants-api](https://github.com/ocicl/cl-jquants-api/blob/master/README.org)
+
+**ocicl registry names:** `cl-jquants-api`
 
 ---
 
@@ -402,6 +484,10 @@
 
 **Note:** Licensed under ISC.
 
+**ocicl recipes:** [cl-libre-translate](https://github.com/ocicl/cl-libre-translate/blob/master/README.org)
+
+**ocicl registry names:** `cl-libre-translate`
+
 ---
 
 
@@ -422,6 +508,10 @@
 **Best For:** Wiki automation, content management, MediaWiki bots, documentation workflows.
 
 **Note:** Licensed under BSD License.
+
+**ocicl recipes:** [cl-mediawiki](https://github.com/ocicl/cl-mediawiki/blob/master/README.org)
+
+**ocicl registry names:** `cl-mediawiki`
 
 ---
 
@@ -445,6 +535,10 @@
 
 **Note:** MIT License. For legacy oDesk platform (now Upwork).
 
+**ocicl recipes:** [cl-odesk](https://github.com/ocicl/cl-odesk/blob/master/README.org)
+
+**ocicl registry names:** `odesk`
+
 ---
 
 
@@ -463,6 +557,10 @@
 **Best For:** Document sharing platforms, Scribd automation, content publishing.
 
 **Note:** MIT License. Access requires Scribd API key.
+
+**ocicl recipes:** [cl-scribd](https://github.com/ocicl/cl-scribd/blob/master/README.org)
+
+**ocicl registry names:** `cl-scribd`
 
 ---
 
@@ -484,6 +582,10 @@
 
 **Note:** MIT License. Designed for integration with music applications.
 
+**ocicl recipes:** [cl-scrobbler](https://github.com/ocicl/cl-scrobbler/blob/master/README.org)
+
+**ocicl registry names:** `cl-scrobbler`
+
 ---
 
 
@@ -501,6 +603,10 @@
 **Best For:** E-commerce, online payments, PayPal integration.
 
 **Note:** Minimal documentation. Refer to test file for usage examples.
+
+**ocicl recipes:** [cl-paypal](https://github.com/ocicl/cl-paypal/blob/master/README.org)
+
+**ocicl registry names:** `cl-paypal`
 
 ---
 
@@ -523,6 +629,10 @@
 
 **Note:** Simple API for Reddit interaction.
 
+**ocicl recipes:** [cl-reddit](https://github.com/ocicl/cl-reddit/blob/master/README.org)
+
+**ocicl registry names:** `cl-reddit`
+
 ---
 
 
@@ -541,6 +651,10 @@
 **Best For:** Financial applications, stock tracking, portfolio management, market analysis.
 
 **Note:** ARCHIVED September 2025 - Yahoo Finance API no longer available. LLGPL license. Historical interest only.
+
+**ocicl recipes:** [cl-yahoo-finance](https://github.com/ocicl/cl-yahoo-finance/blob/master/README.org)
+
+**ocicl registry names:** `cl-yahoo-finance`
 
 ---
 
@@ -562,6 +676,10 @@
 
 **Note:** Not endorsed by Federal Reserve. Requires API key. Uses s-xml and drakma. Comprehensive FRED coverage.
 
+**ocicl recipes:** [CommonLispFred](https://github.com/ocicl/CommonLispFred/blob/master/README.org)
+
+**ocicl registry names:** `fred`
+
 ---
 
 
@@ -580,6 +698,10 @@
 **Best For:** Japanese weather applications, location-based services, weather widgets.
 
 **Note:** BSD 2-Clause license. Version 0.1. Japan-specific weather data.
+
+**ocicl recipes:** [cl-weather-jp](https://github.com/ocicl/cl-weather-jp/blob/master/README.org)
+
+**ocicl registry names:** `cl-weather-jp`
 
 ---
 
@@ -601,6 +723,12 @@
 
 **Note:** Simple API for rapid Telegram bot development. Supports custom bot classes.
 
+**ocicl recipes:** [cl-telebot](https://github.com/ocicl/cl-telebot/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-telebot`
+
+**ocicl registry names:** `cl-telebot`
+
 ---
 
 
@@ -619,6 +747,10 @@
 **Best For:** SMS notifications, alerts, two-factor auth, messaging integrations.
 
 **Note:** MIT License. Simple wrapper for TextMagic SMS service.
+
+**ocicl recipes:** [cl-textmagic](https://github.com/ocicl/cl-textmagic/blob/master/README.org)
+
+**ocicl registry names:** `cl-textmagic`
 
 ---
 
@@ -639,6 +771,10 @@
 
 **Note:** Licensed under Apache. Author: ccQpein.
 
+**ocicl recipes:** [Github-API-CL](https://github.com/ocicl/Github-API-CL/blob/master/README.org)
+
+**ocicl registry names:** `github-api-cl`
+
 ---
 
 
@@ -658,6 +794,10 @@
 
 **Note:** Licensed under MIT. Author: modula t.
 
+**ocicl recipes:** [datamuse](https://github.com/ocicl/datamuse/blob/master/README.org)
+
+**ocicl registry names:** `datamuse`
+
 ---
 
 
@@ -676,6 +816,10 @@
 **Best For:** E-commerce, payment processing, PayPal integration.
 
 **Note:** Licensed under MIT. Author: K1D77A. Version 0.0.3.
+
+**ocicl recipes:** [latter-day-paypal](https://github.com/ocicl/latter-day-paypal/blob/master/README.org)
+
+**ocicl registry names:** `latter-day-paypal`
 
 ---
 
@@ -697,6 +841,10 @@
 **Best For:** CI/CD automation, build tools, DevOps integration.
 
 **Note:** Licensed under LLGPLv3. Author: Jan Moringen. Note: Actual system name is jenkins.api.
+
+**ocicl recipes:** [jenkins](https://github.com/ocicl/jenkins/blob/master/README.org)
+
+**ocicl registry names:** `jenkins.api`
 
 ---
 
@@ -720,6 +868,10 @@
 
 **Best For:** Building Discord bots, chat automation, server management tools, or integrating Discord with Common Lisp applications.
 
+**ocicl recipes:** [lispcord](https://github.com/ocicl/lispcord/blob/master/README.org)
+
+**ocicl registry names:** `lispcord`
+
 ---
 
 
@@ -742,6 +894,10 @@
 
 **Best For:** Building Matrix chat clients, bots, bridges, or integrating Matrix protocol into Common Lisp applications.
 
+**ocicl recipes:** [lunamech-matrix-api](https://github.com/ocicl/lunamech-matrix-api/blob/master/README.org)
+
+**ocicl registry names:** `lunamech-matrix-api`
+
 ---
 
 
@@ -759,6 +915,10 @@
 - **MIT License**: Permissive license
 
 **Best For:** Applications needing automated text translation via Google Translate API.
+
+**ocicl recipes:** [translate-client](https://github.com/ocicl/translate-client/blob/master/README.org)
+
+**ocicl registry names:** `translate-client`
 
 ---
 
@@ -779,6 +939,154 @@
 
 **Best For:** Applications that need to integrate with the Studio image hosting service for image uploads and management.
 
+**ocicl recipes:** [studio-client](https://github.com/ocicl/studio-client/blob/master/README.org)
+
+**ocicl registry names:** `studio-client`
+
 ---
 
 
+## cl-lastfm
+
+**System Names:** `cl-lastfm-test`, `cl-lastfm`
+
+**Purpose:** A Common Lisp wrapper around Last.fm 2.0 web service.
+
+**Upstream:** [Project source](https://github.com/nlamirault/cl-lastfm)
+
+**ocicl recipes:** [cl-lastfm](https://github.com/ocicl/cl-lastfm/blob/master/README.org)
+
+**ocicl registry names:** `cl-lastfm`, `cl-lastfm-test`
+
+---
+
+
+## cl-telegram-bot-media
+
+**System Name:** `cl-telegram-bot-media`
+
+**Purpose:** Media files for cl-telegram-bot documentation.
+
+**Upstream:** [Project source](https://github.com/40ants/cl-telegram-bot-media)
+
+**ocicl recipes:** [cl-telegram-bot-media](https://github.com/ocicl/cl-telegram-bot-media/blob/master/README.org)
+
+**ocicl registry names:** `cl-telegram-bot-media`
+
+---
+
+
+## cl-voipms
+
+**System Name:** `voipms`
+
+**Purpose:** Common Lisp HTTP api client to the voip.ms api.
+
+**Upstream:** [Project source](https://github.com/erjoalgo/cl-voipms)
+
+**ocicl recipes:** [cl-voipms](https://github.com/ocicl/cl-voipms/blob/master/README.org)
+
+**ocicl registry names:** `voipms`
+
+---
+
+
+## lastfm
+
+**System Name:** `lastfm`
+
+**Purpose:** Last.fm API for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/mihaiolteanu/lastfm)
+
+**ocicl recipes:** [lastfm](https://github.com/ocicl/lastfm/blob/master/README.org)
+
+---
+
+
+## lemmy-api
+
+**System Names:** `lemmy-api`, `lemmy-api/base`
+
+**Purpose:** Bindings to the Lemmy API.
+
+**Upstream:** [Project source](https://git.sr.ht/~yana/lemmy-api)
+
+**ocicl recipes:** [lemmy-api](https://github.com/ocicl/lemmy-api/blob/master/README.org)
+
+**ocicl registry names:** `lemmy-api`, `lemmy-api_slash_base`
+
+---
+
+
+## openweathermap
+
+**System Name:** `openweathermap`
+
+**Purpose:** Common Lisp client for the OpenWeatherMap API.
+
+**Upstream:** [Project source](https://github.com/DarrenN/openweathermap)
+
+**ocicl recipes:** [openweathermap](https://github.com/ocicl/openweathermap/blob/main/README.org)
+
+---
+
+
+## slack-client
+
+**System Name:** `slack-client`
+
+**Purpose:** Slack Real Time Messaging API Client.
+
+**Upstream:** [Project source](https://github.com/kkazuo/slack-client)
+
+**ocicl recipes:** [slack-client](https://github.com/ocicl/slack-client/blob/master/README.org)
+
+**ocicl registry names:** `slack-client`
+
+---
+
+
+## sprint-stars
+
+**System Name:** `stars`
+
+**Purpose:** Display the stars of a GitHub User.
+
+**Upstream:** [Project source](https://github.com/z3t0/sprint-stars)
+
+**ocicl recipes:** [sprint-stars](https://github.com/ocicl/sprint-stars/blob/master/README.org)
+
+**ocicl registry names:** `stars`
+
+---
+
+
+## stripe
+
+**System Name:** `stripe`
+
+**Purpose:** A client for the Stripe payment API.
+
+**Upstream:** [Project source](https://github.com/boogsbunny/stripe)
+
+**ocicl recipes:** [stripe](https://github.com/ocicl/stripe/blob/master/README.org)
+
+**ocicl registry names:** `stripe`
+
+---
+
+
+## twfy
+
+**System Name:** `twfy`
+
+**Purpose:** Common Lisp bindings for the TheyWorkForYou API.
+
+**Upstream:** [Project source](https://github.com/jamtho/twfy)
+
+**ocicl recipes:** [twfy](https://github.com/ocicl/twfy/blob/master/README.org)
+
+**ocicl registry names:** `twfy`
+
+---

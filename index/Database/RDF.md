@@ -19,6 +19,8 @@
 
 **Note:** License unspecified. Building on Equill's original work. Minimal documentation available.
 
+**ocicl recipes:** [cl4store](https://github.com/ocicl/cl4store/blob/master/README.org)
+
+**ocicl registry names:** `cl4store`
+
 ---
-
-

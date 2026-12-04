@@ -1,6 +1,6 @@
 # Development: REPL
 
-10 libraries
+17 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 **Best For:** Interactive CLI programs, custom REPLs, shell-like interfaces.
 
 **Note:** Meta-H displays help. Alternative to rlwrap for Lisp programs.
+
+**ocicl recipes:** [linedit](https://github.com/ocicl/linedit/blob/master/README.org)
+
+**ocicl registry names:** `linedit`
 
 ---
 
@@ -46,6 +50,12 @@
 
 **Note:** Fork of SLIME tracking its bugfixes. Temporarily disables SLIME when activated.
 
+**ocicl recipes:** [sly](https://github.com/ocicl/sly/blob/main/README.org)
+
+**Additional ASDF systems:** `slynk`
+
+**ocicl registry names:** `slynk`
+
 ---
 
 
@@ -67,6 +77,10 @@
 
 **Note:** Signals SLIME-NETWORK-ERROR on network problems.
 
+**ocicl recipes:** [swank-client](https://github.com/ocicl/swank-client/blob/master/README.org)
+
+**ocicl registry names:** `swank-client`
+
 ---
 
 
@@ -85,6 +99,10 @@
 **Best For:** IDE tool development, SLIME/Swank integration, development environment customization.
 
 **Note:** Low-level library for IDE integration. Implementation-specific features.
+
+**ocicl recipes:** [conium](https://github.com/ocicl/conium/blob/master/README.org)
+
+**ocicl registry names:** `conium`
 
 ---
 
@@ -107,6 +125,10 @@
 
 **Note:** Being refactored into focused libraries (trivial-time, trivial-inspect). MIT license.
 
+**ocicl recipes:** [graven-image](https://github.com/ocicl/graven-image/blob/master/README.org)
+
+**ocicl registry names:** `graven-image`
+
 ---
 
 
@@ -125,6 +147,10 @@
 **Best For:** IDE development, REPL integration, application debugging.
 
 **Note:** Licensed under MIT. Author: Fernando Borretti. Version 0.1.
+
+**ocicl recipes:** [lime](https://github.com/ocicl/lime/blob/master/README.org)
+
+**ocicl registry names:** `lime`
 
 ---
 
@@ -146,6 +172,10 @@
 
 **Best For:** Web applications requiring real-time bidirectional communication, live updates, chat applications, or any project needing WebSocket support.
 
+**ocicl recipes:** [portal](https://github.com/ocicl/portal/blob/master/README.org)
+
+**ocicl registry names:** `portal`
+
 ---
 
 
@@ -163,6 +193,10 @@
 - **BSD License**: 2-clause BSD license
 
 **Best For:** Interactive development, REPL-driven workflows, or developers wanting to enhance their REPL experience.
+
+**ocicl recipes:** [repl-utilities](https://github.com/ocicl/repl-utilities/blob/master/README.org)
+
+**ocicl registry names:** `repl-utilities`
 
 ---
 
@@ -184,6 +218,10 @@
 
 **Best For:** Essential for any Common Lisp developer using Emacs with SLIME for interactive development.
 
+**ocicl recipes:** [slime](https://github.com/ocicl/slime/blob/master/README.org)
+
+**ocicl registry names:** `swank`
+
 ---
 
 
@@ -203,6 +241,105 @@
 
 **Best For:** Building development tools, IDEs, or automation that needs to interact with running Common Lisp processes via Swank.
 
+**ocicl recipes:** [swank-protocol](https://github.com/ocicl/swank-protocol/blob/master/README.org)
+
+**ocicl registry names:** `swank-protocol`
+
 ---
 
 
+## 40ants-slynk
+
+**System Name:** `40ants-slynk`
+
+**Purpose:** A Slynk server for 40ants projects.
+
+**Upstream:** [Project source](https://github.com/40ants/slynk)
+
+**ocicl recipes:** [40ants-slynk](https://github.com/ocicl/40ants-slynk/blob/master/README.org)
+
+---
+
+
+## native-repl
+
+**System Name:** `native-repl`
+
+**Purpose:** A portable, native, drop-in REPL system for interactive command lines.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/native-repl)
+
+**ocicl recipes:** [native-repl](https://github.com/ocicl/native-repl/blob/main/README.org)
+
+---
+
+
+## prepl
+
+**System Name:** `prepl`
+
+**Purpose:** Prepl is a REPL implementation, also known as a Lisp listener.
+
+**Upstream:** [Project source](https://github.com/sharplispers/prepl)
+
+**ocicl recipes:** [prepl](https://github.com/ocicl/prepl/blob/master/README.org)
+
+**ocicl registry names:** `prepl`
+
+---
+
+
+## query-repl
+
+**System Name:** `query-repl`
+
+**Purpose:** REPL for user query.
+
+**Upstream:** [Project source](https://github.com/hyotang666/query-repl)
+
+**ocicl recipes:** [query-repl](https://github.com/ocicl/query-repl/blob/master/README.org)
+
+**ocicl registry names:** `query-repl`
+
+---
+
+
+## quicklisp-slime-helper
+
+**System Name:** `quicklisp-slime-helper`
+
+**Purpose:** Helper library for easy Quicklisp SLIME setup.
+
+**Upstream:** [Project source](https://github.com/quicklisp/quicklisp-slime-helper)
+
+**ocicl recipes:** [quicklisp-slime-helper](https://github.com/ocicl/quicklisp-slime-helper/blob/master/README.org)
+
+---
+
+
+## slynk-client
+
+**System Name:** `slynk-client`
+
+**Purpose:** Common Lisp client to interact with the Slynk server.
+
+**Upstream:** [Project source](https://github.com/Shookakko/slynk-client)
+
+**ocicl recipes:** [slynk-client](https://github.com/ocicl/slynk-client/blob/master/README.org)
+
+---
+
+
+## trivial-toplevel-commands
+
+**System Name:** `trivial-toplevel-commands`
+
+**Purpose:** Common Lisp library to portably (un)define REPL toplevel commands.
+
+**Upstream:** [Project source](https://github.com/aartaka/trivial-toplevel-commands)
+
+**ocicl recipes:** [trivial-toplevel-commands](https://github.com/ocicl/trivial-toplevel-commands/blob/master/README.org)
+
+**ocicl registry names:** `trivial-toplevel-commands`
+
+---

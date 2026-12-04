@@ -18,6 +18,10 @@
 
 **Note:** Repository moved to Codeberg.
 
+**ocicl recipes:** [depot](https://github.com/ocicl/depot/blob/master/README.org)
+
+**Additional ASDF systems:** `depot-zip`
+
+**ocicl registry names:** `depot`
+
 ---
-
-

@@ -19,6 +19,10 @@
 
 **Note:** CFFI bindings to libiconv.
 
+**ocicl recipes:** [cl-iconv](https://github.com/ocicl/cl-iconv/blob/master/README.org)
+
+**Additional ASDF systems:** `iconv`
+
+**ocicl registry names:** `iconv`
+
 ---
-
-

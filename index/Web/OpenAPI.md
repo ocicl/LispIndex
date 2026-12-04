@@ -40,6 +40,10 @@
 
 **Note:** MIT License. Alpha quality, APIs subject to change.
 
+**ocicl recipes:** [cl-openapi-parser](https://github.com/ocicl/cl-openapi-parser/blob/master/README.org)
+
+**ocicl registry names:** `openapi-parser`
+
 ---
 
 
@@ -79,6 +83,8 @@
 
 **Best For:** Automatically generating Common Lisp API clients from OpenAPI specifications for REST APIs.
 
+**ocicl recipes:** [openapi-generator](https://github.com/ocicl/openapi-generator/blob/master/README.org)
+
+**ocicl registry names:** `openapi-generator`
+
 ---
-
-

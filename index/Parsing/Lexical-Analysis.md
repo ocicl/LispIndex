@@ -19,6 +19,8 @@
 
 **Note:** Lexer generator library.
 
+**ocicl recipes:** [cl-lexer](https://github.com/ocicl/cl-lexer/blob/master/README.org)
+
+**ocicl registry names:** `cl-lexer`
+
 ---
-
-

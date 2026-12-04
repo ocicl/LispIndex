@@ -20,6 +20,8 @@
 
 **Note:** LLGPL. Started in 2006, not actively developed since 2013. Requires ASDF 3.3 or higher.
 
+**ocicl recipes:** [cl-python](https://github.com/ocicl/cl-python/blob/master/README.org)
+
+**ocicl registry names:** `clpython`
+
 ---
-
-

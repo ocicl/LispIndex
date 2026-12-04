@@ -21,6 +21,10 @@
 
 **Best For:** Decoding audio files in various formats.
 
+**ocicl recipes:** [easy-audio](https://github.com/ocicl/easy-audio/blob/master/README.org)
+
+**ocicl registry names:** `easy-audio`
+
 ---
 
 
@@ -41,6 +45,8 @@
 
 **Note:** zlib License.
 
+**ocicl recipes:** [cl-mpg123](https://github.com/ocicl/cl-mpg123/blob/master/README.org)
+
+**ocicl registry names:** `cl-mpg123`
+
 ---
-
-

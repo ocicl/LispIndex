@@ -22,6 +22,8 @@
 
 **Note:** Licensed under MIT. Author: Rudolph-Miller. Builds on Integral ORM.
 
+**ocicl recipes:** [integral-rest](https://github.com/ocicl/integral-rest/blob/master/README.org)
+
+**ocicl registry names:** `integral-rest`
+
 ---
-
-

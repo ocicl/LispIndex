@@ -22,6 +22,12 @@
 
 **Note:** Requires libfixposix C library.
 
+**ocicl recipes:** [iolib](https://github.com/ocicl/iolib/blob/master/README.org)
+
+**Additional ASDF systems:** `iolib.asdf`, `iolib.conf`, `iolib.common-lisp`
+
+**ocicl registry names:** `iolib`, `iolib.asdf`, `iolib.common-lisp`, `iolib.conf`
+
 ---
 
 
@@ -42,5 +48,3 @@
 **Note:** Licensed under MIT. Author: Stelian Ionescu. Part of IOLib.
 
 ---
-
-

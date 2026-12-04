@@ -1,6 +1,6 @@
 # System: Resource-Management
 
-4 libraries
+5 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Applications needing connection pools, especially database connection pooling.
 
 **Note:** Alpha quality - API likely to change.
+
+**ocicl recipes:** [anypool](https://github.com/ocicl/anypool/blob/master/README.org)
+
+**ocicl registry names:** `anypool`
 
 ---
 
@@ -42,6 +46,10 @@
 
 **Note:** Inspired by Apache Portable Runtime pools.
 
+**ocicl recipes:** [garbage-pools](https://github.com/ocicl/garbage-pools/blob/master/README.org)
+
+**ocicl registry names:** `garbage-pools`
+
 ---
 
 
@@ -60,6 +68,12 @@
 **Best For:** Reliable resource management and cleanup in ASDF systems.
 
 **Note:** Licensed under MIT. Author: Francois-Rene Rideau.
+
+**ocicl recipes:** [asdf-finalizers](https://github.com/ocicl/asdf-finalizers/blob/master/README.org)
+
+**Additional ASDF systems:** `list-of`
+
+**ocicl registry names:** `asdf-finalizers`, `list-of`
 
 ---
 
@@ -82,6 +96,23 @@
 
 **Best For:** Applications requiring connection pooling, worker thread pools, or managing any expensive-to-create reusable resources.
 
+**ocicl recipes:** [pooler](https://github.com/ocicl/pooler/blob/master/README.org)
+
+**ocicl registry names:** `pooler`
+
 ---
 
 
+## trivial-deprecate
+
+**System Name:** `trivial-deprecate`
+
+**Purpose:** A library implementing a simple deprecation mechanism.
+
+**Upstream:** [Project source](https://github.com/Shinmera/trivial-deprecate)
+
+**ocicl recipes:** [trivial-deprecate](https://github.com/ocicl/trivial-deprecate/blob/master/README.org)
+
+**ocicl registry names:** `trivial-deprecate`
+
+---

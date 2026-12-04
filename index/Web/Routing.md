@@ -1,6 +1,6 @@
 # Web: Routing
 
-6 libraries
+9 libraries
 
 ---
 
@@ -18,6 +18,12 @@
 - **CL-ROUTES**: Built on Restas CL-ROUTES
 
 **Best For:** Web applications using Hunchentoot needing routing.
+
+**ocicl recipes:** [easy-routes](https://github.com/ocicl/easy-routes/blob/master/README.org)
+
+**Additional ASDF systems:** `easy-routes+errors`
+
+**ocicl registry names:** `easy-routes`, `easy-routes_plus_djula`, `easy-routes_plus_errors`
 
 ---
 
@@ -38,6 +44,10 @@
 **Best For:** Web applications wanting OO-style route definitions.
 
 **Note:** Alternative approach to function-based routing systems.
+
+**ocicl recipes:** [froute](https://github.com/ocicl/froute/blob/master/README.org)
+
+**ocicl registry names:** `froute`
 
 ---
 
@@ -60,6 +70,10 @@
 **Best For:** Web routing, Clack/Caveman applications, REST APIs.
 
 **Note:** By Fukamachi. Originally part of Clack. Works with Clack middleware.
+
+**ocicl recipes:** [myway](https://github.com/ocicl/myway/blob/master/README.org)
+
+**ocicl registry names:** `myway`
 
 ---
 
@@ -100,6 +114,8 @@
 
 **Note:** Common routing library used in CL web development.
 
+**ocicl recipes:** [cl-routes](https://github.com/ocicl/cl-routes/blob/master/README.org)
+
 ---
 
 
@@ -121,5 +137,50 @@
 
 **Best For:** Web applications requiring sophisticated URL routing, REST APIs, or projects wanting framework-independent routing.
 
+**ocicl recipes:** [routes](https://github.com/ocicl/routes/blob/master/README.org)
+
+**ocicl registry names:** `40ants-routes`, `routes`
+
 ---
 
+## hunchenissr-routes
+
+**System Name:** `hunchenissr-routes`
+
+**Purpose:** Enable path variables when using hunchenissr.
+
+**Upstream:** [Project source](https://github.com/interactive-ssr/hunchenissr-routes)
+
+**ocicl recipes:** [hunchenissr-routes](https://github.com/ocicl/hunchenissr-routes/blob/master/README.org)
+
+---
+
+
+## simple-routes
+
+**System Name:** `simple-routes`
+
+**Purpose:** A simple Common Lisp RESTful routing facility on top of Hunchentoot.
+
+**Upstream:** [Project source](https://gitlab.com/vancan1ty/simple-routes)
+
+**ocicl recipes:** [simple-routes](https://github.com/ocicl/simple-routes/blob/master/README.org)
+
+**ocicl registry names:** `simple-routes`
+
+---
+
+
+## tiny-routes
+
+**System Name:** `tiny-routes`
+
+**Purpose:** A tiny routing library for Common Lisp targeting Clack.
+
+**Upstream:** [Project source](https://github.com/jeko2000/tiny-routes)
+
+**ocicl recipes:** [tiny-routes](https://github.com/ocicl/tiny-routes/blob/master/README.org)
+
+**ocicl registry names:** `tiny-routes`
+
+---

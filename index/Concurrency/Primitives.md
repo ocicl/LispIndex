@@ -1,6 +1,6 @@
 # Concurrency: Primitives
 
-2 libraries
+4 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** High-performance concurrent programming requiring atomic operations.
 
 **Note:** Repository has moved to Codeberg (no longer on GitHub).
+
+**ocicl recipes:** [atomics](https://github.com/ocicl/atomics/blob/main/README.org)
+
+**ocicl registry names:** `atomics`
 
 ---
 
@@ -39,6 +43,36 @@
 
 **Note:** Implements Clojure concurrency model on top of bordeaux-threads.
 
+**ocicl recipes:** [clj-con](https://github.com/ocicl/clj-con/blob/master/README.org)
+
+**ocicl registry names:** `clj-con`
+
 ---
 
 
+## cl-flow
+
+**System Name:** `cl-flow`
+
+**Purpose:** Data-flow driven concurrency model for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/borodust/cl-flow)
+
+**ocicl recipes:** [cl-flow](https://github.com/ocicl/cl-flow/blob/master/README.org)
+
+---
+
+
+## stmx
+
+**System Name:** `stmx`
+
+**Purpose:** Composable Transactional Memory.
+
+**Upstream:** [Project source](https://github.com/cosmos72/stmx)
+
+**ocicl recipes:** [stmx](https://github.com/ocicl/stmx/blob/master/README.org)
+
+**ocicl registry names:** `stmx`
+
+---

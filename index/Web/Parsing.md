@@ -21,6 +21,8 @@
 
 **Note:** Essential for web servers and HTTP clients.
 
+**ocicl recipes:** [http-body](https://github.com/ocicl/http-body/blob/master/README.org)
+
+**ocicl registry names:** `http-body`
+
 ---
-
-

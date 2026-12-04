@@ -21,6 +21,10 @@
 
 **Note:** MIT License. Authors: Jürgen Walther (original), Colin J.E. Lupton "the Phoeron" (restoration). Depends on FMCS. Tested on SBCL 2.3.4 and LispWorks 8.0.1 on macOS. Includes example configurations and knowledge bases.
 
+**ocicl recipes:** [babylon](https://github.com/ocicl/babylon/blob/master/README.org)
+
+**ocicl registry names:** `babylon`
+
 ---
 
 
@@ -40,6 +44,10 @@
 **Best For:** Expert systems, rule-based AI, knowledge representation, decision support.
 
 **Note:** Licensed under MIT. Author: David E. Young. Implements RETE algorithm with TMS.
+
+**ocicl recipes:** [lisa](https://github.com/ocicl/lisa/blob/master/README.org)
+
+**ocicl registry names:** `lisa`
 
 ---
 
@@ -61,6 +69,8 @@
 
 **Best For:** Building expert systems, rule-based AI applications, or studying classic AI production system architectures.
 
+**ocicl recipes:** [ops5](https://github.com/ocicl/ops5/blob/master/README.org)
+
+**ocicl registry names:** `ops5`
+
 ---
-
-

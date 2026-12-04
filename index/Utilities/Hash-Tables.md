@@ -19,6 +19,10 @@
 
 **Best For:** Code frequently accessing multiple hash table values.
 
+**ocicl recipes:** [cl-hash-table-destructuring](https://github.com/ocicl/cl-hash-table-destructuring/blob/master/README.org)
+
+**ocicl registry names:** `cl-hash-table-destructuring`
+
 ---
 
 
@@ -37,6 +41,10 @@
 
 **Best For:** Working with nested data structures, especially JSON APIs.
 
+**ocicl recipes:** [cl-hash-util](https://github.com/ocicl/cl-hash-util/blob/master/README.org)
+
+**ocicl registry names:** `cl-hash-util`
+
 ---
 
 
@@ -53,7 +61,8 @@
 
 **Best For:** Projects using hash tables extensively, functional programming.
 
+**ocicl recipes:** [mnas-hash-table](https://github.com/ocicl/mnas-hash-table/blob/master/README.org)
+
+**ocicl registry names:** `mnas-hash-table`
+
 ---
-
-
-

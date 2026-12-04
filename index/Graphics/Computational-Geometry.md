@@ -19,6 +19,8 @@
 
 **Note:** BSD-style license by Jakub Higersberger and Danilo Vidovic.
 
+**ocicl recipes:** [cl-geometry](https://github.com/ocicl/cl-geometry/blob/master/README.org)
+
+**ocicl registry names:** `cl-geometry`
+
 ---
-
-

@@ -20,6 +20,8 @@
 
 **Best For:** Numeric and array-heavy computation, data analysis, and developers who want APL's expressive power with Lisp's connectivity.
 
+**ocicl recipes:** [april](https://github.com/ocicl/april/blob/master/README.org)
+
+**ocicl registry names:** `april`
+
 ---
-
-

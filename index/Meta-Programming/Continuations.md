@@ -1,6 +1,6 @@
 # Meta-Programming: Continuations
 
-3 libraries
+4 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** Interesting toy project. Continuations have limitations with signals/dynamic vars.
 
+**ocicl recipes:** [generators](https://github.com/ocicl/generators/blob/master/README.org)
+
+**ocicl registry names:** `generators`
+
 ---
 
 
@@ -39,6 +43,10 @@
 **Best For:** Web frameworks, coroutines, backtracking algorithms, and non-local control flow.
 
 **Note:** LLGPL license. Version 0.3.8. By Slava Akhmechet, Stephen Compall, John Fremlin, Leslie P. Polzer.
+
+**ocicl recipes:** [cl-cont](https://github.com/ocicl/cl-cont/blob/master/README.org)
+
+**ocicl registry names:** `cl-cont`
 
 ---
 
@@ -60,6 +68,23 @@
 
 **Best For:** Advanced control flow programming, implementing coroutines, generators, or backtracking algorithms.
 
+**ocicl recipes:** [hu.dwim.delico](https://github.com/ocicl/hu.dwim.delico/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.delico`
+
 ---
 
 
+## trivial-continuation
+
+**System Name:** `trivial-continuation`
+
+**Purpose:** Common Lisp continuation utilities.
+
+**Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-continuation)
+
+**ocicl recipes:** [trivial-continuation](https://github.com/ocicl/trivial-continuation/blob/master/README.org)
+
+**ocicl registry names:** `trivial-continuation`
+
+---

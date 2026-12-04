@@ -20,6 +20,10 @@
 
 **Best For:** Learning Common Lisp, discovering library functions, improving code navigation.
 
+**ocicl recipes:** [cl-lib-helper](https://github.com/ocicl/cl-lib-helper/blob/master/README.org)
+
+**Additional ASDF systems:** `lib-helper`
+
+**ocicl registry names:** `lib-helper`
+
 ---
-
-

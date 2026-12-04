@@ -1,6 +1,6 @@
 # Networking: WebSockets
 
-4 libraries
+6 libraries
 
 ---
 
@@ -20,6 +20,12 @@
 **Best For:** Adding WebSocket support to Common Lisp web applications.
 
 **Note:** Essential for real-time web features.
+
+**ocicl recipes:** [websocket-driver](https://github.com/ocicl/websocket-driver/blob/master/README.org)
+
+**Additional ASDF systems:** `websocket-driver-client`, `websocket-driver-server`
+
+**ocicl registry names:** `websocket-driver`, `websocket-driver-client`, `websocket-driver-server`
 
 ---
 
@@ -41,6 +47,10 @@
 
 **Note:** Companion to fast-http for WebSocket support.
 
+**ocicl recipes:** [fast-websocket](https://github.com/ocicl/fast-websocket/blob/master/README.org)
+
+**ocicl registry names:** `fast-websocket`
+
 ---
 
 
@@ -61,6 +71,10 @@
 
 **Note:** Requires SBCL or CCL. Uses IOlib. TLS support via proxy (stud/stunnel). Configuration via special variables.
 
+**ocicl recipes:** [clws](https://github.com/ocicl/clws/blob/master/README.org)
+
+**ocicl registry names:** `clws`
+
 ---
 
 
@@ -80,6 +94,38 @@
 
 **Best For:** Web applications requiring WebSocket support with a simple, minimal API.
 
+**ocicl recipes:** [trivial-ws](https://github.com/ocicl/trivial-ws/blob/master/README.org)
+
+**ocicl registry names:** `trivial-ws`
+
 ---
 
 
+## reblocks-websocket
+
+**System Name:** `reblocks-websocket`
+
+**Purpose:** Websocket support for Reblocks framework.
+
+**Upstream:** [Project source](https://github.com/40ants/reblocks-websocket)
+
+**ocicl recipes:** [reblocks-websocket](https://github.com/ocicl/reblocks-websocket/blob/master/README.org)
+
+**ocicl registry names:** `reblocks-websocket`
+
+---
+
+
+## wscli
+
+**System Name:** `wscli`
+
+**Purpose:** A WebSocket client for processes that manage multiple concurrent connections.
+
+**Upstream:** [Project source](https://github.com/hckiang/wscli)
+
+**ocicl recipes:** [wscli](https://github.com/ocicl/wscli/blob/main/README.org)
+
+**ocicl registry names:** `wscli`
+
+---

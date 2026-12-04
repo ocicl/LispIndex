@@ -1,6 +1,6 @@
 # Data-Structures: Data-Frames
 
-3 libraries
+7 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** Part of the Lisp-Stat project.
 
+**ocicl recipes:** [data-frame](https://github.com/ocicl/data-frame/blob/master/README.org)
+
+**ocicl registry names:** `data-frame`
+
 ---
 
 
@@ -39,6 +43,12 @@
 - **Format Conversion**: Convert to/from lists of alists/plists
 
 **Best For:** Working with tabular data from databases or spreadsheets.
+
+**ocicl recipes:** [data-table](https://github.com/ocicl/data-table/blob/master/README.org)
+
+**Additional ASDF systems:** `data-table-clsql`
+
+**ocicl registry names:** `data-table`, `data-table-clsql`
 
 ---
 
@@ -61,6 +71,64 @@
 
 **Note:** MIT License. Perfect for quick tabular data manipulation.
 
+**ocicl recipes:** [cl-simple-table](https://github.com/ocicl/cl-simple-table/blob/master/README.org)
+
+**ocicl registry names:** `cl-simple-table`
+
 ---
 
 
+## cl-data-frame
+
+**System Name:** `cl-data-frame`
+
+**Purpose:** Data frames for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/tpapp/cl-data-frame)
+
+**ocicl recipes:** [cl-data-frame](https://github.com/ocicl/cl-data-frame/blob/master/README.org)
+
+---
+
+
+## ls-server
+
+**System Name:** `ls-server`
+
+**Purpose:** HTTP server for Lisp-Stat, serving plots, data frames, and DataTables views.
+
+**Upstream:** [Project source](https://github.com/Lisp-Stat/ls-server)
+
+**ocicl recipes:** [ls-server](https://github.com/ocicl/ls-server/blob/main/README.org)
+
+---
+
+
+## vellum
+
+**System Name:** `vellum`
+
+**Purpose:** Data Frames for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/sirherrbatka/vellum)
+
+**ocicl recipes:** [vellum](https://github.com/ocicl/vellum/blob/master/README.org)
+
+**ocicl registry names:** `vellum`
+
+---
+
+
+## vellum-clim
+
+**System Name:** `vellum-clim`
+
+**Purpose:** McCLIM integration for Vellum tables.
+
+**Upstream:** [Project source](https://github.com/sirherrbatka/vellum-clim)
+
+**ocicl recipes:** [vellum-clim](https://github.com/ocicl/vellum-clim/blob/master/README.org)
+
+**ocicl registry names:** `vellum-clim`
+
+---

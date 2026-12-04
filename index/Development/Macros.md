@@ -22,6 +22,8 @@
 
 **Note:** MIT license. Some pretty-printing quirks on CLISP/ABCL/Allegro. Provides <LAMBDA-LIST>, <FUNCTION-TYPE>, <DECLARATION> patterns.
 
+**ocicl recipes:** [check-bnf](https://github.com/ocicl/check-bnf/blob/master/README.org)
+
+**ocicl registry names:** `check-bnf`
+
 ---
-
-

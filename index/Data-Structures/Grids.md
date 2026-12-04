@@ -20,6 +20,8 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [grid-formation](https://github.com/ocicl/grid-formation/blob/master/README.org)
+
+**ocicl registry names:** `grid-formation`
+
 ---
-
-

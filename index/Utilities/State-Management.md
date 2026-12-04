@@ -21,6 +21,8 @@
 
 **Note:** GPL 2.0 or later. Implements reactive reference system for maintaining state.
 
+**ocicl recipes:** [cl-refs](https://github.com/ocicl/cl-refs/blob/master/README.org)
+
+**ocicl registry names:** `cl-refs`
+
 ---
-
-

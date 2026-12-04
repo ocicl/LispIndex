@@ -19,6 +19,8 @@
 
 **Best For:** Common Lisp implementation testing and libraries implementing ANSI CL features.
 
+**ocicl recipes:** [ansi-test-harness](https://github.com/ocicl/ansi-test-harness/blob/master/README.org)
+
+**ocicl registry names:** `ansi-test-harness`
+
 ---
-
-

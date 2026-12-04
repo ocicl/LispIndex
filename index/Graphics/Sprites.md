@@ -20,6 +20,8 @@
 
 **Note:** Parses files from Aseprite pixel art editor. GPLv3 license.
 
+**ocicl recipes:** [cl-aseprite](https://github.com/ocicl/cl-aseprite/blob/master/README.org)
+
+**ocicl registry names:** `cl-aseprite`
+
 ---
-
-

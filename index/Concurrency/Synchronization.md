@@ -1,6 +1,6 @@
 # Concurrency: Synchronization
 
-2 libraries
+5 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Thread synchronization, resource pools, producer-consumer patterns, or rate limiting.
 
 **Note:** OBSOLETE! Use bordeaux-threads built-in semaphores (available since 0.8.6) instead. MIT license. Kept for historical/compatibility purposes only.
+
+**ocicl recipes:** [bt-semaphore](https://github.com/ocicl/bt-semaphore/blob/master/README.org)
+
+**ocicl registry names:** `bt-semaphore`
 
 ---
 
@@ -41,6 +45,53 @@
 
 **Best For:** Multithreaded applications requiring automatic synchronization, concurrent data structures, or parallel systems with shared state.
 
+**ocicl recipes:** [metalock](https://github.com/ocicl/metalock/blob/master/README.org)
+
+**ocicl registry names:** `metalock`
+
 ---
 
 
+## cl-rwlock
+
+**System Name:** `rwlock`
+
+**Purpose:** Read-write lock implementation copied from Go.
+
+**Upstream:** [Project source](https://github.com/atgreen/cl-rwlock)
+
+**ocicl recipes:** [cl-rwlock](https://github.com/ocicl/cl-rwlock/blob/master/README.org)
+
+**ocicl registry names:** `rwlock`
+
+---
+
+
+## thread.comm.rendezvous
+
+**System Name:** `thread.comm.rendezvous`
+
+**Purpose:** Rendezvous thread synchronization.
+
+**Upstream:** [Project source](https://github.com/kkazuo/thread.comm.rendezvous)
+
+**ocicl recipes:** [thread.comm.rendezvous](https://github.com/ocicl/thread.comm.rendezvous/blob/master/README.org)
+
+**ocicl registry names:** `thread.comm.rendezvous`
+
+---
+
+
+## trivial-object-lock
+
+**System Name:** `trivial-object-lock`
+
+**Purpose:** A Common Lisp library that allows locking access to any SYMBOL.
+
+**Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-object-lock)
+
+**ocicl recipes:** [trivial-object-lock](https://github.com/ocicl/trivial-object-lock/blob/master/README.org)
+
+**ocicl registry names:** `trivial-object-lock`
+
+---

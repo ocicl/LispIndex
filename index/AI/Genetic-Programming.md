@@ -19,6 +19,8 @@
 
 **Best For:** Optimization problems, symbolic regression, evolving programs.
 
+**ocicl recipes:** [mgl-gpr](https://github.com/ocicl/mgl-gpr/blob/master/README.org)
+
+**ocicl registry names:** `mgl-gpr`
+
 ---
-
-

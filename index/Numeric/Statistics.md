@@ -1,6 +1,6 @@
 # Numeric: Statistics
 
-9 libraries
+13 libraries
 
 ---
 
@@ -17,6 +17,10 @@
 **Best For:** Mathematical and statistical computation when you need specific routines.
 
 **Note:** Unmaintained. Consider modern alternatives for new projects.
+
+**ocicl recipes:** [cl-mathstats](https://github.com/ocicl/cl-mathstats/blob/master/README.org)
+
+**ocicl registry names:** `cl-mathstats`
 
 ---
 
@@ -54,6 +58,10 @@
 
 **Note:** Provides common random distribution functions for scientific computing.
 
+**ocicl recipes:** [cl-randist](https://github.com/ocicl/cl-randist/blob/master/README.org)
+
+**ocicl registry names:** `cl-randist`
+
 ---
 
 
@@ -72,6 +80,10 @@
 **Best For:** Statistical simulation, Monte Carlo methods, random testing, scientific computing.
 
 **Note:** MIT license. Version 0.9.0. Production-ready random variate generation.
+
+**ocicl recipes:** [cl-variates](https://github.com/ocicl/cl-variates/blob/master/README.org)
+
+**ocicl registry names:** `cl-variates`
 
 ---
 
@@ -93,6 +105,10 @@
 
 **Note:** MS-PL License. Part of Lisp-Stat project. Rich distribution collection.
 
+**ocicl recipes:** [distributions](https://github.com/ocicl/distributions/blob/master/README.org)
+
+**ocicl registry names:** `distributions`
+
 ---
 
 
@@ -111,6 +127,10 @@
 **Best For:** Statistical analysis, data science, scientific computing, research applications.
 
 **Note:** MS-PL license.
+
+**ocicl recipes:** [lisp-stat](https://github.com/ocicl/lisp-stat/blob/master/README.org)
+
+**ocicl registry names:** `lisp-stat`
 
 ---
 
@@ -131,6 +151,10 @@
 
 **Note:** Licensed under GPLv2. Authors: Larry Hunter, Jeff Shrager. Maintainer: Matt Curtis. Version 1.01.1.
 
+**ocicl recipes:** [lhstats](https://github.com/ocicl/lhstats/blob/master/README.org)
+
+**ocicl registry names:** `lhstats`
+
 ---
 
 
@@ -149,6 +173,10 @@
 - **MIT License**: Permissive licensing
 
 **Best For:** Streaming data analysis, metrics collection, monitoring systems, or applications needing percentile calculations on large datasets.
+
+**ocicl recipes:** [quantile-estimator.cl](https://github.com/ocicl/quantile-estimator.cl/blob/master/README.org)
+
+**ocicl registry names:** `quantile-estimator`
 
 ---
 
@@ -170,6 +198,66 @@
 
 **Best For:** Data analysis, statistical computing, and scientific applications requiring a comprehensive statistics library.
 
+**ocicl recipes:** [statistics](https://github.com/ocicl/statistics/blob/master/README.org)
+
+**ocicl registry names:** `statistics`
+
 ---
 
 
+## cl-rmath
+
+**System Name:** `cl-rmath`
+
+**Purpose:** Common Lisp wrapper for libRmath.
+
+**Upstream:** [Project source](https://github.com/tpapp/cl-rmath)
+
+**ocicl recipes:** [cl-rmath](https://github.com/ocicl/cl-rmath/blob/master/README.org)
+
+---
+
+
+## random-sampling
+
+**System Name:** `random-sampling`
+
+**Purpose:** Functions to generate random samples with various distributions.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/random-sampling)
+
+**ocicl recipes:** [random-sampling](https://github.com/ocicl/random-sampling/blob/master/README.org)
+
+**ocicl registry names:** `random-sampling`
+
+---
+
+
+## smoothers
+
+**System Name:** `smoothers`
+
+**Purpose:** Statistical smoothing functions.
+
+**Upstream:** [Project source](https://github.com/Lisp-Stat/smoothers)
+
+**ocicl recipes:** [smoothers](https://github.com/ocicl/smoothers/blob/master/README.org)
+
+**ocicl registry names:** `smoothers`
+
+---
+
+
+## stat-generics
+
+**System Name:** `stat-generics`
+
+**Purpose:** Generic function definitions for statistical operations.
+
+**Upstream:** [Project source](https://github.com/Lisp-Stat/stat-generics)
+
+**ocicl recipes:** [stat-generics](https://github.com/ocicl/stat-generics/blob/main/README.org)
+
+**ocicl registry names:** `stat-generics`
+
+---

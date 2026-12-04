@@ -19,6 +19,10 @@
 
 **Note:** Implements heredoc syntax via reader macros.
 
+**ocicl recipes:** [cl-heredoc](https://github.com/ocicl/cl-heredoc/blob/master/README.org)
+
+**ocicl registry names:** `cl-heredoc`
+
 ---
 
 
@@ -40,6 +44,8 @@
 
 **Note:** BSD 3-Clause License by Samuel Hunter. Helps keep source code aligned while removing unwanted indentation from string content.
 
+**ocicl recipes:** [mstrings](https://github.com/ocicl/mstrings/blob/master/README.org)
+
+**ocicl registry names:** `mstrings`
+
 ---
-
-

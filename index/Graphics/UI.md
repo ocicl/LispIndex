@@ -19,6 +19,12 @@
 
 **Best For:** Game development UI and applications requiring custom UI toolkits with flexible rendering backends.
 
+**ocicl recipes:** [alloy](https://github.com/ocicl/alloy/blob/master/README.org)
+
+**Additional ASDF systems:** `alloy-markless`, `alloy-windowing`, `alloy-animation`, `alloy-simple-presentations`, `alloy-simple`, `alloy-opengl-fond`, `alloy-opengl-msdf`, `alloy-opengl-png`, `alloy-opengl`, `alloy-constraint`, `alloy-examples`
+
+**ocicl registry names:** `alloy`, `alloy-animation`, `alloy-constraint`, `alloy-examples`, `alloy-markless`, `alloy-opengl`, `alloy-opengl-fond`, `alloy-opengl-msdf`, `alloy-opengl-png`, `alloy-simple`, `alloy-simple-presentations`, `alloy-windowing`
+
 ---
 
 
@@ -37,6 +43,10 @@
 **Best For:** GUI applications, file choosers, desktop apps.
 
 **Note:** Repository moved from GitHub to Codeberg in August 2025.
+
+**ocicl recipes:** [file-select](https://github.com/ocicl/file-select/blob/master/README.org)
+
+**ocicl registry names:** `file-select`
 
 ---
 
@@ -58,6 +68,10 @@
 
 **Note:** CLIM-based GUI may need styling improvements (author's admission).
 
+**ocicl recipes:** [filter-maker](https://github.com/ocicl/filter-maker/blob/master/README.org)
+
+**ocicl registry names:** `filter-maker`
+
 ---
 
 
@@ -77,6 +91,10 @@
 
 **Note:** Includes customizable treeview with icons and grid options.
 
+**ocicl recipes:** [clim-widgets](https://github.com/ocicl/clim-widgets/blob/master/README.org)
+
+**ocicl registry names:** `clim-widgets`
+
 ---
 
 
@@ -95,6 +113,10 @@
 - **Multiple Lisps**: Works on SBCL, CCL, ECL, ACL, LispWorks
 
 **Best For:** Game development, interactive applications requiring lightweight GUI with Allegro graphics.
+
+**ocicl recipes:** [cl-liballegro-nuklear](https://github.com/ocicl/cl-liballegro-nuklear/blob/master/README.org)
+
+**ocicl registry names:** `cl-liballegro-nuklear`
 
 ---
 
@@ -116,6 +138,10 @@
 
 **Note:** Linux/SBCL only (IOlib limitation). Requires XULRunner. Similar to Phobos framework.
 
+**ocicl recipes:** [cl-xul](https://github.com/ocicl/cl-xul/blob/master/README.org)
+
+**ocicl registry names:** `cl-xul`
+
 ---
 
 
@@ -135,6 +161,8 @@
 
 **Note:** MIT license. Version 3.5.9. Requires WebKit2GTK+ and GTK.
 
+**ocicl recipes:** [cl-webkit](https://github.com/ocicl/cl-webkit/blob/master/README.org)
+
+**ocicl registry names:** `cl-webkit2`
+
 ---
-
-

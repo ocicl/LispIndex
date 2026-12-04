@@ -1,6 +1,6 @@
 # Time: Core
 
-5 libraries
+7 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** Standard choice for date/time in CL. See also local-time-duration.
 
+**ocicl recipes:** [local-time](https://github.com/ocicl/local-time/blob/main/README.org)
+
+**ocicl registry names:** `local-time`
+
 ---
 
 
@@ -42,6 +46,10 @@
 
 **Note:** Lighter alternative to local-time for basic use cases.
 
+**ocicl recipes:** [simple-date-time](https://github.com/ocicl/simple-date-time/blob/master/README.org)
+
+**ocicl registry names:** `simple-date-time`
+
 ---
 
 
@@ -61,6 +69,10 @@
 
 **Note:** Alternative to local-time with simpler interface.
 
+**ocicl recipes:** [ArriVAL](https://github.com/ocicl/ArriVAL/blob/master/README.org)
+
+**ocicl registry names:** `arrival`
+
 ---
 
 
@@ -79,6 +91,10 @@
 **Best For:** Benchmarking, profiling, precise timing, performance measurement.
 
 **Note:** MIT License. Provides microsecond/nanosecond precision where available.
+
+**ocicl recipes:** [cl-trivial-clock](https://github.com/ocicl/cl-trivial-clock/blob/master/README.org)
+
+**ocicl registry names:** `trivial-clock`
 
 ---
 
@@ -100,6 +116,38 @@
 
 **Best For:** Performance benchmarking, profiling, real-time applications, or any project requiring precise time measurements beyond what GET-INTERNAL-REAL-TIME provides.
 
+**ocicl recipes:** [precise-time](https://github.com/ocicl/precise-time/blob/master/README.org)
+
+**ocicl registry names:** `precise-time`
+
 ---
 
 
+## quux-time
+
+**System Name:** `quux-time`
+
+**Purpose:** Common Lisp time and date utilities.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/qitab/quux-time)
+
+**ocicl recipes:** [quux-time](https://github.com/ocicl/quux-time/blob/master/README.org)
+
+**ocicl registry names:** `quux-time`
+
+---
+
+
+## stopclock
+
+**System Name:** `stopclock`
+
+**Purpose:** Stopclock is a library for measuring time using (stop)clocks.
+
+**Upstream:** [Project source](https://github.com/Gleefre/stopclock/archive/refs/tags/v1.0.2.tar.gz)
+
+**ocicl recipes:** [stopclock](https://github.com/ocicl/stopclock/blob/master/README.org)
+
+**ocicl registry names:** `stopclock`
+
+---

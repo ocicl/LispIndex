@@ -22,6 +22,8 @@
 
 **Note:** BSD 3-clause license. By Robert Smith. Elegant solution for collecting data without polluting function signatures.
 
+**ocicl recipes:** [dynamic-collect](https://github.com/ocicl/dynamic-collect/blob/master/README.org)
+
+**ocicl registry names:** `dynamic-collect`
+
 ---
-
-

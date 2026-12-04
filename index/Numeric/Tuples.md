@@ -22,6 +22,8 @@
 
 **Note:** Macro-based tuple type generation. Creates optimized struct and function suites.
 
+**ocicl recipes:** [cl-tuples](https://github.com/ocicl/cl-tuples/blob/master/README.org)
+
+**ocicl registry names:** `cl-tuples`
+
 ---
-
-

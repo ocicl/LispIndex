@@ -18,6 +18,8 @@
 
 **Best For:** Running Arc code or learning Arc while staying in the Common Lisp ecosystem.
 
+**ocicl recipes:** [arc-compat](https://github.com/ocicl/arc-compat/blob/master/README.org)
+
+**ocicl registry names:** `arc-compat`
+
 ---
-
-

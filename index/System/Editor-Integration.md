@@ -1,6 +1,6 @@
 # System: Editor-Integration
 
-1 libraries
+2 libraries
 
 ---
 
@@ -22,6 +22,23 @@
 
 **Note:** MIT License. Requires libuv.
 
+**ocicl recipes:** [cl-neovim](https://github.com/ocicl/cl-neovim/blob/master/README.org)
+
+**ocicl registry names:** `cl-neovim`
+
 ---
 
 
+## trivial-ed-functions
+
+**System Name:** `trivial-ed-functions`
+
+**Purpose:** A compatibility layer for ed hook extensions of various Common Lisp implementations.
+
+**Upstream:** [Project source](https://github.com/yitzchak/trivial-ed-functions)
+
+**ocicl recipes:** [trivial-ed-functions](https://github.com/ocicl/trivial-ed-functions/blob/master/README.org)
+
+**ocicl registry names:** `trivial-ed-functions`
+
+---

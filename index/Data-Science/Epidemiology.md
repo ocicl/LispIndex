@@ -19,6 +19,8 @@
 
 **Note:** BSD 2-Clause license. Version 0.3.0. By Marin Atanasov Nikolov. Includes sample database.
 
+**ocicl recipes:** [cl-covid19](https://github.com/ocicl/cl-covid19/blob/master/README.org)
+
+**ocicl registry names:** `cl-covid19`
+
 ---
-
-

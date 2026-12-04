@@ -20,6 +20,8 @@
 
 **Best For:** Arduino/AVR firmware testing, embedded systems TDD, hardware-in-the-loop simulation alternatives.
 
+**ocicl recipes:** [gooptest](https://github.com/ocicl/gooptest/blob/master/README.org)
+
+**ocicl registry names:** `gooptest`
+
 ---
-
-

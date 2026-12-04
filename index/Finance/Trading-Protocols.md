@@ -19,6 +19,8 @@
 
 **Note:** Apache 2.0 License by Sandipan Razzaque.
 
+**ocicl recipes:** [cl-fix](https://github.com/ocicl/cl-fix/blob/master/README.org)
+
+**ocicl registry names:** `cl-fix`
+
 ---
-
-

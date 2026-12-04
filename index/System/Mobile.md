@@ -21,6 +21,8 @@
 
 **Note:** BSD-style License. Requires SL4A server running on Android device.
 
+**ocicl recipes:** [cl-sl4a](https://github.com/ocicl/cl-sl4a/blob/master/README.org)
+
+**ocicl registry names:** `cl-android`
+
 ---
-
-

@@ -21,6 +21,10 @@
 
 **Note:** Includes both serial (fft) and parallel (pfft) implementations.
 
+**ocicl recipes:** [FFT](https://github.com/ocicl/FFT/blob/master/README.org)
+
+**ocicl registry names:** `fft`
+
 ---
 
 
@@ -41,6 +45,8 @@
 
 **Note:** Licensed under 3-clause BSD. Author: Paul Khuong.
 
+**ocicl recipes:** [Napa-FFT3](https://github.com/ocicl/Napa-FFT3/blob/master/README.org)
+
+**ocicl registry names:** `napa-fft3`
+
 ---
-
-

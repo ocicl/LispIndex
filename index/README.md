@@ -6,7 +6,7 @@ This catalog is organized into 46 categories with focused subcategories.
 
 Browse by category, then drill down to specific subcategories:
 
-### [AI](AI/README.md) (31 libraries)
+### [AI](AI/README.md) (39 libraries)
 
 - [Bayesian-Networks](AI/Bayesian-Networks.md) - 1 library
 - [Cellular-Automata](AI/Cellular-Automata.md) - 1 library
@@ -16,369 +16,373 @@ Browse by category, then drill down to specific subcategories:
 - [Expert-Systems](AI/Expert-Systems.md) - 3 libraries
 - [Genetic-Algorithms](AI/Genetic-Algorithms.md) - 1 library
 - [Genetic-Programming](AI/Genetic-Programming.md) - 1 library
-- [Integration](AI/Integration.md) - 1 library
-- [Knowledge-Representation](AI/Knowledge-Representation.md) - 1 library
-- [LLM](AI/LLM.md) - 4 libraries
+- [Integration](AI/Integration.md) - 2 libraries
+- [Knowledge-Representation](AI/Knowledge-Representation.md) - 4 libraries
+- [LLM](AI/LLM.md) - 5 libraries
 - [Machine-Learning](AI/Machine-Learning.md) - 10 libraries
-- [Neural-Networks](AI/Neural-Networks.md) - 2 libraries
-- [Planning](AI/Planning.md) - 1 library
+- [Neural-Networks](AI/Neural-Networks.md) - 4 libraries
+- [Planning](AI/Planning.md) - 2 libraries
 - [Search](AI/Search.md) - 1 library
 - [Vector-Databases](AI/Vector-Databases.md) - 1 library
 
-### [Algorithms](Algorithms/README.md) (34 libraries)
+### [Algorithms](Algorithms/README.md) (44 libraries)
 
-- [Automata](Algorithms/Automata.md) - 2 libraries
+- [Automata](Algorithms/Automata.md) - 3 libraries
 - [Backoff](Algorithms/Backoff.md) - 2 libraries
 - [Boolean-Algebra](Algorithms/Boolean-Algebra.md) - 1 library
 - [Constraint-Satisfaction](Algorithms/Constraint-Satisfaction.md) - 1 library
-- [Constraint-Solving](Algorithms/Constraint-Solving.md) - 1 library
+- [Constraint-Solving](Algorithms/Constraint-Solving.md) - 3 libraries
 - [Convolution](Algorithms/Convolution.md) - 1 library
 - [Fuzzy-Matching](Algorithms/Fuzzy-Matching.md) - 1 library
 - [Game-Logic](Algorithms/Game-Logic.md) - 1 library
-- [Geometry](Algorithms/Geometry.md) - 1 library
+- [Geometry](Algorithms/Geometry.md) - 2 libraries
 - [Iterative](Algorithms/Iterative.md) - 1 library
 - [Optimization](Algorithms/Optimization.md) - 1 library
 - [Pathfinding](Algorithms/Pathfinding.md) - 2 libraries
 - [Procedural-Generation](Algorithms/Procedural-Generation.md) - 1 library
-- [Random-Number-Generation](Algorithms/Random-Number-Generation.md) - 5 libraries
+- [Random-Number-Generation](Algorithms/Random-Number-Generation.md) - 9 libraries
 - [SAT-Solvers](Algorithms/SAT-Solvers.md) - 4 libraries
-- [Sorting](Algorithms/Sorting.md) - 2 libraries
+- [Sorting](Algorithms/Sorting.md) - 3 libraries
 - [State-Machines](Algorithms/State-Machines.md) - 1 library
 - [String-Matching](Algorithms/String-Matching.md) - 2 libraries
-- [String-Similarity](Algorithms/String-Similarity.md) - 3 libraries
+- [String-Similarity](Algorithms/String-Similarity.md) - 4 libraries
 - [Unification](Algorithms/Unification.md) - 1 library
 
-### [Audio](Audio/README.md) (37 libraries)
+### [Audio](Audio/README.md) (63 libraries)
 
-- [Applications](Audio/Applications.md) - 2 libraries
-- [Bindings](Audio/Bindings.md) - 3 libraries
+- [Applications](Audio/Applications.md) - 9 libraries
+- [Bindings](Audio/Bindings.md) - 8 libraries
 - [Buffers](Audio/Buffers.md) - 1 library
-- [Codecs](Audio/Codecs.md) - 2 libraries
-- [Composition](Audio/Composition.md) - 1 library
+- [Codecs](Audio/Codecs.md) - 3 libraries
+- [Composition](Audio/Composition.md) - 5 libraries
 - [Decoders](Audio/Decoders.md) - 2 libraries
 - [Formats](Audio/Formats.md) - 3 libraries
 - [MIDI](Audio/MIDI.md) - 1 library
-- [Metadata](Audio/Metadata.md) - 6 libraries
-- [Notation](Audio/Notation.md) - 3 libraries
+- [Metadata](Audio/Metadata.md) - 8 libraries
+- [Notation](Audio/Notation.md) - 4 libraries
 - [Output](Audio/Output.md) - 1 library
-- [Playback](Audio/Playback.md) - 2 libraries
-- [Processing](Audio/Processing.md) - 1 library
+- [Playback](Audio/Playback.md) - 4 libraries
+- [Processing](Audio/Processing.md) - 2 libraries
 - [Protocols](Audio/Protocols.md) - 3 libraries
-- [Synthesis](Audio/Synthesis.md) - 4 libraries
-- [Video-Decoding](Audio/Video-Decoding.md) - 2 libraries
+- [Synthesis](Audio/Synthesis.md) - 6 libraries
+- [Video-Decoding](Audio/Video-Decoding.md) - 3 libraries
 
-### [Bioinformatics](Bioinformatics/README.md) (1 libraries)
+### [Bioinformatics](Bioinformatics/README.md) (2 libraries)
 
-- [Data-Formats](Bioinformatics/Data-Formats.md) - 1 library
+- [Data-Formats](Bioinformatics/Data-Formats.md) - 2 libraries
 
-### [Blockchain](Blockchain/README.md) (1 libraries)
+### [Blockchain](Blockchain/README.md) (2 libraries)
 
-- [Bitcoin](Blockchain/Bitcoin.md) - 1 library
+- [Bitcoin](Blockchain/Bitcoin.md) - 2 libraries
 
-### [Cloud](Cloud/README.md) (8 libraries)
+### [Cloud](Cloud/README.md) (12 libraries)
 
-- [AWS](Cloud/AWS.md) - 6 libraries
+- [AWS](Cloud/AWS.md) - 8 libraries
 - [Azure](Cloud/Azure.md) - 1 library
-- [Storage](Cloud/Storage.md) - 1 library
+- [Storage](Cloud/Storage.md) - 3 libraries
 
-### [Compression](Compression/README.md) (18 libraries)
+### [Compression](Compression/README.md) (27 libraries)
 
-- [Archives](Compression/Archives.md) - 6 libraries
-- [Compression](Compression/Compression.md) - 6 libraries
-- [Decompression](Compression/Decompression.md) - 6 libraries
+- [Archives](Compression/Archives.md) - 7 libraries
+- [Compression](Compression/Compression.md) - 13 libraries
+- [Decompression](Compression/Decompression.md) - 7 libraries
 
-### [Concurrency](Concurrency/README.md) (43 libraries)
+### [Concurrency](Concurrency/README.md) (73 libraries)
 
-- [Actors](Concurrency/Actors.md) - 5 libraries
+- [Actors](Concurrency/Actors.md) - 6 libraries
 - [CSP](Concurrency/CSP.md) - 1 library
+- [Cancellation](Concurrency/Cancellation.md) - 2 libraries
 - [Channels](Concurrency/Channels.md) - 2 libraries
 - [Coroutines](Concurrency/Coroutines.md) - 1 library
-- [Distributed-Computing](Concurrency/Distributed-Computing.md) - 4 libraries
+- [Distributed-Computing](Concurrency/Distributed-Computing.md) - 7 libraries
 - [Event-Loop](Concurrency/Event-Loop.md) - 4 libraries
-- [Events](Concurrency/Events.md) - 4 libraries
-- [Futures](Concurrency/Futures.md) - 2 libraries
+- [Events](Concurrency/Events.md) - 7 libraries
+- [Futures](Concurrency/Futures.md) - 3 libraries
 - [Green-Threads](Concurrency/Green-Threads.md) - 1 library
-- [Job-Queue](Concurrency/Job-Queue.md) - 2 libraries
-- [Lock-Free](Concurrency/Lock-Free.md) - 1 library
+- [Job-Queue](Concurrency/Job-Queue.md) - 5 libraries
+- [Lock-Free](Concurrency/Lock-Free.md) - 3 libraries
 - [Message-Passing](Concurrency/Message-Passing.md) - 2 libraries
 - [Monitoring](Concurrency/Monitoring.md) - 1 library
-- [Parallelism](Concurrency/Parallelism.md) - 3 libraries
-- [Primitives](Concurrency/Primitives.md) - 2 libraries
-- [Promises](Concurrency/Promises.md) - 2 libraries
-- [Synchronization](Concurrency/Synchronization.md) - 2 libraries
+- [Parallelism](Concurrency/Parallelism.md) - 7 libraries
+- [Primitives](Concurrency/Primitives.md) - 4 libraries
+- [Promises](Concurrency/Promises.md) - 3 libraries
+- [Synchronization](Concurrency/Synchronization.md) - 5 libraries
 - [Syntax](Concurrency/Syntax.md) - 1 library
-- [Threading](Concurrency/Threading.md) - 3 libraries
+- [Threading](Concurrency/Threading.md) - 8 libraries
 
-### [Cryptography](Cryptography/README.md) (25 libraries)
+### [Cryptography](Cryptography/README.md) (32 libraries)
 
-- [Authentication](Cryptography/Authentication.md) - 4 libraries
+- [Authentication](Cryptography/Authentication.md) - 6 libraries
 - [Blockchain](Cryptography/Blockchain.md) - 1 library
-- [E2E-Encryption](Cryptography/E2E-Encryption.md) - 1 library
+- [E2E-Encryption](Cryptography/E2E-Encryption.md) - 2 libraries
 - [Encoding](Cryptography/Encoding.md) - 1 library
 - [Encryption](Cryptography/Encryption.md) - 1 library
-- [Hashing](Cryptography/Hashing.md) - 5 libraries
-- [Keys](Cryptography/Keys.md) - 3 libraries
+- [Hashing](Cryptography/Hashing.md) - 6 libraries
+- [Keys](Cryptography/Keys.md) - 4 libraries
 - [Library-Bindings](Cryptography/Library-Bindings.md) - 1 library
 - [OTP](Cryptography/OTP.md) - 1 library
-- [Password-Generation](Cryptography/Password-Generation.md) - 2 libraries
+- [Password-Generation](Cryptography/Password-Generation.md) - 3 libraries
 - [Password-Hashing](Cryptography/Password-Hashing.md) - 1 library
-- [Primitives](Cryptography/Primitives.md) - 1 library
+- [Primitives](Cryptography/Primitives.md) - 2 libraries
 - [RNG](Cryptography/RNG.md) - 1 library
 - [Utilities](Cryptography/Utilities.md) - 2 libraries
 
-### [Data-Formats](Data-Formats/README.md) (52 libraries)
+### [Data-Formats](Data-Formats/README.md) (88 libraries)
 
 - [BSON](Data-Formats/BSON.md) - 1 library
 - [Bencode](Data-Formats/Bencode.md) - 1 library
-- [Binary](Data-Formats/Binary.md) - 12 libraries
-- [CSV](Data-Formats/CSV.md) - 7 libraries
+- [Binary](Data-Formats/Binary.md) - 25 libraries
+- [CSV](Data-Formats/CSV.md) - 10 libraries
 - [EPUB](Data-Formats/EPUB.md) - 1 library
-- [JSON](Data-Formats/JSON.md) - 19 libraries
+- [JSON](Data-Formats/JSON.md) - 27 libraries
 - [KDL](Data-Formats/KDL.md) - 1 library
 - [Loaders](Data-Formats/Loaders.md) - 1 library
 - [MessagePack](Data-Formats/MessagePack.md) - 2 libraries
-- [Serialization](Data-Formats/Serialization.md) - 4 libraries
-- [Spreadsheets](Data-Formats/Spreadsheets.md) - 1 library
+- [Serialization](Data-Formats/Serialization.md) - 12 libraries
+- [Spreadsheets](Data-Formats/Spreadsheets.md) - 3 libraries
 - [Validation](Data-Formats/Validation.md) - 1 library
-- [XML](Data-Formats/XML.md) - 1 library
+- [XML](Data-Formats/XML.md) - 3 libraries
 
 ### [Data-Science](Data-Science/README.md) (1 libraries)
 
 - [Epidemiology](Data-Science/Epidemiology.md) - 1 library
 
-### [Data-Structures](Data-Structures/README.md) (93 libraries)
+### [Data-Structures](Data-Structures/README.md) (127 libraries)
 
-- [Arrays](Data-Structures/Arrays.md) - 9 libraries
-- [Binary-Decision-Diagrams](Data-Structures/Binary-Decision-Diagrams.md) - 1 library
+- [Arrays](Data-Structures/Arrays.md) - 13 libraries
+- [Binary-Decision-Diagrams](Data-Structures/Binary-Decision-Diagrams.md) - 2 libraries
 - [Buffers](Data-Structures/Buffers.md) - 1 library
-- [Data-Frames](Data-Structures/Data-Frames.md) - 3 libraries
-- [Functional](Data-Structures/Functional.md) - 12 libraries
-- [General](Data-Structures/General.md) - 5 libraries
+- [Data-Frames](Data-Structures/Data-Frames.md) - 7 libraries
+- [Functional](Data-Structures/Functional.md) - 15 libraries
+- [General](Data-Structures/General.md) - 6 libraries
 - [Graphs](Data-Structures/Graphs.md) - 8 libraries
 - [Grids](Data-Structures/Grids.md) - 1 library
-- [Hash-Tables](Data-Structures/Hash-Tables.md) - 5 libraries
-- [Heaps](Data-Structures/Heaps.md) - 3 libraries
+- [Hash-Tables](Data-Structures/Hash-Tables.md) - 7 libraries
+- [Heaps](Data-Structures/Heaps.md) - 5 libraries
 - [Lattices](Data-Structures/Lattices.md) - 1 library
-- [Lists](Data-Structures/Lists.md) - 5 libraries
+- [Lists](Data-Structures/Lists.md) - 7 libraries
 - [Persistent](Data-Structures/Persistent.md) - 1 library
 - [Probabilistic](Data-Structures/Probabilistic.md) - 2 libraries
-- [Queues](Data-Structures/Queues.md) - 6 libraries
-- [Sequences](Data-Structures/Sequences.md) - 5 libraries
-- [Sets](Data-Structures/Sets.md) - 4 libraries
-- [Spatial-Indexing](Data-Structures/Spatial-Indexing.md) - 1 library
-- [Tables](Data-Structures/Tables.md) - 2 libraries
+- [Queues](Data-Structures/Queues.md) - 11 libraries
+- [Sequences](Data-Structures/Sequences.md) - 9 libraries
+- [Sets](Data-Structures/Sets.md) - 5 libraries
+- [Spatial-Indexing](Data-Structures/Spatial-Indexing.md) - 3 libraries
+- [Tables](Data-Structures/Tables.md) - 3 libraries
 - [Text-Buffers](Data-Structures/Text-Buffers.md) - 1 library
-- [Trees](Data-Structures/Trees.md) - 17 libraries
+- [Trees](Data-Structures/Trees.md) - 19 libraries
 
-### [Database](Database/README.md) (61 libraries)
+### [Database](Database/README.md) (87 libraries)
 
 - [Abstractions](Database/Abstractions.md) - 1 library
 - [Analytics](Database/Analytics.md) - 1 library
 - [Caching](Database/Caching.md) - 1 library
-- [Cloud](Database/Cloud.md) - 1 library
-- [Connection-Pooling](Database/Connection-Pooling.md) - 2 libraries
+- [Cloud](Database/Cloud.md) - 2 libraries
+- [Connection-Pooling](Database/Connection-Pooling.md) - 3 libraries
 - [DBI](Database/DBI.md) - 1 library
 - [Document-Store](Database/Document-Store.md) - 1 library
-- [Drivers](Database/Drivers.md) - 4 libraries
+- [Drivers](Database/Drivers.md) - 8 libraries
 - [Embedded](Database/Embedded.md) - 1 library
-- [Graph](Database/Graph.md) - 1 library
-- [Key-Value](Database/Key-Value.md) - 5 libraries
+- [Graph](Database/Graph.md) - 3 libraries
+- [Key-Value](Database/Key-Value.md) - 11 libraries
 - [Legacy-Formats](Database/Legacy-Formats.md) - 1 library
 - [Migrations](Database/Migrations.md) - 3 libraries
-- [NoSQL-Client](Database/NoSQL-Client.md) - 10 libraries
+- [NoSQL-Client](Database/NoSQL-Client.md) - 11 libraries
 - [ORM](Database/ORM.md) - 11 libraries
 - [Object-Store](Database/Object-Store.md) - 4 libraries
-- [PostgreSQL](Database/PostgreSQL.md) - 1 library
-- [Query-Builder](Database/Query-Builder.md) - 6 libraries
+- [PostgreSQL](Database/PostgreSQL.md) - 9 libraries
+- [Query-Builder](Database/Query-Builder.md) - 7 libraries
 - [RDF](Database/RDF.md) - 1 library
 - [SQL-Mapping](Database/SQL-Mapping.md) - 1 library
 - [SQLite](Database/SQLite.md) - 1 library
-- [Search](Database/Search.md) - 2 libraries
-- [Time-Series](Database/Time-Series.md) - 1 library
+- [Search](Database/Search.md) - 3 libraries
+- [Time-Series](Database/Time-Series.md) - 2 libraries
 
-### [Development](Development/README.md) (41 libraries)
+### [Development](Development/README.md) (71 libraries)
 
-- [Benchmarking](Development/Benchmarking.md) - 1 library
+- [Benchmarking](Development/Benchmarking.md) - 4 libraries
 - [Build-Automation](Development/Build-Automation.md) - 2 libraries
 - [CI-CD](Development/CI-CD.md) - 3 libraries
-- [Code-Analysis](Development/Code-Analysis.md) - 2 libraries
-- [Debugging](Development/Debugging.md) - 8 libraries
-- [Editors](Development/Editors.md) - 2 libraries
+- [Code-Analysis](Development/Code-Analysis.md) - 8 libraries
+- [Debugging](Development/Debugging.md) - 11 libraries
+- [Editors](Development/Editors.md) - 6 libraries
 - [Interactive](Development/Interactive.md) - 3 libraries
-- [Live-Coding](Development/Live-Coding.md) - 1 library
+- [Live-Coding](Development/Live-Coding.md) - 2 libraries
 - [Macros](Development/Macros.md) - 1 library
 - [Observability](Development/Observability.md) - 1 library
-- [Profiling](Development/Profiling.md) - 3 libraries
-- [Project-Scaffolding](Development/Project-Scaffolding.md) - 1 library
-- [REPL](Development/REPL.md) - 10 libraries
-- [Tools](Development/Tools.md) - 2 libraries
-- [Version-Control](Development/Version-Control.md) - 1 library
+- [Profiling](Development/Profiling.md) - 4 libraries
+- [Project-Scaffolding](Development/Project-Scaffolding.md) - 4 libraries
+- [REPL](Development/REPL.md) - 17 libraries
+- [Tools](Development/Tools.md) - 3 libraries
+- [Version-Control](Development/Version-Control.md) - 2 libraries
 
-### [Distributed-Systems](Distributed-Systems/README.md) (3 libraries)
+### [Distributed-Systems](Distributed-Systems/README.md) (5 libraries)
 
-- [Consensus](Distributed-Systems/Consensus.md) - 1 library
-- [IPFS](Distributed-Systems/IPFS.md) - 1 library
+- [Consensus](Distributed-Systems/Consensus.md) - 2 libraries
+- [IPFS](Distributed-Systems/IPFS.md) - 2 libraries
 - [Replication](Distributed-Systems/Replication.md) - 1 library
 
-### [Documentation](Documentation/README.md) (44 libraries)
+### [Documentation](Documentation/README.md) (61 libraries)
 
 - [Bibliography](Documentation/Bibliography.md) - 1 library
 - [Browser](Documentation/Browser.md) - 2 libraries
-- [Conversion](Documentation/Conversion.md) - 2 libraries
+- [Conversion](Documentation/Conversion.md) - 4 libraries
 - [Exporters](Documentation/Exporters.md) - 2 libraries
 - [Extraction](Documentation/Extraction.md) - 2 libraries
 - [Frameworks](Documentation/Frameworks.md) - 1 library
-- [Generation](Documentation/Generation.md) - 23 libraries
+- [Generation](Documentation/Generation.md) - 34 libraries
 - [I18N](Documentation/I18N.md) - 1 library
-- [LaTeX](Documentation/LaTeX.md) - 1 library
+- [LaTeX](Documentation/LaTeX.md) - 2 libraries
 - [Literate](Documentation/Literate.md) - 1 library
 - [Literate-Programming](Documentation/Literate-Programming.md) - 5 libraries
 - [ReStructuredText](Documentation/ReStructuredText.md) - 1 library
-- [Utilities](Documentation/Utilities.md) - 2 libraries
+- [Utilities](Documentation/Utilities.md) - 5 libraries
 
 ### [Emulation](Emulation/README.md) (1 libraries)
 
 - [CPU](Emulation/CPU.md) - 1 library
 
-### [Encoding](Encoding/README.md) (3 libraries)
+### [Encoding](Encoding/README.md) (4 libraries)
 
 - [Base32](Encoding/Base32.md) - 1 library
 - [Base58](Encoding/Base58.md) - 1 library
 - [Base64](Encoding/Base64.md) - 1 library
+- [Morse](Encoding/Morse.md) - 1 library
 
-### [File-System](File-System/README.md) (26 libraries)
+### [File-System](File-System/README.md) (35 libraries)
 
 - [Abstraction](File-System/Abstraction.md) - 1 library
-- [FUSE](File-System/FUSE.md) - 1 library
-- [Locking](File-System/Locking.md) - 1 library
+- [FUSE](File-System/FUSE.md) - 3 libraries
+- [Locking](File-System/Locking.md) - 2 libraries
 - [Metadata](File-System/Metadata.md) - 2 libraries
 - [OLE](File-System/OLE.md) - 1 library
-- [Pathnames](File-System/Pathnames.md) - 6 libraries
+- [Pathnames](File-System/Pathnames.md) - 8 libraries
 - [Search](File-System/Search.md) - 2 libraries
-- [Streams](File-System/Streams.md) - 3 libraries
-- [Utilities](File-System/Utilities.md) - 5 libraries
-- [Watchers](File-System/Watchers.md) - 4 libraries
+- [Streams](File-System/Streams.md) - 4 libraries
+- [Utilities](File-System/Utilities.md) - 7 libraries
+- [Watchers](File-System/Watchers.md) - 5 libraries
 
-### [Finance](Finance/README.md) (5 libraries)
+### [Finance](Finance/README.md) (9 libraries)
 
-- [Accounting](Finance/Accounting.md) - 2 libraries
+- [Accounting](Finance/Accounting.md) - 4 libraries
 - [Cryptocurrency](Finance/Cryptocurrency.md) - 1 library
-- [Payments](Finance/Payments.md) - 1 library
+- [Derivatives](Finance/Derivatives.md) - 1 library
+- [Payments](Finance/Payments.md) - 2 libraries
 - [Trading-Protocols](Finance/Trading-Protocols.md) - 1 library
 
-### [Foreign-Interface](Foreign-Interface/README.md) (33 libraries)
+### [Foreign-Interface](Foreign-Interface/README.md) (51 libraries)
 
-- [Bindings](Foreign-Interface/Bindings.md) - 12 libraries
+- [Bindings](Foreign-Interface/Bindings.md) - 16 libraries
 - [C++](Foreign-Interface/C++.md) - 2 libraries
-- [CFFI](Foreign-Interface/CFFI.md) - 4 libraries
-- [Erlang](Foreign-Interface/Erlang.md) - 1 library
+- [CFFI](Foreign-Interface/CFFI.md) - 9 libraries
+- [Erlang](Foreign-Interface/Erlang.md) - 2 libraries
 - [GLib](Foreign-Interface/GLib.md) - 2 libraries
 - [GObject](Foreign-Interface/GObject.md) - 2 libraries
-- [Memory](Foreign-Interface/Memory.md) - 3 libraries
-- [Objective-C](Foreign-Interface/Objective-C.md) - 1 library
+- [Memory](Foreign-Interface/Memory.md) - 4 libraries
+- [Objective-C](Foreign-Interface/Objective-C.md) - 2 libraries
 - [Prolog](Foreign-Interface/Prolog.md) - 1 library
-- [Python](Foreign-Interface/Python.md) - 1 library
+- [Python](Foreign-Interface/Python.md) - 7 libraries
 - [SMT-Solvers](Foreign-Interface/SMT-Solvers.md) - 2 libraries
 - [Tcl-Tk](Foreign-Interface/Tcl-Tk.md) - 1 library
 - [Utilities](Foreign-Interface/Utilities.md) - 1 library
 
-### [GPU](GPU/README.md) (4 libraries)
+### [GPU](GPU/README.md) (7 libraries)
 
 - [CUDA](GPU/CUDA.md) - 1 library
-- [OpenCL](GPU/OpenCL.md) - 3 libraries
+- [OpenCL](GPU/OpenCL.md) - 6 libraries
 
-### [Game-Dev](Game-Dev/README.md) (23 libraries)
+### [Game-Dev](Game-Dev/README.md) (47 libraries)
 
 - [Allegro](Game-Dev/Allegro.md) - 1 library
 - [Audio](Game-Dev/Audio.md) - 1 library
 - [ECS](Game-Dev/ECS.md) - 3 libraries
-- [Engine-Utilities](Game-Dev/Engine-Utilities.md) - 1 library
-- [Examples](Game-Dev/Examples.md) - 3 libraries
+- [Engine-Utilities](Game-Dev/Engine-Utilities.md) - 3 libraries
+- [Examples](Game-Dev/Examples.md) - 9 libraries
 - [Fonts](Game-Dev/Fonts.md) - 1 library
-- [Frameworks](Game-Dev/Frameworks.md) - 5 libraries
+- [Frameworks](Game-Dev/Frameworks.md) - 14 libraries
 - [Grid-Systems](Game-Dev/Grid-Systems.md) - 1 library
 - [Images](Game-Dev/Images.md) - 1 library
 - [Maps](Game-Dev/Maps.md) - 1 library
-- [Physics](Game-Dev/Physics.md) - 1 library
+- [Physics](Game-Dev/Physics.md) - 7 libraries
 - [Platform-Integration](Game-Dev/Platform-Integration.md) - 3 libraries
-- [Procedural-Generation](Game-Dev/Procedural-Generation.md) - 1 library
+- [Procedural-Generation](Game-Dev/Procedural-Generation.md) - 2 libraries
 
-### [Geospatial](Geospatial/README.md) (7 libraries)
+### [Geospatial](Geospatial/README.md) (15 libraries)
 
-- [Coordinates](Geospatial/Coordinates.md) - 4 libraries
+- [Coordinates](Geospatial/Coordinates.md) - 12 libraries
 - [Distance](Geospatial/Distance.md) - 1 library
 - [LiDAR](Geospatial/LiDAR.md) - 1 library
 - [WKB](Geospatial/WKB.md) - 1 library
 
-### [Graphics](Graphics/README.md) (145 libraries)
+### [Graphics](Graphics/README.md) (232 libraries)
 
-- [2D-Graphics](Graphics/2D-Graphics.md) - 4 libraries
+- [2D-Graphics](Graphics/2D-Graphics.md) - 8 libraries
 - [3D](Graphics/3D.md) - 5 libraries
-- [3D-Math](Graphics/3D-Math.md) - 9 libraries
-- [3D-Models](Graphics/3D-Models.md) - 4 libraries
+- [3D-Math](Graphics/3D-Math.md) - 13 libraries
+- [3D-Models](Graphics/3D-Models.md) - 6 libraries
 - [Abstraction](Graphics/Abstraction.md) - 1 library
-- [Animation](Graphics/Animation.md) - 1 library
+- [Animation](Graphics/Animation.md) - 2 libraries
 - [Chemistry](Graphics/Chemistry.md) - 1 library
-- [Color](Graphics/Color.md) - 6 libraries
+- [Color](Graphics/Color.md) - 8 libraries
 - [Computational-Geometry](Graphics/Computational-Geometry.md) - 1 library
 - [Curves](Graphics/Curves.md) - 3 libraries
-- [Desktop-Apps](Graphics/Desktop-Apps.md) - 1 library
-- [Diagrams](Graphics/Diagrams.md) - 2 libraries
-- [Dialogs](Graphics/Dialogs.md) - 1 library
-- [Fonts](Graphics/Fonts.md) - 10 libraries
-- [GUI](Graphics/GUI.md) - 19 libraries
-- [Generation](Graphics/Generation.md) - 2 libraries
-- [Generative-Art](Graphics/Generative-Art.md) - 2 libraries
+- [Desktop-Apps](Graphics/Desktop-Apps.md) - 2 libraries
+- [Diagrams](Graphics/Diagrams.md) - 3 libraries
+- [Dialogs](Graphics/Dialogs.md) - 2 libraries
+- [Fonts](Graphics/Fonts.md) - 13 libraries
+- [GUI](Graphics/GUI.md) - 33 libraries
+- [Generation](Graphics/Generation.md) - 5 libraries
+- [Generative-Art](Graphics/Generative-Art.md) - 4 libraries
 - [Geometry](Graphics/Geometry.md) - 3 libraries
-- [Graphviz](Graphics/Graphviz.md) - 1 library
-- [Images](Graphics/Images.md) - 21 libraries
+- [Graphviz](Graphics/Graphviz.md) - 2 libraries
+- [Images](Graphics/Images.md) - 37 libraries
 - [Low-Level](Graphics/Low-Level.md) - 2 libraries
 - [Noise](Graphics/Noise.md) - 1 library
-- [OpenGL](Graphics/OpenGL.md) - 4 libraries
-- [Plotting](Graphics/Plotting.md) - 6 libraries
+- [OpenGL](Graphics/OpenGL.md) - 12 libraries
+- [Plotting](Graphics/Plotting.md) - 10 libraries
 - [Procedural-Generation](Graphics/Procedural-Generation.md) - 1 library
-- [Shaders](Graphics/Shaders.md) - 6 libraries
+- [Shaders](Graphics/Shaders.md) - 9 libraries
 - [Sprites](Graphics/Sprites.md) - 1 library
 - [Text-Rendering](Graphics/Text-Rendering.md) - 4 libraries
-- [Texture-Atlases](Graphics/Texture-Atlases.md) - 1 library
+- [Texture-Atlases](Graphics/Texture-Atlases.md) - 2 libraries
 - [Themes](Graphics/Themes.md) - 1 library
 - [UI](Graphics/UI.md) - 7 libraries
-- [Vector](Graphics/Vector.md) - 6 libraries
-- [Visualization](Graphics/Visualization.md) - 2 libraries
-- [Windowing](Graphics/Windowing.md) - 5 libraries
-- [X11](Graphics/X11.md) - 1 library
+- [Vector](Graphics/Vector.md) - 12 libraries
+- [Visualization](Graphics/Visualization.md) - 3 libraries
+- [Windowing](Graphics/Windowing.md) - 12 libraries
+- [X11](Graphics/X11.md) - 3 libraries
 
 ### [Healthcare](Healthcare/README.md) (2 libraries)
 
 - [HL7](Healthcare/HL7.md) - 2 libraries
 
-### [Input](Input/README.md) (1 libraries)
+### [Input](Input/README.md) (2 libraries)
 
-- [Gamepads](Input/Gamepads.md) - 1 library
+- [Gamepads](Input/Gamepads.md) - 2 libraries
 
-### [IoT](IoT/README.md) (3 libraries)
+### [IoT](IoT/README.md) (4 libraries)
 
-- [Building-Automation](IoT/Building-Automation.md) - 1 library
+- [Building-Automation](IoT/Building-Automation.md) - 2 libraries
 - [Home-Automation](IoT/Home-Automation.md) - 1 library
 - [Messaging](IoT/Messaging.md) - 1 library
 
-### [Languages](Languages/README.md) (20 libraries)
+### [Languages](Languages/README.md) (31 libraries)
 
 - [APL](Languages/APL.md) - 1 library
 - [Arc](Languages/Arc.md) - 1 library
 - [Esoteric](Languages/Esoteric.md) - 1 library
-- [Experimental](Languages/Experimental.md) - 2 libraries
+- [Experimental](Languages/Experimental.md) - 5 libraries
 - [Forth](Languages/Forth.md) - 1 library
 - [Fortran](Languages/Fortran.md) - 2 libraries
-- [Hardware-Description](Languages/Hardware-Description.md) - 1 library
-- [JavaScript](Languages/JavaScript.md) - 2 libraries
+- [Hardware-Description](Languages/Hardware-Description.md) - 2 libraries
+- [JavaScript](Languages/JavaScript.md) - 3 libraries
 - [Lambda-Calculus](Languages/Lambda-Calculus.md) - 1 library
-- [Logic-Programming](Languages/Logic-Programming.md) - 2 libraries
+- [Logic-Programming](Languages/Logic-Programming.md) - 6 libraries
 - [Objective-C](Languages/Objective-C.md) - 1 library
 - [Perl6](Languages/Perl6.md) - 1 library
 - [Python](Languages/Python.md) - 1 library
-- [Transpilers](Languages/Transpilers.md) - 2 libraries
+- [Transpilers](Languages/Transpilers.md) - 3 libraries
 - [Typed-Lisp](Languages/Typed-Lisp.md) - 1 library
+- [eBPF](Languages/eBPF.md) - 1 library
 
 ### [Logging](Logging/README.md) (3 libraries)
 
@@ -390,224 +394,225 @@ Browse by category, then drill down to specific subcategories:
 - [General](Math/General.md) - 1 library
 - [Linear-Algebra](Math/Linear-Algebra.md) - 1 library
 
-### [Meta-Programming](Meta-Programming/README.md) (190 libraries)
+### [Meta-Programming](Meta-Programming/README.md) (258 libraries)
 
 - [AOP](Meta-Programming/AOP.md) - 1 library
 - [Annotations](Meta-Programming/Annotations.md) - 2 libraries
-- [CLOS](Meta-Programming/CLOS.md) - 31 libraries
-- [Code-Analysis](Meta-Programming/Code-Analysis.md) - 10 libraries
+- [CLOS](Meta-Programming/CLOS.md) - 35 libraries
+- [Code-Analysis](Meta-Programming/Code-Analysis.md) - 12 libraries
 - [Code-Walking](Meta-Programming/Code-Walking.md) - 1 library
-- [Continuations](Meta-Programming/Continuations.md) - 3 libraries
-- [Control-Flow](Meta-Programming/Control-Flow.md) - 4 libraries
-- [DSL](Meta-Programming/DSL.md) - 3 libraries
+- [Continuations](Meta-Programming/Continuations.md) - 4 libraries
+- [Control-Flow](Meta-Programming/Control-Flow.md) - 11 libraries
+- [DSL](Meta-Programming/DSL.md) - 4 libraries
 - [Design-Patterns](Meta-Programming/Design-Patterns.md) - 7 libraries
 - [Destructuring](Meta-Programming/Destructuring.md) - 1 library
-- [Environments](Meta-Programming/Environments.md) - 2 libraries
+- [Environments](Meta-Programming/Environments.md) - 3 libraries
 - [Evaluation](Meta-Programming/Evaluation.md) - 2 libraries
 - [Functional](Meta-Programming/Functional.md) - 1 library
-- [Functions](Meta-Programming/Functions.md) - 1 library
+- [Functions](Meta-Programming/Functions.md) - 9 libraries
 - [Generators](Meta-Programming/Generators.md) - 1 library
 - [Generics](Meta-Programming/Generics.md) - 1 library
-- [Iteration](Meta-Programming/Iteration.md) - 11 libraries
-- [Lenses](Meta-Programming/Lenses.md) - 1 library
-- [MOP](Meta-Programming/MOP.md) - 2 libraries
-- [Macros](Meta-Programming/Macros.md) - 38 libraries
-- [Namespaces](Meta-Programming/Namespaces.md) - 3 libraries
-- [Optimization](Meta-Programming/Optimization.md) - 4 libraries
-- [Pattern-Matching](Meta-Programming/Pattern-Matching.md) - 7 libraries
+- [Iteration](Meta-Programming/Iteration.md) - 18 libraries
+- [Lenses](Meta-Programming/Lenses.md) - 2 libraries
+- [MOP](Meta-Programming/MOP.md) - 4 libraries
+- [Macros](Meta-Programming/Macros.md) - 45 libraries
+- [Namespaces](Meta-Programming/Namespaces.md) - 4 libraries
+- [Optimization](Meta-Programming/Optimization.md) - 7 libraries
+- [Pattern-Matching](Meta-Programming/Pattern-Matching.md) - 11 libraries
 - [Performance](Meta-Programming/Performance.md) - 1 library
-- [Quasiquote](Meta-Programming/Quasiquote.md) - 3 libraries
-- [Reactive](Meta-Programming/Reactive.md) - 2 libraries
-- [Reader-Macros](Meta-Programming/Reader-Macros.md) - 22 libraries
+- [Quasiquote](Meta-Programming/Quasiquote.md) - 4 libraries
+- [Reactive](Meta-Programming/Reactive.md) - 3 libraries
+- [Reader-Macros](Meta-Programming/Reader-Macros.md) - 29 libraries
 - [References](Meta-Programming/References.md) - 1 library
-- [Reflection](Meta-Programming/Reflection.md) - 2 libraries
-- [Symbols](Meta-Programming/Symbols.md) - 1 library
+- [Reflection](Meta-Programming/Reflection.md) - 5 libraries
+- [Symbols](Meta-Programming/Symbols.md) - 2 libraries
 - [Syntax](Meta-Programming/Syntax.md) - 5 libraries
 - [Type-Analysis](Meta-Programming/Type-Analysis.md) - 1 library
 - [Type-System](Meta-Programming/Type-System.md) - 1 library
-- [Types](Meta-Programming/Types.md) - 12 libraries
+- [Types](Meta-Programming/Types.md) - 16 libraries
 - [Utilities](Meta-Programming/Utilities.md) - 1 library
-- [Variables](Meta-Programming/Variables.md) - 1 library
+- [Variables](Meta-Programming/Variables.md) - 3 libraries
 
-### [Networking](Networking/README.md) (58 libraries)
+### [Networking](Networking/README.md) (102 libraries)
 
-- [BitTorrent](Networking/BitTorrent.md) - 1 library
+- [BitTorrent](Networking/BitTorrent.md) - 3 libraries
 - [Caching](Networking/Caching.md) - 1 library
-- [DNS](Networking/DNS.md) - 3 libraries
-- [Email](Networking/Email.md) - 1 library
+- [DNS](Networking/DNS.md) - 5 libraries
+- [Email](Networking/Email.md) - 3 libraries
 - [Erlang](Networking/Erlang.md) - 1 library
 - [FTP](Networking/FTP.md) - 2 libraries
 - [Geolocation](Networking/Geolocation.md) - 1 library
-- [HTTP-Parsing](Networking/HTTP-Parsing.md) - 2 libraries
+- [HTTP-Parsing](Networking/HTTP-Parsing.md) - 3 libraries
 - [HTTP2](Networking/HTTP2.md) - 3 libraries
 - [IO](Networking/IO.md) - 2 libraries
-- [IRC](Networking/IRC.md) - 1 library
+- [IRC](Networking/IRC.md) - 5 libraries
 - [Job-Queue](Networking/Job-Queue.md) - 1 library
 - [LDAP](Networking/LDAP.md) - 1 library
-- [Message-Queue](Networking/Message-Queue.md) - 5 libraries
-- [Protocols](Networking/Protocols.md) - 7 libraries
+- [Message-Queue](Networking/Message-Queue.md) - 11 libraries
+- [Protocols](Networking/Protocols.md) - 19 libraries
 - [Queue-Services](Networking/Queue-Services.md) - 2 libraries
-- [RPC](Networking/RPC.md) - 7 libraries
-- [SMTP](Networking/SMTP.md) - 1 library
+- [RPC](Networking/RPC.md) - 11 libraries
+- [SMTP](Networking/SMTP.md) - 2 libraries
 - [SSL-TLS](Networking/SSL-TLS.md) - 1 library
-- [Sockets](Networking/Sockets.md) - 2 libraries
-- [TLS](Networking/TLS.md) - 2 libraries
-- [Utilities](Networking/Utilities.md) - 6 libraries
+- [Sockets](Networking/Sockets.md) - 4 libraries
+- [TLS](Networking/TLS.md) - 6 libraries
+- [Utilities](Networking/Utilities.md) - 8 libraries
 - [WHOIS](Networking/WHOIS.md) - 1 library
-- [WebSockets](Networking/WebSockets.md) - 4 libraries
+- [WebSockets](Networking/WebSockets.md) - 6 libraries
 
-### [Numeric](Numeric/README.md) (61 libraries)
+### [Numeric](Numeric/README.md) (86 libraries)
 
 - [Arbitrary-Precision](Numeric/Arbitrary-Precision.md) - 3 libraries
 - [Arrays](Numeric/Arrays.md) - 3 libraries
-- [Computer-Algebra](Numeric/Computer-Algebra.md) - 2 libraries
-- [Data-Analysis](Numeric/Data-Analysis.md) - 1 library
+- [Computer-Algebra](Numeric/Computer-Algebra.md) - 3 libraries
+- [Data-Analysis](Numeric/Data-Analysis.md) - 2 libraries
 - [Decimal](Numeric/Decimal.md) - 1 library
 - [Decimal-Arithmetic](Numeric/Decimal-Arithmetic.md) - 1 library
 - [Differentiation](Numeric/Differentiation.md) - 1 library
 - [FFT](Numeric/FFT.md) - 2 libraries
 - [Fixed-Point](Numeric/Fixed-Point.md) - 1 library
-- [Floating-Point](Numeric/Floating-Point.md) - 3 libraries
-- [General](Numeric/General.md) - 5 libraries
+- [Floating-Point](Numeric/Floating-Point.md) - 5 libraries
+- [General](Numeric/General.md) - 11 libraries
 - [Geospatial](Numeric/Geospatial.md) - 3 libraries
 - [IEEE-754](Numeric/IEEE-754.md) - 1 library
-- [Linear-Algebra](Numeric/Linear-Algebra.md) - 7 libraries
-- [Matrix](Numeric/Matrix.md) - 1 library
-- [Number-Theory](Numeric/Number-Theory.md) - 3 libraries
-- [Optimization](Numeric/Optimization.md) - 3 libraries
+- [Linear-Algebra](Numeric/Linear-Algebra.md) - 8 libraries
+- [Matrix](Numeric/Matrix.md) - 2 libraries
+- [Number-Theory](Numeric/Number-Theory.md) - 6 libraries
+- [Optimization](Numeric/Optimization.md) - 7 libraries
 - [Polynomials](Numeric/Polynomials.md) - 1 library
-- [Scientific](Numeric/Scientific.md) - 5 libraries
+- [Scientific](Numeric/Scientific.md) - 6 libraries
 - [Signal-Processing](Numeric/Signal-Processing.md) - 2 libraries
-- [Special-Functions](Numeric/Special-Functions.md) - 2 libraries
-- [Statistics](Numeric/Statistics.md) - 9 libraries
+- [Special-Functions](Numeric/Special-Functions.md) - 3 libraries
+- [Statistics](Numeric/Statistics.md) - 13 libraries
 - [Tuples](Numeric/Tuples.md) - 1 library
 
-### [Parsing](Parsing/README.md) (87 libraries)
+### [Parsing](Parsing/README.md) (126 libraries)
 
 - [Binary](Parsing/Binary.md) - 6 libraries
 - [CSS](Parsing/CSS.md) - 2 libraries
-- [Combinators](Parsing/Combinators.md) - 5 libraries
-- [Configuration](Parsing/Configuration.md) - 5 libraries
-- [DOM](Parsing/DOM.md) - 1 library
+- [Combinators](Parsing/Combinators.md) - 10 libraries
+- [Configuration](Parsing/Configuration.md) - 14 libraries
+- [DOM](Parsing/DOM.md) - 2 libraries
 - [Data-Formats](Parsing/Data-Formats.md) - 1 library
 - [Documentation](Parsing/Documentation.md) - 1 library
 - [Feeds](Parsing/Feeds.md) - 1 library
 - [Generators](Parsing/Generators.md) - 2 libraries
-- [Grammar](Parsing/Grammar.md) - 8 libraries
+- [Grammar](Parsing/Grammar.md) - 13 libraries
 - [HTML](Parsing/HTML.md) - 10 libraries
 - [JavaScript](Parsing/JavaScript.md) - 2 libraries
-- [Lexers](Parsing/Lexers.md) - 3 libraries
+- [Lexers](Parsing/Lexers.md) - 4 libraries
 - [Lexical-Analysis](Parsing/Lexical-Analysis.md) - 1 library
-- [MIME](Parsing/MIME.md) - 1 library
-- [Markdown](Parsing/Markdown.md) - 4 libraries
+- [MIME](Parsing/MIME.md) - 2 libraries
+- [Markdown](Parsing/Markdown.md) - 6 libraries
 - [Markup](Parsing/Markup.md) - 3 libraries
-- [Numbers](Parsing/Numbers.md) - 2 libraries
+- [Numbers](Parsing/Numbers.md) - 3 libraries
 - [Org-Mode](Parsing/Org-Mode.md) - 1 library
-- [Packrat](Parsing/Packrat.md) - 4 libraries
-- [RDF](Parsing/RDF.md) - 1 library
-- [RSS-Atom](Parsing/RSS-Atom.md) - 1 library
+- [Packrat](Parsing/Packrat.md) - 5 libraries
+- [RDF](Parsing/RDF.md) - 2 libraries
+- [RSS-Atom](Parsing/RSS-Atom.md) - 2 libraries
 - [Reader](Parsing/Reader.md) - 1 library
-- [Regex](Parsing/Regex.md) - 5 libraries
-- [S-Expressions](Parsing/S-Expressions.md) - 1 library
+- [Regex](Parsing/Regex.md) - 9 libraries
+- [S-Expressions](Parsing/S-Expressions.md) - 4 libraries
 - [XML](Parsing/XML.md) - 14 libraries
-- [YAML](Parsing/YAML.md) - 1 library
+- [YAML](Parsing/YAML.md) - 5 libraries
 
-### [Security](Security/README.md) (2 libraries)
+### [Security](Security/README.md) (12 libraries)
 
-- [Authentication](Security/Authentication.md) - 1 library
+- [Authentication](Security/Authentication.md) - 8 libraries
 - [Password-Generation](Security/Password-Generation.md) - 1 library
+- [Sanitization](Security/Sanitization.md) - 3 libraries
 
-### [Serialization](Serialization/README.md) (5 libraries)
+### [Serialization](Serialization/README.md) (8 libraries)
 
 - [Binary](Serialization/Binary.md) - 3 libraries
 - [Erlang](Serialization/Erlang.md) - 1 library
-- [Persistence](Serialization/Persistence.md) - 1 library
+- [Persistence](Serialization/Persistence.md) - 4 libraries
 
 ### [Social-Media](Social-Media/README.md) (1 libraries)
 
 - [Twitter](Social-Media/Twitter.md) - 1 library
 
-### [System](System/README.md) (193 libraries)
+### [System](System/README.md) (301 libraries)
 
-- [Binary-Analysis](System/Binary-Analysis.md) - 2 libraries
-- [Build](System/Build.md) - 29 libraries
-- [CLI](System/CLI.md) - 17 libraries
+- [Binary-Analysis](System/Binary-Analysis.md) - 7 libraries
+- [Build](System/Build.md) - 37 libraries
+- [CLI](System/CLI.md) - 25 libraries
 - [Clipboard](System/Clipboard.md) - 2 libraries
 - [Code-Formatting](System/Code-Formatting.md) - 2 libraries
 - [Compatibility](System/Compatibility.md) - 2 libraries
-- [Compiler](System/Compiler.md) - 1 library
+- [Compiler](System/Compiler.md) - 2 libraries
 - [Component-System](System/Component-System.md) - 1 library
-- [Condition-System](System/Condition-System.md) - 4 libraries
-- [Configuration](System/Configuration.md) - 11 libraries
+- [Condition-System](System/Condition-System.md) - 10 libraries
+- [Configuration](System/Configuration.md) - 15 libraries
 - [Debugging](System/Debugging.md) - 2 libraries
 - [Dependency-Injection](System/Dependency-Injection.md) - 1 library
-- [Deployment](System/Deployment.md) - 4 libraries
+- [Deployment](System/Deployment.md) - 8 libraries
 - [Desktop](System/Desktop.md) - 2 libraries
 - [Editor](System/Editor.md) - 5 libraries
-- [Editor-Integration](System/Editor-Integration.md) - 1 library
+- [Editor-Integration](System/Editor-Integration.md) - 2 libraries
 - [Error-Reporting](System/Error-Reporting.md) - 1 library
 - [Filesystem](System/Filesystem.md) - 1 library
 - [General](System/General.md) - 1 library
-- [Hardware](System/Hardware.md) - 4 libraries
+- [Hardware](System/Hardware.md) - 14 libraries
 - [Hooks](System/Hooks.md) - 2 libraries
 - [IO](System/IO.md) - 2 libraries
-- [IPC](System/IPC.md) - 2 libraries
-- [Introspection](System/Introspection.md) - 7 libraries
+- [IPC](System/IPC.md) - 3 libraries
+- [Introspection](System/Introspection.md) - 10 libraries
 - [Keyboard](System/Keyboard.md) - 2 libraries
 - [Keymaps](System/Keymaps.md) - 1 library
-- [Logging](System/Logging.md) - 1 library
-- [Memory](System/Memory.md) - 4 libraries
-- [Metrics](System/Metrics.md) - 1 library
+- [Logging](System/Logging.md) - 4 libraries
+- [Memory](System/Memory.md) - 6 libraries
+- [Metrics](System/Metrics.md) - 2 libraries
 - [Mobile](System/Mobile.md) - 1 library
 - [Modules](System/Modules.md) - 3 libraries
-- [Monitoring](System/Monitoring.md) - 3 libraries
+- [Monitoring](System/Monitoring.md) - 5 libraries
 - [Notifications](System/Notifications.md) - 1 library
-- [OS-Interface](System/OS-Interface.md) - 9 libraries
+- [OS-Interface](System/OS-Interface.md) - 16 libraries
 - [Organization](System/Organization.md) - 1 library
-- [Package-Management](System/Package-Management.md) - 4 libraries
+- [Package-Management](System/Package-Management.md) - 19 libraries
 - [Packages](System/Packages.md) - 10 libraries
 - [Performance](System/Performance.md) - 1 library
-- [Portability](System/Portability.md) - 7 libraries
-- [Printing](System/Printing.md) - 1 library
-- [Processes](System/Processes.md) - 9 libraries
+- [Portability](System/Portability.md) - 11 libraries
+- [Printing](System/Printing.md) - 3 libraries
+- [Processes](System/Processes.md) - 11 libraries
 - [Project-Generation](System/Project-Generation.md) - 1 library
-- [Resource-Management](System/Resource-Management.md) - 4 libraries
+- [Resource-Management](System/Resource-Management.md) - 5 libraries
 - [Sandboxing](System/Sandboxing.md) - 2 libraries
-- [Scheduling](System/Scheduling.md) - 3 libraries
-- [Shell-Integration](System/Shell-Integration.md) - 1 library
+- [Scheduling](System/Scheduling.md) - 8 libraries
+- [Shell-Integration](System/Shell-Integration.md) - 5 libraries
 - [Status-Bar](System/Status-Bar.md) - 1 library
-- [Streams](System/Streams.md) - 11 libraries
+- [Streams](System/Streams.md) - 19 libraries
 - [Unix](System/Unix.md) - 1 library
 - [Unix-Daemons](System/Unix-Daemons.md) - 1 library
 - [Version-Control](System/Version-Control.md) - 1 library
-- [Virtualization](System/Virtualization.md) - 1 library
+- [Virtualization](System/Virtualization.md) - 2 libraries
 - [Window-Managers](System/Window-Managers.md) - 1 library
 
-### [Terminal](Terminal/README.md) (23 libraries)
+### [Terminal](Terminal/README.md) (29 libraries)
 
 - [Curses](Terminal/Curses.md) - 2 libraries
-- [Formatting](Terminal/Formatting.md) - 4 libraries
+- [Formatting](Terminal/Formatting.md) - 6 libraries
 - [Graphics](Terminal/Graphics.md) - 2 libraries
-- [Input](Terminal/Input.md) - 2 libraries
-- [UI](Terminal/UI.md) - 13 libraries
+- [Input](Terminal/Input.md) - 4 libraries
+- [UI](Terminal/UI.md) - 15 libraries
 
-### [Testing](Testing/README.md) (47 libraries)
+### [Testing](Testing/README.md) (64 libraries)
 
 - [Assertions](Testing/Assertions.md) - 3 libraries
 - [Compliance](Testing/Compliance.md) - 1 library
-- [Coverage](Testing/Coverage.md) - 1 library
+- [Coverage](Testing/Coverage.md) - 2 libraries
 - [Debugging](Testing/Debugging.md) - 1 library
 - [Embedded-Systems](Testing/Embedded-Systems.md) - 1 library
 - [Fixtures](Testing/Fixtures.md) - 2 libraries
-- [Frameworks](Testing/Frameworks.md) - 25 libraries
+- [Frameworks](Testing/Frameworks.md) - 40 libraries
 - [Generators](Testing/Generators.md) - 2 libraries
 - [Mocking](Testing/Mocking.md) - 4 libraries
 - [Property-Based](Testing/Property-Based.md) - 3 libraries
-- [Reporting](Testing/Reporting.md) - 1 library
+- [Reporting](Testing/Reporting.md) - 2 libraries
 - [Test-Data](Testing/Test-Data.md) - 1 library
 - [Utilities](Testing/Utilities.md) - 2 libraries
 
-### [Text](Text/README.md) (84 libraries)
+### [Text](Text/README.md) (108 libraries)
 
 - [CJK](Text/CJK.md) - 1 library
 - [Case-Conversion](Text/Case-Conversion.md) - 4 libraries
@@ -619,43 +624,43 @@ Browse by category, then drill down to specific subcategories:
 - [Formatting](Text/Formatting.md) - 11 libraries
 - [Generation](Text/Generation.md) - 2 libraries
 - [HTML](Text/HTML.md) - 1 library
-- [I18N](Text/I18N.md) - 8 libraries
+- [I18N](Text/I18N.md) - 9 libraries
 - [Japanese](Text/Japanese.md) - 1 library
 - [L10N](Text/L10N.md) - 1 library
-- [MIME](Text/MIME.md) - 1 library
+- [MIME](Text/MIME.md) - 2 libraries
 - [Macro-Processing](Text/Macro-Processing.md) - 1 library
 - [Manipulation](Text/Manipulation.md) - 2 libraries
 - [Markdown](Text/Markdown.md) - 1 library
-- [NLP](Text/NLP.md) - 2 libraries
+- [NLP](Text/NLP.md) - 10 libraries
 - [Natural-Language](Text/Natural-Language.md) - 4 libraries
 - [Normalization](Text/Normalization.md) - 1 library
 - [Parsing](Text/Parsing.md) - 1 library
-- [Processing](Text/Processing.md) - 1 library
+- [Processing](Text/Processing.md) - 2 libraries
 - [Regex](Text/Regex.md) - 1 library
 - [Search](Text/Search.md) - 3 libraries
-- [Spell-Checking](Text/Spell-Checking.md) - 1 library
+- [Spell-Checking](Text/Spell-Checking.md) - 3 libraries
 - [Streams](Text/Streams.md) - 1 library
 - [String-Literals](Text/String-Literals.md) - 2 libraries
-- [String-Manipulation](Text/String-Manipulation.md) - 6 libraries
-- [Templating](Text/Templating.md) - 3 libraries
+- [String-Manipulation](Text/String-Manipulation.md) - 12 libraries
+- [Templating](Text/Templating.md) - 6 libraries
 - [Terminal](Text/Terminal.md) - 2 libraries
-- [Unicode](Text/Unicode.md) - 4 libraries
+- [Unicode](Text/Unicode.md) - 6 libraries
 
-### [Time](Time/README.md) (20 libraries)
+### [Time](Time/README.md) (24 libraries)
 
 - [Calculations](Time/Calculations.md) - 2 libraries
 - [Calendars](Time/Calendars.md) - 4 libraries
-- [Core](Time/Core.md) - 5 libraries
-- [Duration](Time/Duration.md) - 1 library
+- [Core](Time/Core.md) - 7 libraries
+- [Duration](Time/Duration.md) - 2 libraries
 - [Formatting](Time/Formatting.md) - 3 libraries
-- [Intervals](Time/Intervals.md) - 1 library
+- [Intervals](Time/Intervals.md) - 2 libraries
 - [Parsing](Time/Parsing.md) - 4 libraries
 
-### [Utilities](Utilities/README.md) (127 libraries)
+### [Utilities](Utilities/README.md) (153 libraries)
 
 - [Accumulators](Utilities/Accumulators.md) - 1 library
 - [Array-Operations](Utilities/Array-Operations.md) - 1 library
-- [Binary](Utilities/Binary.md) - 2 libraries
+- [Binary](Utilities/Binary.md) - 3 libraries
 - [Bit-Manipulation](Utilities/Bit-Manipulation.md) - 3 libraries
 - [Caching](Utilities/Caching.md) - 7 libraries
 - [Checksums](Utilities/Checksums.md) - 1 library
@@ -665,16 +670,16 @@ Browse by category, then drill down to specific subcategories:
 - [Data-Collection](Utilities/Data-Collection.md) - 1 library
 - [Data-Manipulation](Utilities/Data-Manipulation.md) - 4 libraries
 - [Data-Structures](Utilities/Data-Structures.md) - 1 library
-- [Diff](Utilities/Diff.md) - 4 libraries
+- [Diff](Utilities/Diff.md) - 5 libraries
 - [Distributions](Utilities/Distributions.md) - 1 library
 - [Equality](Utilities/Equality.md) - 1 library
-- [General](Utilities/General.md) - 48 libraries
+- [General](Utilities/General.md) - 61 libraries
 - [Hash-Tables](Utilities/Hash-Tables.md) - 3 libraries
-- [Hashing](Utilities/Hashing.md) - 2 libraries
+- [Hashing](Utilities/Hashing.md) - 3 libraries
 - [Identifiers](Utilities/Identifiers.md) - 5 libraries
 - [Iteration](Utilities/Iteration.md) - 1 library
 - [Legacy](Utilities/Legacy.md) - 1 library
-- [Logging](Utilities/Logging.md) - 11 libraries
+- [Logging](Utilities/Logging.md) - 12 libraries
 - [Macros](Utilities/Macros.md) - 3 libraries
 - [Numbers](Utilities/Numbers.md) - 1 library
 - [Printing](Utilities/Printing.md) - 2 libraries
@@ -682,76 +687,76 @@ Browse by category, then drill down to specific subcategories:
 - [Resource-Management](Utilities/Resource-Management.md) - 1 library
 - [Sequences](Utilities/Sequences.md) - 1 library
 - [State-Management](Utilities/State-Management.md) - 1 library
-- [Symbols](Utilities/Symbols.md) - 1 library
+- [Symbols](Utilities/Symbols.md) - 2 libraries
 - [Syntax](Utilities/Syntax.md) - 1 library
 - [Timeouts](Utilities/Timeouts.md) - 1 library
 - [Timing](Utilities/Timing.md) - 2 libraries
 - [Types](Utilities/Types.md) - 1 library
-- [UUID](Utilities/UUID.md) - 1 library
-- [Validation](Utilities/Validation.md) - 3 libraries
-- [Versioning](Utilities/Versioning.md) - 1 library
+- [UUID](Utilities/UUID.md) - 4 libraries
+- [Validation](Utilities/Validation.md) - 7 libraries
+- [Versioning](Utilities/Versioning.md) - 2 libraries
 - [Visualization](Utilities/Visualization.md) - 1 library
 
 ### [Version-Control](Version-Control/README.md) (1 libraries)
 
 - [Git](Version-Control/Git.md) - 1 library
 
-### [Web](Web/README.md) (237 libraries)
+### [Web](Web/README.md) (319 libraries)
 
-- [AJAX](Web/AJAX.md) - 1 library
-- [API-Client](Web/API-Client.md) - 40 libraries
+- [AJAX](Web/AJAX.md) - 3 libraries
+- [API-Client](Web/API-Client.md) - 50 libraries
 - [API-Generation](Web/API-Generation.md) - 1 library
 - [Authentication](Web/Authentication.md) - 8 libraries
 - [Avatar-Services](Web/Avatar-Services.md) - 1 library
 - [Blogging](Web/Blogging.md) - 1 library
 - [Browser](Web/Browser.md) - 1 library
-- [Browser-Integration](Web/Browser-Integration.md) - 2 libraries
-- [CAPTCHA](Web/CAPTCHA.md) - 1 library
-- [CSS](Web/CSS.md) - 5 libraries
+- [Browser-Integration](Web/Browser-Integration.md) - 4 libraries
+- [CAPTCHA](Web/CAPTCHA.md) - 2 libraries
+- [CSS](Web/CSS.md) - 8 libraries
 - [Caching](Web/Caching.md) - 1 library
 - [Captcha](Web/Captcha.md) - 1 library
-- [Chat](Web/Chat.md) - 6 libraries
+- [Chat](Web/Chat.md) - 7 libraries
 - [Chat-Bots](Web/Chat-Bots.md) - 23 libraries
 - [Cloud](Web/Cloud.md) - 7 libraries
-- [Code-Generation](Web/Code-Generation.md) - 1 library
-- [Cookies](Web/Cookies.md) - 1 library
+- [Code-Generation](Web/Code-Generation.md) - 2 libraries
+- [Cookies](Web/Cookies.md) - 2 libraries
 - [Debugging](Web/Debugging.md) - 1 library
 - [Desktop-Apps](Web/Desktop-Apps.md) - 1 library
 - [Discovery](Web/Discovery.md) - 1 library
-- [Email](Web/Email.md) - 1 library
+- [Email](Web/Email.md) - 3 libraries
 - [Encoding](Web/Encoding.md) - 2 libraries
 - [File-Uploads](Web/File-Uploads.md) - 2 libraries
 - [Forms](Web/Forms.md) - 2 libraries
-- [Frameworks](Web/Frameworks.md) - 13 libraries
+- [Frameworks](Web/Frameworks.md) - 28 libraries
 - [Frontend](Web/Frontend.md) - 1 library
 - [GUI](Web/GUI.md) - 1 library
 - [Google-APIs](Web/Google-APIs.md) - 1 library
-- [HTML](Web/HTML.md) - 1 library
-- [HTML-Generation](Web/HTML-Generation.md) - 13 libraries
-- [HTTP-Client](Web/HTTP-Client.md) - 10 libraries
-- [JavaScript-Integration](Web/JavaScript-Integration.md) - 2 libraries
+- [HTML](Web/HTML.md) - 4 libraries
+- [HTML-Generation](Web/HTML-Generation.md) - 16 libraries
+- [HTTP-Client](Web/HTTP-Client.md) - 11 libraries
+- [JavaScript-Integration](Web/JavaScript-Integration.md) - 5 libraries
 - [MIME](Web/MIME.md) - 3 libraries
-- [Middleware](Web/Middleware.md) - 10 libraries
+- [Middleware](Web/Middleware.md) - 11 libraries
 - [Minification](Web/Minification.md) - 1 library
-- [OAuth](Web/OAuth.md) - 6 libraries
+- [OAuth](Web/OAuth.md) - 8 libraries
 - [OpenAPI](Web/OpenAPI.md) - 4 libraries
 - [Parsing](Web/Parsing.md) - 1 library
 - [Payment-Processing](Web/Payment-Processing.md) - 3 libraries
 - [Proxy](Web/Proxy.md) - 1 library
 - [Reactive-UI](Web/Reactive-UI.md) - 1 library
-- [Routing](Web/Routing.md) - 6 libraries
-- [Scraping](Web/Scraping.md) - 1 library
-- [Server](Web/Server.md) - 5 libraries
-- [Server-Utilities](Web/Server-Utilities.md) - 7 libraries
+- [Routing](Web/Routing.md) - 9 libraries
+- [Scraping](Web/Scraping.md) - 4 libraries
+- [Server](Web/Server.md) - 12 libraries
+- [Server-Utilities](Web/Server-Utilities.md) - 11 libraries
 - [Social-Media](Web/Social-Media.md) - 5 libraries
 - [Source-Maps](Web/Source-Maps.md) - 1 library
-- [Static-Site-Generation](Web/Static-Site-Generation.md) - 4 libraries
+- [Static-Site-Generation](Web/Static-Site-Generation.md) - 5 libraries
 - [Streams](Web/Streams.md) - 1 library
-- [Templating](Web/Templating.md) - 9 libraries
+- [Templating](Web/Templating.md) - 11 libraries
 - [Testing](Web/Testing.md) - 2 libraries
 - [UI-Components](Web/UI-Components.md) - 3 libraries
-- [UI-Widgets](Web/UI-Widgets.md) - 2 libraries
-- [URI](Web/URI.md) - 2 libraries
+- [UI-Widgets](Web/UI-Widgets.md) - 7 libraries
+- [URI](Web/URI.md) - 8 libraries
 - [URL-Rewriting](Web/URL-Rewriting.md) - 2 libraries
 - [Utilities](Web/Utilities.md) - 2 libraries
 - [Weather-APIs](Web/Weather-APIs.md) - 1 library
@@ -771,4 +776,4 @@ To find libraries efficiently:
 
 ## Source
 
-Generated from library READMEs and ASDF definitions.
+Generated from library READMEs, ASDF definitions, and ocicl package metadata.

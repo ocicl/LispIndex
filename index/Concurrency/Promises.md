@@ -1,6 +1,6 @@
 # Concurrency: Promises
 
-2 libraries
+3 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 - **Successor to cl-async-future**: More modern promise implementation
 
 **Best For:** Async programming, driver development, and code requiring promise-based concurrency patterns.
+
+**ocicl recipes:** [blackbird](https://github.com/ocicl/blackbird/blob/main/README.org)
+
+**ocicl registry names:** `blackbird`
 
 ---
 
@@ -39,6 +43,23 @@
 
 **Note:** Licensed under zlib. Author: Yukari Hafner.
 
+**ocicl recipes:** [deferred](https://github.com/ocicl/deferred/blob/master/README.org)
+
+**ocicl registry names:** `deferred`
+
 ---
 
 
+## promise
+
+**System Name:** `promise`
+
+**Purpose:** A simple, independent library implementing a promise mechanism for asynchronous operations.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/promise)
+
+**ocicl recipes:** [promise](https://github.com/ocicl/promise/blob/master/README.org)
+
+**ocicl registry names:** `promise`
+
+---

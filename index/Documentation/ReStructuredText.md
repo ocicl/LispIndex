@@ -19,6 +19,8 @@
 
 **Note:** GPL v3 license by Dr. John A.R. Williams.
 
+**ocicl recipes:** [cl-docutils](https://github.com/ocicl/cl-docutils/blob/master/README.org)
+
+**ocicl registry names:** `docutils`
+
 ---
-
-

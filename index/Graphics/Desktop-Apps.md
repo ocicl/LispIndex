@@ -1,6 +1,6 @@
 # Graphics: Desktop-Apps
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,21 @@
 
 **Note:** BSD license. Requires Node.js and Electron installed.
 
+**ocicl recipes:** [cl-electron](https://github.com/ocicl/cl-electron/blob/master/README.org)
+
+**ocicl registry names:** `cl-electron`
+
 ---
 
 
+## halftone
+
+**System Name:** `halftone`
+
+**Purpose:** A simple image viewer in Common Lisp.
+
+**Upstream:** [Project source](https://codeberg.org/Shinmera/halftone)
+
+**ocicl recipes:** [halftone](https://github.com/ocicl/halftone/blob/master/README.org)
+
+---

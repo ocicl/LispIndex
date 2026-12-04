@@ -19,6 +19,10 @@
 
 **Note:** Marco Antoniotti library (2008-2025).
 
+**ocicl recipes:** [clazy](https://github.com/ocicl/clazy/blob/master/README.org)
+
+**ocicl registry names:** `clazy`
+
 ---
 
 
@@ -38,6 +42,8 @@
 
 **Note:** Licensed under Apache 2.0. Author: Jeffrey Massung. Version 1.0.
 
+**ocicl recipes:** [lazy](https://github.com/ocicl/lazy/blob/master/README.org)
+
+**ocicl registry names:** `lazy`
+
 ---
-
-

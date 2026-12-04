@@ -21,6 +21,8 @@
 
 **Best For:** Long-running applications needing robust background thread management with automatic recovery from failures.
 
+**ocicl recipes:** [moira](https://github.com/ocicl/moira/blob/master/README.org)
+
+**ocicl registry names:** `moira`
+
 ---
-
-

@@ -20,5 +20,3 @@
 **Note:** Implementation of Haversine formula for geodesic distances.
 
 ---
-
-

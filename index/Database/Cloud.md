@@ -1,6 +1,6 @@
 # Database: Cloud
 
-1 libraries
+2 libraries
 
 ---
 
@@ -19,6 +19,23 @@
 
 **Note:** BSD 2-clause license.
 
+**ocicl recipes:** [cl-fluiddb](https://github.com/ocicl/cl-fluiddb/blob/master/README.org)
+
+**ocicl registry names:** `cl-fluiddb`
+
 ---
 
 
+## cl-fluidinfo
+
+**System Name:** `cl-fluidinfo`
+
+**Purpose:** Common Lisp client for the FluidDB/Fluidinfo database.
+
+**Upstream:** [Project source](https://github.com/hdurer/cl-fluiddb)
+
+**ocicl recipes:** [cl-fluidinfo](https://github.com/ocicl/cl-fluidinfo/blob/master/README.org)
+
+**ocicl registry names:** `cl-fluidinfo`
+
+---

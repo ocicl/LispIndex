@@ -22,6 +22,8 @@
 
 **Best For:** Running Java code within Common Lisp environments or building Java/Lisp hybrid applications.
 
+**ocicl recipes:** [openldk](https://github.com/ocicl/openldk/blob/master/README.org)
+
+**ocicl registry names:** `openldk`
+
 ---
-
-

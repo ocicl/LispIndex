@@ -21,6 +21,8 @@
 
 **Note:** MIT License. By Fernando Borretti. Core of CommonDoc ecosystem. See docs at commondoc.github.io.
 
+**ocicl recipes:** [common-doc](https://github.com/ocicl/common-doc/blob/master/README.org)
+
+**ocicl registry names:** `common-doc`
+
 ---
-
-

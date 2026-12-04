@@ -1,6 +1,6 @@
 # Compression: Archives
 
-6 libraries
+7 libraries
 
 ---
 
@@ -17,6 +17,10 @@
 - **Streaming**: Stream-based processing for large archives
 
 **Best For:** Applications needing to work with archive files without shelling out to external tools.
+
+**ocicl recipes:** [archive](https://github.com/ocicl/archive/blob/master/README.org)
+
+**ocicl registry names:** `archive`
 
 ---
 
@@ -39,6 +43,12 @@
 
 **Note:** `tar/create` requires special osicat version on Windows.
 
+**ocicl recipes:** [cl-tar](https://github.com/ocicl/cl-tar/blob/master/README.org)
+
+**Additional ASDF systems:** `tar-cli`, `tar-cli-asdf`
+
+**ocicl registry names:** `tar`, `tar-cli`, `tar-cli-asdf`
+
 ---
 
 
@@ -60,6 +70,10 @@
 
 **Note:** Fork of Nathan Froyd's archive library with improvements.
 
+**ocicl recipes:** [cl-tar-file](https://github.com/ocicl/cl-tar-file/blob/master/README.org)
+
+**ocicl registry names:** `tar-file`
+
 ---
 
 
@@ -79,6 +93,10 @@
 
 **Best For:** Applications needing to extract compressed archive files for installation or data processing.
 
+**ocicl recipes:** [trivial-extract](https://github.com/ocicl/trivial-extract/blob/master/README.org)
+
+**ocicl registry names:** `trivial-extract`
+
 ---
 
 
@@ -97,6 +115,10 @@
 - **Lisp-LGPL License**: Free software licensing
 
 **Best For:** Applications needing to create or extract ZIP archives programmatically.
+
+**ocicl recipes:** [zip](https://github.com/ocicl/zip/blob/master/README.org)
+
+**ocicl registry names:** `zip`
 
 ---
 
@@ -118,6 +140,23 @@
 
 **Best For:** High-performance applications requiring fast ZIP archive creation and extraction with modern features.
 
+**ocicl recipes:** [zippy](https://github.com/ocicl/zippy/blob/master/README.org)
+
+**ocicl registry names:** `zippy`
+
 ---
 
 
+## libarchive
+
+**System Names:** `libarchive`, `libarchive/ffi`, `libarchive/cli`
+
+**Purpose:** CFFI bindings and a command-line interface for inspecting, creating, and extracting archives with libarchive.
+
+**Upstream:** [Project source](https://github.com/lispnik/libarchive)
+
+**ocicl recipes:** [libarchive](https://github.com/ocicl/libarchive/blob/main/README.org)
+
+**ocicl registry names:** `libarchive`, `libarchive/cli`, `libarchive/ffi`
+
+---

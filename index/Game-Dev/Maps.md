@@ -22,6 +22,8 @@
 
 **Note:** Engine-agnostic loader. Imports data, does not render. Orthogonal maps supported.
 
+**ocicl recipes:** [cl-tiled](https://github.com/ocicl/cl-tiled/blob/master/README.org)
+
+**ocicl registry names:** `cl-tiled`
+
 ---
-
-

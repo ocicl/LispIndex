@@ -21,6 +21,8 @@
 
 **Note:** Beta quality. May have parsing errors. Simple, no plugins yet.
 
+**ocicl recipes:** [markdown.cl](https://github.com/ocicl/markdown.cl/blob/master/README.org)
+
+**ocicl registry names:** `markdown.cl`
+
 ---
-
-

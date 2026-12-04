@@ -19,6 +19,8 @@
 
 **Best For:** Web applications using Twitter Bootstrap wanting Lisp-style component generation.
 
+**ocicl recipes:** [cl-bootstrap](https://github.com/ocicl/cl-bootstrap/blob/master/README.org)
+
+**ocicl registry names:** `cl-bootstrap`
+
 ---
-
-

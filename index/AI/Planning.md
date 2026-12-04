@@ -1,6 +1,6 @@
 # AI: Planning
 
-1 libraries
+2 libraries
 
 ---
 
@@ -21,3 +21,16 @@
 ---
 
 
+## shop3
+
+**System Name:** `shop3`
+
+**Purpose:** A hierarchical task network planner with support for PDDL domains.
+
+**Upstream:** [Project source](https://github.com/shop-planner/shop3)
+
+**ocicl recipes:** [shop3](https://github.com/ocicl/shop3/blob/master/README.org)
+
+**ocicl registry names:** `shop3`
+
+---

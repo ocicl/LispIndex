@@ -19,6 +19,10 @@
 
 **Best For:** Rapid development and prototyping where you want to treat different data structures uniformly, or for developers new to Common Lisp.
 
+**ocicl recipes:** [access](https://github.com/ocicl/access/blob/master/README.org)
+
+**ocicl registry names:** `access`
+
 ---
 
 
@@ -41,6 +45,10 @@
 
 **Note:** MIT licensed. Alternative to ACCESS library.
 
+**ocicl recipes:** [generalized-reference](https://github.com/ocicl/generalized-reference/blob/master/README.org)
+
+**ocicl registry names:** `generalized-reference`
+
 ---
 
 
@@ -61,6 +69,10 @@
 
 **Note:** Public Domain license. Author: Eitaro Fukamachi. Includes support for recursive hash/alist conversions. Default test function is #'equal (configurable via *assoc-test*).
 
+**ocicl recipes:** [assoc-utils](https://github.com/ocicl/assoc-utils/blob/master/README.org)
+
+**ocicl registry names:** `assoc-utils`
+
 ---
 
 
@@ -80,6 +92,8 @@
 
 **Note:** Licensed under BSD-2. Author: Marek Kochanowicz. Version 0.0.0.
 
+**ocicl recipes:** [lense](https://github.com/ocicl/lense/blob/master/README.org)
+
+**ocicl registry names:** `lense`
+
 ---
-
-

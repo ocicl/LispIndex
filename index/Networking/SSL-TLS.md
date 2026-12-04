@@ -23,7 +23,3 @@
 **Note:** MIT license. Requires OpenSSL/LibreSSL shared libraries. Call (cl+ssl:reload) after loading saved images. Default unwrap-stream-p is t (socket BIO). Extensive documentation available.
 
 ---
-
-
-
-

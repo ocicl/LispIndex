@@ -20,6 +20,8 @@
 
 **Note:** No explicit license information in .asd file.
 
+**ocicl recipes:** [cl-org-mode](https://github.com/ocicl/cl-org-mode/blob/master/README.org)
+
+**ocicl registry names:** `cl-org-mode`
+
 ---
-
-

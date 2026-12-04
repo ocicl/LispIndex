@@ -19,6 +19,8 @@
 
 **Best For:** Financial applications and any domain requiring exact decimal arithmetic.
 
+**ocicl recipes:** [cl-decimals](https://github.com/ocicl/cl-decimals/blob/master/README.org)
+
+**ocicl registry names:** `decimals`
+
 ---
-
-

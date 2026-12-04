@@ -1,6 +1,6 @@
 # System: Virtualization
 
-1 libraries
+2 libraries
 
 ---
 
@@ -20,6 +20,21 @@
 
 **Note:** MIT license. Version 0.1. Requires VirtualBox installed.
 
+**ocicl recipes:** [cl-virtualbox](https://github.com/ocicl/cl-virtualbox/blob/master/README.org)
+
+**ocicl registry names:** `cl-virtualbox`
+
 ---
 
 
+## corona
+
+**System Name:** `corona`
+
+**Purpose:** Create and manage virtual machines from Common Lisp.
+
+**Upstream:** [Project source](https://github.com/eudoxia0/corona)
+
+**ocicl recipes:** [corona](https://github.com/ocicl/corona/blob/master/README.org)
+
+---

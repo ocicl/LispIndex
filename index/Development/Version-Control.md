@@ -19,7 +19,12 @@
 
 **Note:** LGPL-3.0-or-later by Russell Sim.
 
+**ocicl recipes:** [cl-git](https://github.com/ocicl/cl-git/blob/master/README.org)
+
+**ocicl registry names:** `cl-git`
+
 ---
+
 
 ## cl-version-string
 
@@ -37,5 +42,8 @@
 
 **Note:** MIT license. Zero runtime overhead — version computed at load time.
 
----
+**ocicl recipes:** [cl-version-string](https://github.com/ocicl/cl-version-string/blob/master/README.org)
 
+**ocicl registry names:** `version-string`
+
+---

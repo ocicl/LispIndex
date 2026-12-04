@@ -1,6 +1,6 @@
 # Meta-Programming: Reader-Macros
 
-23 libraries
+29 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 
 **Best For:** Projects with complex package hierarchies or those wanting more convenient package syntax.
 
+**ocicl recipes:** [advanced-readtable](https://github.com/ocicl/advanced-readtable/blob/master/README.org)
+
+**ocicl registry names:** `advanced-readtable`
+
 ---
 
 
@@ -36,6 +40,10 @@
 - **Named Readtable**: Clean integration via named-readtables
 
 **Best For:** Projects with heavy functional programming style wanting terser lambda syntax.
+
+**ocicl recipes:** [allioli](https://github.com/ocicl/allioli/blob/master/README.org)
+
+**ocicl registry names:** `allioli`
 
 ---
 
@@ -55,6 +63,10 @@
 - **Split-Join**: `«»` brackets for splitting args across functions
 
 **Best For:** Functional programming with concise point-free style.
+
+**ocicl recipes:** [curry-compose-reader-macros](https://github.com/ocicl/curry-compose-reader-macros/blob/master/README.org)
+
+**ocicl registry names:** `curry-compose-reader-macros`
 
 ---
 
@@ -77,6 +89,10 @@
 
 **Note:** Essential for projects using custom reader syntax.
 
+**ocicl recipes:** [named-readtables](https://github.com/ocicl/named-readtables/blob/main/README.org)
+
+**ocicl registry names:** `named-readtables`
+
 ---
 
 
@@ -98,6 +114,12 @@
 
 **Note:** Solves common SLIME reader macro compatibility issues.
 
+**ocicl recipes:** [cl-syntax](https://github.com/ocicl/cl-syntax/blob/master/README.org)
+
+**Additional ASDF systems:** `cl-syntax-annot`, `cl-syntax-anonfun`, `cl-syntax-clsql`, `cl-syntax-fare-quasiquote`, `cl-syntax-interpol`, `cl-syntax-markup`
+
+**ocicl registry names:** `cl-syntax`, `cl-syntax-annot`, `cl-syntax-anonfun`, `cl-syntax-clsql`, `cl-syntax-fare-quasiquote`, `cl-syntax-interpol`, `cl-syntax-markup`
+
 ---
 
 
@@ -116,6 +138,12 @@
 **Best For:** Reader macro experimentation, DSL development.
 
 **Note:** SBCL, ABCL, and ECL supported.
+
+**ocicl recipes:** [cl-extended-comma](https://github.com/ocicl/cl-extended-comma/blob/master/README.org)
+
+**Additional ASDF systems:** `extended-comma`
+
+**ocicl registry names:** `extended-comma`
 
 ---
 
@@ -136,25 +164,9 @@
 
 **Note:** MIT license. Requires named-readtables.
 
----
+**ocicl recipes:** [lambda-reader](https://github.com/ocicl/lambda-reader/blob/master/README.org)
 
-
-## line-readtable
-
-**System Name:** `line-readtable`
-
-**Purpose:** Readtable library suited for line editing of Lisp code.
-
-**Why Use It:**
-- **Line-Oriented**: Optimized for line-by-line code editing
-- **REPL Enhancement**: Improved REPL interaction
-- **Swank/Slynk Integration**: Special support for SLIME/SLY editors
-- **Editor-Friendly**: Designed for interactive development
-- **Named Readtable**: Clean integration via named-readtables
-
-**Best For:** Interactive development, REPL usage, line-oriented code editing.
-
-**Note:** Includes separate systems for Swank and Slynk integration.
+**ocicl registry names:** `lambda-reader`, `lambda-reader-8bit`
 
 ---
 
@@ -175,6 +187,10 @@
 
 **Note:** Licensed under Public Domain (Unlicense). Author: Tom Gillespie.
 
+**ocicl recipes:** [datum-comments](https://github.com/ocicl/datum-comments/blob/master/README.org)
+
+**ocicl registry names:** `datum-comments`
+
 ---
 
 
@@ -193,6 +209,10 @@
 **Best For:** Package system tools, symbol validation, error handling.
 
 **Note:** Licensed under Unlicense. Author: Michał "phoe" Herda. Version 0.0.2.
+
+**ocicl recipes:** [external-symbol-not-found](https://github.com/ocicl/external-symbol-not-found/blob/master/README.org)
+
+**ocicl registry names:** `external-symbol-not-found`
 
 ---
 
@@ -214,6 +234,10 @@
 
 **Note:** Licensed under MIT. Author: Bo Yao. Depends on named-readtables, alexandria, let-over-lambda.
 
+**ocicl recipes:** [illusion](https://github.com/ocicl/illusion/blob/master/README.org)
+
+**ocicl registry names:** `illusion`
+
 ---
 
 
@@ -234,6 +258,10 @@
 
 **Note:** Licensed under MIT. Author: SUZUKI Shingo. Depends on cl-syntax.
 
+**ocicl recipes:** [infix-dollar-reader](https://github.com/ocicl/infix-dollar-reader/blob/master/README.org)
+
+**ocicl registry names:** `infix-dollar-reader`
+
 ---
 
 
@@ -252,6 +280,10 @@
 **Best For:** Mathematical expressions, readable arithmetic, DSLs.
 
 **Note:** Licensed under Unlicense (public domain). Author: Allan Wei.
+
+**ocicl recipes:** [infix-reader](https://github.com/ocicl/infix-reader/blob/master/README.org)
+
+**ocicl registry names:** `infix-reader`
 
 ---
 
@@ -292,6 +324,10 @@
 
 **Best For:** Projects wanting enhanced Lisp syntax for better ergonomics and expressiveness.
 
+**ocicl recipes:** [hu.dwim.syntax-sugar](https://github.com/ocicl/hu.dwim.syntax-sugar/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.syntax-sugar`
+
 ---
 
 
@@ -309,6 +345,10 @@
 - **Namespace Safety**: Avoid character conflicts
 
 **Best For:** Projects with complex reader macros that need better organization and namespace management than character-based dispatch.
+
+**ocicl recipes:** [named-read-macros](https://github.com/ocicl/named-read-macros/blob/master/README.org)
+
+**ocicl registry names:** `named-read-macros`
 
 ---
 
@@ -328,6 +368,10 @@
 
 **Best For:** Applications needing a simple, nestable document format as an alternative to JSON, XML, or S-expressions.
 
+**ocicl recipes:** [nrdl](https://github.com/ocicl/nrdl/blob/master/README.org)
+
+**ocicl registry names:** `com.djhaskin.nrdl`
+
 ---
 
 
@@ -345,6 +389,10 @@
 - **MIT License**: Permissive license
 
 **Best For:** CommonDoc-based documentation systems needing convenient special character and entity support.
+
+**ocicl recipes:** [thorn](https://github.com/ocicl/thorn/blob/master/README.org)
+
+**ocicl registry names:** `thorn`
 
 ---
 
@@ -366,6 +414,10 @@
 
 **Best For:** Applications requiring memory-mapped files, building custom databases, or projects needing portable low-level file I/O.
 
+**ocicl recipes:** [pounds](https://github.com/ocicl/pounds/blob/master/README.org)
+
+**ocicl registry names:** `pounds`
+
 ---
 
 
@@ -385,6 +437,10 @@
 - **Simple**: Minimal, focused functionality
 
 **Best For:** Projects with many string literals containing quotes, SQL queries, JSON templates, or any code where escaping becomes cumbersome.
+
+**ocicl recipes:** [pythonic-string-reader](https://github.com/ocicl/pythonic-string-reader/blob/master/README.org)
+
+**ocicl registry names:** `pythonic-string-reader`
 
 ---
 
@@ -406,6 +462,10 @@
 
 **Best For:** Interactive development, reducing boilerplate in REPL sessions, or projects wanting convenient syntactic sugar for common operations.
 
+**ocicl recipes:** [reader](https://github.com/ocicl/reader/blob/master/README.org)
+
+**ocicl registry names:** `reader`
+
 ---
 
 
@@ -425,6 +485,10 @@
 
 **Best For:** Creating embedded domain-specific languages or extending Common Lisp with new language features.
 
+**ocicl recipes:** [vernacular](https://github.com/ocicl/vernacular/blob/master/README.org)
+
+**ocicl registry names:** `vernacular`
+
 ---
 
 
@@ -443,6 +507,122 @@
 
 **Best For:** Code analysis tools, linters, or metaprogramming utilities that need to track reader conditionals.
 
+**ocicl recipes:** [with-cached-reader-conditionals](https://github.com/ocicl/with-cached-reader-conditionals/blob/master/README.org)
+
+**ocicl registry names:** `with-cached-reader-conditionals`
+
 ---
 
 
+## Function-Literal
+
+**System Name:** `function-literal`
+
+**Purpose:** Clojure inspired Common Lisp function literal read macro.
+
+**Upstream:** [Project source](https://github.com/GordianNaught/Function-Literal)
+
+**ocicl recipes:** [Function-Literal](https://github.com/ocicl/Function-Literal/blob/master/README.org)
+
+---
+
+
+## line-readtable
+
+**System Name:** `line-readtable`
+
+**Purpose:** Readtable library suited for line editing of Lisp code.
+
+**Why Use It:**
+- **Line-Oriented**: Optimized for line-by-line code editing
+- **REPL Enhancement**: Improved REPL interaction
+- **Swank/Slynk Integration**: Special support for SLIME/SLY editors
+- **Editor-Friendly**: Designed for interactive development
+- **Named Readtable**: Clean integration via named-readtables
+
+**Best For:** Interactive development, REPL usage, line-oriented code editing.
+
+**Note:** Includes separate systems for Swank and Slynk integration.
+
+**ocicl recipes:** [line-readtable](https://github.com/ocicl/line-readtable/blob/master/README.org)
+
+**Additional ASDF systems:** `line-readtable/tests`, `line-readtable/slynk`, `line-readtable/swank`
+
+**ocicl registry names:** `line-readtable`, `line-readtable_slash_slynk`, `line-readtable_slash_swank`, `line-readtable_slash_tests`
+
+---
+
+
+## pseudonyms
+
+**System Name:** `pseudonyms`
+
+**Purpose:** A reader-macro way to create non-destructive nicknames within portable Common Lisp.
+
+**Upstream:** [Project source](https://github.com/phoe/pseudonyms)
+
+**ocicl recipes:** [pseudonyms](https://github.com/ocicl/pseudonyms/blob/master/README.org)
+
+**ocicl registry names:** `pseudonyms`
+
+---
+
+
+## reader-interception
+
+**System Name:** `reader-interception`
+
+**Purpose:** This library allows you to intercept the Lisp reader and replace the Lisp syntax with your own.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/frideau/reader-interception)
+
+**ocicl recipes:** [reader-interception](https://github.com/ocicl/reader-interception/blob/master/README.org)
+
+**ocicl registry names:** `reader-interception`
+
+---
+
+
+## trivial-escapes
+
+**System Name:** `trivial-escapes`
+
+**Purpose:** C-style escape directives for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/williamyaoh/trivial-escapes)
+
+**ocicl recipes:** [trivial-escapes](https://github.com/ocicl/trivial-escapes/blob/master/README.org)
+
+**ocicl registry names:** `trivial-escapes`
+
+---
+
+
+## uneval
+
+**System Name:** `uneval`
+
+**Purpose:** Uneval provides a simple mechanism to do #. printing right and more.
+
+**Upstream:** [Project source](https://github.com/kchanqvq/uneval)
+
+**ocicl recipes:** [uneval](https://github.com/ocicl/uneval/blob/main/README.org)
+
+**ocicl registry names:** `uneval`
+
+---
+
+
+## with-c-syntax
+
+**System Name:** `with-c-syntax`
+
+**Purpose:** C language syntax in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/y2q-actionman/with-c-syntax)
+
+**ocicl recipes:** [with-c-syntax](https://github.com/ocicl/with-c-syntax/blob/master/README.org)
+
+**ocicl registry names:** `with-c-syntax`
+
+---

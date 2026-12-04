@@ -20,6 +20,10 @@
 
 **Best For:** More flexible package definitions with better control.
 
+**ocicl recipes:** [defpackage-plus](https://github.com/ocicl/defpackage-plus/blob/master/README.org)
+
+**ocicl registry names:** `defpackage-plus`
+
 ---
 
 
@@ -37,6 +41,10 @@
 **Best For:** Managing package-local nicknames portably, package system utilities.
 
 **Note:** Unlicense/Public domain. Run (asdf:test-system :trivial-package-local-nicknames) for tests.
+
+**ocicl recipes:** [trivial-package-local-nicknames](https://github.com/ocicl/trivial-package-local-nicknames/blob/master/README.org)
+
+**ocicl registry names:** `trivial-package-local-nicknames`
 
 ---
 
@@ -57,6 +65,10 @@
 **Best For:** Rapid prototyping, reducing boilerplate in library development, projects with many exported symbols, and avoiding desynchronization between definitions and export lists.
 
 **Note:** BSD-3-Clause License. Author: fami-com (Vladimir Ivanov). Dependencies: closer-mop, alexandria. Use pub in place of standard definition macros (defun, defclass, etc.) to enable automatic exporting.
+
+**ocicl recipes:** [autoexport](https://github.com/ocicl/autoexport/blob/master/README.org)
+
+**ocicl registry names:** `autoexport`
 
 ---
 
@@ -79,6 +91,10 @@
 
 **Note:** Standard license. No-op on implementations without package locks.
 
+**ocicl recipes:** [cl-package-locks](https://github.com/ocicl/cl-package-locks/blob/master/README.org)
+
+**ocicl registry names:** `cl-package-locks`
+
 ---
 
 
@@ -97,6 +113,10 @@
 **Best For:** Large projects with hierarchical organization, API facade creation, namespace management.
 
 **Note:** Useful for managing complex package structures and creating clean public APIs.
+
+**ocicl recipes:** [cl-reexport](https://github.com/ocicl/cl-reexport/blob/master/README.org)
+
+**ocicl registry names:** `cl-reexport`
 
 ---
 
@@ -118,6 +138,10 @@
 
 **Note:** Predates UIOP's define-package by a decade. Portable CL. Active since 1998.
 
+**ocicl recipes:** [conduit-packages](https://github.com/ocicl/conduit-packages/blob/master/README.org)
+
+**ocicl registry names:** `org.tfeb.conduit-packages`
+
 ---
 
 
@@ -137,6 +161,10 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [local-package-aliases](https://github.com/ocicl/local-package-aliases/blob/master/README.org)
+
+**ocicl registry names:** `local-package-aliases`
+
 ---
 
 
@@ -155,6 +183,10 @@
 **Best For:** Lem editor customization, extension development.
 
 **Note:** Licensed under MIT. Part of Lem ecosystem.
+
+**ocicl recipes:** [lem-extension-manager](https://github.com/ocicl/lem-extension-manager/blob/master/README.org)
+
+**ocicl registry names:** `lem-extension-manager`
 
 ---
 
@@ -176,6 +208,10 @@
 
 **Best For:** Reading S-expressions from network sockets, user input, or any unreliable data source where safety is paramount.
 
+**ocicl recipes:** [null-package](https://github.com/ocicl/null-package/blob/master/README.org)
+
+**ocicl registry names:** `null-package`
+
 ---
 
 
@@ -194,6 +230,8 @@
 
 **Best For:** Libraries wanting to protect their symbols from modification in a portable way.
 
+**ocicl recipes:** [trivial-package-locks](https://github.com/ocicl/trivial-package-locks/blob/master/README.org)
+
+**ocicl registry names:** `trivial-package-locks`
+
 ---
-
-

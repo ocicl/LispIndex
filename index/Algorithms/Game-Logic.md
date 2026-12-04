@@ -22,6 +22,8 @@
 
 **Note:** Standard license. Enumeration: 2c-Ac=0-12, 2d-Ad=13-25, etc.
 
+**ocicl recipes:** [cl-poker-eval](https://github.com/ocicl/cl-poker-eval/blob/master/README.org)
+
+**ocicl registry names:** `cl-poker-eval`
+
 ---
-
-

@@ -1,6 +1,6 @@
 # Languages: JavaScript
 
-2 libraries
+3 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Advanced JavaScript transformations, continuation-passing style, JavaScript compiler research.
 
 **Note:** MIT license.
+
+**ocicl recipes:** [jwacs](https://github.com/ocicl/jwacs/blob/master/README.org)
+
+**ocicl registry names:** `jwacs`
 
 ---
 
@@ -42,3 +46,16 @@
 ---
 
 
+## valtan
+
+**System Name:** `valtan`
+
+**Purpose:** Common Lisp to JavaScript compiler.
+
+**Upstream:** [Project source](https://github.com/cxxxr/valtan)
+
+**ocicl recipes:** [valtan](https://github.com/ocicl/valtan/blob/master/README.org)
+
+**ocicl registry names:** `valtan`
+
+---

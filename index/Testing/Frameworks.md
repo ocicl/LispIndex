@@ -1,6 +1,6 @@
 # Testing: Frameworks
 
-25 libraries
+40 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 - **Reproducibility**: Failed runs store their random state and reuse it on subsequent runs until a successful run occurs
 
 **Best For:** Projects requiring simple, fast, reliable testing especially when dealing with concurrency or hard-to-reproduce bugs.
+
+**ocicl recipes:** [1am](https://github.com/ocicl/1am/blob/master/README.org)
+
+**ocicl registry names:** `1am`
 
 ---
 
@@ -42,6 +46,10 @@
 
 **Note:** Good alternative to FiveAM for interactive testing.
 
+**ocicl recipes:** [fiasco](https://github.com/ocicl/fiasco/blob/master/README.org)
+
+**ocicl registry names:** `fiasco`
+
 ---
 
 
@@ -62,6 +70,10 @@
 **Best For:** General-purpose unit testing in Common Lisp.
 
 **Note:** Very popular, standard choice for CL testing.
+
+**ocicl recipes:** [fiveam](https://github.com/ocicl/fiveam/blob/master/README.org)
+
+**ocicl registry names:** `fiveam`
 
 ---
 
@@ -85,6 +97,12 @@
 
 **Note:** Predecessor to Rove.
 
+**ocicl recipes:** [prove](https://github.com/ocicl/prove/blob/master/README.org)
+
+**Additional ASDF systems:** `prove-asdf`
+
+**ocicl registry names:** `prove`, `prove-asdf`
+
 ---
 
 
@@ -106,6 +124,10 @@
 **Best For:** Modern unit testing with hooks and thread support.
 
 **Note:** BETA quality. Actively maintained successor to Prove.
+
+**ocicl recipes:** [rove](https://github.com/ocicl/rove/blob/master/README.org)
+
+**ocicl registry names:** `rove`
 
 ---
 
@@ -131,6 +153,10 @@
 
 **Note:** Tests are functions with source locations. Supports contexts for complex setups.
 
+**ocicl recipes:** [lisp-unit2](https://github.com/ocicl/lisp-unit2/blob/master/README.org)
+
+**ocicl registry names:** `lisp-unit2`
+
 ---
 
 
@@ -152,6 +178,10 @@
 
 **Note:** Work in progress. Tests return t/nil for pass/fail enabling programmatic use. *ignore-errors* controls debugger invocation. Supports custom defix macros for cleanup.
 
+**ocicl recipes:** [cardiogram](https://github.com/ocicl/cardiogram/blob/master/README.org)
+
+**ocicl registry names:** `cardiogram`
+
 ---
 
 
@@ -170,6 +200,10 @@
 **Best For:** Projects using annotation-based programming style and prove test framework, especially for organizing and marking test functions declaratively.
 
 **Note:** MIT license. Depends on cl-syntax, cl-syntax-annot, prove, and cl-fad. Minimal documentation - see API docs online.
+
+**ocicl recipes:** [cl-annot-prove](https://github.com/ocicl/cl-annot-prove/blob/master/README.org)
+
+**ocicl registry names:** `cl-annot-prove`
 
 ---
 
@@ -190,6 +224,12 @@
 
 **Note:** MIT license by Melusina.org.
 
+**ocicl recipes:** [cl-confidence](https://github.com/ocicl/cl-confidence/blob/master/README.org)
+
+**Additional ASDF systems:** `org.melusina.confidence`
+
+**ocicl registry names:** `org.melusina.confidence`
+
 ---
 
 
@@ -209,6 +249,10 @@
 
 **Note:** ISC licensed. Version 1.0.0.
 
+**ocicl recipes:** [clite](https://github.com/ocicl/clite/blob/master/README.org)
+
+**ocicl registry names:** `clite`
+
 ---
 
 
@@ -227,6 +271,10 @@
 **Best For:** Interactive testing, extensible test frameworks, clean error reporting.
 
 **Note:** Modern test framework emphasizing simplicity and extensibility.
+
+**ocicl recipes:** [cl-kaputt](https://github.com/ocicl/cl-kaputt/blob/master/README.org)
+
+**ocicl registry names:** `kaputt`
 
 ---
 
@@ -248,6 +296,10 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-naive-tests](https://github.com/ocicl/cl-naive-tests/blob/master/README.org)
+
+**ocicl registry names:** `cl-naive-tests`
+
 ---
 
 
@@ -266,6 +318,10 @@
 **Best For:** Unit testing, test-driven development, regression testing.
 
 **Note:** BSD license. Version 0.2.3. Supports TAP output format.
+
+**ocicl recipes:** [clunit](https://github.com/ocicl/clunit/blob/master/README.org)
+
+**ocicl registry names:** `clunit`
 
 ---
 
@@ -286,6 +342,10 @@
 
 **Note:** MIT license. Version 0.5.2. Preferred over original CLUnit.
 
+**ocicl recipes:** [clunit2](https://github.com/ocicl/clunit2/blob/master/README.org)
+
+**ocicl registry names:** `clunit2`
+
 ---
 
 
@@ -305,6 +365,10 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [lisp-unit](https://github.com/ocicl/lisp-unit/blob/master/README.org)
+
+**ocicl registry names:** `lisp-unit`
+
 ---
 
 
@@ -322,6 +386,12 @@
 **Best For:** Unknown - library not documented.
 
 **Note:** Not found in ocicl distribution.
+
+**ocicl recipes:** [parachute](https://github.com/ocicl/parachute/blob/master/README.org)
+
+**Additional ASDF systems:** `parachute`
+
+**ocicl registry names:** `parachute`
 
 ---
 
@@ -342,6 +412,10 @@
 
 **Note:** Licensed under LLGPL, BSD.
 
+**ocicl recipes:** [CheckL](https://github.com/ocicl/CheckL/blob/main/README.org)
+
+**ocicl registry names:** `checkl`
+
 ---
 
 
@@ -360,6 +434,10 @@
 **Best For:** Legacy projects already using Eos; new projects should use FiveAM.
 
 **Note:** Licensed under MIT. UNMAINTAINED - see README for migration advice.
+
+**ocicl recipes:** [Eos](https://github.com/ocicl/Eos/blob/master/README.org)
+
+**ocicl registry names:** `eos`
 
 ---
 
@@ -380,6 +458,10 @@
 
 **Note:** Licensed under BSD / Public domain. Part of the hu.dwim library collection.
 
+**ocicl recipes:** [hu.dwim.stefil](https://github.com/ocicl/hu.dwim.stefil/blob/master/README.org)
+
+**ocicl registry names:** `hu.dwim.stefil`
+
 ---
 
 
@@ -399,6 +481,10 @@
 **Best For:** Unit testing, test-driven development, software quality assurance.
 
 **Note:** Licensed under MIT Style License. Author: Gary Warren King. Version 1.7.1.
+
+**ocicl recipes:** [lift](https://github.com/ocicl/lift/blob/master/README.org)
+
+**ocicl registry names:** `lift`
 
 ---
 
@@ -421,6 +507,10 @@
 
 **Note:** Licensed under MIT. Author: Shinichi Sato. Version 3.0.1. Specification-focused, not just testing.
 
+**ocicl recipes:** [jingoh](https://github.com/ocicl/jingoh/blob/master/README.org)
+
+**ocicl registry names:** `jingoh`
+
 ---
 
 ## monkeylib-test-framework
@@ -436,6 +526,10 @@
 - **Self-Testing**: Includes its own test suite
 
 **Best For:** Projects preferring Peter Seibel's straightforward testing approach over more complex test frameworks.
+
+**ocicl recipes:** [monkeylib-test-framework](https://github.com/ocicl/monkeylib-test-framework/blob/master/README.org)
+
+**ocicl registry names:** `com.gigamonkeys.test-framework`
 
 ---
 
@@ -456,6 +550,10 @@
 
 **Best For:** Projects using Prove test framework that want convenient macros and property-based testing capabilities.
 
+**ocicl recipes:** [test-utils](https://github.com/ocicl/test-utils/blob/master/README.org)
+
+**ocicl registry names:** `test-utils`
+
 ---
 
 
@@ -474,6 +572,10 @@
 
 **Best For:** Projects that need a traditional, simple regression testing framework with a stable, proven API.
 
+**ocicl recipes:** [rt](https://github.com/ocicl/rt/blob/master/README.org)
+
+**ocicl registry names:** `rt`
+
 ---
 
 
@@ -491,6 +593,229 @@
 
 **Best For:** Projects wanting a minimal, straightforward testing framework without extensive features.
 
+**ocicl recipes:** [unit-test](https://github.com/ocicl/unit-test/blob/master/README.org)
+
+**ocicl registry names:** `unit-test`
+
 ---
 
 
+## cacau
+
+**System Name:** `cacau`
+
+**Purpose:** Test Runner in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/noloop/cacau)
+
+**ocicl recipes:** [cacau](https://github.com/ocicl/cacau/blob/master/README.org)
+
+---
+
+
+## cl-lustre-tests
+
+**System Name:** `cl-lustre-tests`
+
+**Purpose:** A simple Common Lisp testing framework that focuses on usability and great reporting.
+
+**Upstream:** [Project source](https://github.com/renatoathaydes/cl-lustre-tests)
+
+**ocicl recipes:** [cl-lustre-tests](https://github.com/ocicl/cl-lustre-tests/blob/main/README.org)
+
+**ocicl registry names:** `cl-lustre-tests`
+
+---
+
+
+## cl-nst
+
+**System Names:** `nst-mop-utils`, `mnst-relay`, `comp-set`, `masdfnst`, `nst`, `asdf-nst`
+
+**Purpose:** Unit testing for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/jphmrst/cl-nst)
+
+**ocicl recipes:** [cl-nst](https://github.com/ocicl/cl-nst/blob/master/README.org)
+
+---
+
+
+## paren-test
+
+**System Name:** `paren-test`
+
+**Purpose:** Parenscript testing framework. Works, but it needs love to be more lovable.
+
+**Upstream:** [Project source](https://github.com/gonzojive/paren-test)
+
+**ocicl recipes:** [paren-test](https://github.com/ocicl/paren-test/blob/master/README.org)
+
+**ocicl registry names:** `paren-test`
+
+---
+
+
+## protest
+
+**System Name:** `protest`
+
+**Purpose:** PROtocol and TESTcase manager.
+
+**Upstream:** [Project source](https://github.com/phoe/protest)
+
+**ocicl recipes:** [protest](https://github.com/ocicl/protest/blob/master/README.org)
+
+**ocicl registry names:** `protest`
+
+---
+
+
+## scrutiny
+
+**System Name:** `scrutiny`
+
+**Purpose:** Common Lisp Unit Testing.
+
+**Upstream:** [Project source](https://github.com/jimka2001/scrutiny)
+
+**ocicl recipes:** [scrutiny](https://github.com/ocicl/scrutiny/blob/master/README.org)
+
+**ocicl registry names:** `scrutiny`
+
+---
+
+
+## should-test
+
+**System Name:** `should-test`
+
+**Purpose:** A minimal yet feature-rich Common Lisp test framework.
+
+**Upstream:** [Project source](https://github.com/vseloved/should-test)
+
+**ocicl recipes:** [should-test](https://github.com/ocicl/should-test/blob/master/README.org)
+
+**ocicl registry names:** `should-test`
+
+---
+
+
+## simplet
+
+**System Name:** `simplet`
+
+**Purpose:** Simple test runner in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/noloop/simplet/archive/refs/tags/v1.2.0.tar.gz)
+
+**ocicl recipes:** [simplet](https://github.com/ocicl/simplet/blob/master/README.org)
+
+**ocicl registry names:** `simplet`
+
+---
+
+
+## slite
+
+**System Name:** `slite`
+
+**Purpose:** A SLIme-based TEst runner for FiveAM and Parachute Tests.
+
+**Upstream:** [Project source](https://github.com/tdrhq/slite)
+
+**ocicl recipes:** [slite](https://github.com/ocicl/slite/blob/master/README.org)
+
+**ocicl registry names:** `slite`
+
+---
+
+
+## stefil
+
+**System Name:** `stefil`
+
+**Purpose:** An earlier Common Lisp testing framework in the Stefil family.
+
+**Upstream:** [Project source](https://gitlab.common-lisp.net/stefil/stefil)
+
+**ocicl recipes:** [stefil](https://github.com/ocicl/stefil/blob/master/README.org)
+
+**ocicl registry names:** `stefil`
+
+---
+
+
+## stefil-
+
+**System Name:** `stefil+`
+
+**Purpose:** A Common Lisp test framework in the Stefil family.
+
+**Upstream:** [Project source](https://github.com/GrammaTech/stefil-)
+
+**ocicl recipes:** [stefil-](https://github.com/ocicl/stefil-/blob/master/README.org)
+
+**ocicl registry names:** `stefil_plus`
+
+---
+
+
+## sunny-side
+
+**System Names:** `sunny-side`, `sunny-side/docs`
+
+**Purpose:** A minimal pure-Lisp Gherkin engine -- parses gherkin .feature files and runs each Scenario as an ordinary FiveAM test.
+
+**Upstream:** [Project source](https://github.com/denzuko/sunny-side)
+
+**ocicl recipes:** [sunny-side](https://github.com/ocicl/sunny-side/blob/main/README.org)
+
+**ocicl registry names:** `sunny-side`, `sunny-side/docs`
+
+---
+
+
+## tap-unit-test
+
+**System Name:** `tap-unit-test`
+
+**Purpose:** Test Anything Protocol reporting for Chris Riesbeck's excellent and very simple lisp-unit package.
+
+**Upstream:** [Project source](https://github.com/jhanley634/tap-unit-test)
+
+**ocicl recipes:** [tap-unit-test](https://github.com/ocicl/tap-unit-test/blob/master/README.org)
+
+**ocicl registry names:** `tap-unit-test`
+
+---
+
+
+## testiere
+
+**System Name:** `testiere`
+
+**Purpose:** TDD-like dev for Common Lisp.
+
+**Upstream:** [Project source](https://cicadas.surf/cgit/colin/testiere)
+
+**ocicl recipes:** [testiere](https://github.com/ocicl/testiere/blob/master/README.org)
+
+**ocicl registry names:** `testiere`
+
+---
+
+
+## try
+
+**System Name:** `try`
+
+**Purpose:** Try is an extensible test framework with equal support for interactive and non-interactive workflows.
+
+**Upstream:** [Project source](https://github.com/melisgl/try)
+
+**ocicl recipes:** [try](https://github.com/ocicl/try/blob/master/README.org)
+
+**ocicl registry names:** `try`
+
+---

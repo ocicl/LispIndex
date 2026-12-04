@@ -22,6 +22,8 @@
 
 **Note:** BSD 3-Clause by Atlas Engineer LLC. Version 1.1.1. Inspired by Emacsy. Depends on alexandria, fset, trivial-package-local-nicknames, uiop, str.
 
+**ocicl recipes:** [nkeymaps](https://github.com/ocicl/nkeymaps/blob/master/README.org)
+
+**ocicl registry names:** `nkeymaps`
+
 ---
-
-

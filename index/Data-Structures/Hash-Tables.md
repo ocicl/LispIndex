@@ -1,6 +1,6 @@
 # Data-Structures: Hash-Tables
 
-5 libraries
+7 libraries
 
 ---
 
@@ -20,6 +20,10 @@
 **Best For:** Hash tables requiring custom equality tests beyond EQ/EQL/EQUAL/EQUALP.
 
 **Note:** LOOP hash-table iteration not supported in fallback implementation.
+
+**ocicl recipes:** [cl-custom-hash-table](https://github.com/ocicl/cl-custom-hash-table/blob/master/README.org)
+
+**ocicl registry names:** `cl-custom-hash-table`
 
 ---
 
@@ -41,6 +45,12 @@
 **Best For:** Custom data types needing specialized hash tables.
 
 **Note:** Written by Ingvar Mattsson. Public domain.
+
+**ocicl recipes:** [genhash](https://github.com/ocicl/genhash/blob/master/README.org)
+
+**Additional ASDF systems:** `genhash`
+
+**ocicl registry names:** `genhash`
 
 ---
 
@@ -64,6 +74,10 @@
 
 **Note:** Much more concise than repeated setf (gethash ...). Supports reader macros.
 
+**ocicl recipes:** [make-hash](https://github.com/ocicl/make-hash/blob/master/README.org)
+
+**ocicl registry names:** `make-hash`
+
 ---
 
 
@@ -83,6 +97,10 @@
 **Best For:** Hash table manipulation, functional hash table operations, convenient iteration patterns.
 
 **Note:** MIT license.
+
+**ocicl recipes:** [hash-table-ext](https://github.com/ocicl/hash-table-ext/blob/master/README.org)
+
+**ocicl registry names:** `hash-table-ext`
 
 ---
 
@@ -105,6 +123,38 @@
 
 **Note:** Licensed under MIT. Author: Ilya Khaprov. Tested on SBCL, expected to work on Allegro, CCL, LW.
 
+**ocicl recipes:** [ia-hash-table](https://github.com/ocicl/ia-hash-table/blob/master/README.org)
+
+**ocicl registry names:** `ia-hash-table`
+
 ---
 
 
+## lp-hash-table
+
+**System Names:** `lp-hash-table`, `lp-hash-table/benchmark`
+
+**Purpose:** Lp-hash-table provides pretty fast insertion-ordered linear-probing hash tables and sets.
+
+**Upstream:** [Project source](https://github.com/kchanqvq/lp-hash-table)
+
+**ocicl recipes:** [lp-hash-table](https://github.com/ocicl/lp-hash-table/blob/main/README.org)
+
+**ocicl registry names:** `lp-hash-table`, `lp-hash-table/benchmark`
+
+---
+
+
+## persistent-tables
+
+**System Name:** `persistent-tables`
+
+**Purpose:** Persistent, functional hash tables for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/VincentToups/persistent-tables)
+
+**ocicl recipes:** [persistent-tables](https://github.com/ocicl/persistent-tables/blob/master/README.org)
+
+**ocicl registry names:** `persistent-tables`
+
+---

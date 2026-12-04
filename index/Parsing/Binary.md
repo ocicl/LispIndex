@@ -23,6 +23,10 @@
 
 **Note:** Recommended by Practical Common Lisp book.
 
+**ocicl recipes:** [binary-io](https://github.com/ocicl/binary-io/blob/master/README.org)
+
+**ocicl registry names:** `binary-io`
+
 ---
 
 
@@ -41,6 +45,10 @@
 **Best For:** Basic binary data parsing, building block for parsers.
 
 **Note:** Early stage library focusing on primitives.
+
+**ocicl recipes:** [binary-parser](https://github.com/ocicl/binary-parser/blob/master/README.org)
+
+**ocicl registry names:** `binary-parser`
 
 ---
 
@@ -64,6 +72,10 @@
 
 **Note:** Repository moved to Codeberg (Shinmera migration).
 
+**ocicl recipes:** [binary-structures](https://github.com/ocicl/binary-structures/blob/main/README.org)
+
+**ocicl registry names:** `binary-structures`
+
 ---
 
 
@@ -84,6 +96,10 @@
 
 **Note:** Written for cross-platform WAV processing. See also cl-wav.
 
+**ocicl recipes:** [cl-riff](https://github.com/ocicl/cl-riff/blob/master/README.org)
+
+**ocicl registry names:** `cl-riff`
+
 ---
 
 
@@ -102,6 +118,10 @@
 - **Re-export**: Uses cl-reexport for clean API
 
 **Best For:** Scientific computing and data analysis applications needing basic linear algebra and statistics.
+
+**ocicl recipes:** [nail](https://github.com/ocicl/nail/blob/master/README.org)
+
+**ocicl registry names:** `nail`
 
 ---
 
@@ -123,6 +143,8 @@
 
 **Best For:** Network protocol parsers, binary file format readers, or any application requiring fast procedural parsing of byte vectors.
 
+**ocicl recipes:** [proc-parse](https://github.com/ocicl/proc-parse/blob/master/README.org)
+
+**ocicl registry names:** `proc-parse`
+
 ---
-
-

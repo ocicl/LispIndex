@@ -20,6 +20,8 @@
 
 **Best For:** Applications needing logic programming capabilities via Prolog.
 
+**ocicl recipes:** [cl-prolog2](https://github.com/ocicl/cl-prolog2/blob/master/README.org)
+
+**ocicl registry names:** `cl-prolog2`
+
 ---
-
-

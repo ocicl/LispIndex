@@ -1,6 +1,6 @@
 # Data-Formats: JSON
 
-19 libraries
+27 libraries
 
 ---
 
@@ -22,6 +22,10 @@
 
 **Note:** One of the most widely-used JSON libraries for CL.
 
+**ocicl recipes:** [cl-json](https://github.com/ocicl/cl-json/blob/main/README.org)
+
+**ocicl registry names:** `cl-json`
+
 ---
 
 
@@ -38,6 +42,10 @@
 - **CL-JSON Extension**: Fills gaps in cl-json functionality
 
 **Best For:** Projects using cl-json that need these common helper functions.
+
+**ocicl recipes:** [cl-json-helper](https://github.com/ocicl/cl-json-helper/blob/master/README.org)
+
+**ocicl registry names:** `cl-json-helper`
 
 ---
 
@@ -56,6 +64,10 @@
 
 **Best For:** Applications needing to reference specific values in JSON documents via pointers.
 
+**ocicl recipes:** [cl-json-pointer](https://github.com/ocicl/cl-json-pointer/blob/master/README.org)
+
+**ocicl registry names:** `cl-json-pointer`
+
 ---
 
 
@@ -72,6 +84,10 @@
 - **Works with YASON**: Integrates with YASON for JSON parsing
 
 **Best For:** Applications requiring JSON data validation against schemas.
+
+**ocicl recipes:** [cl-json-schema](https://github.com/ocicl/cl-json-schema/blob/master/README.org), [json-schema](https://github.com/ocicl/json-schema/blob/master/README.org)
+
+**ocicl registry names:** `cl-json-schema`, `json-schema`
 
 ---
 
@@ -90,6 +106,10 @@
 - **Simple Mapping**: Easy JSON property to slot mapping
 
 **Best For:** Creating CLOS classes that map to JSON structures.
+
+**ocicl recipes:** [define-json-expander](https://github.com/ocicl/define-json-expander/blob/master/README.org)
+
+**ocicl registry names:** `define-json-expander`
 
 ---
 
@@ -112,6 +132,10 @@
 
 **Note:** One of the fastest CL JSON libraries.
 
+**ocicl recipes:** [jonathan](https://github.com/ocicl/jonathan/blob/master/README.org)
+
+**ocicl registry names:** `jonathan`
+
 ---
 
 
@@ -131,6 +155,10 @@
 **Best For:** JSON encoding/decoding when you don't need Jonathan's speed.
 
 **Note:** Alternative to Jonathan, focuses on simplicity.
+
+**ocicl recipes:** [yason](https://github.com/ocicl/yason/blob/master/README.org)
+
+**ocicl registry names:** `yason`
 
 ---
 
@@ -155,6 +183,10 @@
 
 **Note:** Excellent choice when you need maximum JSON parsing speed.
 
+**ocicl recipes:** [jsown](https://github.com/ocicl/jsown/blob/master/README.org)
+
+**ocicl registry names:** `jsown`
+
 ---
 
 
@@ -178,6 +210,12 @@
 
 **Note:** Prioritizes correctness and safety over raw speed.
 
+**ocicl recipes:** [jzon](https://github.com/ocicl/jzon/blob/master/README.org)
+
+**Additional ASDF systems:** `com.inuoe.jzon`
+
+**ocicl registry names:** `com.inuoe.jzon`
+
 ---
 
 
@@ -196,6 +234,10 @@
 **Best For:** Processing large JSONL datasets, log file analysis, streaming JSON data.
 
 **Note:** MIT licensed. Version 0.1.0.
+
+**ocicl recipes:** [cl-jsonl](https://github.com/ocicl/cl-jsonl/blob/master/README.org)
+
+**ocicl registry names:** `cl-jsonl`
 
 ---
 
@@ -216,6 +258,10 @@
 
 **Best For:** REST API clients/servers, JSON configuration, data transfer objects, web services.
 
+**ocicl recipes:** [herodotus](https://github.com/ocicl/herodotus/blob/master/README.org)
+
+**ocicl registry names:** `herodotus`
+
 ---
 
 
@@ -235,6 +281,10 @@
 **Best For:** API clients/servers, JSON data modeling, REST services, data interchange.
 
 **Note:** Uses YASON for JSON encoding/decoding. MIT license.
+
+**ocicl recipes:** [json-mop](https://github.com/ocicl/json-mop/blob/master/README.org)
+
+**ocicl registry names:** `json-mop`
 
 ---
 
@@ -257,6 +307,10 @@
 
 **Note:** No dependencies. Open source.
 
+**ocicl recipes:** [json-streams](https://github.com/ocicl/json-streams/blob/master/README.org)
+
+**ocicl registry names:** `json-streams`
+
 ---
 
 
@@ -276,6 +330,10 @@
 
 **Note:** ISC license.
 
+**ocicl recipes:** [jsown-utils](https://github.com/ocicl/jsown-utils/blob/master/README.org)
+
+**ocicl registry names:** `jsown-utils`
+
 ---
 
 
@@ -294,6 +352,10 @@
 **Best For:** JSON APIs, web services, configuration files, data interchange.
 
 **Note:** Peter Seibel's JSON library. Part of monkeylib collection.
+
+**ocicl recipes:** [monkeylib-json](https://github.com/ocicl/monkeylib-json/blob/master/README.org)
+
+**ocicl registry names:** `com.gigamonkeys.json`
 
 ---
 
@@ -315,6 +377,10 @@
 
 **Note:** BSD-3 Clause by Atlas Engineer LLC. Version 1.2.2. Provides njson/cl-json and njson/jzon subsystems for different backends.
 
+**ocicl recipes:** [njson](https://github.com/ocicl/njson/blob/master/README.org)
+
+**ocicl registry names:** `njson`
+
 ---
 
 
@@ -333,6 +399,10 @@
 **Best For:** Basic JSON parsing and generation without complex dependencies.
 
 **Note:** Licensed under BSD. Author: Marijn Haverbeke.
+
+**ocicl recipes:** [ST-JSON](https://github.com/ocicl/ST-JSON/blob/master/README.org)
+
+**ocicl registry names:** `st-json`
 
 ---
 
@@ -353,6 +423,10 @@
 
 **Note:** Licensed under MIT. Author: Alex Nygren (Kina, LLC). Version 0.8.
 
+**ocicl recipes:** [json-lib](https://github.com/ocicl/json-lib/blob/master/README.org)
+
+**ocicl registry names:** `json-lib`
+
 ---
 
 
@@ -372,6 +446,120 @@
 
 **Best For:** Applications requiring fast, configurable JSON parsing and generation with good standards compliance.
 
+**ocicl recipes:** [shasht](https://github.com/ocicl/shasht/blob/master/README.org)
+
+**ocicl registry names:** `shasht`
+
 ---
 
 
+## cl-jschema
+
+**System Name:** `cl-jschema`
+
+**Purpose:** Common Lisp implementation of JSON Schema.
+
+**Upstream:** [Project source](https://github.com/MauDagos/cl-jschema)
+
+**ocicl recipes:** [cl-jschema](https://github.com/ocicl/cl-jschema/blob/main/README.org)
+
+---
+
+
+## cl-jsonpath
+
+**System Name:** `cl-jsonpath`
+
+**Purpose:** A lightweight JSONPath library for Common Lisp with RFC 9535 compliance.
+
+**Upstream:** [Project source](https://git.sr.ht/~hajovonta/cl-jsonpath)
+
+**ocicl recipes:** [cl-jsonpath](https://github.com/ocicl/cl-jsonpath/blob/master/README.org)
+
+---
+
+
+## functional-json
+
+**System Names:** `functional-json`, `functional-json.test`
+
+**Purpose:** Adds utilities to make working with JSON at the REPL easier and to make using JSON RPC APIs convenient.
+
+**Upstream:** [Project source](https://github.com/jl2/functional-json)
+
+**ocicl recipes:** [functional-json](https://github.com/ocicl/functional-json/blob/main/README.org)
+
+**ocicl registry names:** `functional-json`, `functional-json.test`
+
+---
+
+
+## mu-json
+
+**System Name:** `mu-json`
+
+**Purpose:** A simple library that implements a parser for JSON objects described by RFC8259.
+
+**Upstream:** [Project source](https://codeberg.org/cage/mu-json)
+
+**ocicl recipes:** [mu-json](https://github.com/ocicl/mu-json/blob/main/README.org)
+
+**ocicl registry names:** `mu-json`
+
+---
+
+
+## pantry
+
+**System Name:** `pantry`
+
+**Purpose:** Common Lisp client for the Pantry JSON storage service.
+
+**Upstream:** [Project source](https://github.com/dotemacs/pantry)
+
+**ocicl recipes:** [pantry](https://github.com/ocicl/pantry/blob/main/README.org)
+
+---
+
+
+## qvm
+
+**System Names:** `qvm-app-ng-tests`, `qvm-app-ng`, `qvm-app-tests`, `qvm-app`, `qvm-benchmarks`, `qvm-examples`, `qvm-tests`, `qvm`
+
+**Purpose:** The high-performance and featureful Quil simulator.
+
+**Upstream:** [Project source](https://github.com/quil-lang/qvm)
+
+**ocicl recipes:** [qvm](https://github.com/ocicl/qvm/blob/master/README.org)
+
+---
+
+
+## rs-json
+
+**System Name:** `rs-json`
+
+**Purpose:** Yet another JSON decoder/encoder for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/ralph-schleicher/rs-json)
+
+**ocicl recipes:** [rs-json](https://github.com/ocicl/rs-json/blob/master/README.org)
+
+**ocicl registry names:** `rs-json`
+
+---
+
+
+## trivial-json-codec
+
+**System Name:** `trivial-json-codec`
+
+**Purpose:** A JSON codec for Common Lisp.
+
+**Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-json-codec)
+
+**ocicl recipes:** [trivial-json-codec](https://github.com/ocicl/trivial-json-codec/blob/master/README.org)
+
+**ocicl registry names:** `trivial-json-codec`
+
+---

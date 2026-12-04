@@ -23,6 +23,8 @@
 
 **Note:** Requires type declarations. Uses cl-form-types except on SBCL.
 
+**ocicl recipes:** [static-dispatch](https://github.com/ocicl/static-dispatch/blob/master/README.org)
+
+**ocicl registry names:** `static-dispatch`
+
 ---
-
-

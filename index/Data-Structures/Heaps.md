@@ -1,6 +1,6 @@
 # Data-Structures: Heaps
 
-3 libraries
+5 libraries
 
 ---
 
@@ -21,6 +21,10 @@
 
 **Note:** BSD License. Decrease-key operations use hash table indirection to maintain O(log n) complexity.
 
+**ocicl recipes:** [binomial-heap](https://github.com/ocicl/binomial-heap/blob/master/README.org)
+
+**ocicl registry names:** `binomial-heap`
+
 ---
 
 
@@ -38,6 +42,10 @@
 - **Simple API**: heap-push, heap-pop, heap-peek, heap-flush operations
 
 **Best For:** Priority queues, event scheduling, Dijkstra's algorithm, A* pathfinding, task scheduling.
+
+**ocicl recipes:** [heap](https://github.com/ocicl/heap/blob/master/README.org)
+
+**ocicl registry names:** `heap`
 
 ---
 
@@ -60,6 +68,38 @@
 
 **Best For:** Algorithms requiring priority queues, graph algorithms (Dijkstra, Prim), task scheduling, or performance-critical queue operations.
 
+**ocicl recipes:** [minheap](https://github.com/ocicl/minheap/blob/master/README.org)
+
+**ocicl registry names:** `minheap`
+
 ---
 
 
+## bodge-heap
+
+**System Name:** `bodge-heap`
+
+**Purpose:** Heap data structure utilities for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/borodust/bodge-heap)
+
+**ocicl recipes:** [bodge-heap](https://github.com/ocicl/bodge-heap/blob/master/README.org)
+
+**ocicl registry names:** `bodge-heap`
+
+---
+
+
+## yah
+
+**System Name:** `yah`
+
+**Purpose:** A heap data structure for Common Lisp.
+
+**Upstream:** [Project source](https://gitlab.com/Aksej/yah)
+
+**ocicl recipes:** [yah](https://github.com/ocicl/yah/blob/master/README.org)
+
+**ocicl registry names:** `yah`
+
+---

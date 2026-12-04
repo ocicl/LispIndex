@@ -21,6 +21,10 @@
 
 **Note:** No message validation - sends messages as-is. BSD-3-Clause license.
 
+**ocicl recipes:** [hl7-client](https://github.com/ocicl/hl7-client/blob/master/README.org)
+
+**ocicl registry names:** `hl7-client`
+
 ---
 
 
@@ -41,6 +45,8 @@
 
 **Note:** Tested on SBCL and CCL. BSD-3-Clause license.
 
+**ocicl recipes:** [hl7-parser](https://github.com/ocicl/hl7-parser/blob/master/README.org)
+
+**ocicl registry names:** `hl7-parser`
+
 ---
-
-

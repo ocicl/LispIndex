@@ -1,6 +1,6 @@
 # Web: CSS
 
-6 libraries
+8 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 **Best For:** Web frameworks, dynamic styling, CSS generation tools, and Lisp-based web development.
 
 **Note:** MIT-style license. Version 0.1. By leo.zovic@gmail.com. Includes 3D transforms.
+
+**ocicl recipes:** [cl-css](https://github.com/ocicl/cl-css/blob/master/README.org)
+
+**ocicl registry names:** `cl-css`
 
 ---
 
@@ -38,6 +42,10 @@
 
 **Note:** MIT License.
 
+**ocicl recipes:** [cl-minify-css](https://github.com/ocicl/cl-minify-css/blob/master/README.org)
+
+**ocicl registry names:** `cl-minify-css`
+
 ---
 
 
@@ -56,6 +64,10 @@
 **Best For:** Web development, dynamic CSS generation, Parenscript projects.
 
 **Note:** Depends on Parenscript. Version 0.01.
+
+**ocicl recipes:** [css-lite](https://github.com/ocicl/css-lite/blob/master/README.org)
+
+**ocicl registry names:** `css-lite`
 
 ---
 
@@ -77,6 +89,10 @@
 
 **Note:** zlib license. Repository moved to Codeberg.
 
+**ocicl recipes:** [LASS](https://github.com/ocicl/LASS/blob/master/README.org)
+
+**ocicl registry names:** `lass`
+
 ---
 
 
@@ -95,6 +111,40 @@
 **Best For:** CSS generation, web development, responsive layouts.
 
 **Note:** Licensed under MIT. Author: Fernando Borretti. Version 0.1.
+
+**ocicl recipes:** [lass-flexbox](https://github.com/ocicl/lass-flexbox/blob/master/README.org)
+
+**ocicl registry names:** `lass-flexbox`
+
+---
+
+
+## reblocks-lass
+
+**System Name:** `reblocks-lass`
+
+**Purpose:** LASS CSS integration for the Reblocks web framework.
+
+**Upstream:** [Project source](https://github.com/40ants/reblocks-lass)
+
+**ocicl recipes:** [reblocks-lass](https://github.com/ocicl/reblocks-lass/blob/master/README.org)
+
+**ocicl registry names:** `reblocks-lass`
+
+---
+
+
+## softdrink
+
+**System Name:** `softdrink`
+
+**Purpose:** Common Lisp tools to inline or extract CSS into/from HTML.
+
+**Upstream:** [Project source](https://codeberg.org/shinmera/softdrink)
+
+**ocicl recipes:** [softdrink](https://github.com/ocicl/softdrink/blob/master/README.org)
+
+**ocicl registry names:** `softdrink`
 
 ---
 
@@ -116,6 +166,8 @@
 
 **Note:** Essential for programmatically combining Tailwind classes without conflicts.
 
+**ocicl recipes:** [tailwind-merge](https://github.com/ocicl/tailwind-merge/blob/master/README.org)
+
+**ocicl registry names:** `tailwind-merge`
+
 ---
-
-

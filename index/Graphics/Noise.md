@@ -21,6 +21,8 @@
 
 **Note:** BSD license. Still in early development with limited algorithm support. Uses safety 0 declarations that should be reviewed. See examples/textures.lisp for usage.
 
+**ocicl recipes:** [black-tie](https://github.com/ocicl/black-tie/blob/master/README.org)
+
+**ocicl registry names:** `black-tie`
+
 ---
-
-

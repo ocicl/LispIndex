@@ -20,6 +20,8 @@
 
 **Best For:** Applications handling SSL/TLS certificates, cryptographic keys, or any PEM-encoded data.
 
+**ocicl recipes:** [pem](https://github.com/ocicl/pem/blob/master/README.org)
+
+**ocicl registry names:** `pem`
+
 ---
-
-

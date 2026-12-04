@@ -19,6 +19,10 @@
 
 **Note:** Not found in ocicl distribution.
 
+**ocicl recipes:** [paren6](https://github.com/ocicl/paren6/blob/master/README.org)
+
+**Additional ASDF systems:** `paren6`
+
+**ocicl registry names:** `paren6`
+
 ---
-
-

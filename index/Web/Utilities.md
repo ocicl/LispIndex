@@ -19,6 +19,10 @@
 
 **Best For:** Web applications generating URL slugs from titles or names.
 
+**ocicl recipes:** [cl-slug](https://github.com/ocicl/cl-slug/blob/master/README.org)
+
+**ocicl registry names:** `cl-slug`
+
 ---
 
 
@@ -37,6 +41,8 @@
 
 **Note:** GPL3 licensed. Depends on str and serapeum.
 
+**ocicl recipes:** [cosmo-pagination](https://github.com/ocicl/cosmo-pagination/blob/master/README.org)
+
+**ocicl registry names:** `cosmo-pagination`
+
 ---
-
-

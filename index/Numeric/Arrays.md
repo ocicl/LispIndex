@@ -24,6 +24,10 @@
 
 **Note:** Pure CL implementation. LGPL licensed. IBM copyright.
 
+**ocicl recipes:** [numcl](https://github.com/ocicl/numcl/blob/master/README.org)
+
+**ocicl registry names:** `numcl`
+
 ---
 
 
@@ -45,6 +49,12 @@
 
 **Note:** Not a drop-in replacement for built-in arrays. See dense-arrays-plus for extras.
 
+**ocicl recipes:** [dense-arrays](https://github.com/ocicl/dense-arrays/blob/master/README.org)
+
+**Additional ASDF systems:** `dense-arrays-plus-lite`, `dense-arrays-plus`
+
+**ocicl registry names:** `dense-arrays`, `dense-arrays-plus`, `dense-arrays-plus-lite`
+
 ---
 
 
@@ -64,6 +74,8 @@
 
 **Best For:** Machine learning, numerical computing, GPU-accelerated applications.
 
+**ocicl recipes:** [mgl-mat](https://github.com/ocicl/mgl-mat/blob/master/README.org)
+
+**ocicl registry names:** `mgl-mat`
+
 ---
-
-

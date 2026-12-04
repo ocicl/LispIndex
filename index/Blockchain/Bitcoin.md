@@ -1,6 +1,6 @@
 # Blockchain: Bitcoin
 
-1 libraries
+2 libraries
 
 ---
 
@@ -22,6 +22,21 @@
 
 **Note:** AGPLv3+ license. Still in ALPHA quality with APIs likely to change. Bitcoin Core must be running with RPC activated.
 
+**ocicl recipes:** [bitcoin-rpc](https://github.com/ocicl/bitcoin-rpc/blob/master/README.org)
+
+**ocicl registry names:** `bitcoin-rpc`
+
 ---
 
 
+## bp
+
+**System Name:** `bp`
+
+**Purpose:** Bitcoin protocol library for Common Lisp.
+
+**Upstream:** [Project source](https://github.com/rodentrabies/bp)
+
+**ocicl recipes:** [bp](https://github.com/ocicl/bp/blob/master/README.org)
+
+---

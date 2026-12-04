@@ -1,6 +1,6 @@
 # Numeric: Optimization
 
-3 libraries
+7 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Function optimization, numerical optimization, derivative-free methods.
 
 **Note:** MIT license. Originally by Mario S. Mommer, maintained by Rigetti Computing.
+
+**ocicl recipes:** [cl-grnm](https://github.com/ocicl/cl-grnm/blob/master/README.org)
+
+**ocicl registry names:** `cl-grnm`
 
 ---
 
@@ -40,6 +44,10 @@
 
 **Note:** Standard license. See online documentation for algorithm details.
 
+**ocicl recipes:** [cl-optim](https://github.com/ocicl/cl-optim/blob/master/README.org)
+
+**ocicl registry names:** `cl-optim`
+
 ---
 
 
@@ -59,6 +67,62 @@
 
 **Note:** MIT license.
 
+**ocicl recipes:** [linear-programming](https://github.com/ocicl/linear-programming/blob/master/README.org)
+
+**ocicl registry names:** `linear-programming`
+
 ---
 
 
+## anatevka
+
+**System Name:** `anatevka`
+
+**Purpose:** A distributed blossom algorithm for computing minimum-weight perfect matchings on graphs.
+
+**Upstream:** [Project source](https://github.com/dtqec/anatevka)
+
+**ocicl recipes:** [anatevka](https://github.com/ocicl/anatevka/blob/master/README.org)
+
+---
+
+
+## linear-programming-glpk
+
+**System Name:** `linear-programming-glpk`
+
+**Purpose:** GLPK backend for the linear-programming library.
+
+**Upstream:** [Project source](https://github.com/neil-lindquist/linear-programming-glpk)
+
+**ocicl recipes:** [linear-programming-glpk](https://github.com/ocicl/linear-programming-glpk/blob/master/README.org)
+
+---
+
+
+## linear-programming-scip
+
+**System Name:** `linear-programming-scip`
+
+**Purpose:** Implements a SCIP backend for linear-programming.
+
+**Upstream:** [Project source](https://github.com/kchanqvq/linear-programming-scip)
+
+**ocicl recipes:** [linear-programming-scip](https://github.com/ocicl/linear-programming-scip/blob/main/README.org)
+
+**ocicl registry names:** `linear-programming-scip`
+
+---
+
+
+## nlopt
+
+**System Name:** `nlopt`
+
+**Purpose:** Common Lisp interface to Non-linear Optimization Library (NLOpt).
+
+**Upstream:** [Project source](https://github.com/bpanthi977/nlopt)
+
+**ocicl recipes:** [nlopt](https://github.com/ocicl/nlopt/blob/master/README.org)
+
+---

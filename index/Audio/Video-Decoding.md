@@ -1,6 +1,6 @@
 # Audio: Video-Decoding
 
-2 libraries
+3 libraries
 
 ---
 
@@ -19,6 +19,10 @@
 **Best For:** Video processing, multimedia applications, format conversion.
 
 **Note:** BSD license. Version 1.5. Includes cl-video-avi and cl-video-gif modules.
+
+**ocicl recipes:** [cl-video](https://github.com/ocicl/cl-video/blob/master/README.org)
+
+**ocicl registry names:** `cl-video`
 
 ---
 
@@ -39,6 +43,21 @@
 
 **Note:** zlib license. By Shinmera. Part of Shirakumo multimedia ecosystem.
 
+**ocicl recipes:** [cl-theora](https://github.com/ocicl/cl-theora/blob/master/README.org)
+
+**ocicl registry names:** `cl-theora`
+
 ---
 
 
+## cl-v4l2
+
+**System Name:** `cl-v4l2`
+
+**Purpose:** Common Lisp bindings to Video4Linux2.
+
+**Upstream:** [Project source](http://repo.or.cz/cl-v4l2)
+
+**ocicl recipes:** [cl-v4l2](https://github.com/ocicl/cl-v4l2/blob/master/README.org)
+
+---

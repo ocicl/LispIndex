@@ -1,6 +1,6 @@
 # Cryptography: Hashing
 
-5 libraries
+6 libraries
 
 ---
 
@@ -18,6 +18,10 @@
 - **Simple API**: Easy password creation and verification
 
 **Best For:** Applications requiring secure password storage.
+
+**ocicl recipes:** [cl-bcrypt](https://github.com/ocicl/cl-bcrypt/blob/master/README.org)
+
+**ocicl registry names:** `cl-bcrypt`
 
 ---
 
@@ -37,6 +41,10 @@
 
 **Note:** Originally part of hermetic, factored out for reuse.
 
+**ocicl recipes:** [cl-pass](https://github.com/ocicl/cl-pass/blob/master/README.org)
+
+**ocicl registry names:** `cl-pass`
+
 ---
 
 
@@ -54,6 +62,10 @@
 **Best For:** Legacy MD5 hashing (checksums, not security).
 
 **Note:** WARNING: MD5 is cryptographically broken. Use SHA-2/SHA-3 for security.
+
+**ocicl recipes:** [md5](https://github.com/ocicl/md5/blob/master/README.org)
+
+**ocicl registry names:** `md5`
 
 ---
 
@@ -74,6 +86,10 @@
 **Best For:** SHA-1 hashing needs, HMAC authentication, checksums (when SHA-1 is acceptable).
 
 **Note:** SHA-1 is cryptographically broken. Use for legacy compatibility only, not security.
+
+**ocicl recipes:** [sha1](https://github.com/ocicl/sha1/blob/master/README.org)
+
+**ocicl registry names:** `sha1`
 
 ---
 
@@ -96,6 +112,19 @@
 
 **Note:** Portable across ANSI CL. 30-100 cycles/byte on i7 (SBCL 64/CMU 32-bit).
 
+**ocicl recipes:** [sha3](https://github.com/ocicl/sha3/blob/master/README.org)
+
+**ocicl registry names:** `sha3`
+
 ---
 
 
+## cl-sha1
+
+**System Name:** `cl-sha1`
+
+**Purpose:** SHA-1 digests and HMAC for LispWorks.
+
+**ocicl registry names:** [`cl-sha1`](https://github.com/orgs/ocicl/packages/container/package/cl-sha1)
+
+---

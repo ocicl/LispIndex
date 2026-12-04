@@ -1,6 +1,6 @@
 # System: Metrics
 
-1 libraries
+2 libraries
 
 ---
 
@@ -22,6 +22,23 @@
 
 **Note:** MIT License. Compatible with Graphite/StatsD ecosystem.
 
+**ocicl recipes:** [cl-statsd](https://github.com/ocicl/cl-statsd/blob/master/README.org)
+
+**ocicl registry names:** `cl-statsd`
+
 ---
 
 
+## reblocks-prometheus
+
+**System Name:** `reblocks-prometheus`
+
+**Purpose:** Prometheus metrics integration for the Reblocks web framework.
+
+**Upstream:** [Project source](https://github.com/40ants/reblocks-prometheus)
+
+**ocicl recipes:** [reblocks-prometheus](https://github.com/ocicl/reblocks-prometheus/blob/master/README.org)
+
+**ocicl registry names:** `reblocks-prometheus`
+
+---

@@ -23,6 +23,8 @@
 
 **Note:** Direct SQLite binding; use cl-dbi for database abstraction.
 
+**ocicl recipes:** [cl-sqlite](https://github.com/ocicl/cl-sqlite/blob/main/README.org)
+
+**ocicl registry names:** `sqlite`
+
 ---
-
-

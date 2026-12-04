@@ -22,6 +22,8 @@
 
 **Note:** Requires SDL2_Mixer C library.
 
+**ocicl recipes:** [cl-sdl2-mixer](https://github.com/ocicl/cl-sdl2-mixer/blob/master/README.org)
+
+**ocicl registry names:** `sdl2-mixer`
+
 ---
-
-

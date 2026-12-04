@@ -18,6 +18,10 @@
 
 **Best For:** Web applications with file upload functionality.
 
+**ocicl recipes:** [clipper](https://github.com/ocicl/clipper/blob/master/README.org)
+
+**ocicl registry names:** `clipper`
+
 ---
 
 
@@ -38,6 +42,8 @@
 
 **Best For:** Web applications handling file uploads, form processing, or any HTTP server implementation requiring multipart form support.
 
+**ocicl recipes:** [rfc2388](https://github.com/ocicl/rfc2388/blob/master/README.org)
+
+**ocicl registry names:** `rfc2388`
+
 ---
-
-
