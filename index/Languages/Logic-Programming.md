@@ -102,8 +102,8 @@
 - **Constraint Programming**: Solve constraint satisfaction problems
 - **Search and Backtracking**: Built-in search with automatic backtracking
 - **Logic Variables**: Unification and logic programming features
-- **Integration**: Seamlessly integrates with Common Lisp
-- **Powerful Abstractions**: Express search problems declaratively
+- **Integration**: Extends Common Lisp
+- **Declarative Search**: Express search problems declaratively
 
 **Best For:** Constraint satisfaction, combinatorial search, puzzle solving, AI applications requiring backtracking search.
 

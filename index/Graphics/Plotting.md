@@ -22,7 +22,7 @@
 
 **Best For:** Creating plots and charts from Lisp data.
 
-**Note:** Modern, idiomatic Lisp interface to gnuplot.
+**Note:** Lisp interface to gnuplot.
 
 **ocicl recipes:** [eazy-gnuplot](https://github.com/ocicl/eazy-gnuplot/blob/master/README.org)
 

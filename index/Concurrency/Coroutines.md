@@ -21,7 +21,7 @@
 
 **Best For:** Applications needing many lightweight concurrent tasks.
 
-**Note:** Great for coroutine-style programming.
+**Note:** Supports coroutine-style programming.
 
 **ocicl recipes:** [green-threads](https://github.com/ocicl/green-threads/blob/master/README.org)
 

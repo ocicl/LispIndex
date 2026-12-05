@@ -80,12 +80,12 @@
 
 **System Name:** `cl-groupby`
 
-**Purpose:** Scala-style groupBy functionality for efficient data grouping.
+**Purpose:** Scala-style groupBy functionality for data grouping.
 
 **Why Use It:**
 - **Performance**: O(n) grouping vs quadratic naive approach
 - **Simple API**: Single higher-order function
-- **Comprehensive**: Group by any function
+- **Grouping**: Group by any function
 - **Practical**: Solves real performance bottlenecks
 
 **Best For:** Data processing, collection manipulation, performance-critical grouping.
@@ -117,7 +117,7 @@
 
 **Best For:** Code analysis tools, warning/error collection, validation frameworks, data gathering from deep call stacks.
 
-**Note:** BSD 3-clause license. By Robert Smith. Elegant solution for collecting data without polluting function signatures.
+**Note:** BSD 3-clause license. By Robert Smith. Collects data without polluting function signatures.
 
 **ocicl recipes:** [dynamic-collect](https://github.com/ocicl/dynamic-collect/blob/master/README.org)
 
@@ -133,7 +133,7 @@
 **Purpose:** DSL for array and data-frame slicing and selection.
 
 **Why Use It:**
-- **Array Slicing**: Powerful array indexing and slicing operations
+- **Array Slicing**: Array indexing and slicing operations
 - **Data Frame Support**: Works with data frames for data science
 - **DSL**: Domain-specific language for selections
 - **Lisp-Stat Integration**: Part of the Lisp-Stat ecosystem
@@ -141,7 +141,7 @@
 - **Anaphoric Macros**: Convenient selection syntax
 - **MS-PL License**: Microsoft Public License
 
-**Best For:** Data analysis, scientific computing, or any application requiring sophisticated array slicing and data frame operations.
+**Best For:** Data analysis, scientific computing, or any application requiring array slicing and data frame operations.
 
 **ocicl recipes:** [select](https://github.com/ocicl/select/blob/master/README.org)
 

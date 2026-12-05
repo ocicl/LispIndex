@@ -44,7 +44,7 @@
 
 **Best For:** Audio file processing, metadata extraction, music libraries.
 
-**Note:** Comprehensive FLAC metadata parser for Common Lisp.
+**Note:** FLAC metadata parser for Common Lisp.
 
 **ocicl recipes:** [flac-metadata](https://github.com/ocicl/flac-metadata/blob/master/README.org)
 
@@ -134,7 +134,7 @@
 **Why Use It:**
 - **MP3 Analysis**: Extract MP3 file duration
 - **No Dependencies**: Pure Common Lisp implementation
-- **Lightweight**: Minimal implementation
+- **Minimal**: Minimal implementation
 - **File Parsing**: Parse MP3 headers
 
 **Best For:** Applications needing to determine MP3 file lengths without heavyweight audio libraries.

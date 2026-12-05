@@ -13,7 +13,7 @@
 **Why Use It:**
 - **GPU acceleration**: Write CUDA kernels in Lisp-like syntax
 - **Automatic compilation**: Compile to CUDA C and manage GPU memory
-- **High performance**: Leverage NVIDIA GPUs for parallel computation
+- **GPU Computing**: Leverage NVIDIA GPUs for parallel computation
 
 **Best For:** Scientific computing, machine learning, image processing, and compute-intensive parallel algorithms.
 
@@ -90,7 +90,7 @@
 - **CFFI**: Interface with OpenCL libraries
 - **Compilation**: Compile Lisp forms to OpenCL C code
 
-**Best For:** Writing OpenCL GPU kernels using Lisp syntax for high-performance parallel computing.
+**Best For:** Writing OpenCL GPU kernels using Lisp syntax for parallel computing.
 
 **ocicl recipes:** [oclcl](https://github.com/ocicl/oclcl/blob/master/README.org)
 

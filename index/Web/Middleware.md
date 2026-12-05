@@ -14,7 +14,7 @@
 - **CORS Support**: Handle Cross-Origin Resource Sharing
 - **Middleware**: Easy Clack middleware integration
 - **Configurable**: Configure allowed origins, headers, methods
-- **Modern Web Apps**: Essential for frontend-backend separation
+- **Frontend-Backend Separation**: CORS handling for web apps
 
 **Best For:** Clack web applications needing CORS support.
 
@@ -58,7 +58,6 @@
 - **REPL Testing**: Replay requests from REPL
 - **Debugging**: Test middleware without browser
 - **Session Support**: Works with cookies and sessions
-- **Development Speed**: Faster development cycle
 
 **Best For:** Clack application development and debugging.
 
@@ -79,7 +78,7 @@
 - **Prometheus Metrics**: Export metrics for Prometheus
 - **System Metrics**: CPU, memory, GC stats
 - **SBCL GC**: Special SBCL garbage collection metrics
-- **Microservices**: Great for monitoring JSON-RPC services
+- **Microservices**: Monitoring for JSON-RPC services
 - **40ants Ecosystem**: Part of 40ants suite
 
 **Best For:** Clack applications requiring Prometheus monitoring.
@@ -103,7 +102,7 @@
 - **Builder Macro**: Easy middleware composition
 - **Standard Environment**: WSGI-like environment plist
 - **Performance**: Designed for speed and simplicity
-- **Widely Used**: Powers Clack v2+
+- **Clack Integration**: Powers Clack v2+
 
 **Best For:** Building modular web applications with middleware.
 
@@ -131,7 +130,7 @@
 - **Customizable Functions**: Override cache-buster, unbuster, and filter functions
 - **Hash-Based Naming**: Default uses cryptographic hashes in filenames for reliable cache invalidation
 
-**Best For:** Production web applications needing efficient static asset delivery, CDN integration, and automatic browser cache invalidation when assets change.
+**Best For:** Production web applications needing static asset delivery, CDN integration, and automatic browser cache invalidation when assets change.
 
 **Note:** MIT license. Not optimized for direct file serving - use behind nginx or CDN. Works with Clack/Hunchentoot. Includes Djula template helpers in separate system.
 
@@ -175,7 +174,7 @@
 - **Response Compression**: Automatically compress HTTP responses
 - **Caching**: Cache compressed responses to avoid repeated compression
 - **Performance**: Reduce bandwidth and improve response times
-- **Lack Integration**: Seamless integration with Lack web framework
+- **Lack Integration**: Integration with Lack web framework
 
 **Best For:** Web applications, bandwidth optimization, Lack-based servers.
 

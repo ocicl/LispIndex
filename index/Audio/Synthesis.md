@@ -12,7 +12,7 @@
 
 **Why Use It:**
 - **SuperCollider Integration**: Control SuperCollider from Common Lisp
-- **Live Coding**: Excellent for live coding music and audio
+- **Live Coding**: Supports live coding music and audio
 - **Real-Time Audio**: Real-time sound synthesis and processing
 - **Pattern Support**: Works with cl-patterns for sequencing
 - **Extensions**: Ecosystem of extension libraries available
@@ -41,7 +41,7 @@
 - **Format Conversion**: Automatically converts unsupported formats (mp3, ogg) via ffmpeg to backend-compatible formats
 - **Splits System**: Define buffer regions/split points from Audacity labels, OP-1 drumsets, or Aubio onset detection
 - **Metadata Management**: Store and retrieve buffer metadata (BPM, tempo) with automatic detection from filenames or ID3 tags
-- **cl-patterns Integration**: Seamless integration with cl-patterns for live coding and algorithmic composition
+- **cl-patterns Integration**: Integration with cl-patterns for live coding and algorithmic composition
 
 **Best For:** Live coding and algorithmic music, sample management in synthesis systems, audio buffer organization for synthesis, working with splits/regions in audio files, and projects using cl-collider or Incudine.
 
@@ -88,9 +88,9 @@
 
 **Why Use It:**
 - **Signal Processing**: Full mathematical and signal processing functions from CLM-5
-- **Modern Threading**: Rewritten to use bordeaux-threads for portability
+- **Threading**: Rewritten to use bordeaux-threads for portability
 - **CFFI Interface**: Main FFI rewritten with CFFI instead of implementation-specific code
-- **ASDF3 Integration**: Modern build process works with ASDF3 and modern Lisp systems
+- **ASDF3 Integration**: Build process works with ASDF3
 - **CLM Compatibility**: Drop-in replacement for CLM on supported implementations
 
 **Best For:** Computer music synthesis, audio signal processing, sound generation, DSP research.
@@ -124,7 +124,7 @@
 
 **Best For:** Computer music, sound synthesis, live coding, audio DSP, real-time audio.
 
-**Note:** Licensed under GPL v2. Author: Tito Latini. Comprehensive music programming system.
+**Note:** Licensed under GPL v2. Author: Tito Latini. Music programming system.
 
 **ocicl recipes:** [incudine](https://github.com/ocicl/incudine/blob/master/README.org)
 

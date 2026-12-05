@@ -17,12 +17,12 @@
 - **Native Types**: Works with native JavaScript types
 - **Native Calling**: Call JavaScript code without bindings
 - **Readable Output**: Generates concise, idiomatic JavaScript
-- **Efficient**: Minimal overhead, nearly as fast as hand-written JS
+- **Low Overhead**: Generates JavaScript close to hand-written JS
 - **Debugger-Friendly**: Preserves identifier names
 
 **Best For:** Writing JavaScript using Common Lisp.
 
-**Note:** BSD license. Widely used for web development.
+**Note:** BSD license. Used for web development.
 
 **ocicl recipes:** [parenscript](https://github.com/ocicl/parenscript/blob/master/README.org)
 
@@ -41,7 +41,7 @@
 - **Continuation Support**: Adds continuation support to JavaScript
 - **CPS Transformation**: Transforms continuation code to regular JavaScript
 - **Browser Compatible**: Output runs in any standards-compliant browser
-- **Advanced Control Flow**: Enable sophisticated control flow in JavaScript
+- **Control Flow**: Control flow features for JavaScript
 - **JavaScript Parser**: Includes full JavaScript parsing capabilities
 
 **Best For:** Advanced JavaScript transformations, continuation-passing style, JavaScript compiler research.
@@ -175,7 +175,7 @@
 **Why Use It:**
 - **No C Toolchain**: Self-contained Common Lisp compiler (~7,000 lines). No LLVM, no clang, no kernel headers
 - **Real Metaprogramming**: eBPF patterns become hygienic macros instead of C preprocessor tricks
-- **Compiler-Aware Abstractions**: Struct accessors, protocol helpers, and map operations optimized intentionally
+- **Compiler-Aware Abstractions**: Struct accessors, protocol helpers, and map operations
 - **Automatic CO-RE**: Struct identity preserved; CO-RE relocations emitted automatically
 - **Interactive Development**: Full REPL — compile, load, attach, inspect maps from one Lisp image
 - **Pure Lisp Loader**: Load BPF programs, create maps, attach (kprobe, uprobe, tracepoint, XDP, TC, cgroup) without libbpf

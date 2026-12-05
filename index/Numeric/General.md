@@ -53,7 +53,7 @@
 
 **System Name:** `math`
 
-**Purpose:** Comprehensive math library with linear algebra, statistics, and interpolation.
+**Purpose:** Math library with linear algebra, statistics, and interpolation.
 
 **Why Use It:**
 - **Linear Algebra**: Matrix operations and solvers
@@ -79,7 +79,7 @@
 **Purpose:** Simple math library focused on linear algebra.
 
 **Why Use It:**
-- **Vector Operations**: Comprehensive vector mathematics
+- **Vector Operations**: Vector mathematics
 - **Matrix Operations**: Matrix creation, multiplication, and transformations
 - **3D Transformations**: Rotation, scaling, and translation matrices
 - **Interpolation**: Linear and spline interpolation support
@@ -126,12 +126,12 @@
 **Purpose:** Numerical utilities for Common Lisp including matrix operations, polynomial functions, and numerical methods.
 
 **Why Use It:**
-- **Matrix Operations**: Comprehensive matrix manipulation and arithmetic
+- **Matrix Operations**: Matrix manipulation and arithmetic
 - **Polynomial Functions**: Polynomial evaluation and manipulation
 - **Numerical Methods**: Quadrature, root finding, Chebyshev polynomials
 - **Extended Real Numbers**: Extended real number arithmetic
 - **Interval Arithmetic**: Interval mathematics support
-- **Array Operations**: Uses array-operations for efficient array handling
+- **Array Operations**: Uses array-operations for array handling
 - **Test Utilities**: Built-in utilities for numerical testing
 - **Log-Exp Functions**: Special logarithmic and exponential functions
 
@@ -146,11 +146,11 @@
 
 **System Name:** `numericals`
 
-**Purpose:** High performance numerical computing library for Common Lisp with focus on basic math operations.
+**Purpose:** Numerical computing library for Common Lisp with focus on basic math operations.
 
 **Why Use It:**
-- **High Performance**: Optimized for speed with SIMD support considerations
-- **Basic Math**: Comprehensive elementwise array operations
+- **SIMD Support**: SIMD support considerations
+- **Basic Math**: Elementwise array operations
 - **Transcendental Functions**: Sin, cos, exp, log, etc. for arrays
 - **Linear Algebra**: Matrix operations via ceigen-lite and bmas
 - **Statistics**: Mean, variance, standard deviation functions
@@ -158,7 +158,7 @@
 - **Broadcasting**: NumPy-style array broadcasting
 - **Parallel**: Uses lparallel for parallel computations
 
-**Best For:** High-performance numerical computing tasks requiring fast array operations, linear algebra, and statistical computations.
+**Best For:** Numerical computing tasks involving array operations, linear algebra, and statistical computations.
 
 **ocicl recipes:** [numericals](https://github.com/ocicl/numericals/blob/master/README.org)
 
@@ -182,8 +182,8 @@
 - **Complex Numbers**: Quad-double complex arithmetic
 - **Format Control**: Custom formatting for quad-double numbers
 - **Reader Syntax**: Named-readtables support for literals
-- **Special Functions**: Comprehensive mathematical function library
-- **Testing**: Includes comprehensive test suite
+- **Special Functions**: Mathematical function library
+- **Testing**: Includes test suite
 
 **Best For:** Scientific computing requiring precision beyond standard double-float arithmetic.
 

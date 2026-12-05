@@ -90,7 +90,7 @@
 - **SBCL Support**: Implementation-specific GC metrics
 - **Prometheus Integration**: Standard Prometheus exposition format
 - **40ants System**: Part of the 40ants ecosystem
-- **Production Ready**: Monitor application health in deployment
+- **Health Monitoring**: Monitor application health in deployment
 - **Unlicense**: Public domain dedication
 
 **Best For:** Production applications using Prometheus for monitoring, performance analysis, or debugging memory issues in deployed systems.

@@ -62,7 +62,7 @@
 **Why Use It:**
 - **Doubly-Linked**: Full doubly-linked list implementation
 - **Standard Operations**: Insert, delete, traverse operations
-- **Clean Implementation**: Simple and efficient
+- **Simple Implementation**: Simple doubly-linked list code
 - **Minimal Dependencies**: No external dependencies
 
 **Best For:** Data structures, linked lists, algorithms, collections.
@@ -106,7 +106,7 @@
 **Why Use It:**
 - **Tree Utilities**: Tree structure manipulation
 - **List Processing**: Tree-structured lists
-- **Lightweight**: Minimal dependencies
+- **Tiny**: Tiny utilities for tree-structured lists
 - **Jingoh**: Test framework integration
 - **Public Domain**: Maximum freedom
 

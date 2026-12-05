@@ -37,7 +37,7 @@
 - **REST Interface**: Uses S3 REST API
 - **Authentication**: Proper S3 authorization
 - **MD5 Validation**: Optional integrity checking
-- **Keep-alive**: Efficient connection handling via S-HTTP-CLIENT
+- **Keep-alive**: Connection handling via S-HTTP-CLIENT
 - **Portable**: Works across CL implementations via S-SYSDEPS
 
 **Best For:** Cloud storage, backups, static file hosting, distributed storage.

@@ -82,7 +82,7 @@
 
 **Why Use It:**
 - **Composite Widgets**: Complex widgets built from basic ones
-- **Higher Abstractions**: More powerful than basic Tk widgets
+- **Higher Abstractions**: Higher-level abstractions over basic Tk widgets
 - **Extends Ltk**: Built on top of ltk library
 
 **Best For:** Advanced GUI applications, custom widget development, complex UIs.

@@ -84,8 +84,8 @@
 - **Portable**: Works across SBCL, CCL, ABCL, Allegro, CLISP, CMUCL, ECL, LispWorks
 - **Split START/RUN**: Separate async (`start`) and sync (`run`) functions
 - **Environment Control**: `replace-environment-p` parameter
-- **Widely Used**: Standard library for running external programs
-- **Simple API**: Cleaner than implementation-specific `run-program`
+- **External Programs**: Run external programs portably
+- **Simple API**: Common API over implementation-specific `run-program`
 
 **Best For:** Running external programs portably across CL implementations.
 
@@ -208,7 +208,7 @@
 - **Stream Handling**: Manage process input/output
 - **Threading**: Bordeaux-threads for asynchronous operations
 - **UIOP Integration**: Works with UIOP's process facilities
-- **Documentation**: Comprehensive documentation included
+- **Documentation**: Documentation included
 - **zlib License**: Permissive licensing
 
 **Best For:** Applications that need to spawn and communicate with external processes with a simpler API than raw UIOP.

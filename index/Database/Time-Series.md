@@ -14,7 +14,7 @@
 - **Time Series**: Scalable time series data storage
 - **InfluxDB v1+**: Supports InfluxDB version 1 and above
 - **Query Language**: InfluxQL query support
-- **Write Points**: Efficient time series data writing
+- **Write Points**: Time series data writing
 
 **Best For:** Time series data, metrics, monitoring, IoT data.
 

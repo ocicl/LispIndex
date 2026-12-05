@@ -13,7 +13,7 @@
 **Why Use It:**
 - **Primality Testing**: Determine if numbers are prime or composite
 - **Prime Generation**: Generate prime numbers
-- **Fast Algorithms**: Efficient primality tests
+- **Primality Tests**: Primality testing algorithms
 - **Multiple Methods**: Various testing approaches
 
 **Best For:** Number theory, cryptography, mathematics, prime generation.

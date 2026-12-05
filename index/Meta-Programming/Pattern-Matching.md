@@ -32,13 +32,11 @@
 **Purpose:** Pattern matching compiler compatible with Optima.
 
 **Why Use It:**
-- **Optima Compatible**: Drop-in replacement for Optima
-- **Faster**: Runs faster than Optima
+- **Optima Compatible**: Compatible with Optima
 - **More Extensible**: Better `defpattern` system
 - **Balland2006 Optimizer**: Advanced pattern compilation
 - **Many Patterns**: Arrays, hash-tables, structs, classes, guards, etc.
 - **FSet Support**: Works with FSet collections
-- **Widely Used**: Very popular pattern matching library
 
 **Best For:** Pattern matching in Common Lisp.
 
@@ -60,12 +58,12 @@
 **Purpose:** Optimized pattern matching library.
 
 **Why Use It:**
-- **Pattern Matching**: Comprehensive pattern matching
-- **Optimized**: Uses optimization techniques from FP research
+- **Pattern Matching**: Pattern matching library
+- **Optimization Techniques**: Uses optimization techniques from FP research
 - **Many Patterns**: Constants, variables, guards, constructors, etc.
 - **Extensible**: Easy to add new pattern types
 - **Derived Patterns**: Define patterns in terms of others
-- **Widely Used**: Very popular before Trivia
+- **Predecessor of Trivia**: Used before Trivia
 
 **Best For:** Pattern matching (though Trivia is now preferred).
 
@@ -161,7 +159,7 @@
 **Why Use It:**
 - **Regex Patterns**: Match strings with regular expressions in optima
 - **Capture Groups**: Bind regex captures to variables
-- **Integration**: Seamlessly combines pattern matching with regex
+- **Integration**: Combines pattern matching with regex
 
 **Best For:** Text parsing with pattern matching, regex + destructuring, parsers.
 

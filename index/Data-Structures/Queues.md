@@ -18,7 +18,7 @@
 - **Fixed Size**: Pre-allocated queues
 - **ChanL Origin**: Originally from the ChanL library
 
-**Best For:** High-performance applications requiring fast, allocation-free queues.
+**Best For:** Applications requiring allocation-free queues.
 
 **ocicl recipes:** [cl-speedy-queue](https://github.com/ocicl/cl-speedy-queue/blob/master/README.org)
 
@@ -183,7 +183,7 @@
 
 **System Name:** `pettomato-indexed-priority-queue`
 
-**Purpose:** A binary heap based priority queue implementation with efficient support for find, update, replace, and delete operations.
+**Purpose:** A binary heap based priority queue implementation with support for find, update, replace, and delete operations.
 
 **Upstream:** [Project source](https://github.com/austinhaas/pettomato-indexed-priority-queue)
 

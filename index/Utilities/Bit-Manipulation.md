@@ -36,7 +36,7 @@
 **Purpose:** SIMPLE-BIT-VECTOR low-level routines and convenient eDSL over it.
 
 **Why Use It:**
-- **Bit-level Operations**: Low-level routines for efficient bit manipulation
+- **Bit-level Operations**: Low-level routines for bit manipulation
 - **Declarative DSL**: Domain-specific language for defining bitfield schemas
 - **Structure Definition**: Define accessors to bit-vectors similar to C unions
 - **Get/Put Operations**: Functions analogous to DPB and LDB for bit-vectors
@@ -67,7 +67,7 @@
 - **Custom Operations**: Define custom bitwise operations with DEFINE-BITWISE-OPERATION
 - **Dynamic Extent Optimization**: Temporary vectors use stack allocation when possible
 
-**Best For:** High-performance bit manipulation, Boolean algebra operations, set operations on bit-vectors, computational logic.
+**Best For:** Bit manipulation, Boolean algebra operations, set operations on bit-vectors, computational logic.
 
 **Note:** LLGPL License. Provides AS-BITWISE-OPERATIONS macro for optimized bit-vector arithmetic.
 

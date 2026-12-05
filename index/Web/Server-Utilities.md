@@ -40,7 +40,7 @@
 
 **Best For:** File sharing servers, remote storage, cloud storage backends.
 
-**Note:** BSD license by Edi Weitz. Production-ready WebDAV implementation.
+**Note:** BSD license by Edi Weitz. WebDAV implementation.
 
 **ocicl recipes:** [cl-webdav](https://github.com/ocicl/cl-webdav/blob/master/README.org)
 
@@ -133,10 +133,10 @@
 - **Interactive SSR**: Server-side rendering with interactive updates
 - **Declarative Programming**: Declarative approach to web UIs
 - **Recursive Rendering**: Recursive component patterns
-- **DOM Diffing**: Efficient DOM updates via diffing algorithm
+- **DOM Diffing**: DOM updates via diffing algorithm
 - **WebSocket Support**: Real-time updates via WebSockets
 - **Hunchentoot Integration**: Built on Hunchentoot web server
-- **JSON Communication**: Uses Jonathan for efficient JSON handling
+- **JSON Communication**: Uses Jonathan for JSON handling
 - **HTML Parsing**: Uses Plump for HTML manipulation
 
 **Best For:** Building interactive web applications with server-side rendering and minimal client-side JavaScript.
@@ -181,7 +181,7 @@
 
 **Why Use It:**
 - **Static Files**: Serve static files through RESTAS
-- **Module Integration**: Seamless RESTAS framework integration
+- **Module Integration**: RESTAS framework module
 - **Directory Support**: Uses cl-fad for file system operations
 - **Simple Setup**: Easy to configure static file serving
 - **MIT License**: Permissive licensing

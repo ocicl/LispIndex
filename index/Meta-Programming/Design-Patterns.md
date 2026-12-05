@@ -159,7 +159,7 @@
 - **Serapeum-Inspired**: Enhanced beyond Serapeum's hooks
 - **Atlas Engineer**: Part of Atlas Engineer ecosystem
 
-**Best For:** Applications needing sophisticated, thread-safe hook systems for extensibility points.
+**Best For:** Applications needing thread-safe hook systems for extensibility points.
 
 **ocicl recipes:** [nhooks](https://github.com/ocicl/nhooks/blob/master/README.org)
 

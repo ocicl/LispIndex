@@ -16,7 +16,7 @@
 - **Interactive Development**: Hot-reload shaders during development with automatic recompilation of dependent functions
 - **Automatic Overloading**: Functions can work with multiple types without manual overload definitions
 - **REPL Integration**: Recompile shaders from your REPL (e.g., Emacs/SLIME with C-c C-c)
-- **Modern GLSL Support**: Supports GLSL 4.50 features including compute shaders, SSBOs, and more
+- **GLSL Support**: Supports GLSL 4.50 features including compute shaders, SSBOs, and more
 - **Reduced Context Switching**: Stay in Lisp while developing graphics applications
 
 **Best For:** Graphics programmers and game developers using OpenGL who want the productivity of interactive Lisp development for shader programming.
@@ -83,7 +83,7 @@
 - **Memory Layout**: Calculate proper memory layout for GLSL uniform buffer objects (UBO) and shader storage buffer objects (SSBO)
 - **std140/std430**: Support for both std140 and std430 layout rules
 - **GPU Interop**: Ensure correct data alignment when passing data to GPU shaders
-- **OpenGL Development**: Essential for modern OpenGL rendering with uniform buffers
+- **OpenGL Development**: Used for OpenGL rendering with uniform buffers
 - **Alignment Rules**: Automatically handle complex alignment and padding requirements
 
 **Best For:** OpenGL/Vulkan graphics programming where you need to pack data for uniform buffers or shader storage buffers.

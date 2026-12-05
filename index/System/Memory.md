@@ -37,10 +37,10 @@
 **Purpose:** Core memory handling utilities for the bodge library collection.
 
 **Why Use It:**
-- **Foundation Component**: Essential utilities for bodge ecosystem
+- **Foundation Component**: Utilities for bodge ecosystem
 - **Memory Management**: Low-level memory operations for game/graphics programming
 - **FFI Support**: Facilitates foreign function interface operations
-- **Buffer Handling**: Efficient memory buffer management
+- **Buffer Handling**: Memory buffer management
 
 **Best For:** Projects using other bodge libraries (bodge-gl, bodge-host, etc.) or requiring low-level memory operations for game engines and graphics programming.
 
@@ -67,7 +67,7 @@
 - **Object Support**: Allocate CLOS objects in memory regions
 - **Memory-Mapped Files**: Integration with mmap for file-backed regions
 
-**Best For:** High-performance applications, embedded systems, memory-constrained environments, custom allocators.
+**Best For:** Embedded systems, memory-constrained environments, custom allocators.
 
 **ocicl recipes:** [memory-regions](https://github.com/ocicl/memory-regions/blob/master/README.org)
 
@@ -84,12 +84,12 @@
 
 **Why Use It:**
 - **Cross-Platform**: Works on Unix and Windows
-- **Efficient I/O**: Map files directly into memory
+- **Memory Mapping**: Map files directly into memory
 - **Large Files**: Handle files larger than available RAM
 - **Zero-Copy**: Access file contents without copying
 - **CFFI-Based**: Uses CFFI for portability
 
-**Best For:** Large file processing, high-performance I/O, database implementations.
+**Best For:** Large file processing, memory-mapped I/O, database implementations.
 
 **ocicl recipes:** [mmap](https://github.com/ocicl/mmap/blob/master/README.org)
 

@@ -11,14 +11,14 @@
 **Purpose:** Portable FFI (Foreign Function Interface) library for Common Lisp.
 
 **Why Use It:**
-- **Essential Library**: The standard FFI library for Common Lisp
+- **FFI Library**: Foreign function interface for Common Lisp
 - **Portable**: Abstracts differences between implementation-specific FFIs
 - **Declarative Interface**: Define foreign functions, structures, enums cleanly
-- **Universal Support**: Supported by all modern CL implementations
+- **Portability**: Portable across supported Common Lisp implementations
 - **Struct By Value**: CFFI-LIBFFI subsystem for passing structs by value
-- **Well Documented**: Comprehensive manual and wide community knowledge
+- **Documentation**: Includes a manual
 
-**Best For:** Every project needing to interface with C libraries. CFFI is essential infrastructure.
+**Best For:** Projects needing to interface with C libraries.
 
 **Note:** Usually bundled with Lisp implementations; this is the standalone version.
 
@@ -91,7 +91,7 @@
 
 **Why Use It:**
 - **YAML Support**: Parse and emit YAML data
-- **Libyaml Backend**: Uses fast, stable libyaml library
+- **Libyaml Backend**: Uses libyaml library
 - **Low-Level**: Bare bindings with utility macros
 - **Foundation**: Used by cl-yaml for higher-level YAML functionality
 - **Naming Convention**: Sensible Lispy naming (dashes, no yaml_ prefix)
@@ -204,7 +204,7 @@
 
 **Why Use It:**
 - **C-Level HDF5 Access**: Direct CFFI bindings to HDF5 C library functions
-- **Scientific Data Storage**: Read/write large multidimensional arrays efficiently
+- **Scientific Data Storage**: Read/write large multidimensional arrays
 - **Portable Binary Format**: Cross-platform hierarchical data storage
 - **Foundation for Higher Libraries**: Used by cl-ana for Lispy interface
 - **Metadata Support**: Store datasets with attributes and group hierarchies
@@ -227,10 +227,9 @@
 **Purpose:** libev bindings for Common Lisp.
 
 **Why Use It:**
-- **Event Loop**: High-performance event loop via libev
+- **Event Loop**: Event loop via libev
 - **Asynchronous I/O**: Non-blocking I/O operations
 - **CFFI Bindings**: Direct libev integration
-- **Performance**: Efficient event handling
 
 **Best For:** Asynchronous programming, event-driven applications, network servers.
 
@@ -306,7 +305,7 @@
 
 **System Name:** `bodge-libc-essentials`
 
-**Purpose:** Essential libc bindings for Common Lisp.
+**Purpose:** Libc bindings for Common Lisp.
 
 **Why Use It:**
 - **libc Bindings**: Bindings to a number of frequently used libc functions

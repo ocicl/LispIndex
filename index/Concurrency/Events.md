@@ -83,7 +83,7 @@
 **Purpose:** Deeds Extensible Event Delivery System.
 
 **Why Use It:**
-- **Event System**: Comprehensive event-driven programming framework
+- **Event System**: Event-driven programming framework
 - **Event Loops**: Multi-threaded event processing
 - **Handler System**: Flexible event handler registration and dispatch
 - **Standard Events**: Pre-defined common event types

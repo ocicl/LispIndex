@@ -45,7 +45,7 @@
 
 **Best For:** Terminal applications, TUI development, CLI tools, system administration utilities.
 
-**Note:** MIT licensed. Comprehensive ncurses wrapper. Active development. Version 0.3.
+**Note:** MIT licensed. Ncurses wrapper. Active development. Version 0.3.
 
 **ocicl recipes:** [croatoan](https://github.com/ocicl/croatoan/blob/master/README.org)
 

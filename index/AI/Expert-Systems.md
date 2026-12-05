@@ -62,7 +62,7 @@
 - **Production Systems**: Rule-based expert systems
 - **Forward Chaining**: Pattern-matching production rules
 - **Classic AI**: Implementation of classic Ops5 language
-- **Pattern Matching**: Efficient pattern matching engine
+- **Pattern Matching**: Pattern matching engine
 - **Rule Engine**: Conflict resolution and rule execution
 - **AI Research**: Study expert systems and production rules
 - **Public Domain**: Free to use

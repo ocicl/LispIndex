@@ -199,10 +199,10 @@
 
 **Why Use It:**
 - **Lichat Protocol**: Connect to Lichat servers
-- **Modern Protocol**: Alternative to IRC
+- **Lichat Protocol**: Alternative to IRC
 - **Event Integration**: Lichat events to Maiden
 
-**Best For:** Lichat bots, modern chat systems, alternative to IRC.
+**Best For:** Lichat bots, chat systems, alternative to IRC.
 
 **Note:** Part of maiden framework. zlib license.
 
@@ -218,7 +218,7 @@
 **Why Use It:**
 - **Simple Logging**: Basic chat event logging
 - **Example Code**: Reference implementation
-- **Minimal Client**: Lightweight logging bot
+- **Minimal Client**: Logging bot
 
 **Best For:** Learning maiden, simple logging, bot examples.
 

@@ -53,12 +53,12 @@
 
 **Why Use It:**
 - **PostgreSQL Focused**: Embraces PostgreSQL-specific features
-- **No Foreign Libraries**: Efficient communication without FFI
+- **No Foreign Libraries**: Communication without FFI
 - **S-SQL**: Lispy SQL syntax DSL
 - **Prepared Statements**: Convenient prepared statement support
 - **DAO Classes**: Metaclass for database objects
 - **UTF-8 Support**: Unicode-aware on supporting implementations
-- **Active Development**: Well-maintained and documented
+- **Documented**: Documented library
 - **Components**: Includes Postmodern, S-SQL, Simple-date, CL-postgres
 
 **Best For:** PostgreSQL database applications in Common Lisp.

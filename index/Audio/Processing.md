@@ -11,7 +11,7 @@
 **Purpose:** Bindings to libmixed for audio mixing and processing.
 
 **Why Use It:**
-- **Audio Processing**: High-performance audio mixing and processing via libmixed
+- **Audio Processing**: Audio mixing and processing via libmixed
 - **Multiple Formats**: Extensions for FLAC, MP3, Ogg/Vorbis, Opus, WAV and more
 - **Platform Support**: Supports ALSA, PulseAudio, PipeWire, CoreAudio, WASAPI, AAudio
 - **Custom Segments**: Create audio processing segments in pure Lisp via virtual segments

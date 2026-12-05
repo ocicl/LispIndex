@@ -31,7 +31,7 @@
 
 **System Name:** `kdtree-jk`
 
-**Purpose:** Efficient K-D tree implementation for N-dimensional spatial search.
+**Purpose:** K-D tree implementation for N-dimensional spatial search.
 
 **Why Use It:**
 - **Block Arrays**: Uses block arrays instead of linked structures for minimal consing

@@ -16,9 +16,9 @@
 - **Futures**: Promise-based async programming
 - **Threading Integration**: Mix async and threaded code
 - **Drivers Available**: Ecosystem of drivers built on cl-async
-- **Well Documented**: Comprehensive documentation with examples
+- **Documentation**: Documentation with examples
 
-**Best For:** High-performance async applications requiring non-blocking IO.
+**Best For:** Asynchronous applications requiring non-blocking IO.
 
 **Note:** Requires libuv v1.x (not v0.10.x).
 
@@ -38,8 +38,8 @@
 **Purpose:** Common Lisp bindings for libevent2 event notification library.
 
 **Why Use It:**
-- **Event Loop**: Efficient event-driven programming
-- **Network I/O**: High-performance network applications
+- **Event Loop**: Event-driven programming
+- **Network I/O**: Network applications built on libevent2
 - **Cross-Platform**: Portable event notification
 
 **Best For:** Network servers, event-driven applications, async I/O.
@@ -58,9 +58,9 @@
 **Purpose:** CFFI bindings for libev event loop library.
 
 **Why Use It:**
-- **Event Loop**: High-performance event-driven programming
+- **Event Loop**: Event-driven programming
 - **Watchers**: IO, timer, periodic, idle watchers
-- **Efficient**: Fast event notification
+- **Event Notification**: Event notification
 - **Async I/O**: Non-blocking I/O operations
 
 **Best For:** Network servers, async I/O, event-driven applications.

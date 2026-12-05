@@ -15,7 +15,7 @@
 - **Timezones**: Full timezone support
 - **Parsing/Formatting**: Parse and format timestamps
 - **Duration**: Time duration support (via local-time-duration)
-- **Standard Library**: De facto standard for CL date/time
+- **Date/Time**: Date and time library for CL
 - **Simple API**: Easy timestamp manipulation
 
 **Best For:** Date and time handling in Common Lisp applications.
@@ -36,7 +36,7 @@
 **Purpose:** Simple date and time library for Common Lisp.
 
 **Why Use It:**
-- **Lightweight**: Minimal dependencies (only cl-ppcre)
+- **Dependencies**: Minimal dependencies (only cl-ppcre)
 - **Simple API**: Easy date/time operations
 - **BSD License**: Permissive licensing
 - **Basic Operations**: Date and time parsing and formatting
@@ -44,7 +44,7 @@
 
 **Best For:** Simple date/time needs without full local-time complexity.
 
-**Note:** Lighter alternative to local-time for basic use cases.
+**Note:** Date and time library for basic use cases.
 
 **ocicl recipes:** [simple-date-time](https://github.com/ocicl/simple-date-time/blob/master/README.org)
 
@@ -86,9 +86,9 @@
 - **High Precision**: Nanosecond-level time measurements where supported
 - **Cross-Platform**: Works on POSIX, Darwin, Windows, Mezzano, and Nintendo Switch
 - **CFFI-based**: Uses native platform APIs for accuracy
-- **Benchmarking**: Essential for performance measurements
+- **Benchmarking**: Supports performance measurements
 - **Profiling Support**: Accurate timing for profilers
-- **Documentation**: Comprehensive documentation via documentation-utils
+- **Documentation**: Documentation via documentation-utils
 - **Zlib License**: Permissive licensing
 
 **Best For:** Performance benchmarking, profiling, real-time applications, or any project requiring precise time measurements beyond what GET-INTERNAL-REAL-TIME provides.

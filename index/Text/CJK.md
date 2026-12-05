@@ -53,7 +53,7 @@
 **Purpose:** CHISE character ontology system for CJK ideographic analysis.
 
 **Why Use It:**
-- **Character Database**: Access comprehensive CJK character information
+- **Character Database**: Access CJK character information
 - **Ideographic Structure**: Parse and search ideographic description sequences
 - **Character Attributes**: Query character properties and relationships
 - **Ontology**: Explore character etymology and relationships

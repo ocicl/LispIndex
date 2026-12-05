@@ -33,10 +33,10 @@
 
 **Why Use It:**
 - **Auto-Formatting**: Automatically format/indent Lisp code
-- **Template System**: Sophisticated indentation template system
+- **Template System**: Indentation template system selected by head form of a list
 - **Command-Line Utility**: Can be used as CLI tool via Roswell
 - **Customizable**: Configure indentation for custom forms
-- **Better than scmindent**: More complex indentation handling
+- **Inspired by scmindent**: Attempts to handle more complex indentation
 
 **Best For:** Code formatting and maintaining consistent style in projects.
 
@@ -79,8 +79,8 @@
 
 **Why Use It:**
 - **CLIM Integration**: Full CLIM application
-- **Efficient Buffers**: Flexichain-based buffer protocol
-- **Powerful Undo**: General and powerful undo protocol
+- **Buffers**: Flexichain-based buffer protocol
+- **Undo Protocol**: General undo protocol
 - **Syntax Highlighting**: Incremental parsers for Common Lisp
 
 **Best For:** Lisp development, CLIM applications, customizable editing.
@@ -123,11 +123,11 @@
 
 **System Name:** `cluffer-base`
 
-**Purpose:** Protocol library for text-editor buffers with efficient line-based editing.
+**Purpose:** Protocol library for text-editor buffers with line-based editing.
 
 **Why Use It:**
 - **Editor Foundation**: Core protocol for building text editors
-- **Efficient**: Optimized for common editor operations
+- **Editor Operations**: Operations common to text editors
 - **Flexible**: Multiple implementation strategies
 - **Cursor Management**: Built-in support for multiple cursors
 
@@ -152,7 +152,7 @@
 
 **Why Use It:**
 - **REPL Integration**: Edit functions without leaving REPL
-- **Quick Edits**: Fast iteration during development
+- **Quick Edits**: Iteration during development
 - **Simple Interface**: Easy to use
 
 **Best For:** Interactive development, REPL-driven workflow, quick fixes.
@@ -173,7 +173,7 @@
 **Purpose:** Text editor and IDE for Common Lisp.
 
 **Why Use It:**
-- **Modern Editor**: Emacs-like editor written in Common Lisp
+- **Editor**: Emacs-like editor written in Common Lisp
 - **Language Support**: Multiple programming languages
 - **LSP Support**: Language Server Protocol integration
 - **Extensible**: Rich extension system

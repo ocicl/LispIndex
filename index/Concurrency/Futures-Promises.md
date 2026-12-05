@@ -16,7 +16,7 @@
 - **Natural Lisp Style**: Designed to feel natural to Lisp programming
 - **Threading Support**: Good for threading operations with delayed results
 - **Driver Development**: Ideal for drivers handling both blocking and non-blocking sockets
-- **Successor to cl-async-future**: More modern promise implementation
+- **Successor to cl-async-future**: Promise implementation
 
 **Best For:** Async programming, driver development, and code requiring promise-based concurrency patterns.
 
@@ -60,7 +60,7 @@
 - **Standalone**: No dependency on full cl-async
 - **Chaining**: Chain future computations
 - **Error Handling**: Error propagation through futures
-- **Well-Tested**: Originally part of cl-async
+- **Origin**: Originally part of cl-async
 
 **Best For:** Applications needing futures/promises without full async framework.
 
@@ -87,7 +87,7 @@
 
 **Best For:** Parallel computation, concurrent tasks, speculative execution, lazy evaluation with parallelism.
 
-**Note:** LGPL-3.0-or-later license. By Vladimir Sedach. Unifies parallel and lazy evaluation with excellent resource management.
+**Note:** LGPL-3.0-or-later license. By Vladimir Sedach. Unifies parallel and lazy evaluation.
 
 **ocicl recipes:** [eager-future2](https://github.com/ocicl/eager-future2/blob/master/README.org)
 

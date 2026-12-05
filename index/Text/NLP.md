@@ -15,7 +15,7 @@
 - **Singularization**: Convert words to singular form
 - **ActiveSupport Port**: Port of Ruby ActiveSupport Inflector
 - **Multiple Languages**: English and Portuguese support
-- **User Messages**: Great for generating grammatically correct user messages
+- **User Messages**: Generates grammatically correct user messages
 
 **Best For:** Applications displaying user-facing messages with correct pluralization.
 
@@ -60,7 +60,7 @@
 - **Apertium Integration**: Parse Apertium machine translation stream format
 - **Bidirectional**: Both parse-stream and to-stream functions for round-tripping
 - **Lexical Unit Parsing**: Extracts linguistic forms, tags, and invariable parts
-- **PEG Parser**: Uses esrap for robust parsing
+- **PEG Parser**: Uses esrap for parsing
 - **Structured Output**: Returns structured data with flags, forms, tags, and unparsed sections
 
 **Best For:** Natural language processing applications, machine translation pipelines, and linguistic analysis tools using Apertium.
@@ -107,7 +107,7 @@
 **Why Use It:**
 - **Sentiment Analysis**: Analyze emotional tone of text
 - **AFINN-111 Dataset**: Based on validated sentiment word scores
-- **Twitter-Optimized**: Particularly suited for social media text
+- **Twitter Text**: Particularly suited to social media text
 - **Comparative Scores**: Returns both absolute and comparative sentiment
 - **Simple API**: Easy initialization and analysis functions
 
@@ -137,7 +137,7 @@
 
 **Best For:** Natural language processing, text analysis, ASEAN language applications, content processing.
 
-**Note:** Essential for processing Thai, Lao, and Khmer text which lack explicit word separators.
+**Note:** Word segmentation for Thai, Lao, and Khmer text, which lack explicit word separators.
 
 **ocicl recipes:** [cl-wordcut](https://github.com/ocicl/cl-wordcut/blob/master/README.org)
 
@@ -158,7 +158,7 @@
 - **Text Processing**: Uses split-sequence and cl-ppcre
 - **Simple API**: Straightforward text summarization
 - **Testing**: Includes lisp-unit tests
-- **Lightweight**: Minimal dependencies
+- **Minimal Dependencies**: Minimal dependencies
 
 **Best For:** Generating quick summaries or headlines from longer text blocks in text processing applications.
 

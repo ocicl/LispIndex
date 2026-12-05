@@ -64,7 +64,7 @@
 - **Protocol-Based**: Based on Baker's object identity paper
 - **Structured Equality**: Beyond simple EQL/EQUAL
 
-**Best For:** Applications needing sophisticated, extensible object comparison beyond Common Lisp's standard equality predicates.
+**Best For:** Applications needing extensible object comparison beyond Common Lisp's standard equality predicates.
 
 **ocicl recipes:** [code](https://github.com/ocicl/code/blob/master/README.org), [mw-equiv](https://github.com/ocicl/mw-equiv/blob/master/README.org)
 

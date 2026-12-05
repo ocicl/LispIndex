@@ -56,7 +56,7 @@
 
 **Why Use It:**
 - **Netstring Format**: Modified netstrings with hex headers and linefeed terminators
-- **Binary Streams**: Work with byte streams efficiently
+- **Binary Streams**: Work with byte streams
 - **Readability**: Linefeed separators easier to read than commas
 - **Portability**: Hexadecimal headers align well with fixed-size types
 - **Static Compilation**: Macros precompute static netstrings at compile time

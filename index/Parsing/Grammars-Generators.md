@@ -12,11 +12,11 @@
 
 **Why Use It:**
 - **Yacc-like**: Similar to traditional Unix yacc
-- **LALR(1)**: Efficient parser generation
+- **LALR(1)**: LALR(1) parser generation
 - **Pure Lisp**: No external dependencies
 - **MIT License**: Permissive licensing
 - **Simple**: Straightforward API
-- **Lightweight**: Single file implementation
+- **Single File**: Single file implementation
 
 **Best For:** Generating parsers for context-free grammars.
 
@@ -40,7 +40,7 @@
 - **cl-ppcre Backend**: Uses regex scanner for parsing
 - **Parser Generator**: Generates parsers from ABNF grammars
 - **Selective Capture**: Choose which rules to capture
-- **Used in pgloader**: Battle-tested in production
+- **Used in pgloader**: Maintained as part of pgloader
 - **Simple API**: `parse-abnf-grammar` function
 
 **Best For:** Parsing ABNF grammars, protocol parsers, syslog parsing.
@@ -63,7 +63,7 @@
 **Why Use It:**
 - **RFC Compliance**: Implements ABNF grammar parsing according to RFC 5234 and RFC 7405
 - **Parser Generation**: Automatically generates parsers from ABNF grammar definitions
-- **Protocol Implementation**: Essential for implementing network protocols and data formats that use ABNF specifications
+- **Protocol Implementation**: Supports implementing network protocols and data formats that use ABNF specifications
 - **RFC-Based Parsing**: Parse formats like HTTP, SIP, email headers that are defined using ABNF
 
 **Best For:** Network protocol implementation, parsing RFC-specified formats, grammar-based parsing.
@@ -86,7 +86,7 @@
 - **Transformations**: Apply functions to parsing results via :call, :apply, or :tag directives
 - **Grammar Macros**: define-grammar macro for clean, declarative parser definitions
 
-**Best For:** Simple text parsing, DSL implementation, configuration file parsing, lightweight alternative to full parser generators, and quick grammar prototyping.
+**Best For:** Simple text parsing, DSL implementation, configuration file parsing, and grammar prototyping.
 
 **Note:** MIT licensed. Tested with CI. Alternative compact syntax available (sequence for :and, :/ for :or). Supports string/char matching and functional predicates.
 
@@ -104,7 +104,7 @@
 **Purpose:** Natural language parser implementing Jay Earley's parsing algorithm.
 
 **Why Use It:**
-- **Proven Algorithm**: Well-known efficient parsing technique for context-free grammars
+- **Earley Algorithm**: Well-known parsing technique for context-free grammars
 - **BNF Support**: Load grammar from BNF files with lexicon support
 - **Tree Generation**: Convert chart listings to parse trees for analysis
 

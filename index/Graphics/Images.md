@@ -16,7 +16,7 @@
 - **Flexible Output**: Choose between packed RGB9-E5 format or separate float components
 - **Coordinate System Control**: Handle Y-up/Y-down orientation conversions for different graphics APIs
 - **Compression Support**: Reads and writes both RLE-compressed and uncompressed scanlines
-- **Graphics Pipeline**: Essential for physically-based rendering, environment mapping, and tone mapping workflows
+- **Graphics Pipeline**: Reads and writes Radiance HDR image files for physically-based rendering, environment mapping, and tone mapping workflows
 
 **Best For:** Graphics applications requiring HDR imaging support, particularly those using physically-based rendering or environment maps.
 
@@ -63,7 +63,7 @@
 - **Multiple Formats**: RGB, RGBA, grayscale support
 - **Pure Lisp**: No external C dependencies
 - **BSD License**: Permissive licensing
-- **Lightweight**: Focused on writing only
+- **Writing**: Focused on writing only
 
 **Best For:** Generating PNG images programmatically.
 
@@ -88,11 +88,10 @@
 - **Pixel Access**: Direct pixel manipulation
 - **Decoding**: Full PNG decoding including transparency
 - **LGPL License**: Free software license
-- **Well-Tested**: Mature and stable
 
 **Best For:** Applications that need to both read and write PNG files.
 
-**Note:** More comprehensive than zpng but with LGPL license.
+**Note:** LGPL license.
 
 **ocicl recipes:** [cl-png](https://github.com/ocicl/cl-png/blob/master/README.org)
 
@@ -136,8 +135,8 @@
 
 **Why Use It:**
 - **Multiple Formats**: PNG, PCX, PNM, TGA, JPEG
-- **libjpeg-turbo**: Optional fast JPEG via libjpeg-turbo
-- **pngload Integration**: Faster PNG loading via pngload
+- **libjpeg-turbo**: Optional JPEG support via libjpeg-turbo
+- **pngload Integration**: PNG loading via pngload
 - **Operations**: Resize, rotate, emboss, convolve, flip
 - **Drawing**: Lines, circles, bezier curves, polygons
 - **Color Manipulation**: RGB, grayscale, indexed color
@@ -147,7 +146,7 @@
 
 **Best For:** Image processing, computer vision, graphics applications.
 
-**Note:** Comprehensive image library with many transformations and effects.
+**Note:** Image library with many transformations and effects.
 
 **ocicl recipes:** [imago](https://github.com/ocicl/imago/blob/master/README.org)
 
@@ -164,7 +163,7 @@
 
 **Why Use It:**
 - **Native CL Arrays**: Images as specialized arrays
-- **Multiple Values**: Efficient pixel access without consing
+- **Multiple Values**: Pixel access without consing
 - **Type-Driven**: Compiler optimization via type declarations
 - **File Formats**: PNG, JPEG, TIFF, PBM, PNM, GIF
 - **Zero Consing**: No heap allocation in tight loops
@@ -213,7 +212,7 @@
 - **Image Format Support**: Load and manipulate various image formats through GdkPixbuf
 - **GTK Integration**: Automatically loaded by cl-cffi-gtk3 and cl-cffi-gtk4
 - **Standalone Usage**: Can be used independently from GTK libraries
-- **Modern Architecture**: Separated from monolithic cl-cffi-gtk for modularity
+- **Separate Library**: Separated from cl-cffi-gtk for modularity
 
 **Best For:** Image loading in GTK applications, standalone image processing, supporting multiple image formats, and applications requiring GdkPixbuf's image manipulation capabilities.
 
@@ -256,12 +255,12 @@
 
 **Why Use It:**
 - **GPU-Ready Format**: Images are pre-packed for direct upload to GPU via gl-tex-image-2d
-- **Binary Structures Backend**: Uses binary-structures library for efficient file I/O
+- **Binary Structures Backend**: Uses binary-structures library for file I/O
 - **OpenGL Integration**: Direct enum integers for OpenGL functions
 - **Read/Write Support**: Both reading existing KTX files and writing new ones
 - **Mipmap Support**: Handles mipmaps for texture level-of-detail
 
-**Best For:** OpenGL/WebGL applications requiring efficient texture loading, game engines, 3D graphics applications.
+**Best For:** OpenGL/WebGL applications requiring texture loading, game engines, 3D graphics applications.
 
 **ocicl recipes:** [cl-ktx](https://github.com/ocicl/cl-ktx/blob/master/README.org)
 
@@ -315,13 +314,12 @@
 
 **System Name:** `cl-turbojpeg`
 
-**Purpose:** JPEG Turbo bindings for fast JPEG encoding/decoding.
+**Purpose:** JPEG Turbo bindings for JPEG encoding/decoding.
 
 **Why Use It:**
-- **Fast JPEG**: Hardware-accelerated JPEG codec
+- **JPEG Codec**: JPEG encoding and decoding
 - **Turbo Library**: Bindings to libjpeg-turbo
 - **Encode/Decode**: Both reading and writing JPEG
-- **High Performance**: Much faster than standard libjpeg
 
 **Best For:** Image processing, photo applications, thumbnails, web images, games.
 
@@ -341,7 +339,7 @@
 **Purpose:** Core image representation types and utilities for opticl.
 
 **Why Use It:**
-- **Lightweight Core**: Minimal dependencies (only alexandria)
+- **Minimal Dependencies**: Only alexandria
 - **Type Definitions**: Base image array types and protocols
 - **Separation of Concerns**: Core types separate from I/O and processing
 
@@ -363,12 +361,11 @@
 **Purpose:** libjpeg-turbo wrapper for Common Lisp.
 
 **Why Use It:**
-- **Fast JPEG**: Leverages libjpeg-turbo performance
+- **JPEG**: Leverages libjpeg-turbo
 - **CFFI Binding**: Direct C library interface
 - **JPEG Operations**: Read and write JPEG images
-- **Optimized**: Uses highly optimized JPEG library
 
-**Best For:** JPEG image processing, high-performance image I/O, graphics applications.
+**Best For:** JPEG image processing, image I/O, graphics applications.
 
 **Note:** Licensed under 2-clause BSD. Author: Vasily Postnicov. Version 1.0.
 
@@ -388,10 +385,10 @@
 **Why Use It:**
 - **PNG Decoding**: Full PNG image format support
 - **Metadata Support**: Reads EXIF and other PNG metadata via zpb-exif
-- **Memory Mapping**: Uses mmap for efficient large file handling
+- **Memory Mapping**: Uses mmap for large file handling
 - **Static Vectors**: Optimized memory access on supported implementations
 - **Multiple Implementations**: Works on most CL implementations (SBCL, CCL, etc.)
-- **Comprehensive**: Handles interlacing, filters, and all PNG chunk types
+- **Coverage**: Handles interlacing, filters, and all PNG chunk types
 - **MIT License**: Permissive licensing
 
 **Best For:** Game development, image processing applications, or any project requiring PNG image loading without external dependencies on image libraries.
@@ -437,7 +434,7 @@
 - **EXIF Reading**: Extract EXIF metadata from images
 - **Image Metadata**: Access camera settings, timestamps, GPS data
 - **JPEG Support**: Read EXIF from JPEG files
-- **Photography**: Essential for photo applications
+- **Photography**: EXIF reading for photo applications
 - **No Dependencies**: Pure Common Lisp implementation
 - **BSD License**: Permissive licensing
 

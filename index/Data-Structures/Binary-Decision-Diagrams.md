@@ -11,7 +11,7 @@
 **Purpose:** Implementation of ROBDD (Reduced Ordered Binary Decision Diagram).
 
 **Why Use It:**
-- **Boolean Functions**: Efficient representation of Boolean expressions
+- **Boolean Functions**: Representation of Boolean expressions
 - **BDD Algebra**: and, or, not, xor, and-not operations
 - **DNF Conversion**: Convert to disjunctive normal form
 - **Node Traversal**: BFS and custom walk functions

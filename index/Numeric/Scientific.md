@@ -37,7 +37,6 @@
 - **FEM Solver**: Complete finite element method implementation
 - **PDE Solutions**: Solve partial differential equations
 - **Academic Quality**: From FAU Erlangen-Nuernberg
-- **Comprehensive**: Full FEM framework
 - **Scientific Computing**: Professional scientific application
 
 **Best For:** Scientific computing, engineering simulations, PDE solving.
@@ -103,10 +102,10 @@
 
 **System Name:** `gsll`
 
-**Purpose:** GNU Scientific Library for Lisp - comprehensive CFFI bindings to GSL for numerical computing.
+**Purpose:** GNU Scientific Library for Lisp - CFFI bindings to GSL for numerical computing.
 
 **Why Use It:**
-- **Comprehensive Math Library**: Linear algebra (BLAS, LU, QR, SVD, Cholesky), special functions (Bessel, Gamma, elliptic), calculus (integration, differentiation, ODEs)
+- **Math Library**: Linear algebra (BLAS, LU, QR, SVD, Cholesky), special functions (Bessel, Gamma, elliptic), calculus (integration, differentiation, ODEs)
 - **Random Number Generation**: 30+ probability distributions (Gaussian, Poisson, binomial, etc.) with multiple RNG algorithms
 - **Statistical Functions**: Mean, variance, correlation, covariance, median, percentiles, autocorrelation
 - **FFT and Signal Processing**: Fast Fourier transforms, wavelet transforms, discrete transforms

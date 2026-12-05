@@ -34,14 +34,14 @@
 
 **Why Use It:**
 - **Generic Conditions**: Reusable condition classes for common error patterns
-- **Fine-grained Control**: More specific than alexandria:required-argument
+- **Fine-grained Control**: Condition types more specific than alexandria:required-argument
 - **Condition Translation**: Support for translating conditions at system boundaries
 - **Type Support**: Enhanced type-related conditions
 - **Protocol Integration**: Protocol for condition handling
 
 **Best For:** Error handling, library development, layered systems, condition hierarchies.
 
-**Note:** LLGPLv3 by Jan Moringen. Similar philosophy to alexandria:required-argument but more comprehensive.
+**Note:** LLGPLv3 by Jan Moringen. Similar philosophy to alexandria:required-argument.
 
 **ocicl recipes:** [more-conditions](https://github.com/ocicl/more-conditions/blob/master/README.org)
 
@@ -59,7 +59,7 @@
 **Why Use It:**
 - **Ctrl+C Handling**: Catch interrupt signals
 - **Graceful Shutdown**: Clean application termination
-- **Binary Creation**: Essential for standalone applications
+- **Binary Creation**: Handles control-c in standalone applications
 - **Signal Handling**: User interrupt control
 - **Simple API**: Easy to use macro
 - **BSD 3-Clause License**: Permissive licensing

@@ -63,7 +63,7 @@
 - **Resource Management**: Clients, transactions, payments, subscriptions
 - **Webhooks**: Event notification support
 - **Refunds**: Process refund transactions
-- **Error Handling**: Comprehensive error conditions
+- **Error Handling**: Error conditions
 - **ST-JSON Based**: Simple JSON representation
 
 **Best For:** E-commerce, subscription billing, payment processing.
@@ -109,7 +109,7 @@
 - **Payment Integration**: Unified API for multiple payment processors
 - **Multi-provider**: Supports BTCPay, Stripe, PayPal, CoinPayments
 - **Webhook Support**: Built-in webhook handling for payment events
-- **Comprehensive**: Complete payment processing workflows
+- **Payment Workflows**: Payment processing workflows
 
 **Best For:** E-commerce applications, payment processing, cryptocurrency payments, multi-provider support.
 
@@ -132,7 +132,7 @@
 - **PayPal Integration**: Complete PayPal API access
 - **Webhook Verification**: Webhook support and verification
 - **OAuth**: Token-based authentication
-- **Modern**: Uses Dexador and Jonathan JSON
+- **Dependencies**: Uses Dexador and Jonathan JSON
 
 **Best For:** E-commerce, payment processing, PayPal integration.
 

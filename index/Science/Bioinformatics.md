@@ -19,7 +19,7 @@
 
 **Best For:** Bioinformatics, genomics, DNA sequencing analysis, computational biology.
 
-**Note:** Faster than scripting bindings for some operations. Includes LIFT tests.
+**Note:** Includes LIFT tests.
 
 **ocicl recipes:** [cl-sam](https://github.com/ocicl/cl-sam/blob/master/README.org)
 

@@ -44,7 +44,7 @@
 - **Directory Operations**: Copy and diff directories
 - **JSON Config**: Uses cl-json for configuration
 
-**Best For:** Managing Common Lisp dependencies and systems with modern containerization techniques.
+**Best For:** Managing Common Lisp dependencies and systems with containerization techniques.
 
 **ocicl recipes:** [ocicl-in-ocicl](https://github.com/ocicl/ocicl-in-ocicl/blob/master/README.org)
 
@@ -274,13 +274,13 @@
 **Why Use It:**
 - **HTTPS Support**: Adds HTTPS capability to Quicklisp
 - **Secure Downloads**: Download packages over encrypted connections
-- **Dexador Backend**: Uses modern Dexador HTTP client
+- **Dexador Backend**: Uses Dexador HTTP client
 - **Security Enhancement**: Protect against man-in-the-middle attacks
 - **Drop-in Replacement**: Works as a Quicklisp client enhancement
 
 **Best For:** Users wanting secure HTTPS downloads for Quicklisp packages.
 
-**Note:** Enhances Quicklisp with modern HTTPS support via Dexador.
+**Note:** Adds HTTPS support to Quicklisp via Dexador.
 
 **ocicl recipes:** [quicklisp-https](https://github.com/ocicl/quicklisp-https/blob/master/README.org)
 

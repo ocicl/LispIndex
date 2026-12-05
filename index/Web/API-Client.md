@@ -169,7 +169,7 @@
 
 **Best For:** Airtable integration, database-like spreadsheet access.
 
-**Note:** Good for using Airtable as a lightweight database backend.
+**Note:** For using Airtable as a database backend.
 
 **ocicl recipes:** [cl-airtable](https://github.com/ocicl/cl-airtable/blob/master/README.org)
 
@@ -194,7 +194,7 @@
 
 **Best For:** Academic research tools, citation management, paper discovery.
 
-**Note:** Essential for programmatic access to arXiv preprint archive.
+**Note:** Programmatic access to the arXiv preprint archive.
 
 **ocicl recipes:** [cl-arxiv-api](https://github.com/ocicl/cl-arxiv-api/blob/master/README.org)
 
@@ -310,7 +310,6 @@
 - **Tumblr API**: Access Tumblr programmatically
 - **Blog Operations**: Posts, reblogs, likes
 - **OAuth**: Tumblr authentication
-- **Comprehensive**: Full API coverage
 
 **Best For:** Tumblr bots, Tumblr integration, social media automation.
 
@@ -401,8 +400,8 @@
 
 **Why Use It:**
 - **Google Services**: Access Google Calendar, Docs, Spreadsheets, Contacts
-- **OAuth Support**: Modern OAuth authentication
-- **Multiple APIs**: Comprehensive coverage of GData services
+- **OAuth Support**: OAuth authentication (under development)
+- **Multiple APIs**: Covers GData services
 
 **Best For:** Google services integration, calendar management, document automation.
 
@@ -517,7 +516,7 @@
 
 **Why Use It:**
 - **Financial Data**: Access Japanese stock market data
-- **Comprehensive**: Stock prices, indices, financial statements, dividends
+- **Market Data**: Stock prices, indices, financial statements, dividends
 - **OHLC Data**: Historical price data for stocks and indices
 - **Market Calendar**: Trading calendars and investor data
 
@@ -690,7 +689,7 @@
 - **Stock Quotes**: Retrieve current and historical stock data
 - **Multiple Authors**: Community-maintained financial data access
 - **Historical Data**: Access past stock prices and trends
-- **Wiki Documentation**: Comprehensive usage examples on GitHub wiki
+- **Wiki Documentation**: Usage examples on GitHub wiki
 
 **Best For:** Financial applications, stock tracking, portfolio management, market analysis.
 
@@ -718,7 +717,7 @@
 
 **Best For:** Economic analysis, financial modeling, research, data visualization, time series analysis.
 
-**Note:** Not endorsed by Federal Reserve. Requires API key. Uses s-xml and drakma. Comprehensive FRED coverage.
+**Note:** Not endorsed by Federal Reserve. Requires API key. Uses s-xml and drakma.
 
 **ocicl recipes:** [CommonLispFred](https://github.com/ocicl/CommonLispFred/blob/master/README.org)
 
@@ -785,7 +784,7 @@
 **Why Use It:**
 - **SMS Sending**: Send text messages via TextMagic service
 - **REST API**: HTTP-based API integration
-- **Dexador**: Modern HTTP client for requests
+- **Dexador**: HTTP client for requests
 - **JSON**: Automatic JSON encoding/decoding
 
 **Best For:** SMS notifications, alerts, two-factor auth, messaging integrations.
@@ -829,7 +828,7 @@
 
 **System Name:** `github-api-cl`
 
-**Purpose:** Lightweight GitHub REST v3 API client SDK.
+**Purpose:** GitHub REST v3 API client SDK.
 
 **Why Use It:**
 - **GitHub Integration**: Access GitHub's REST API from Common Lisp
@@ -856,7 +855,7 @@
 
 **Why Use It:**
 - **Cohost Integration**: Programmatic access to Cohost social media platform
-- **JSON Handling**: Modern JSON parsing with com.inuoe.jzon
+- **JSON Handling**: JSON parsing with com.inuoe.jzon
 - **HTTP Client**: Drakma-based HTTP communication
 - **Crypto Support**: Built-in cryptographic utilities
 - **MIME Detection**: Automatic MIME type handling for uploads
@@ -881,7 +880,7 @@
 **Why Use It:**
 - **Word Finding**: Query for words by meaning, sound, spelling
 - **Rhyme Detection**: Find rhyming words
-- **API Access**: Access to comprehensive word relationship database
+- **API Access**: Access to word relationship database
 - **JSON Results**: Parse API responses automatically
 
 **Best For:** Natural language processing, word games, and poetry applications.
@@ -931,11 +930,11 @@
 - **REST API**: Complete Discord REST API implementation
 - **WebSockets**: Real-time event handling via WebSocket gateway
 - **Rate Limiting**: Built-in rate limit handling
-- **Cache System**: Efficient caching of Discord objects
+- **Cache System**: Caching of Discord objects
 - **Rich Types**: Classes for users, channels, guilds, messages, embeds
 - **Permissions**: Discord permission system support
 - **Emoji Support**: Custom and standard emoji handling
-- **Event System**: Comprehensive event handling system
+- **Event System**: Event handling system
 
 **Best For:** Building Discord bots, chat automation, server management tools, or integrating Discord with Common Lisp applications.
 

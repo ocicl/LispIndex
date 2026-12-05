@@ -62,12 +62,10 @@
 - **Dynamic Encoding**: Change encoding on the fly
 - **In-Memory Streams**: Binary string-like streams
 - **Character I/O**: Read/write character data
-- **Well-Documented**: Comprehensive documentation
-- **Standard Library**: Very widely used
 
 **Best For:** Character I/O with encoding flexibility and in-memory binary streams.
 
-**Note:** Essential library for text encoding handling.
+**Note:** Handles text encodings and in-memory streams.
 
 **ocicl recipes:** [flexi-streams](https://github.com/ocicl/flexi-streams/blob/main/README.org)
 
@@ -93,7 +91,7 @@
 
 **Best For:** Implementing custom stream types portably.
 
-**Note:** Essential for libraries that define new stream classes.
+**Note:** Compatibility layer for libraries that define new stream classes.
 
 **ocicl recipes:** [trivial-gray-streams](https://github.com/ocicl/trivial-gray-streams/blob/main/README.org)
 
@@ -162,7 +160,7 @@
 - **Gray Streams Implementation**: Uses portable trivial-gray-streams for compatibility
 - **Simple Wrapper**: Easy to wrap any existing stream with circular behavior
 - **Read-Sequence Support**: Works with both read-char and read-sequence operations
-- **Fast I/O**: Built on fast-io library for efficient stream operations
+- **fast-io**: Built on the fast-io library for stream operations
 
 **Best For:** Processing repeating data patterns, testing with finite datasets that need to cycle, and applications requiring continuous data streams without manual repositioning.
 
@@ -261,7 +259,7 @@
 
 **Best For:** Network I/O, custom stream types, non-blocking operations, protocol implementations.
 
-**Note:** Clean abstraction over Common Lisp streams with modern I/O patterns.
+**Note:** Abstraction over Common Lisp streams.
 
 **ocicl recipes:** [cl-stream](https://github.com/ocicl/cl-stream/blob/master/README.org)
 
@@ -349,7 +347,7 @@
 - **Extensions**: Additional stream operations
 - **Cross-Implementation**: Works on ABCL, Allegro, CCL, SBCL, etc.
 - **Compatibility Layer**: Smooth over implementation differences
-- **Modern Interface**: Enhanced beyond basic Gray streams
+- **Enhanced Interface**: Enhanced beyond basic Gray streams
 
 **Best For:** Libraries implementing custom stream types that need maximum portability and enhanced Gray streams features.
 
@@ -369,7 +367,7 @@
 **Why Use It:**
 - **Output Direction**: Flexible stream output control
 - **FORMAT Semantics**: Uses FORMAT's stream argument conventions
-- **Simple API**: Clean, intuitive interface
+- **Simple API**: Follows FORMAT's stream argument semantics
 - **T/NIL Support**: Standard stream designators
 - **No Dependencies**: Pure Common Lisp
 - **Public Domain**: Unlicensed

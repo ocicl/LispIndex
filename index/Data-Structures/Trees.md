@@ -12,11 +12,11 @@
 
 **Why Use It:**
 - **Balanced Tree**: Self-balancing binary search tree
-- **Ordered Data**: Maintain sorted data with efficient operations
+- **Ordered Data**: Maintain sorted data
 - **O(log n) Operations**: Guaranteed logarithmic search, insert, delete
 - **Pure Lisp**: No external dependencies
 
-**Best For:** Applications requiring efficient sorted data structures with guaranteed performance.
+**Best For:** Applications requiring sorted data structures backed by balanced AVL trees.
 
 **Note:** Not heavily tested in production yet.
 
@@ -36,7 +36,7 @@
 **Why Use It:**
 - **Interval Trees**: Find overlapping intervals efficiently
 - **Fast Queries**: O(log n) queries for interval overlaps
-- **Augmented AA Tree**: Based on proven algorithm
+- **Augmented AA Tree**: Interval tree based on augmented AA tree algorithm
 - **Simple API**: Easy insert, find, and find-all operations
 - **Range Queries**: Find all intervals overlapping a point or range
 
@@ -58,11 +58,10 @@
 **Purpose:** Trie data structure implementation using CLOS.
 
 **Why Use It:**
-- **Trie Data Structure**: Efficient prefix tree implementation
+- **Trie Data Structure**: Prefix tree implementation
 - **CLOS-Based**: Object-oriented design
 - **Extensible**: Extend to other data types via inheritance
 - **String Indexed**: Default string indexing
-- **Well Tested**: Good test coverage
 
 **Best For:** Applications needing prefix matching or autocomplete functionality.
 
@@ -81,7 +80,7 @@
 
 **Why Use It:**
 - **Classic Data Structure**: Binary search tree
-- **O(log n) Operations**: Efficient search/insert/delete (balanced)
+- **O(log n) Operations**: Search/insert/delete (balanced)
 - **Pure Lisp**: Implementation in Common Lisp
 - **MIT License**: Permissive licensing
 - **Simple**: Straightforward BST implementation
@@ -127,19 +126,19 @@
 
 **System Name:** `bk-tree`
 
-**Purpose:** BK-Tree data structure implementation with optimized search for approximate string matching using Levenshtein distance.
+**Purpose:** BK-Tree data structure implementation for approximate string matching using Levenshtein distance.
 
 **Why Use It:**
-- **Fast Fuzzy Search**: Efficiently find strings within edit distance threshold
+- **Fuzzy Search**: Find strings within edit distance threshold
 - **Generic Values**: Store any value type with custom metric functions
-- **Optimized Algorithm**: Enhanced node traversal sorting for better performance
+- **Traversal Sorting**: Node traversal sorting to reduce redundant node visits
 - **Duplicate Handling**: Automatically discards duplicate values
 - **Flexible Distance**: Configurable Levenshtein costs and constraints
-- **Proven Performance**: Detailed benchmarks showing <1% node scanning for small thresholds
+- **Benchmarks**: Detailed benchmarks showing <1% node scanning for small thresholds
 
-**Best For:** Spell checkers, autocomplete systems, DNA sequence matching, OCR error correction, or any application requiring efficient similarity searches.
+**Best For:** Spell checkers, autocomplete systems, DNA sequence matching, OCR error correction, or any application requiring similarity searches.
 
-**Note:** GPL-3 license. Levenshtein function has input length and cost constraints (configurable). Excellent performance characteristics shown in included benchmarks.
+**Note:** GPL-3 license. Levenshtein function has input length and cost constraints (configurable). Benchmarks included.
 
 **ocicl recipes:** [bk-tree](https://github.com/ocicl/bk-tree/blob/master/README.org)
 
@@ -162,7 +161,7 @@
 - **Rich API**: Search, min/max, range queries, mapping, and iteration
 - **Memory Efficient**: Structure sharing reduces allocations
 
-**Best For:** Maintaining sorted collections, range queries, ordered data structures, or when you need efficient insert/delete/search operations with custom ordering.
+**Best For:** Maintaining sorted collections, range queries, ordered data structures, or when you need insert/delete/search operations with custom ordering.
 
 **Note:** GPL-3 license. Defaults to numeric comparisons; bind special variables for other types. Includes FiveAM test suite. Balanced trees significantly improve performance.
 
@@ -183,8 +182,8 @@
 - **Branch Widths**: Novel feature tracking branches through each node for probability calculations
 - **Generic Keys**: Works with sequences of any type, not just strings
 - **Probabilistic Analysis**: Calculate probabilities for different suffixes
-- **Recursive Structure**: Trie nodes are themselves tries for elegant traversal
-- **Fast Lookups**: O(m) worst-case time where m is key length
+- **Recursive Structure**: Trie nodes are themselves tries, simplifying traversal
+- **Lookups**: O(m) worst-case time where m is key length
 
 **Best For:** Text prediction, autocomplete, spell correction, natural language processing, or applications requiring probabilistic suffix analysis.
 
@@ -201,14 +200,14 @@
 
 **System Name:** `cl-bplustree`
 
-**Purpose:** In-memory B+ tree data structure implementation providing ordered key-value storage with efficient range queries.
+**Purpose:** In-memory B+ tree data structure implementation providing ordered key-value storage with range queries.
 
 **Why Use It:**
-- **Sorted Storage**: All data stored in sorted leaves with pointer connections for efficient traversal
-- **Range Queries**: Fast range retrieval operations via search-range function
+- **Sorted Storage**: All data stored in sorted leaves with pointer connections for traversal
+- **Range Queries**: Range retrieval operations via search-range function
 - **Custom Key Functions**: Specify key extractor and comparison functions for any data type
-- **High Fan-Out**: Configurable tree order allows many pointers per node for shallow, efficient trees
-- **Traversal Support**: Efficient in-order traversal with traverse and traverse-with-keys functions
+- **High Fan-Out**: Configurable tree order allows many pointers per node for shallow trees
+- **Traversal Support**: In-order traversal with traverse and traverse-with-keys functions
 - **Next/Previous Search**: Navigate through sorted keys with search-next and search-prev operations
 
 **Best For:** In-memory sorted collections, range-based queries, maintaining ordered datasets, implementing sorted sets or maps, and scenarios requiring both point lookups and range scans.
@@ -229,8 +228,8 @@
 **Purpose:** A flat-tree implementation for representing binary trees as arrays.
 
 **Why Use It:**
-- **Memory Efficient**: Represent trees in flat array structure
-- **Binary Trees**: Efficient navigation of binary tree structures
+- **Flat Array Storage**: Represent trees in flat array structure
+- **Binary Trees**: Navigation of binary tree structures
 - **Index Calculations**: Convert between tree positions and array indices
 
 **Best For:** Merkle trees, binary heap implementations, tree-based data structures.
@@ -301,7 +300,6 @@
 - **Multiple Abstractions**: Low-level and high-level interfaces
 - **Flexible Design**: Use as search trees or sequence containers
 - **Exposed Representation**: Direct access when needed
-- **Well-tested**: Production-ready tree structures
 
 **Best For:** Implementing search trees, ordered sequences, custom data structures.
 
@@ -324,7 +322,7 @@
 
 **Why Use It:**
 - **Balanced Tree**: O(log n) search, insertion, and deletion with guaranteed balancing
-- **In-Memory Trees**: Fast transient red-black trees
+- **In-Memory Trees**: Transient red-black trees
 - **Persistent Trees**: Append-only file storage for durable trees
 - **Human-Readable Format**: Text file storage format
 - **ACID Properties**: Footer-based consistency checking with backup footer
@@ -349,10 +347,10 @@
 
 **Why Use It:**
 - **Balanced Trees**: Provides weight-balanced binary tree data structures
-- **Efficient Operations**: Optimized tree operations for searches and updates
+- **Tree Operations**: Searches and updates on balanced trees
 - **Pure Lisp**: No external dependencies for maximum portability
 
-**Best For:** Applications requiring efficient balanced tree data structures.
+**Best For:** Applications requiring balanced tree data structures.
 
 **Note:** Licensed under MIT. Author: Dirk Esser.
 
@@ -380,7 +378,7 @@
 - **Generic Functions**: CLOS-based API
 - **BSD License**: Permissive license
 
-**Best For:** Applications requiring efficient ordered data structures with O(log n) operations for insert, delete, and search.
+**Best For:** Applications requiring ordered data structures with O(log n) operations for insert, delete, and search.
 
 **ocicl recipes:** [trees](https://github.com/ocicl/trees/blob/master/README.org)
 
@@ -396,14 +394,14 @@
 **Purpose:** Spatial indexing data structures (R-trees, R*-trees, R+-trees, X-trees).
 
 **Why Use It:**
-- **Spatial Indexing**: Efficient spatial data structures
+- **Spatial Indexing**: Spatial data structures (R-trees, Greene-trees)
 - **Multiple Variants**: R-trees, Greene trees, R*-trees, R+-trees, X-trees
 - **Rectangle Operations**: Geometric rectangle handling
 - **Nearest Neighbor**: Spatial search capabilities
 - **No Dependencies**: Pure Common Lisp implementation
 - **License**: Open source
 
-**Best For:** GIS applications, games, or any system requiring efficient spatial indexing and queries on geometric data.
+**Best For:** GIS applications, games, or any system requiring spatial indexing and queries on geometric data.
 
 **ocicl recipes:** [spatial-trees](https://github.com/ocicl/spatial-trees/blob/master/README.org)
 

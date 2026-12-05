@@ -15,8 +15,8 @@
 - **Optimized**: Performance-focused implementation
 - **Flexible**: Works in various contexts
 - **2D Spaces**: Specialized for 2-dimensional pathfinding
-- **SBCL Optimized**: Best performance on SBCL
-- **Well-Documented**: Comprehensive documentation page
+- **SBCL Optimized**: Optimized for SBCL
+- **Documentation**: Documentation page available
 - **Alpha Quality**: API subject to change
 
 **Best For:** Game development, robotics, pathfinding applications.
@@ -40,7 +40,7 @@
 - **Path Planning**: Probabilistic multidimensional pathfinding
 - **Fast Computation**: Sacrifices optimality for speed
 - **Obstacle Avoidance**: Collision detection support
-- **R-tree Search**: Efficient nearest neighbor lookup
+- **R-tree Search**: Nearest neighbor lookup
 - **Robotics**: Used in autonomous systems
 
 **Best For:** Robot motion planning, autonomous navigation, game AI, pathfinding.

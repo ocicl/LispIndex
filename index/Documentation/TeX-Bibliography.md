@@ -16,7 +16,7 @@
 - **BST Compiler**: Transforms BibTeX style files into readable Common Lisp programs for customization
 - **Format Flexibility**: Read .bib databases, parse .aux files, and write formatted .bbl output
 - **Built-in Functions**: Complete implementation of BibTeX's name parsing, formatting, and other built-ins
-- **Type Analysis**: Compiler uses type analysis to generate efficient, comprehensible Lisp code
+- **Type Analysis**: Compiler uses type analysis to generate comprehensible Lisp code
 
 **Best For:** Academic publishing systems, citation management tools, automated bibliography generation, customizing bibliography formats beyond BibTeX limitations, and integrating bibliography processing into Lisp-based document systems.
 

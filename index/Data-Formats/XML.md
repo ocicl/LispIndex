@@ -39,7 +39,6 @@
 - **SAX and DOM**: Both SAX and DOM interfaces
 - **Unicode**: Proper Unicode handling (runes)
 - **XPath/XSLT**: Integration with xpath/xslt libraries
-- **Well-Tested**: Mature, well-tested implementation
 
 **Best For:** Strict XML parsing and validation.
 
@@ -119,7 +118,7 @@
 - **Multiple DOM Formats**: LXML, SXML, XML-STRUCT representations
 - **LLGPL License**: Lisp-friendly LGPL
 - **Portable**: Works across implementations
-- **Lightweight**: Minimal dependencies
+- **Dependencies**: Minimal dependencies
 - **Well-documented**: Clear API documentation
 
 **Best For:** Simple XML parsing without heavyweight dependencies.
@@ -261,7 +260,7 @@
 **Why Use It:**
 - **RELAX NG**: Validate XML against RELAX NG schemas
 - **Compact Syntax**: Support for both XML and compact RELAX NG syntax
-- **CXML Integration**: Works seamlessly with CXML XML parser
+- **CXML Integration**: Works with CXML XML parser
 - **Unicode Support**: Proper Unicode handling for internationalization
 - **Pattern Matching**: Regular expression support for schema patterns
 
@@ -285,7 +284,7 @@
 **Why Use It:**
 - **DOM Alternative**: Simpler tree-based XML API than DOM
 - **XPath Integration**: Built-in XPath query support
-- **CXML Foundation**: Built on robust CXML parser
+- **CXML Foundation**: Built on CXML parser
 - **Node Manipulation**: Easy XML tree creation and modification
 - **Alexandria Utilities**: Enhanced with common utility functions
 
@@ -361,7 +360,7 @@
 - **Macros**: Convenient macros for XML work
 - **LLGPLv3 License**: Free software licensing
 
-**Best For:** Applications requiring sophisticated XML manipulation with XPath queries and convenient location-based access.
+**Best For:** Applications requiring XML manipulation with XPath queries and convenient location-based access.
 
 **ocicl recipes:** [xml.location](https://github.com/ocicl/xml.location/blob/master/README.org)
 
@@ -379,7 +378,7 @@
 **Why Use It:**
 - **XPath 1.0**: Complete XPath 1.0 implementation
 - **CXML Integration**: Works with CXML
-- **Query Language**: Powerful XML querying
+- **Query Language**: XML querying with XPath
 - **Pattern Matching**: XSLT-style patterns
 - **Standards Compliant**: Follows W3C specification
 - **2-Clause BSD License**: Permissive licensing

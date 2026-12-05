@@ -84,7 +84,7 @@
 
 **Why Use It:**
 - **Cleanup Guarantee**: Ensure cleanup code runs even with non-local exits
-- **ASDF Integration**: Seamless integration with ASDF build system
+- **ASDF Integration**: Integration with ASDF build system
 - **Resource Management**: Proper handling of resources like files and connections
 - **Initialization Support**: Complementary initialization facilities
 
@@ -114,7 +114,7 @@
 - **Idle Timeout**: Automatic cleanup and refresh of stale pool items
 - **Threshold Management**: Maintains optimal number of pooled items
 - **Generic**: Works with any type of resource, not just connections
-- **Fast**: Minimal overhead for pooling operations
+- **Pooling**: Pooling operations
 - **MIT License**: Permissive licensing
 
 **Best For:** Applications requiring connection pooling, worker thread pools, or managing any expensive-to-create reusable resources.

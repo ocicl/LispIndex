@@ -13,9 +13,9 @@
 **Why Use It:**
 - **Multiple Algorithms**: Includes MaxRects and Chazelle packing algorithms
 - **Texture Atlas Generation**: Optimizes sprite sheet and texture atlas layouts
-- **Space Efficient**: Minimizes wasted space in rectangular packing
+- **Space Usage**: Rectangular packing aimed at minimizing wasted space
 - **New API Available**: System binpack/2 provides improved interface
-- **Graphics Optimized**: Designed specifically for game and graphics asset packing
+- **Graphics Assets**: Designed specifically for game and graphics asset packing
 
 **Best For:** Game development, texture atlas creation, sprite sheet optimization, 2D graphics asset management.
 

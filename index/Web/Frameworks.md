@@ -15,7 +15,7 @@
 - **Server Abstraction**: Works with Hunchentoot, Woo, and others
 - **Middleware**: Rich middleware ecosystem (via Lack)
 - **clackup**: Command-line interface via Roswell
-- **Standard Framework**: De facto standard web framework
+- **Web Application Environment**: Web application environment for Common Lisp
 - **Simple Apps**: Simple lambda-based app definition
 - **Well-Documented**: Good documentation and tutorials
 
@@ -66,7 +66,7 @@
 
 **Why Use It:**
 - **Sinatra-Style**: Familiar routing for Ruby developers
-- **Lightweight**: Minimal, simple framework
+- **Minimal**: Minimal, simple framework
 - **No Skeleton**: No project skeleton required
 - **Route Parameters**: Keyword parameters in routes
 - **Clack-Based**: Built on Clack
@@ -75,7 +75,7 @@
 
 **Best For:** Simple web applications and APIs without database complexity.
 
-**Note:** Base for Caveman2. Great for learning or simple apps.
+**Note:** Base for Caveman2. Suited to learning or simple apps.
 
 **ocicl recipes:** [ningle](https://github.com/ocicl/ningle/blob/master/README.org)
 
@@ -164,7 +164,7 @@
 - **Path Parameters**: Template-based path parameters {var:regex}
 - **Query Parameters**: Built-in query parameter parsing and validation
 - **HTTP Methods**: Support for GET, POST, PUT, DELETE
-- **Hunchentoot Integration**: Seamless integration with Hunchentoot dispatcher
+- **Hunchentoot Integration**: Integrates with Hunchentoot dispatcher
 - **Validation**: Mandatory parameters and regex pattern validation
 
 **Best For:** REST APIs, web services, microservices, HTTP endpoints.
@@ -215,7 +215,7 @@
 - **Package Inference**: Uses package-inferred-system
 - **Convention over Configuration**: Automatic routing from files
 
-**Best For:** Ningle web applications wanting file-system based routing similar to modern web frameworks.
+**Best For:** Ningle web applications wanting file-system based routing.
 
 **ocicl recipes:** [ningle-fbr](https://github.com/ocicl/ningle-fbr/blob/master/README.org)
 
@@ -232,7 +232,7 @@
 
 **Why Use It:**
 - **REST Framework**: Built for RESTful web applications
-- **Hunchentoot-based**: Uses proven HTTP server foundation
+- **Hunchentoot-based**: Uses Hunchentoot HTTP server
 - **Routing**: Advanced URL routing via routes library
 - **Modular**: Module system for application composition
 - **Virtual Hosting**: Built-in vhost support

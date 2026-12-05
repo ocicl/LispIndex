@@ -59,7 +59,7 @@
 **Purpose:** Up-to-date GLFW bindings for OpenGL/Vulkan window and context management.
 
 **Why Use It:**
-- **Modern GLFW**: Latest GLFW sources
+- **Current GLFW**: Latest GLFW sources
 - **Precompiled Binaries**: Ships with binaries
 - **Lispified API**: Full coverage with convenient wrappers
 - **Documented**: Actually has documentation
@@ -69,9 +69,9 @@
 - **Game Loop**: with-game-loop macro for quick tests
 - **Low-level Access**: Raw CFFI API also available
 
-**Best For:** Modern OpenGL/Vulkan applications, game windows, graphics contexts.
+**Best For:** OpenGL/Vulkan applications, game windows, graphics contexts.
 
-**Note:** By Shinmera. Superior to cl-glfw, cl-glfw3, bodge-glfw.
+**Note:** By Shinmera. Alternative to cl-glfw, cl-glfw3, bodge-glfw.
 
 **ocicl recipes:** [glfw](https://github.com/ocicl/glfw/blob/master/README.org)
 
@@ -95,7 +95,7 @@
 - **Multiple Contexts**: Support for multiple OpenGL contexts
 - **Event Dispatch**: on-key, on-button, on-mouse-motion, on-resize
 - **Cross-Platform**: Win32, X11, OSX (experimental)
-- **GL 3.x**: Support for modern OpenGL contexts
+- **GL 3.x**: Support for GL 3.x contexts
 - **Custom Events**: Can bypass glop's event system
 
 **Best For:** OpenGL window creation, game loops, simple graphics applications.
@@ -166,7 +166,7 @@
 - **Buffer Management**: Linux GBM for GPU buffers
 - **EGL Integration**: Works with EGL and DRM
 - **OpenGL Buffers**: Allocate buffers for OpenGL rendering
-- **Wayland Support**: Essential for Wayland compositors
+- **Wayland Support**: Developed in support of the ulubis Wayland compositor
 
 **Best For:** Wayland compositors, OpenGL on Linux, direct rendering.
 
@@ -188,7 +188,7 @@
 **Why Use It:**
 - **Wayland Support**: Build Wayland compositors in Lisp
 - **Server Protocol**: Full wayland-server bindings
-- **XDG Shell**: Modern desktop shell protocol support
+- **XDG Shell**: Desktop shell protocol support
 - **Direct Control**: Low-level Wayland access
 
 **Best For:** Wayland compositors, window managers, display servers.

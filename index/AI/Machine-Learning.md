@@ -11,7 +11,7 @@
 **Purpose:** Machine learning library for Common Lisp.
 
 **Why Use It:**
-- **Machine Learning**: Comprehensive ML algorithms
+- **Machine Learning**: Machine learning algorithms
 - **Data Analysis**: Statistical and data analysis tools
 - **Algorithms**: Various ML algorithms implemented
 - **Sample Data**: Includes sample datasets
@@ -60,15 +60,15 @@
 
 **Why Use It:**
 - **Two Compilation Methods**: Join-tree for quick compile or arithmetic circuit for fast execution
-- **Extreme Performance**: Arithmetic circuits 70x faster than message passing when interpreted, 20x faster when compiled to C
+- **Arithmetic Circuits**: 70x faster than message passing when interpreted, 20x faster when compiled to C
 - **C Code Generation**: Compile to standalone embeddable C functions with minimal footprint
 - **Multiple Formats**: Load from DNE, ACE, and XMLBIF formats
 - **No Dependencies**: Generated C code has zero library dependencies
 - **Simple Query API**: Easy probability calculation given evidence
 
-**Best For:** Embedded systems needing probabilistic reasoning, high-performance inference engines, and deploying Bayesian networks with minimal footprint.
+**Best For:** Embedded systems needing probabilistic reasoning, and deploying Bayesian networks with minimal footprint.
 
-**Note:** LLGPL license. Compilation to C/Java/pure Lisp possible. Depends on S-XML, trivial-shell, and CFFI (optional). Slower compilation but much faster execution than alternatives.
+**Note:** LLGPL license. Compilation to C/Java/pure Lisp possible. Depends on S-XML, trivial-shell, and CFFI (optional). Slower compilation but faster execution than message passing.
 
 **ocicl recipes:** [cl-bayesnet](https://github.com/ocicl/cl-bayesnet/blob/master/README.org)
 
@@ -179,14 +179,14 @@
 **Why Use It:**
 - **Multiple Algorithms**: Perceptron, AROW, SCW-I, Logistic Regression
 - **Multiclass Support**: One-vs-rest and one-vs-one strategies
-- **Sparse Data**: Efficient handling of high-dimensional sparse features
+- **Sparse Data**: Handles high-dimensional sparse features
 - **Command Line Tools**: Roswell scripts for standalone use
 - **Model Persistence**: Save and restore trained models
 - **LIBSVM Compatible**: Read LIBSVM format datasets
 
 **Best For:** Online learning, text classification, incremental training, streaming data.
 
-**Note:** MIT License. Well-tested with comprehensive examples.
+**Note:** MIT License. Includes examples.
 
 **ocicl recipes:** [cl-online-learning](https://github.com/ocicl/cl-online-learning/blob/master/README.org)
 
@@ -206,7 +206,7 @@
 - **Global Refinement**: Implements CVPR2015 Random Forest refinement
 - **Parallel Processing**: Supports parallelized training and prediction
 - **Global Pruning**: Compact model generation
-- **Excellent Accuracy**: 98.29% on MNIST, outperforming Python/R implementations
+- **Accuracy**: 98.29% on MNIST in README benchmark (scikit-learn 96.95%, ranger 97.17%)
 
 **Best For:** Machine learning classification, regression tasks, high-accuracy predictions, large datasets.
 
@@ -229,11 +229,11 @@
 - **Multiple Algorithms**: K-means, PAM (k-medoids), CLARANS
 - **Parallel Processing**: Uses lparallel for performance
 - **Flexible Metrics**: Euclidean and custom distance functions
-- **Well-documented**: Comprehensive documentation
+- **Documentation**: Includes documentation
 
 **Best For:** Machine learning, data analysis, pattern recognition, unsupervised learning.
 
-**Note:** BSD simplified license. Modern clustering library for CL.
+**Note:** BSD simplified license. Clustering library for CL.
 
 **ocicl recipes:** [clusters](https://github.com/ocicl/clusters/blob/master/README.org)
 
@@ -246,13 +246,13 @@
 
 **System Name:** `cl-libsvm-format`
 
-**Purpose:** Fast LibSVM data format reader for machine learning datasets.
+**Purpose:** LibSVM data format reader for machine learning datasets.
 
 **Why Use It:**
 - **LibSVM Format**: Parse LibSVM sparse format data files
-- **Fast Reading**: Optimized parser for large datasets
+- **Large Datasets**: Parser for large datasets
 - **Machine Learning**: Read SVM training/test data
-- **Sparse Data**: Efficient handling of sparse feature vectors
+- **Sparse Data**: Handles sparse feature vectors
 
 **Best For:** Machine learning, SVM applications, sparse data processing.
 

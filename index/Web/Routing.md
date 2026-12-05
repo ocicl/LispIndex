@@ -112,11 +112,11 @@
 - **Breadcrumbs**: Built-in breadcrumb support
 - **URL Generation**: Generate URLs from route names
 - **Nested Routes**: Support for included/nested route definitions
-- **Pattern Matching**: Powerful URL patterns via cl-ppcre
-- **40ants Ecosystem**: Part of modern 40ants tooling
+- **Pattern Matching**: URL patterns via cl-ppcre
+- **40ants Ecosystem**: Part of 40ants tooling
 - **Unlicense**: Public domain dedication
 
-**Best For:** Web applications requiring sophisticated URL routing, REST APIs, or projects wanting framework-independent routing.
+**Best For:** Web applications requiring URL routing, REST APIs, or projects wanting framework-independent routing.
 
 **ocicl recipes:** [routes](https://github.com/ocicl/routes/blob/master/README.org)
 
@@ -154,11 +154,11 @@
 **Why Use It:**
 - **URL Rewriting**: Modify and rewrite URLs
 - **Pattern Matching**: Rule-based URL transformation
-- **Web Applications**: Essential for web frameworks
+- **Web Applications**: Rewrites URLs for cookie-less session handling
 - **Routing Support**: Can implement URL routing
 - **Edi Weitz Library**: From the author of Hunchentoot
 
-**Best For:** Web frameworks, proxies, or applications requiring sophisticated URL manipulation and rewriting.
+**Best For:** Web frameworks, proxies, or applications requiring URL manipulation and rewriting.
 
 **ocicl recipes:** [url-rewrite](https://github.com/ocicl/url-rewrite/blob/master/README.org)
 

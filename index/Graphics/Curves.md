@@ -15,8 +15,7 @@
 - **Local Modification**: Relocating a knot only affects nearby path, not entire curve
 - **Looping Support**: Create closed paths by using same knot as start and end point
 - **Smooth Appearance**: Produces visually smooth paths despite not being C²-continuous
-- **Cheap Calculation**: Computationally efficient for real-time applications
-- **Game-Optimized**: Properties particularly suited for game development and animation
+- **Games and Animation**: Used for game development and animation
 
 **Best For:** Game character movement paths, camera path animation, procedural path generation, path-following AI, spline-based level design, and any application requiring smooth interpolation through waypoints.
 

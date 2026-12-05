@@ -36,7 +36,7 @@
 **Why Use It:**
 - **Animation**: Smooth transitions and animations
 - **Multiple Functions**: Various easing curves (ease-in, ease-out, etc.)
-- **Single-Float**: Optimized single-float implementation
+- **Single-Float**: Single-float implementation
 - **Graphics**: Useful for UI animations and graphics interpolation
 
 **Best For:** Animation and smooth value interpolation in graphics applications.

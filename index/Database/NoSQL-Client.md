@@ -59,7 +59,7 @@
 **Why Use It:**
 - **Redis**: Full-featured Redis client
 - **Fast**: High-performance implementation
-- **Robust**: Tested with Redis 3.0.0+
+- **Tested**: Tested with Redis 3.0.0+
 - **Simple API**: Easy connect/disconnect with command support
 - **Two Packages**: REDIS (prefixed) and RED (unprefixed) packages
 - **with-connection**: Convenient connection management macro
@@ -124,7 +124,7 @@
 **Purpose:** Client library for CouchDB 2.x using Mango query language.
 
 **Why Use It:**
-- **CouchDB 2.x**: Modern CouchDB client implementation
+- **CouchDB 2.x**: CouchDB 2.x client implementation
 - **ORM-Like Interface**: defmango macro generates CRUD operations
 - **Mango Queries**: Full Mango query language support
 - **JSON Serialization**: Automatic JSON encoding/decoding with json-mop
@@ -196,7 +196,7 @@
 
 **Why Use It:**
 - **Cassandra Access**: Connect to Apache Cassandra databases from Common Lisp
-- **Binary Protocol**: Efficient CQLv2 protocol implementation
+- **Binary Protocol**: CQLv2 protocol implementation
 - **Connection Pooling**: Built-in connection pool support via pooler
 - **Parallel Queries**: lparallel integration for concurrent operations
 - **UUID Support**: Native UUID handling for Cassandra

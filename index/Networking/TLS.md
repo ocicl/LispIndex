@@ -61,7 +61,6 @@
 - **Custom BIO**: Optional Lisp BIO or socket BIO
 - **Hostname Verification**: Built-in certificate validation
 - **Deadline Support**: Timeout and deadline handling
-- **Well-Maintained**: Active development, comprehensive testing
 - **Flexible**: Both high-level and low-level API
 
 **Best For:** HTTPS clients, secure networking, TLS/SSL applications.

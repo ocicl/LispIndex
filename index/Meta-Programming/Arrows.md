@@ -32,11 +32,10 @@
 **Purpose:** Threading macros inspired by Clojure and swiss-arrows.
 
 **Why Use It:**
-- **Comprehensive**: `->`, `->>`, `-<>`, `-<>>`, `as->`, `some->`, `some->>`, `cond->`, `cond->>`, and more
+- **Macros**: `->`, `->>`, `-<>`, `-<>>`, `as->`, `some->`, `some->>`, `cond->`, `cond->>`, and more
 - **Maybe Threading**: `some->` and `some->>` stop on nil
 - **Conditional Threading**: `cond->` and `cond->>` for conditional transformations
 - **Nesting Support**: `->*` and `as->*` for nested threading
-- **Well Maintained**: Active development and maintenance
 
 **Best For:** Functional pipelines and data transformation chains, especially complex ones requiring conditional or nested threading.
 
@@ -106,7 +105,7 @@
 **Why Use It:**
 - **Full Compatibility**: Exact Clojure behavior for -> ->> as-> cond-> etc
 - **Diamond Wands**: -<> -<>> with multiple <> substitutions
-- **Documented**: Comprehensive docstrings with examples
+- **Documented**: Docstrings with examples
 - **Multi-Implementation**: Tested on SBCL, ABCL, ACL, CCL
 
 **Best For:** Data pipeline transformation, functional composition, Clojure code porting.
@@ -130,7 +129,7 @@
 - **Message Pipelines**: Build data processing pipelines with composable operations
 - **No Dependencies**: Zero external dependencies for simplicity
 - **Clean Design**: Enables functional-style data transformation chains
-- **Array Processing**: Includes utilities for efficient array manipulation
+- **Array Processing**: Includes utilities for array manipulation
 - **Extensible**: Easy to add custom pipeline operations
 - **Zlib License**: Permissive open source license
 

@@ -17,7 +17,7 @@
 - **Embedded Database**: No separate server process
 - **SQL Support**: Full SQL query support
 - **Iterate Integration**: Uses iterate library
-- **Lightweight**: Minimal dependencies
+- **SQLite**: Interface to SQLite databases
 
 **Best For:** Embedded database applications, local data storage.
 
@@ -38,7 +38,7 @@
 
 **Why Use It:**
 - **In-Process Analytics**: Embedded analytical database with SQL support for data processing
-- **Modern Types**: Support for UUID, interval, struct, list types with CL integration
+- **Type Support**: Support for UUID, interval, struct, list types with CL integration
 - **Interactive Features**: Direct REPL querying, spark plots, and Parquet/remote data access
 
 **Best For:** Data analysis, embedded analytics, querying large datasets, OLAP workloads.

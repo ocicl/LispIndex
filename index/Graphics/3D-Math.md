@@ -8,16 +8,15 @@
 
 **System Name:** `3d-math`
 
-**Purpose:** Comprehensive 3D math library with vectors, matrices, quaternions, dual quaternions, and transforms.
+**Purpose:** 3D math library with vectors, matrices, quaternions, dual quaternions, and transforms.
 
 **Why Use It:**
 - **Complete Solution**: All-in-one package for 3D mathematics including vectors, matrices, quaternions, dual quaternions, and transforms
 - **Type System**: Uses type templates to support multiple numeric types (f32, f64, i32, u32)
-- **Performance**: Optimized for game development and graphics applications
 - **Unified API**: Consistent interface across all math types
-- **Modern Design**: Newer, more comprehensive design than the older separate 3d-vectors/3d-matrices/3d-quaternions libraries
+- **Combined Design**: Covers what the separate 3d-vectors/3d-matrices/3d-quaternions libraries provide in one library
 
-**Best For:** New 3D graphics or game development projects that need a complete, modern 3D math library. Prefer this over the older separate 3d-vectors/3d-matrices/3d-quaternions libraries for new projects.
+**Best For:** New 3D graphics or game development projects that need a 3D math library with vectors, matrices, quaternions and transforms.
 
 **Note:** Requires at least 4GB of dynamic space to compile on SBCL.
 
@@ -35,7 +34,7 @@
 **Purpose:** Library for 2D, 3D, and 4D matrix operations.
 
 **Why Use It:**
-- **Matrix Operations**: Comprehensive set of operations including multiplication, inversion, transpose, determinant, decomposition
+- **Matrix Operations**: Multiplication, inversion, transpose, determinant, decomposition
 - **Graphics Transformations**: Built-in functions for translation, scaling, rotation, lookAt, perspective, orthographic projections
 - **Multiple Sizes**: Support for 2x2, 3x3, 4x4, and arbitrary NxN matrices
 - **Fast Macros**: `with-fast-matref` and related macros for performance-critical code
@@ -62,14 +61,14 @@
 **Purpose:** Quaternion library for representing and manipulating 3D rotations.
 
 **Why Use It:**
-- **Rotation Representation**: Superior to Euler angles for representing 3D rotations (no gimbal lock)
+- **Rotation Representation**: Represents 3D rotations without gimbal lock
 - **Smooth Interpolation**: SLERP (spherical linear interpolation) and NLERP for smooth rotation interpolation
 - **Dual Quaternions**: Support for dual quaternions for rigid transformations (rotation + translation)
 - **Matrix Conversion**: Convert between quaternions and rotation matrices
 - **Axis-Angle**: Create quaternions from axis-angle representation and vice versa
 - **LookAt**: Generate quaternions for lookAt-style orientation
 
-**Best For:** 3D graphics and game development requiring robust rotation handling, animation blending, and smooth camera movements.
+**Best For:** 3D graphics and game development requiring rotation handling, animation blending, and smooth camera movements.
 
 **Note:** For new projects, consider using the newer `3d-math` library instead, which includes this functionality.
 
@@ -92,7 +91,7 @@
 - **Transform Composition**: Combine translation, rotation, and scaling operations
 - **Transformation Hierarchies**: Build parent-child transform relationships
 - **Matrix-free Interface**: Work with transforms without directly manipulating matrices
-- **Scene Graphs**: Essential for building 3D scene graphs with hierarchical transformations
+- **Scene Graphs**: Hierarchical transformations for building 3D scene graphs
 
 **Best For:** Building 3D scene graphs and managing hierarchical transformations in graphics applications. Part of the older Shinmera 3D math suite.
 
@@ -146,7 +145,7 @@
 - **OpenGL Ready**: Designed for graphics pipelines
 - **Correctness First**: Prioritizes correctness over raw performance
 - **Well Documented**: Auto-generated docs via define-op macro
-- **900+ Tests**: Comprehensive test suite
+- **900+ Tests**: Test suite
 
 **Best For:** Game development, 3D graphics, OpenGL/Vulkan applications.
 
@@ -166,16 +165,16 @@
 **Purpose:** Lisp binding to Graphene library for 3D graphics mathematics and geometric primitives.
 
 **Why Use It:**
-- **3D Mathematics**: Comprehensive support for points, vectors, matrices, quaternions, and Euler angles
+- **3D Mathematics**: Support for points, vectors, matrices, quaternions, and Euler angles
 - **Geometric Primitives**: Box, plane, triangle, sphere, frustum, quad, and ray structures
 - **Rectangle Operations**: 2D and 3D rectangle manipulation with size support
 - **Transformation Support**: Matrix operations for 3D transformations
-- **Well Tested**: Complete test suite covering all geometric types
-- **GTK 4 Integration**: Supports modern GTK 4 graphics pipeline
+- **Test Suite**: Test suite covering all geometric types
+- **GTK 4 Integration**: Supports GTK 4 graphics pipeline
 
-**Best For:** 3D graphics applications, game development mathematics, geometric computations, GTK 4 graphics programming, and applications requiring efficient 3D math primitives.
+**Best For:** 3D graphics applications, game development mathematics, geometric computations, GTK 4 graphics programming, and applications requiring 3D math primitives.
 
-**Note:** MIT licensed by Dieter Kaiser. Version 0.4.0. Requires cffi and iterate. Test with FiveAM framework. Comprehensive test coverage for all geometric types. Used with cl-cffi-gtk4.
+**Note:** MIT licensed by Dieter Kaiser. Version 0.4.0. Requires cffi and iterate. Test with FiveAM framework. Tests cover all geometric types. Used with cl-cffi-gtk4.
 
 **ocicl recipes:** [cl-cffi-graphene](https://github.com/ocicl/cl-cffi-graphene/blob/master/README.org)
 
@@ -193,7 +192,7 @@
 **Why Use It:**
 - **Vector DSL**: Specialized syntax for vector operations
 - **SIMD Support**: Optional SIMD acceleration on SBCL
-- **Type Specialization**: Generates optimized code per vector size
+- **Type Specialization**: Generates code per vector size
 - **Ergonomic Macros**: Clean syntax for vector math
 
 **Best For:** Graphics programming, game development, scientific computing, simulations.
@@ -211,17 +210,16 @@
 
 **System Name:** `cl-tuples`
 
-**Purpose:** Fast, type-specialized tuple operations via code generation macros.
+**Purpose:** Type-specialized tuple operations via code generation macros.
 
 **Why Use It:**
-- **Optimized Math**: Auto-generated fast vector/tuple operations
+- **Vector Math**: Auto-generated vector/tuple operations
 - **Type Specialization**: Specialized for element types (float, double, etc.)
 - **Reader Syntax**: #[vector2d 1.0 2.0] literals
 - **Value Returns**: Both array and multiple-value representations
-- **Zero Overhead**: Compiled to efficient native code
 - **Vector Math**: Generated arithmetic, dot, cross, etc.
 
-**Best For:** Game math, 3D graphics, physics, high-performance numerics.
+**Best For:** Game math, 3D graphics, physics, numerics.
 
 **Note:** Macro-based tuple type generation. Creates optimized struct and function suites.
 
@@ -245,10 +243,10 @@
 - **Geometric Primitives**: Points, lines, circles, spheres, planes, triangles, AABBs, OBBs
 - **Collision Detection**: Intersection testing and raycasting
 - **Shaping Functions**: Easing and interpolation
-- **Performance**: Optimized for graphics applications
+- **Graphics**: Targets graphics applications
 - **Correctness**: Emphasis on mathematical correctness
 
-**Best For:** Game development, 3D graphics, physics simulations, and any application requiring fast, correct geometric math.
+**Best For:** Game development, 3D graphics, physics simulations, and any application requiring geometric math.
 
 **ocicl recipes:** [origin](https://github.com/ocicl/origin/blob/master/README.org)
 
@@ -265,9 +263,9 @@
 
 **Why Use It:**
 - **Graphics Math**: Vectors, matrices, and computer graphics operations
-- **Performance**: Optimized implementations with compiler integration
+- **Performance**: SIMD optimizations (SBCL/x86-64 only)
 - **Multiple Implementations**: Support for SBCL, CCL, ABCL, ACL, ECL
-- **Implementation-Specific**: Optimized backends for different Lisps
+- **Implementation-Specific**: SIMD optimizations for SBCL/x86-64
 - **MIT License**: Permissive licensing
 - **Quaternions and Roots**: Advanced math for graphics programming
 

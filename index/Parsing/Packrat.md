@@ -18,11 +18,11 @@
 - **Semantic Predicates**: Rich predicate support
 - **Introspection**: Describe grammars, tracing, breakpoints
 - **Functions as Terminals**: Use arbitrary functions as terminals
-- **Great Error Reports**: Accurate, customizable parse errors
+- **Error Reports**: Accurate, customizable parse errors
 
 **Best For:** Writing parsers using PEG grammars with advanced features.
 
-**Note:** One of the most popular CL parser libraries.
+**Note:** CL parser library.
 
 **ocicl recipes:** [esrap](https://github.com/ocicl/esrap/blob/master/README.org)
 
@@ -63,7 +63,7 @@
 
 **Why Use It:**
 - **PEG to ESRAP**: Convert PEG grammars to ESRAP rules
-- **Stable**: Well-tested and stable
+- **Stable**: Stable enough that differences from the Monotone repository are minimal
 - **Grammar Conversion**: Write in PEG syntax, use with ESRAP
 
 **Best For:** Using PEG syntax to generate ESRAP parser rules.

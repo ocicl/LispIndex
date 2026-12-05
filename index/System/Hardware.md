@@ -13,7 +13,7 @@
 **Why Use It:**
 - **GPIO Control**: Control GPIO pins from Common Lisp
 - **Embedded Systems**: Interface with hardware on embedded systems
-- **Raspberry Pi**: Great for Raspberry Pi projects
+- **Raspberry Pi**: For Raspberry Pi projects
 
 **Best For:** Embedded systems and hardware interfacing projects.
 

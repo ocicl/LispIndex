@@ -16,7 +16,7 @@
 - **Performance**: Lock-free algorithms for better concurrency performance
 - **Concurrent Data Structures**: Building blocks for concurrent data structures
 
-**Best For:** High-performance concurrent programming requiring atomic operations.
+**Best For:** Concurrent programming requiring atomic operations.
 
 **Note:** Repository has moved to Codeberg (no longer on GitHub).
 
@@ -38,7 +38,7 @@
 - **Concurrent Access**: Multiple threads without blocking
 - **Standard Structures**: Lists, queues, hash tables
 
-**Best For:** High-performance concurrent code, multi-threaded applications, low-latency systems.
+**Best For:** Concurrent code, multi-threaded applications, low-latency systems.
 
 **Note:** By Yukari Hafner. zlib license.
 

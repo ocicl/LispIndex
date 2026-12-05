@@ -35,9 +35,8 @@
 - **Multipart Forms**: Parse HTTP multipart/form-data
 - **File Uploads**: Handle file uploads in web applications
 - **RFC Compliant**: Standards-compliant implementation
-- **Web Development**: Essential for form processing
+- **Web Development**: Parses multipart/form-data form posts
 - **No Dependencies**: Zero external dependencies
-- **Battle-Tested**: Widely used in CL web frameworks
 - **Simplified BSD**: Permissive licensing
 
 **Best For:** Web applications handling file uploads, form processing, or any HTTP server implementation requiring multipart form support.

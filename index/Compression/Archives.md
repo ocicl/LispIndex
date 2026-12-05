@@ -64,7 +64,7 @@
 - **Auto-Detection**: Automatically detects tar format
 - **Seeking Support**: Seek within archives (on seekable streams)
 - **Low-Level**: Focused on physical tar entries
-- **Test Suite**: Comprehensive test coverage
+- **Test Suite**: Includes a test suite
 
 **Best For:** Low-level tar file manipulation or building higher-level tar tools.
 
@@ -150,18 +150,18 @@
 
 **System Name:** `zippy`
 
-**Purpose:** A fast zip archive library.
+**Purpose:** A zip archive library.
 
 **Why Use It:**
-- **Fast ZIP**: High-performance ZIP operations
+- **ZIP Operations**: ZIP archive creation and extraction
 - **Multiple Compression**: Deflate (3bz) and DEFLATE (Salza2) support
 - **Encryption**: PKWARE encryption support
 - **File Attributes**: Preserve file metadata
 - **Pathname Utilities**: Advanced path handling
-- **Documentation**: Comprehensive documentation
+- **Documentation**: Documentation included
 - **zlib License**: Permissive licensing
 
-**Best For:** High-performance applications requiring fast ZIP archive creation and extraction with modern features.
+**Best For:** Applications requiring ZIP archive creation and extraction.
 
 **ocicl recipes:** [zippy](https://github.com/ocicl/zippy/blob/master/README.org)
 

@@ -17,7 +17,7 @@
 - **Custom Streams**: Support for user-specified streams
 - **Futures**: Async operations via futures
 
-**Best For:** High-performance RPC applications using MessagePack serialization.
+**Best For:** RPC applications using MessagePack serialization.
 
 **Note:** Requires libuv1-dev for cl-async.
 
@@ -45,7 +45,7 @@
 
 **Best For:** Building RPC services, NFS clients/servers, legacy RPC integration.
 
-**Note:** MIT licensed. Created by Frank James. Production-ready with comprehensive features.
+**Note:** MIT licensed. Created by Frank James.
 
 **ocicl recipes:** [frpc](https://github.com/ocicl/frpc/blob/master/README.org)
 
@@ -114,7 +114,7 @@
 **Why Use It:**
 - **XML-RPC Client**: Make remote procedure calls to XML-RPC servers
 - **XML-RPC Server**: Create XML-RPC service endpoints with Hunchentoot
-- **CXML-Based**: Uses CXML for robust XML processing
+- **CXML-Based**: Uses CXML for XML processing
 - **Type Handling**: Proper XML-RPC type encoding and decoding
 - **HTTP Integration**: Drakma client and Hunchentoot server support
 
@@ -142,7 +142,7 @@
 - **API Documentation**: Self-documenting RPC APIs
 - **Logging**: Uses log4cl-extras for logging
 - **Class-Based**: CLOS-based API definition
-- **Testing Support**: Comprehensive test suite
+- **Testing Support**: Test suite
 
 **Best For:** Building JSON-RPC APIs with OpenRPC discovery and documentation capabilities.
 
@@ -167,7 +167,7 @@
 - **S-XML Integration**: Uses S-XML for XML parsing
 - **Base64 Support**: Built-in Base64 encoding for binary data
 - **LLGPL License**: Permissive Lisp licensing
-- **Mature Implementation**: Well-tested XML-RPC library
+- **XML-RPC**: XML-RPC implementation
 
 **Best For:** Applications that need to communicate using the XML-RPC protocol, either as client or server.
 

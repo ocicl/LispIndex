@@ -34,8 +34,8 @@
 **Purpose:** Matrix Algebra proGrams In Common Lisp - BLAS/LAPACK wrapper with high-level interface.
 
 **Why Use It:**
-- **Linear Algebra**: Comprehensive matrix operations
-- **BLAS/LAPACK**: Access to optimized Fortran libraries
+- **Linear Algebra**: Matrix operations
+- **BLAS/LAPACK**: Access to BLAS/LAPACK Fortran libraries
 - **Pure Lisp Fallback**: MAGICL/CORE works without foreign libs
 - **Extensions**: BLAS, LAPACK, Expokit backends
 - **High-Level API**: MATLAB/NumPy-like interface
@@ -67,7 +67,7 @@
 - **CFFI Bindings**: Direct access to clBLAS C API from Lisp
 - **Tested**: Verified on NVIDIA GPUs with OpenCL 1.2
 
-**Best For:** High-performance computing, machine learning, scientific computing, and applications needing GPU-accelerated linear algebra.
+**Best For:** Machine learning, scientific computing, and applications needing GPU-accelerated linear algebra.
 
 **Note:** Apache 2.0 license. Requires libclblas-dev system package. Tested on Ubuntu 16.04 with SBCL and NVIDIA GPUs. Depends on clBLAS 2.10 library.
 
@@ -84,9 +84,9 @@
 - **BMAS Integration**: Provides Lisp bindings to BMAS library for matrix array operations
 - **Automatic Bindings**: Uses C2FFI and cl-autowrap for automated foreign function interface generation
 - **Production Tested**: Successfully integrated into the numericals library
-- **Low-Level Access**: Direct access to BMAS's efficient matrix operations from Common Lisp
+- **Low-Level Access**: Direct access to BMAS's matrix operations from Common Lisp
 
-**Best For:** Numerical computing projects requiring matrix operations, scientific computing applications, projects already using numericals library, and applications needing efficient linear algebra operations.
+**Best For:** Numerical computing projects requiring matrix operations, scientific computing applications, projects already using numericals library, and applications needing linear algebra operations.
 
 **Note:** Requires BMAS library installation. Part of the digikar99 numerical computing ecosystem. Used in production within numericals library.
 
@@ -106,12 +106,12 @@
 **Purpose:** C2FFI/cl-autowrap wrapper for ceigen_lite numerical library.
 
 **Why Use It:**
-- **Eigen Integration**: Provides Lisp bindings to ceigen_lite (lightweight Eigen wrapper)
+- **Eigen Integration**: Provides Lisp bindings to ceigen_lite (Eigen wrapper)
 - **Automatic Bindings**: Uses C2FFI and cl-autowrap for FFI generation
 - **Production Integration**: Successfully used in the numericals library
-- **Matrix Operations**: Access to Eigen's efficient linear algebra operations
+- **Matrix Operations**: Access to Eigen's linear algebra operations
 
-**Best For:** Numerical computing requiring Eigen's matrix operations, scientific computing applications, integration with numericals library, and projects needing high-performance linear algebra.
+**Best For:** Numerical computing requiring Eigen's matrix operations, scientific computing applications, integration with numericals library, and projects needing linear algebra.
 
 **Note:** Part of digikar99 numerical ecosystem. Requires ceigen_lite library. Used in production within numericals library. Complements cl-bmas for complete numerical support.
 
@@ -136,7 +136,7 @@
 - **Production Tested**: Verified on Ubuntu with TITAN X (Pascal) GPU
 - **Apache Licensed**: Permissive Apache License 2.0
 
-**Best For:** GPU-accelerated linear algebra, high-performance numerical computing, machine learning operations requiring BLAS, scientific computing with GPU resources, and OpenCL-based applications.
+**Best For:** GPU-accelerated linear algebra, numerical computing, machine learning operations requiring BLAS, scientific computing with GPU resources, and OpenCL-based applications.
 
 **Note:** Apache License 2.0. Requires libclblas-dev (clBLAS 2.10). Tested on SBCL 1.3.16+ with NVIDIA CUDA 8.0.0 and Driver 378.13. Test suite available with prove:run.
 
@@ -155,13 +155,13 @@
 
 **Why Use It:**
 - **Typed Matrices**: Support for various numeric types
-- **Non-Consing**: Efficient matrix operations
+- **Non-Consing**: Non-consing matrix operations
 - **Image Processing**: Designed for image and matrix operations
 - **Transform Support**: Interpolation and transformations
 
 **Best For:** Scientific computing, image processing, numerical analysis.
 
-**Note:** BSD license. Optimized for SBCL.
+**Note:** BSD license. Tested on SBCL.
 
 **ocicl recipes:** [clem](https://github.com/ocicl/clem/blob/master/README.org)
 
@@ -177,7 +177,7 @@
 **Purpose:** Linear Algebra for Common Lisp.
 
 **Why Use It:**
-- **Matrix Operations**: Comprehensive matrix algebra
+- **Matrix Operations**: Matrix algebra
 - **Vector Operations**: Vector mathematics
 - **Linear Solvers**: Gaussian elimination, Cholesky, conjugate gradient
 - **Norms**: Vector and matrix norms
@@ -201,16 +201,16 @@
 **Purpose:** Lisp Linear Algebra.
 
 **Why Use It:**
-- **Linear Algebra**: Comprehensive linear algebra operations
-- **BLAS/LAPACK**: Bindings to optimized BLAS and LAPACK libraries
+- **Linear Algebra**: Linear algebra operations
+- **BLAS/LAPACK**: Bindings to BLAS and LAPACK libraries
 - **Matrices**: Matrix operations, factorizations, decompositions
 - **Performance**: Native code performance via CFFI
-- **Pinned Arrays**: Efficient memory management for foreign calls
+- **Pinned Arrays**: Memory management for foreign calls
 - **Factorizations**: LU, QR, Cholesky, SVD factorizations
 - **Array Interface**: Clean array-based interface
 - **Numerical Computing**: Foundation for scientific computing
 
-**Best For:** Scientific computing, numerical analysis, machine learning, data science, or any application requiring high-performance linear algebra operations.
+**Best For:** Scientific computing, numerical analysis, machine learning, data science, or any application requiring linear algebra operations.
 
 **ocicl recipes:** [lla](https://github.com/ocicl/lla/blob/master/README.org)
 

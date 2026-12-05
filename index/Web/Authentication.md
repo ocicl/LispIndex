@@ -170,10 +170,10 @@
 
 **Why Use It:**
 - **Dexador Integration**: Use Dexador instead of Drakma for HTTP
-- **Modern HTTP Client**: Benefit from Dexador's features and performance
+- **Dexador Client**: Uses Dexador's HTTP client
 - **Drop-in Backend**: Compatible with north-core interface
 
-**Best For:** Projects already using Dexador, modern HTTP client preference.
+**Best For:** Projects already using Dexador.
 
 **Note:** Zlib licensed by Yukari Hafner. Version 1.0.0. Depends on dexador and north-core.
 

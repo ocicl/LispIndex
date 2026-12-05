@@ -85,7 +85,7 @@
 
 **Why Use It:**
 - **Tree Visualization**: ASCII/Unicode rendering of tree structures
-- **Pretty-Printing Integration**: Works seamlessly with CL pretty-printing
+- **Pretty-Printing Integration**: Works with CL pretty-printing
 - **Customizable**: print-component and print-details methods for node rendering
 - **Node Details**: Optional detail printing for tree nodes
 - **make-node-printer**: Combine component, details, and children functions
@@ -159,7 +159,7 @@
 
 **System Name:** `prettier-builtins`
 
-**Purpose:** A lightweight library to avoid being annoyed by the ugly lisp printer.
+**Purpose:** A library to avoid being annoyed by the ugly lisp printer.
 
 **Why Use It:**
 - **Prettier Printing**: Changes how builtin types such as arrays and hash-tables are printed

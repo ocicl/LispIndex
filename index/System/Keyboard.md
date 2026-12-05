@@ -12,10 +12,10 @@
 
 **Why Use It:**
 - **Keyboard Handling**: Complete keyboard description and state management
-- **Comprehensive API**: Keysyms, contexts, keymaps, state, compose keys
-- **Modern X11**: libxkbcommon is the standard for Wayland and modern X11
+- **API**: Keysyms, contexts, keymaps, state, compose keys
+- **libxkbcommon**: Bindings to libxkbcommon, used with Wayland and X11
 - **Dead Keys**: Full compose and dead-keys support
-- **Wayland Ready**: Built for modern compositors like ulubis
+- **Wayland Ready**: Built for compositors like ulubis
 
 **Best For:** Wayland compositors, keyboard input handling, X11 applications, custom input systems.
 
@@ -36,7 +36,7 @@
 
 **Why Use It:**
 - **Keycode Conversion**: Translate keycodes to readable names and back
-- **X11 Integration**: Essential for X11 keyboard handling
+- **X11 Integration**: X11 keyboard handling
 - **Simple API**: Straightforward conversion functions
 - **Standard Names**: Uses standard X11 keysym names
 

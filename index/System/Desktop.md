@@ -132,7 +132,7 @@
 
 **Best For:** Linux desktop integration, application launchers, file associations, menu systems.
 
-**Note:** Essential for desktop application integration on Linux/Unix systems following XDG standards.
+**Note:** Supports desktop application integration on Linux/Unix systems following XDG standards.
 
 **ocicl recipes:** [cl-xdg](https://github.com/ocicl/cl-xdg/blob/master/README.org)
 

@@ -8,13 +8,11 @@
 
 **System Name:** `cl-containers`
 
-**Purpose:** Comprehensive data structures library for Common Lisp.
+**Purpose:** Data structures library for Common Lisp.
 
 **Why Use It:**
 - **Many Containers**: Various container types beyond standard CL
 - **Abstract Protocols**: Generic container protocols
-- **Efficiency**: Optimized implementations
-- **Well-Established**: Long-standing library in CL ecosystem
 
 **Best For:** Projects needing specialized data structures beyond CL standard.
 
@@ -35,7 +33,7 @@
 - **Mutable and Immutable**: Both mutable and persistent data structures
 - **Stream Algorithms**: Aggregations, group-by, and more
 - **Functional Programming**: Support for functional data manipulation
-- **Comprehensive**: Wide variety of data structures
+- **Data Structures**: Variety of data structures
 
 **Best For:** Functional programming and applications requiring persistent data structures.
 

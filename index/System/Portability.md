@@ -15,7 +15,7 @@
 - **Platform Detection**: Reliable OS/architecture detection
 - **Write Once**: `#+darwin` instead of `#+(or darwin macos macosx)`
 - **Specification**: Well-documented feature spec
-- **Widely Used**: Essential for portable code
+- **Consistent Features**: Consistent *FEATURES* across implementations
 - **MIT License**: Permissive licensing
 
 **Best For:** Writing portable code that depends on platform features.
@@ -40,7 +40,7 @@
 - **Simple CLI**: Easy command-line interface
 - **REPL Integration**: Use from SBCL REPL
 - **Portability Testing**: Verify code works across implementations
-- **Quick Checks**: Fast implementation comparison
+- **Implementation Comparison**: Run code across multiple implementations
 - **SBCL Dependency**: Requires SBCL to run
 
 **Best For:** Testing portability, comparing Lisp implementations.
@@ -111,7 +111,7 @@
 - **Case Adjustment**: adj-case function automatically adjusts strings for current package's case mode
 - **Safe Interning**: case-selective-intern wrapper prevents case-related symbol errors
 - **Package Management**: case-selective-defpackage macro for defining packages with appropriate case handling
-- **String Operations**: Comprehensive case manipulation functions (invertcase, upper/lower case predicates)
+- **String Operations**: Case manipulation functions (invertcase, upper/lower case predicates)
 
 **Best For:** Libraries targeting multiple Common Lisp implementations, porting code between CLISP and other implementations, projects requiring consistent behavior across case-sensitive and case-insensitive environments.
 

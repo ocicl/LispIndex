@@ -30,16 +30,16 @@
 
 **System Name:** `smart-buffer`
 
-**Purpose:** Smart octets buffer for efficient byte operations.
+**Purpose:** Smart octets buffer for byte operations.
 
 **Why Use It:**
-- **Efficient Buffering**: Smart octets (byte) buffer management
+- **Buffer Management**: Smart octets (byte) buffer management
 - **Flexi-streams**: Stream integration
 - **XSubseq**: Subsequence operations without copying
-- **Performance**: Optimized for byte operations
+- **Size-Based Storage**: In-memory buffer for small data, temporary files for big data
 - **BSD License**: 3-clause BSD
 
-**Best For:** Applications requiring efficient byte buffer management, particularly for network protocols or binary data processing.
+**Best For:** Applications requiring byte buffer management, particularly for network protocols or binary data processing.
 
 **ocicl recipes:** [smart-buffer](https://github.com/ocicl/smart-buffer/blob/master/README.org)
 

@@ -11,7 +11,7 @@
 **Purpose:** Boolean algebra package for Common Lisp.
 
 **Why Use It:**
-- **Boolean Algebra**: Comprehensive boolean algebra operations
+- **Boolean Algebra**: Boolean algebra operations
 - **Quine-McCluskey**: Includes Quine-McCluskey method for boolean minimization
 - **Boolean Simplification**: Automatic simplification of boolean expressions
 - **Dual Forms**: Generate dual forms of boolean expressions
@@ -61,8 +61,8 @@
 **Purpose:** Common Lisp API to the MiniSat SAT solver.
 
 **Why Use It:**
-- **SAT Solving**: Fast Boolean satisfiability problem solving
-- **MiniSat Integration**: Native bindings to the popular MiniSat solver
+- **SAT Solving**: Boolean satisfiability problem solving
+- **MiniSat Integration**: Native bindings to the MiniSat solver
 - **Automated Building**: Automatically compiles MiniSat with make and g++
 - **CL-SAT Compatibility**: Part of the cl-sat ecosystem for constraint solving
 

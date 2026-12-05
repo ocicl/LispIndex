@@ -11,11 +11,11 @@
 **Purpose:** Data frames for Common Lisp (two-dimensional array-like structure).
 
 **Why Use It:**
-- **Data Science**: Essential for statistical and data analysis work
+- **Data Science**: For statistical and data analysis work
 - **Lisp-Stat**: Part of the Lisp-Stat ecosystem
 - **Column-Oriented**: Each column contains one variable
 - **Row-Oriented**: Each row contains one observation
-- **Comprehensive Docs**: Well-documented with manuals
+- **Documentation**: Manuals
 
 **Best For:** Statistical computing and data analysis in Common Lisp.
 

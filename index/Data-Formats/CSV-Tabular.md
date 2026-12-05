@@ -19,7 +19,7 @@
 - **Good Error Reporting**: Detailed state on error (line/column numbers)
 - **BSD License**: Permissive license
 
-**Best For:** Any application needing robust CSV processing.
+**Best For:** Any application needing CSV processing.
 
 **ocicl recipes:** [cl-csv](https://github.com/ocicl/cl-csv/blob/master/README.org)
 
@@ -94,7 +94,7 @@
 
 **Best For:** Machine learning, data science, Weka integration.
 
-**Note:** ARFF is the standard format for Weka ML tool.
+**Note:** ARFF is the file format used by the Weka ML tool.
 
 **ocicl recipes:** [cl-arff-parser](https://github.com/ocicl/cl-arff-parser/blob/master/README.org)
 
@@ -206,8 +206,8 @@
 **Why Use It:**
 - **Excel Compatibility**: Handles CSV files the way Excel does
 - **Simple API**: Straightforward parsing and writing functions
-- **Lightweight**: Single-file implementation
-- **Proven**: Well-tested CSV handling
+- **Single File**: Single-file implementation
+- **Tested**: Comes with a test suite
 
 **Best For:** Reading and writing CSV files with Excel-compatible behavior.
 
@@ -228,11 +228,11 @@
 
 **Why Use It:**
 - **CSV Parsing**: Read comma-separated value files
-- **Stream-based**: Efficient streaming CSV reader
+- **Stream-based**: Streaming CSV reader
 - **Simple API**: Easy to use CSV parsing
 - **No Dependencies**: Zero external dependencies
 - **Public Domain**: CC0 license, completely free to use
-- **Lightweight**: Minimal, focused implementation
+- **Minimal**: Minimal, focused implementation
 
 **Best For:** Data import, processing CSV files, reading spreadsheet exports, or any application requiring CSV parsing.
 
@@ -273,12 +273,10 @@
 
 **Why Use It:**
 - **RFC 4180 Compliant**: Strict adherence to CSV standard
-- **High Performance**: Optimized for speed
 - **Read and Write**: Both parsing and generation
 - **Standards Compliant**: Follows official CSV specification
-- **Efficient**: Fast processing of large CSV files
 
-**Best For:** Applications requiring high-performance, standards-compliant CSV processing.
+**Best For:** Applications requiring standards-compliant CSV processing.
 
 **Note:** Focuses on performance while maintaining strict RFC 4180 compliance.
 

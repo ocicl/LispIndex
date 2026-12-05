@@ -15,7 +15,7 @@
 - **ASDF Integration**: Documentation generation integrated into the build process
 - **At-Syntax**: Familiar @-syntax from Racket's Scribble
 - **Multiple Exporters**: Pluggable exporters for different output formats
-- **Literate Programming**: Mix code and documentation seamlessly
+- **Literate Programming**: Mix code and documentation
 
 **Best For:** Projects wanting to use Scribble-style documentation with automatic generation during builds.
 
@@ -102,7 +102,7 @@
 **Purpose:** Documentation system for Common Lisp using CommonDoc.
 
 **Why Use It:**
-- **Beautiful Docs**: Generate online documentation
+- **Documentation Generation**: Generate online documentation
 - **Scriba Syntax**: Use Scriba markup in docstrings
 - **CommonDoc**: Built on CommonDoc framework
 - **Tutorials**: Support for additional tutorial files
@@ -132,7 +132,7 @@
 - **Code Structure**: Respects code structure and ordering
 - **Roswell**: CLI tool via Roswell
 
-**Best For:** Generating comprehensive library documentation with minimal setup.
+**Best For:** Generating library documentation with minimal setup.
 
 **Note:** Supports texinfo, Pandoc formats. Used by NUMCL and others.
 
@@ -315,7 +315,7 @@
 **Purpose:** Documentation generator (fork of MGL-PAX).
 
 **Why Use It:**
-- **Lightweight Core**: Minimal dependencies in core system
+- **Minimal Dependencies**: Minimal dependencies in core system
 - **Multiple Backends**: Markdown, HTML themes
 - **In-Code Docs**: Define documentation in library code
 - **Modular Design**: Granular subsystems for different needs
@@ -394,7 +394,7 @@
 - **Automatic Documentation**: Extract documentation from ASDF systems
 - **Texinfo Output**: Generate professional documentation in Texinfo format
 - **Full Indexing**: Complete cross-references and indices
-- **Comprehensive Coverage**: Documents systems, packages, functions, variables, classes, and more
+- **Coverage**: Documents systems, packages, functions, variables, classes, and more
 
 **Best For:** Library documentation, API reference generation, technical documentation.
 
@@ -431,11 +431,11 @@
 - **Documentation Generation**: Automatic reference manual creation from code
 - **Texinfo Output**: Generate documentation in Texinfo format
 - **Multiple Formats**: Convert to info, HTML, DVI, PostScript, or PDF
-- **Full Indexing**: Comprehensive cross-references and indexing
+- **Full Indexing**: Cross-references and indexing
 - **ASDF Integration**: Extract documentation from ASDF systems
 - **Extensive Coverage**: Documents variables, functions, classes, and more
 
-**Best For:** Generating comprehensive reference documentation for Common Lisp projects.
+**Best For:** Generating reference documentation for Common Lisp projects.
 
 **Note:** Licensed under BSD. Author: Didier Verna. SBCL only.
 
@@ -452,10 +452,10 @@
 
 **System Name:** `litterae`
 
-**Purpose:** Beautiful documentation generation.
+**Purpose:** Documentation generation.
 
 **Why Use It:**
-- **Documentation**: Generate beautiful HTML documentation
+- **Documentation**: Generate HTML documentation
 - **Docparser**: Extracts docstrings and definitions
 - **Markdown**: Supports Markdown in docstrings
 - **Code Blocks**: Syntax-highlighted code blocks via 3bmd
@@ -555,7 +555,7 @@
 **Why Use It:**
 - **Markup Language**: Scribe-like markup syntax
 - **CommonDoc**: Integration with the CommonDoc document model
-- **Parser**: ESrap-based parser for robust parsing
+- **Parser**: ESrap-based parser
 - **Plump Integration**: Works with Plump for HTML processing
 - **Document Generation**: Create structured documents programmatically
 - **MIT License**: Permissive licensing
@@ -577,9 +577,9 @@
 
 **Why Use It:**
 - **Dual Syntax**: Both Racket Scribble and Bigloo Skribe syntax support
-- **Text and Code Mixing**: Seamlessly combine markup and Lisp code
+- **Text and Code Mixing**: Combine markup and Lisp code
 - **Readtable Extensions**: Custom reader macros for markup
-- **Documentation**: Great for literate programming and documentation
+- **Documentation**: Supports literate programming and documentation
 - **String Interpolation**: Fare-utils integration for advanced features
 - **MIT License**: Permissive licensing
 

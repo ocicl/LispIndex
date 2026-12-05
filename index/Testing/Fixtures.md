@@ -15,7 +15,7 @@
 - **Inheritance**: Fixtures can depend on other fixtures with caching support
 - **Flexible Definition**: Simple, sequence, or custom fixtures with setup/teardown
 
-**Best For:** Unit testing, parameterized tests, test data management, comprehensive testing.
+**Best For:** Unit testing, parameterized tests, test data management.
 
 **Note:** MIT License.
 

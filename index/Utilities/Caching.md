@@ -38,13 +38,12 @@
 - **Multiple Cache Types**: Thunks, MRU-heaps, hash-tables
 - **Transient Contexts**: Optional caching for temporary contexts (HTTP requests, sessions)
 - **Timeouts**: Invalidate caches with timeouts
-- **Robust Clearing**: Clear all caches, by package, or specific cache
+- **Cache Clearing**: Clear all caches, by package, or specific cache
 - **defcached Macro**: Simple cache definition
-- **Better than fare-memoization**: More features and flexibility
 
 **Best For:** Caching expensive function results with flexible invalidation.
 
-**Note:** Comprehensive caching with timeout and context support.
+**Note:** Caching with timeout and context support.
 
 **ocicl recipes:** [function-cache](https://github.com/ocicl/function-cache/blob/master/README.org)
 
@@ -61,7 +60,7 @@
 
 **Why Use It:**
 - **Expression-based Invalidation**: Cache invalidates when expressions change
-- **Temporary Caching**: Lightweight cache mechanism
+- **Temporary Caching**: Cache mechanism for temporary caches
 - **Macro-based**: Simple macro interface
 - **LLGPL License**: Lisp-friendly LGPL
 - **Minimal**: Small, focused library
@@ -94,7 +93,7 @@
 
 **Best For:** Performance optimization, caching expensive computations, hash-consing.
 
-**Note:** Comprehensive memoization solution for Common Lisp.
+**Note:** Memoization library for Common Lisp.
 
 **ocicl recipes:** [fare-memoization](https://github.com/ocicl/fare-memoization/blob/master/README.org)
 

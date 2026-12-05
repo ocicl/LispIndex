@@ -39,7 +39,7 @@
 - **Documentation Utils**: Self-documenting
 - **Pure Text**: No graphics dependencies
 - **Zlib License**: Very permissive
-- **Shinmera**: Well-maintained library
+- **Shinmera**: Library by Shinmera
 
 **Best For:** CLI applications, TUIs, or documentation tools needing to create visually appealing text-based presentations and layouts.
 

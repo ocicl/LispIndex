@@ -37,7 +37,7 @@
 - **Docstring Parsing**: Extract and parse documentation strings
 - **Customizable**: Adapt parsing rules to project conventions
 - **Documentation Tools**: Build documentation systems and tools
-- **Lightweight**: Minimal dependencies (only Alexandria)
+- **Dependencies**: Minimal dependencies (only Alexandria)
 
 **Best For:** Building documentation generators and analysis tools.
 

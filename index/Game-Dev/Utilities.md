@@ -74,10 +74,10 @@
 **Purpose:** Pure Common Lisp 7-card poker hand evaluation.
 
 **Why Use It:**
-- **Fast Evaluation**: Efficient hand strength calculation
+- **Hand Evaluation**: Evaluates poker hand strength
 - **5-7 Cards**: Handle various hand sizes
 - **Pure Lisp**: No external dependencies
-- **Pokersource Based**: Proven algorithm
+- **Pokersource Based**: Evaluation based on pokersource
 - **Simple API**: Easy-to-use evaluation functions
 - **Integer Results**: Comparable hand strength values
 

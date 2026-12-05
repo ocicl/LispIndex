@@ -33,10 +33,10 @@
 **Purpose:** Simple in-memory key-value database.
 
 **Why Use It:**
-- **In-Memory Storage**: Fast key-value storage in memory
+- **In-Memory Storage**: Key-value storage in memory
 - **MurmurHash**: Uses MurmurHash3 for key hashing
 - **Snowflake IDs**: Built-in Snowflake ID generation
-- **Lightweight**: Minimal dependencies (only CFFI)
+- **Dependencies**: Depends only on CFFI
 
 **Best For:** Caching, session storage, temporary data storage, prototyping.
 
@@ -81,7 +81,7 @@
 **Purpose:** RocksDB binding for Common Lisp providing embedded key-value storage.
 
 **Why Use It:**
-- **Embedded Database**: High-performance key-value store
+- **Embedded Database**: Embedded key-value store
 - **Iteration**: Full iterator support for scanning
 - **Read-only Mode**: Open databases without write access
 - **Background Work**: Cancel operations before closing
@@ -106,11 +106,11 @@
 
 **Why Use It:**
 - **Pure CFFI**: Direct bindings to LMDB C library
-- **High Performance**: Memory-mapped database with ACID properties
+- **ACID**: Memory-mapped database with ACID properties
 - **No Wrappers**: Raw access to LMDB API for maximum control
 - **Foundation Library**: Build higher-level interfaces on top
 
-**Best For:** Building LMDB interfaces, high-performance key-value storage, embedded databases.
+**Best For:** Building LMDB interfaces, key-value storage, embedded databases.
 
 **Note:** MIT license. For higher-level interface see cl-lmdb.
 
@@ -130,10 +130,10 @@
 **Why Use It:**
 - **Embedded Database**: Fast, memory-mapped key-value store
 - **ACID Transactions**: Full ACID compliance with MVCC
-- **High Performance**: Extremely fast reads, efficient writes
+- **High Performance**: Extremely high read performance; write performance bounded by fsync()
 - **Zero-copy**: Memory-mapped architecture for maximum speed
 
-**Best For:** Embedded databases, key-value stores, high-performance storage, data persistence.
+**Best For:** Embedded databases, key-value stores, data persistence.
 
 **Note:** MIT license.
 

@@ -154,11 +154,10 @@
 - **Linux Integration**: Bindings to Linux eventfd system calls
 - **Asynchronous I/O**: Support for event notification in async I/O scenarios
 - **IOLib Integration**: Works with IOLib's event system
-- **Thread Communication**: Use eventfd for efficient thread-to-thread signaling
+- **Thread Communication**: Use eventfd for thread-to-thread signaling
 - **C Integration**: CFFI-based bindings via cffi-grovel
-- **Low Overhead**: Minimal overhead for event notification
 
-**Best For:** Linux applications requiring efficient event notification mechanisms, especially for async I/O and thread synchronization.
+**Best For:** Linux applications requiring event notification, especially for async I/O and thread synchronization.
 
 ---
 
@@ -244,7 +243,7 @@
 - **Cross-Platform**: Windows, Linux, macOS support
 - **CFFI**: Windows API access when needed
 - **Internationalization**: Support i18n applications
-- **Documentation**: Comprehensive documentation
+- **Documentation**: Documentation included
 - **zlib License**: Permissive licensing
 
 **Best For:** Internationalized applications that need to detect and respect system locale and language settings.

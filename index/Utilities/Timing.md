@@ -83,7 +83,7 @@
 - **Timer Wheel**: Efficient timer scheduling
 - **Timeouts**: Schedule callbacks
 - **Bordeaux Threads**: Portable threading
-- **Performance**: Optimized for many timers
+- **Tick-Based**: Tick-based timer routines run by a background thread
 - **MIT License**: Permissive license
 
 **Best For:** Applications needing efficient management of large numbers of timers or scheduled callbacks.

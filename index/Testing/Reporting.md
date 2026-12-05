@@ -18,7 +18,7 @@
 
 **Best For:** Continuous integration, test reporting, Jenkins integration.
 
-**Note:** Integrates with popular Common Lisp test frameworks.
+**Note:** Integrates with Common Lisp test frameworks.
 
 **ocicl recipes:** [cl-junit-xml](https://github.com/ocicl/cl-junit-xml/blob/master/README.org)
 

@@ -36,7 +36,7 @@
 - **Numerical Stability**: Numerically stable operations
 - **Contractions**: Fused multiply-add and similar operations
 - **MIT License**: Liberal licensing
-- **Testing**: Comprehensive test suite
+- **Testing**: Includes a test suite
 - **Portable**: Works across implementations
 - **Well-designed**: Professional quality code
 
@@ -62,7 +62,7 @@
 - **Contractions**: Fused operations (like FMA)
 - **MIT License**: Liberal licensing
 - **Precision**: Reduce rounding errors
-- **Performance**: Potentially faster than separate operations
+- **Contracted Operations**: Single contracted versions of common floating-point operations
 
 **Best For:** Numerical computing, scientific applications, stable arithmetic.
 

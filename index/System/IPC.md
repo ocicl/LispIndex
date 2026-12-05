@@ -17,7 +17,7 @@
 - **Multiple Backends**: Platform-specific optimizations (epoll, kqueue, Overlapped I/O)
 - **Pure CFFI**: Only requires CFFI
 
-**Best For:** Cross-platform applications requiring efficient inter-process communication.
+**Best For:** Cross-platform applications requiring inter-process communication.
 
 **ocicl recipes:** [basic-binary-ipc](https://github.com/ocicl/basic-binary-ipc/blob/master/README.org)
 
@@ -35,7 +35,7 @@
 **Why Use It:**
 - **D-BUS Integration**: Communicate with system and session D-BUS
 - **IPC**: Inter-process communication on Linux/Unix systems
-- **Package-Inferred**: Modern package-inferred system structure
+- **Package-Inferred**: Package-inferred system structure
 - **IOLib Integration**: Low-level I/O via IOLib
 - **XML Support**: D-BUS introspection via XML parsing
 

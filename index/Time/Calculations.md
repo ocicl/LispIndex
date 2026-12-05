@@ -34,7 +34,6 @@
 - **Easter Calculation**: Compute Easter date for any year
 - **Gauss Algorithm**: Mathematically accurate calculation method
 - **Local-Time Integration**: Returns dates as local-time timestamps
-- **Lightweight**: Simple, focused library
 
 **Best For:** Calendar applications requiring Easter date calculation.
 

@@ -17,9 +17,8 @@
 - **Thread-Safe**: Safe for concurrent use
 - **S-expression Syntax**: Can use S-expressions for regex patterns
 - **BSD License**: Permissive licensing
-- **Widely Used**: One of the most common CL libraries
 
-**Best For:** Any application needing regular expressions - this is the standard CL regex library.
+**Best For:** Any application needing regular expressions.
 
 **ocicl recipes:** [cl-ppcre](https://github.com/ocicl/cl-ppcre/blob/main/README.org)
 
@@ -42,11 +41,11 @@
 - **AVX2 SIMD**: Vectorized scanning on SBCL 2.1.10+
 - **POSIX Semantics**: Implements POSIX regex matching
 - **Specialized Code**: Per array type for inline optimization
-- **all-string-matches**: Find all matches efficiently
+- **all-string-matches**: Find all matches
 
 **Best For:** Performance-critical regex, repeated matching, compiled patterns.
 
-**Note:** Faster than CL-PPCRE for repeated matches. Longer compile time.
+**Note:** Longer compile time than CL-PPCRE.
 
 **ocicl recipes:** [one-more-re-nightmare](https://github.com/ocicl/one-more-re-nightmare/blob/master/README.org)
 
@@ -59,17 +58,17 @@
 
 **System Name:** `cl-irregsexp`
 
-**Purpose:** Powerful text matching DSL alternative to regular expressions.
+**Purpose:** Text matching DSL, alternative to regular expressions.
 
 **Why Use It:**
-- **No Regular Expressions**: More readable and powerful than regex patterns
+- **No Regular Expressions**: Pattern DSL used in place of regex patterns
 - **Pattern Composition**: Build complex patterns from simple components
 - **Type-Specialized**: Optimized for different string types
 - **Bind and Replace**: Extract and substitute matched patterns
 
 **Best For:** Text parsing, pattern matching, string manipulation without regex complexity.
 
-**Note:** Designed as a more maintainable alternative to traditional regular expressions.
+**Note:** Designed as an alternative to traditional regular expressions.
 
 **ocicl recipes:** [cl-irregsexp](https://github.com/ocicl/cl-irregsexp/blob/master/README.org)
 
@@ -134,10 +133,10 @@
 **Why Use It:**
 - **Pure Lisp**: Native Common Lisp regex implementation
 - **No Dependencies**: Zero external dependencies
-- **Closure Generation**: Compiles regexes to efficient closures
+- **Closure Generation**: Compiles regexes to closures
 - **Optimization**: Built-in regex optimization
 - **Parser**: Complete regex parser
-- **Test Suite**: Includes comprehensive test suite
+- **Test Suite**: Includes test suite
 - **BSD License**: BSD-style licensing
 
 **Best For:** Projects wanting a pure-Lisp regex engine, educational purposes, or environments where CFFI-based regex libraries are unavailable.

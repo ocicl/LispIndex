@@ -55,7 +55,7 @@
 **Why Use It:**
 - **Browser Embedding**: Embed WebKit browser in applications
 - **GTK Integration**: Works with GTK+ GUI toolkit
-- **Modern WebKit**: Uses WebKit2 API
+- **WebKit2**: Uses WebKit2 API
 - **Full-featured**: Complete browser engine
 
 **Best For:** GUI applications with web views, documentation browsers, hybrid apps.
@@ -79,7 +79,7 @@
 - **Keyboard-Driven**: Full keyboard control with Emacs/VI/CUA keybindings
 - **Extensible in Lisp**: Infinitely customizable with Common Lisp
 - **Smart Features**: Fuzzy tab switching, tree history, multi-tab search
-- **Powerful Bookmarks**: Tag-based bookmarks with compound query search
+- **Bookmarks**: Tag-based bookmarks with compound query search
 - **Privacy Focused**: Built-in privacy features and ad-blocking
 
 **Best For:** Power users, developers, Emacs/Vim users, programmable browsing, research.

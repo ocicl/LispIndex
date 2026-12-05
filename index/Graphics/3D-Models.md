@@ -62,7 +62,7 @@
 - **Element Access**: Read vertices, faces, and custom elements
 - **Property Handling**: Access element properties
 - **Comments/Metadata**: Read comments and object info
-- **Stream-Based**: Efficient file handling
+- **Stream-Based**: File handling via streams
 
 **Best For:** 3D graphics, mesh processing, CAD file import, point cloud data.
 
@@ -85,7 +85,7 @@
 - **OBJ Support**: Parse and write OBJ files
 - **Complete**: Handles vertices, normals, textures, faces
 - **Serialization**: Export models to OBJ format
-- **Well-documented**: Comprehensive documentation
+- **Documentation**: Includes documentation
 
 **Best For:** 3D graphics, model loading, game development, CAD integration.
 

@@ -13,7 +13,7 @@
 **Why Use It:**
 - **Standardized Labels**: Maps device features to portable button/axis labels
 - **Haptic Feedback**: Rumble support where hardware/drivers allow
-- **Event-Based**: Poll events with timeout for efficient threaded operation
+- **Event-Based**: Poll events with timeout for threaded operation
 
 **Best For:** Game input, controller support, interactive applications.
 

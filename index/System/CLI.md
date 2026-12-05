@@ -35,7 +35,7 @@
 **Why Use It:**
 - **Minimal**: Very simple command-line argument handling
 - **Quick Start**: Get command-line arguments into your program quickly
-- **Lightweight**: No heavy dependencies
+- **Dependencies**: No heavy dependencies
 
 **Best For:** Simple scripts and tools with basic argument parsing needs.
 
@@ -149,7 +149,7 @@
 
 **Why Use It:**
 - **Familiar**: Parses options in the same form as getopt
-- **Lightweight**: Simple focused functionality
+- **Simple**: Focused functionality
 - **Standard**: Follows common CLI argument conventions
 
 **Best For:** Command-line tools requiring argument parsing, flag handling, and option validation.
@@ -294,7 +294,7 @@
 - **Google-style Flags**: Implementation of Google's gflags library for Lisp
 - **Command-line Parsing**: Clean API for defining and parsing command-line arguments
 - **Type-safe**: Strong typing for flag values
-- **Well-tested**: Battle-tested design from Google's C++ library
+- **Google gflags Design**: Based on Google's C++ gflags library
 
 **Best For:** Command-line applications, CLI tools, flag-based configuration.
 
@@ -311,17 +311,17 @@
 
 **System Name:** `net.didierverna.clon`
 
-**Purpose:** Command-Line Options Nuker - comprehensive command-line options management library.
+**Purpose:** Command-Line Options Nuker - command-line options management library.
 
 **Why Use It:**
-- **Powerful Option System**: Support for flags, switches, valued options, environment variables
+- **Option System**: Support for flags, switches, valued options, environment variables
 - **Automatic Help**: Generate formatted help strings with ISO6429 terminal coloring
 - **Option Completion**: Automatic completion of abbreviated option names
 - **Extensible**: Define custom option types
 
 **Best For:** Standalone applications, command-line tools, CLI utilities.
 
-**Note:** BSD licensed by Didier Verna. CLON = "The Command-Line Options Nuker". Full name highlights its comprehensive approach.
+**Note:** BSD licensed by Didier Verna. CLON = "The Command-Line Options Nuker".
 
 **ocicl recipes:** [cl-clon](https://github.com/ocicl/cl-clon/blob/master/README.org)
 

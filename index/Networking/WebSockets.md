@@ -19,7 +19,7 @@
 
 **Best For:** Adding WebSocket support to Common Lisp web applications.
 
-**Note:** Essential for real-time web features.
+**Note:** WebSocket server and client implementation.
 
 **ocicl recipes:** [websocket-driver](https://github.com/ocicl/websocket-driver/blob/master/README.org)
 
@@ -37,8 +37,8 @@
 **Purpose:** Fast WebSocket protocol parser.
 
 **Why Use It:**
-- **High Performance**: Fast WebSocket frame parsing
-- **Uses fast-io**: Built on proven fast-io foundation
+- **WebSocket Parsing**: WebSocket frame parsing
+- **Uses fast-io**: Built on fast-io
 - **Protocol Complete**: Full WebSocket protocol support
 - **Eitaro Fukamachi**: Same author as fast-http, fast-io
 - **BSD Licensed**: Liberal 2-clause BSD license
@@ -137,7 +137,7 @@
 - **Hunchensocket**: Built on Hunchensocket
 - **Easy API**: Straightforward WebSocket handling
 - **Real-Time Communication**: Bidirectional client-server communication
-- **Web Applications**: Modern web app support
+- **Web Applications**: WebSocket support for web applications
 - **MIT License**: Permissive licensing
 
 **Best For:** Web applications requiring WebSocket support with a simple, minimal API.

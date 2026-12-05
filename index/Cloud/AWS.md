@@ -30,7 +30,7 @@
 
 **System Name:** `aws-sdk`
 
-**Purpose:** Comprehensive AWS SDK for Common Lisp with support for many AWS services.
+**Purpose:** AWS SDK for Common Lisp with support for many AWS services.
 
 **Why Use It:**
 - **Complete SDK**: Full-featured AWS SDK for Common Lisp
@@ -39,7 +39,7 @@
 - **Session Management**: Proper session handling
 - **Active Development**: Ongoing development and service additions
 
-**Best For:** Applications requiring comprehensive AWS integration across multiple services.
+**Best For:** Applications requiring AWS integration across multiple services.
 
 **Note:** Alpha quality - APIs likely to change.
 
@@ -103,7 +103,7 @@
 
 **Why Use It:**
 - **AWS SES Integration**: Send emails via Amazon Simple Email Service
-- **Signature v4**: Modern AWS authentication (v3 deprecated)
+- **Signature v4**: AWS Signature Version 4 authentication (v3 deprecated)
 - **Raw Email Support**: Send both simple and raw MIME emails
 - **Standalone Binary**: Can be built as command-line tool
 - **PHP mail() Compatible**: Works as PHP sendmail replacement
@@ -152,7 +152,7 @@
 
 **Why Use It:**
 - **AWS EC2**: Control Amazon EC2 instances programmatically
-- **Comprehensive API**: AMI, instance, volume, snapshot management
+- **EC2 API**: AMI, instance, volume, snapshot management
 - **CloudWatch**: Monitoring and metrics integration
 - **Load Balancing**: ELB integration for load balancer management
 - **Security Groups**: Firewall rule management

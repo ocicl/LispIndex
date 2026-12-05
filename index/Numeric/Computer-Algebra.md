@@ -16,7 +16,7 @@
 - **Multiple Orderings**: Support for lex, grlex, and grevlex monomial orderings
 - **Full Arithmetic**: Ring operations (RING+, RING-, RING*, RING/) including multivariate polynomial division
 - **Flexible Rings**: Define custom polynomial rings with arbitrary variable sets
-- **S-Expression Syntax**: Intuitive polynomial definition using Lisp syntax
+- **S-Expression Syntax**: Polynomial definition using Lisp syntax
 
 **Best For:** Computer algebra systems, automated theorem proving, solving polynomial systems, graph coloring problems, algebraic geometry applications, and symbolic mathematics.
 
@@ -70,7 +70,7 @@
 
 **Best For:** Algebraic topology research, homology computation, mathematical software, topology students.
 
-**Note:** GPLv3 license. Comprehensive documentation via Kenzo Handbook.
+**Note:** GPLv3 license. Documentation via Kenzo Handbook.
 
 **ocicl recipes:** [kenzo](https://github.com/ocicl/kenzo/blob/master/README.org)
 
@@ -91,10 +91,10 @@
 - **Simplification**: Expression simplification
 - **Substitution**: Variable substitution in expressions
 - **Arrays**: Array/matrix support
-- **Lightweight**: Minimal CAS implementation
+- **Minimal**: Minimal CAS implementation
 - **Educational**: Learn CAS implementation
 
-**Best For:** Symbolic mathematics, educational purposes, prototyping mathematical software, or lightweight computer algebra needs.
+**Best For:** Symbolic mathematics, educational purposes, prototyping mathematical software, or small computer algebra needs.
 
 **ocicl recipes:** [mini-cas](https://github.com/ocicl/mini-cas/blob/master/README.org)
 

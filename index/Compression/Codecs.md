@@ -15,7 +15,7 @@
 - **Multiple Input Sources**: Decompress from vectors, FFI pointers (mmap), or streams
 - **Performance**: Competitive with FFI-based solutions when working with vectors/pointers
 - **Flexible API**: Easy API for simple cases, full API for streaming and chunked processing
-- **Memory Mapping Support**: Efficiently decompress from memory-mapped files via foreign pointers
+- **Memory Mapping Support**: Decompress from memory-mapped files via foreign pointers
 - **Format Support**: Handles deflate, zlib, and gzip compressed data
 
 **Best For:** Applications needing compression support without FFI dependencies, or those working with memory-mapped compressed data.
@@ -166,7 +166,7 @@
 
 **Best For:** File compression, gzip handling, streaming compression, data archival.
 
-**Note:** GPL v3. By Keith James. Fractionally slower than gzip but 3x slower than gunzip.
+**Note:** GPL v3. By Keith James.
 
 **ocicl recipes:** [deoxybyte-gzip](https://github.com/ocicl/deoxybyte-gzip/blob/master/README.org)
 
@@ -226,7 +226,7 @@
 **Why Use It:**
 - **ZLIB Compression**: Access to zlib compression
 - **Deflate Algorithm**: Industry-standard compression
-- **Lightweight**: Minimal wrapper
+- **Pure Lisp**: Common Lisp implementation, not using FFI
 - **Compression/Decompression**: Full zlib functionality
 - **LLGPL License**: Free software licensing
 
@@ -271,13 +271,12 @@
 **Purpose:** Common Lisp bindings to the Zstandard compression library.
 
 **Why Use It:**
-- **Fast Compression**: Zstandard offers excellent speed/ratio tradeoff
 - **Real-time**: Suitable for real-time compression scenarios
 - **CFFI Bindings**: Native library integration for performance
 - **Tunable**: Compression levels from fast to high-ratio
-- **Modern Algorithm**: Developed by Facebook, widely adopted
+- **Zstandard**: Developed by Facebook
 
-**Best For:** Applications needing fast compression/decompression for network protocols, databases, or real-time data processing.
+**Best For:** Applications needing compression/decompression for network protocols, databases, or real-time data processing.
 
 **ocicl recipes:** [cl-zstd](https://github.com/ocicl/cl-zstd/blob/master/README.org)
 

@@ -37,11 +37,11 @@
 **Why Use It:**
 - **Multiple Hash Sizes**: Supports 32-bit, 64-bit, and 128-bit hash outputs
 - **Seeded Hashing**: Optional seed values for 64-bit and 128-bit hashes to prevent hash flooding attacks
-- **Fast Performance**: Based on Google's optimized C++ algorithm (release 1.1.1)
+- **CityHash**: Based on Google's C++ algorithm (release 1.1.1)
 - **Byte Vector Input**: Hashes (unsigned-byte 8) vectors with flexible start/end indices
 - **Range Support**: Can hash subsets of arrays without copying data
 
-**Best For:** Hash tables, distributed systems, checksums, and applications needing fast non-cryptographic hashing with good distribution properties.
+**Best For:** Hash tables, distributed systems, checksums, and applications needing non-cryptographic hashing.
 
 **Note:** MIT license. Identical algorithm to Google's open source C++ implementation. Depends on nibbles and swap-bytes. SBCL-specific optimizations with sb-rotate-byte.
 
@@ -59,13 +59,13 @@
 **Purpose:** Computes 64-bit cyclic redundancy checks.
 
 **Why Use It:**
-- **Checksum generation**: Fast CRC64 computation
+- **Checksum generation**: CRC64 computation
 - **Data integrity**: Verify data transmission and storage
 - **Simple API**: Straightforward checksum functions
 
 **Best For:** File integrity verification, network protocols, and data validation requiring CRC64 checksums.
 
-**Note:** BSD license. Version 0.1. By Rob Blackwell. Lightweight single-file implementation.
+**Note:** BSD license. Version 0.1. By Rob Blackwell. Single-file implementation.
 
 **ocicl recipes:** [cl-crc64](https://github.com/ocicl/cl-crc64/blob/master/README.org)
 

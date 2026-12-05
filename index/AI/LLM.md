@@ -14,7 +14,7 @@
 - **AI Integration**: Build servers that can interact with AI assistants like Claude Desktop
 - **Complete MCP Implementation**: Full implementation of the Model Context Protocol specification
 - **Client and Server**: Build both MCP clients and servers
-- **Modern Protocol**: Interface with cutting-edge AI assistant tooling
+- **MCP Protocol**: Implements the Model Context Protocol specification
 - **Active Development**: Ongoing development with evolving AI assistant ecosystem
 
 **Best For:** Developers building tools and services that integrate with AI assistants supporting the Model Context Protocol.
@@ -39,7 +39,7 @@
 - **Educational**: Reference implementation for CL community
 - **TinyStories**: Works with pretrained TinyStories models
 - **BLAS Support**: Optional 10x speedup with LLA/BLAS
-- **Experimentation**: Great for exploring LLM techniques in Lisp
+- **Experimentation**: Exploring LLM techniques in Lisp
 - **Performance**: 34.4 tok/sec (SBCL + BLAS), 14.4 tok/sec (CCL + BLAS)
 
 **Best For:** LLM experimentation, learning about transformers, AI research in Lisp.
@@ -176,13 +176,13 @@
 **Why Use It:**
 - **Auto-Generated**: Generated from official OpenAPI specification
 - **Type-Safe**: Uses openapi-generator for client generation
-- **JSON Handling**: Uses com.inuoe.jzon for fast JSON processing
+- **JSON Handling**: Uses com.inuoe.jzon for JSON processing
 - **HTTP Client**: Dexador for HTTP requests
 - **URI Handling**: Quri for URI manipulation
 - **Complete API**: Full OpenAI API coverage
 - **Up-to-Date**: Can be regenerated from latest spec
 
-**Best For:** Applications requiring comprehensive, spec-compliant access to the full OpenAI API.
+**Best For:** Applications requiring spec-compliant access to the full OpenAI API.
 
 **ocicl recipes:** [openai-openapi-client](https://github.com/ocicl/openai-openapi-client/blob/master/README.org)
 
@@ -247,9 +247,9 @@
 **Why Use It:**
 - **Model Context Protocol**: Implement MCP server for AI agents
 - **REPL Access**: Expose Common Lisp REPL to AI coding assistants
-- **23 Tools**: Comprehensive toolset for code manipulation and execution
+- **23 Tools**: Toolset for code manipulation and execution
 - **Agent Integration**: Enable AI agents to interact with Lisp environments
-- **Development Tools**: Support for modern AI-assisted development workflows
+- **Development Tools**: Support for AI-assisted development workflows
 
 **Best For:** AI-assisted development, integrating Common Lisp with AI coding agents, IDE extensions.
 

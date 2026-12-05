@@ -63,7 +63,7 @@
 - **Form Manipulation**: Utilities for working with Lisp forms
 - **Shinmera Project**: Part of Shinmera's ecosystem
 - **Repository Moved**: Now on Codeberg (shinmera.com/projects/form-fiddle)
-- **Macro Writers**: Essential for complex macro authors
+- **Macro Writers**: Utilities for macro authors
 
 **Best For:** Writing macros, code analysis, metaprogramming.
 
@@ -253,12 +253,12 @@
 - **Complete AST**: Full abstract syntax tree representation
 - **Environment Support**: Track lexical environments during code analysis
 - **Code Analysis**: Deep introspection of Lisp code structure
-- **Meta-Programming**: Build sophisticated code transformation tools
+- **Meta-Programming**: Build code transformation tools
 - **Environment Tracking**: Understands variable bindings and scopes
 
-**Best For:** Advanced code analysis tools, sophisticated macros, refactoring utilities, code transformation systems.
+**Best For:** Code analysis tools, macros, refactoring utilities, code transformation systems.
 
-**Note:** Provides comprehensive AST with full environment information.
+**Note:** Provides AST with full environment information.
 
 **ocicl recipes:** [clast](https://github.com/ocicl/clast/blob/master/README.org)
 

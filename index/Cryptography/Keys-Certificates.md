@@ -43,7 +43,7 @@
 
 **Best For:** SSH tools, security applications, key management, automation, DevOps.
 
-**Note:** BSD License. Comprehensive SSH key support with excellent documentation.
+**Note:** BSD License. SSH key support.
 
 **ocicl recipes:** [cl-ssh-keys](https://github.com/ocicl/cl-ssh-keys/blob/master/README.org)
 
@@ -64,7 +64,7 @@
 - **JWT Verification**: Verify JWT tokens with fetched keys
 - **Cryptography**: Uses ironclad for crypto operations
 - **HTTP Fetch**: Dexador for fetching keys
-- **JSON Parsing**: Jonathan for fast JSON handling
+- **JSON Parsing**: Jonathan for JSON handling
 - **Base64**: cl-base64 for key encoding
 - **Time Handling**: local-time and trivial-rfc-1123 for timestamps
 
@@ -87,7 +87,7 @@
 - **PEM Parsing**: Parse PEM-encoded data
 - **Certificate Handling**: Read PEM certificates
 - **Key Files**: Parse PEM private/public keys
-- **Package-Inferred**: Modern package-inferred-system
+- **Package-Inferred**: Package-inferred-system
 - **Simple API**: Straightforward PEM decoding
 - **BSD License**: Permissive 2-clause BSD
 

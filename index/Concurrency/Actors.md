@@ -18,7 +18,6 @@
 - **Router**: Load-balancing across multiple actors
 - **EventStream**: Event bus for publish/subscribe
 - **Tasks and Futures**: Simple concurrency API
-- **Production Ready**: Used in real projects
 
 **Best For:** Building reactive, parallel, event-driven systems with actor-based concurrency.
 
@@ -82,7 +81,7 @@
 
 **Why Use It:**
 - **Actor Model**: Concurrent programming with actors
-- **Closure-Based**: Lightweight implementation using closures
+- **Closure-Based**: Implementation using closures
 - **Message Passing**: Actors communicate via messages
 - **Bordeaux Threads**: Portable threading
 - **Concurrency**: Handle concurrent operations safely

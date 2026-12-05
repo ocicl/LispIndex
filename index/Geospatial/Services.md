@@ -40,7 +40,7 @@
 - **GeoIP Lookups**: Query IP addresses for geographic information
 - **Fast Performance**: Memory-mapped file access for speed
 - **GeoLite2 Support**: Works with free GeoLite2 databases
-- **Comprehensive Data**: Country, city, location, timezone information
+- **Location Data**: Country, city, location, timezone information
 - **Flexible API**: One-time or persistent database connections
 - **Memory Efficient**: Optional mmap cleanup for memory-constrained environments
 

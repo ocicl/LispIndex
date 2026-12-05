@@ -64,7 +64,7 @@
 - **IoT Communication**: Simple messaging for IoT devices via dweet.io
 - **HTTP API**: RESTful interface to dweet.io service
 - **JSON Handling**: Parse dweet messages automatically
-- **Lightweight**: Minimal dependencies for embedded systems
+- **Minimal Dependencies**: Few dependencies for embedded systems
 - **Real-Time**: Share data between devices and applications
 
 **Best For:** IoT applications requiring simple device-to-device messaging.

@@ -38,11 +38,11 @@
 
 **Why Use It:**
 - **Constant Time**: O(1) add, remove, random selection
-- **Random Access**: Efficient random element selection
+- **Random Access**: Random element selection
 - **Set Operations**: Standard set interface
 - **Implementation**: Combination of hash table and vector
 
-**Best For:** Sets needing random selection, sampling, efficient set operations.
+**Best For:** Sets needing random selection, sampling, set operations.
 
 **Note:** By Robert Smith. Useful when you need to randomly pick from a set.
 
@@ -60,9 +60,8 @@
 **Purpose:** Implementation of union-find data structure with weighted path compression.
 
 **Why Use It:**
-- **Efficient Operations**: Near-constant time union and find
-- **Path Compression**: Optimized for repeated queries
-- **Classic Algorithm**: Well-known and proven approach
+- **Union/Find Operations**: Near-constant time union and find
+- **Path Compression**: Path compression for repeated queries
 - **Simple API**: Easy to integrate
 
 **Best For:** Graph algorithms, connected components, equivalence relations, clustering.
@@ -83,9 +82,8 @@
 **Purpose:** Set data structure for non-negative integers optimized for clustered keys.
 
 **Why Use It:**
-- **Clustered Optimization**: Efficient for ranges of consecutive integers
-- **Memory Efficient**: Compressed representation for clusters
-- **Fast Operations**: Optimized set operations
+- **Clustered Optimization**: Designed for ranges of consecutive integers
+- **Compressed**: Compressed representation for clusters
 - **Simple Interface**: Standard set API
 
 **Best For:** Sparse integer sets, range-based data, ID collections.

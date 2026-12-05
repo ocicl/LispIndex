@@ -11,7 +11,6 @@
 **Purpose:** URI library implementing RFC 3986.
 
 **Why Use It:**
-- **Fast**: Much faster than PURI
 - **RFC 3986**: Standards-compliant
 - **No Implicit Encoding**: Explicit control over encoding/decoding
 - **UTF-8**: Unicode character support
@@ -44,9 +43,9 @@
 - **Franz-Based**: Based on Franz Inc's URI package
 - **LLGPL**: Liberal license
 
-**Best For:** URI parsing when you don't need QURI's modern features.
+**Best For:** URI parsing when you don't need QURI's features.
 
-**Note:** QURI is more modern, but PURI is still widely used.
+**Note:** QURI is a newer URI library, but PURI is still in use.
 
 **ocicl recipes:** [puri](https://github.com/ocicl/puri/blob/main/README.org)
 

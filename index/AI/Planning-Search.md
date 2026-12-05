@@ -12,8 +12,7 @@
 
 **Why Use It:**
 - **Plan Validation**: Validate classical AI planning plans
-- **Modern CL**: Written in modern Common Lisp with Trivia pattern matching
-- **Planning Tools**: Essential for AI planning and automated planning research
+- **Trivia Pattern Matching**: Written in Common Lisp with Trivia pattern matching
 - **Plan Checking**: Verify that plans are valid solutions
 
 **Best For:** AI planning research and applications using classical planning algorithms.

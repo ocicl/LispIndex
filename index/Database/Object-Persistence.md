@@ -14,8 +14,8 @@
 - **CLOS Integration**: Store any CLOS objects with full slot support
 - **Transactional**: ACID-compliant transactions with automatic journaling
 - **Persistent**: Automatic snapshots and transaction log replay
-- **Indices**: Built-in indexing support for fast object retrieval
-- **Blob Storage**: Efficient handling of binary data with timestamps
+- **Indices**: Built-in indexing support for object retrieval
+- **Blob Storage**: Handling of binary data with timestamps
 - **Query Support**: Find and map over stored objects by class or ID
 
 **Best For:** Web applications requiring persistent object storage, content management systems, or applications needing ACID guarantees without external database dependencies.
@@ -91,7 +91,7 @@
 - **Object Persistence**: Store CLOS objects automatically
 - **Transaction Log**: Record all changes
 - **Snapshot Support**: Periodic state snapshots
-- **In-Memory**: Fast access with durability
+- **In-Memory**: In-memory data with durability
 - **Simple Model**: Easy to understand and use
 - **Fork Maintained**: Active maintenance and testing
 

@@ -78,7 +78,7 @@
 **Purpose:** Rapid file search, inspection and manipulation.
 
 **Why Use It:**
-- **Fast Search**: Enable rapid file searching
+- **File Search**: Search for files
 - **File Inspection**: Inspect file attributes
 - **File Manipulation**: Manipulate files programmatically
 - **Dependencies**: Uses named-readtables, alexandria, serapeum, local-time, file-attributes, str
@@ -131,7 +131,7 @@
 - **Inspection**: Inspect file properties
 - **Manipulation**: Manipulate files programmatically
 - **Media Files**: `fof/mf` supports media metadata via ffprobe
-- **Package-Inferred**: Modern ASDF 3.1+ system
+- **Package-Inferred**: ASDF 3.1+ package-inferred system
 - **GPL3+**: Open source
 
 **Best For:** File management, search tools, media file processing.
@@ -158,7 +158,7 @@
 
 **Best For:** Build systems, deployment scripts, file management utilities.
 
-**Note:** MIT licensed. Simple but essential file system utility.
+**Note:** MIT licensed. Simple file system utility.
 
 **ocicl recipes:** [copy-directory](https://github.com/ocicl/copy-directory/blob/master/README.org)
 
@@ -182,7 +182,7 @@
 - **Atlas Engineer**: Part of Atlas Engineer ecosystem
 - **Profile System**: Multi-profile file management
 
-**Best For:** Applications needing sophisticated file persistence with encryption, profiles, and automatic loading.
+**Best For:** Applications needing file persistence with encryption, profiles, and automatic loading.
 
 **ocicl recipes:** [nfiles](https://github.com/ocicl/nfiles/blob/master/README.org)
 
@@ -220,14 +220,14 @@
 **Purpose:** Stat a file's size.
 
 **Why Use It:**
-- **File Size**: Get file size efficiently
+- **File Size**: Get file size via system calls when possible
 - **POSIX Stat**: Uses native stat calls
 - **Cross-Platform**: Multiple implementations
 - **SBCL/CMUCL/CLISP**: Native support
 - **Allegro**: Native support
 - **MIT License**: Permissive license
 
-**Best For:** Applications needing efficient file size queries without reading entire files.
+**Best For:** Applications needing file size queries without reading entire files.
 
 **ocicl recipes:** [trivial-file-size](https://github.com/ocicl/trivial-file-size/blob/master/README.org)
 
