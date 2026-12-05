@@ -43,7 +43,7 @@
 
 **Best For:** Testing, development servers, dynamic port allocation.
 
-**Note:** Essential for test suites that need temporary servers.
+**Note:** Useful for test suites that need temporary servers.
 
 **ocicl recipes:** [find-port](https://github.com/ocicl/find-port/blob/master/README.org)
 
@@ -117,7 +117,7 @@
 - **Syntax Support**: Custom syntax for IP literals
 - **MOP Integration**: Uses closer-mop for extensibility
 
-**Best For:** Network applications needing sophisticated IP address manipulation, subnet calculations, and range operations.
+**Best For:** Network applications needing IP address manipulation, subnet calculations, and range operations.
 
 **ocicl recipes:** [netaddr](https://github.com/ocicl/netaddr/blob/master/README.org)
 

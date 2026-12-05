@@ -67,7 +67,6 @@
 - **Multiple Outputs**: HTML, plain text output
 - **Customizable**: Extensible rendering pipeline
 - **MIT License**: Permissive licensing
-- **Mature**: Well-tested and stable
 
 **Best For:** Converting Markdown to HTML, documentation generation.
 
@@ -113,7 +112,7 @@
 **Why Use It:**
 - **Standard Markdown**: Full CommonMark specification support
 - **Tree manipulation**: Parse, transform, and traverse Markdown documents
-- **Native performance**: Uses fast C library via CFFI
+- **Native Library**: Uses the cmark C library via CFFI
 
 **Best For:** Parsing and generating Markdown content, converting between formats, and manipulating document structure.
 

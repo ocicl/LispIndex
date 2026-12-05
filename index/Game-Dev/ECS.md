@@ -30,16 +30,13 @@
 
 **System Name:** `escalator`
 
-**Purpose:** An experimental object system for high-performance games.
+**Purpose:** An experimental object system for games.
 
 **Why Use It:**
 - **Entity-Component System**: Entity system architecture for game development
-- **Performance**: Designed specifically for high-performance game scenarios
-- **Iteration**: Uses iterate for efficient looping
+- **Iteration**: Uses iterate for looping
 - **Game Architecture**: Alternative to CLOS for game entity management
-- **Cache Friendly**: Optimized memory layout for better cache performance
-- **Lightweight**: Minimal overhead for game loop performance
 
-**Best For:** Game developers needing a high-performance entity-component system as an alternative to traditional CLOS for game objects.
+**Best For:** Game developers needing an entity-component system as an alternative to traditional CLOS for game objects.
 
 ---

@@ -12,7 +12,7 @@
 
 **Why Use It:**
 - **Multiple Format Support**: Reads and writes bmfont metadata in text, XML, and JSON formats
-- **Game Development**: Essential for text rendering in games and graphics applications that use bitmap fonts
+- **Game Development**: Text rendering in games and graphics applications that use bitmap fonts
 - **Extension Support**: Handles extensions like `distanceField` used by msdf-bmfont-xml for advanced text rendering techniques
 - **Font Pipeline Integration**: Allows you to integrate with common font generation tools and workflows
 

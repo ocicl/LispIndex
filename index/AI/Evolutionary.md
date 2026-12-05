@@ -13,7 +13,7 @@
 **Why Use It:**
 - **Genetic Programming**: Evolve typed expressions from operators and constants
 - **Differential Evolution**: Population-based optimization
-- **Tree Manipulation**: Efficient tree-based expression handling
+- **Tree Manipulation**: Tree-based expression handling
 - **Fitness Evaluation**: Flexible fitness function support
 - **Evolutionary Operators**: Mutation, crossover, selection
 

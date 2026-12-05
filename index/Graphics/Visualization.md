@@ -12,10 +12,10 @@
 
 **Why Use It:**
 - **Visualization**: Visualize cons tree structures
-- **ASCII Art**: Beautiful ASCII art output
+- **ASCII Art**: ASCII art output of cons trees
 - **Structure Sharing**: Detects sharing with `*print-circle*`
 - **Configurable**: Adjust width, prefix, drawing mode
-- **Debugging**: Great for understanding data structures
+- **Debugging**: Draws data structures for inspection
 
 **Best For:** Visualizing and understanding cons tree structures.
 

@@ -87,7 +87,7 @@
 - **Project Templates**: Standard project structure generation
 - **ASDF Integration**: Creates proper .asd system definitions
 - **Template System**: Uses html-template for customization
-- **Quick Start**: Get new projects up and running fast
+- **Quick Start**: Get new projects up and running quickly
 - **Best Practices**: Follows Common Lisp project conventions
 - **Maintained**: By Zach Beane, Quicklisp creator
 - **MIT License**: Permissive licensing

@@ -60,7 +60,7 @@
 **Purpose:** Load environment variables from .env files into Common Lisp environment.
 
 **Why Use It:**
-- **12-Factor Apps**: Implements configuration-in-environment pattern for modern applications
+- **12-Factor Apps**: Implements configuration-in-environment pattern
 - **Simple API**: Single function call to load .env files with automatic parsing
 - **Error Handling**: Restarts for malformed or duplicated entries during parsing
 
@@ -112,7 +112,7 @@
 
 **Best For:** Complex application configuration, multi-source config management, enterprise applications.
 
-**Note:** Comprehensive tutorial and documentation included. Extensible via protocols.
+**Note:** Tutorial and documentation included. Extensible via protocols.
 
 **ocicl recipes:** [configuration.options](https://github.com/ocicl/configuration.options/blob/master/README.org)
 
@@ -178,7 +178,7 @@
 - **Configuration Management**: Define and manage user-configurable variables
 - **Type Checking**: Validate configuration values
 - **Database**: Centralized configuration variable registry
-- **Condition System**: Comprehensive error handling for configuration
+- **Condition System**: Error handling for configuration
 - **Setv Macro**: Convenient setting syntax with validation
 
 **Best For:** Applications with user-configurable settings and preferences.
@@ -200,7 +200,7 @@
 
 **Why Use It:**
 - **Configuration Files**: Simple config file loading
-- **Minimal Dependencies**: Lightweight implementation
+- **Minimal Dependencies**: Small implementation
 - **Easy to Use**: Straightforward API
 
 **Best For:** Applications needing simple configuration file loading without heavy dependencies.

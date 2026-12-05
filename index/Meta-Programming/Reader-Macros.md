@@ -87,7 +87,7 @@
 
 **Best For:** Managing and using readtables in a modular way.
 
-**Note:** Essential for projects using custom reader syntax.
+**Note:** Provides named readtables for projects using custom reader syntax.
 
 **ocicl recipes:** [named-readtables](https://github.com/ocicl/named-readtables/blob/main/README.org)
 
@@ -526,7 +526,7 @@
 **Purpose:** Readtable library suited for line editing of Lisp code.
 
 **Why Use It:**
-- **Line-Oriented**: Optimized for line-by-line code editing
+- **Line-Oriented**: Line-by-line code editing support
 - **REPL Enhancement**: Improved REPL interaction
 - **Swank/Slynk Integration**: Special support for SLIME/SLY editors
 - **Editor-Friendly**: Designed for interactive development

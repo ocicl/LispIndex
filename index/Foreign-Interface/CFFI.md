@@ -43,7 +43,7 @@
 - **By-value Assignment**: Support for copying structs and arrays
 - **Reference Safety**: References prevent premature garbage collection
 
-**Best For:** Game development, real-time applications, CFFI-heavy projects, high-performance foreign function interfaces.
+**Best For:** Game development, real-time applications, CFFI-heavy projects, foreign function interfaces.
 
 **Note:** Works with any CFFI and trivial-garbage supporting implementation. Integrates with cffi-ops for compile-time optimization.
 

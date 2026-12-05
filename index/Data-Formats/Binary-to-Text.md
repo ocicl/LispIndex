@@ -14,7 +14,7 @@
 - **Base64 Support**: Encode and decode Base64 data
 - **Simple API**: Straightforward `base64-encode` and `base64-decode` functions
 - **String-Based**: Works with strings
-- **Lightweight**: Minimal, focused implementation
+- **Minimal**: Minimal, focused implementation
 
 **Best For:** Applications needing simple Base64 encoding/decoding, particularly for text data.
 
@@ -33,7 +33,7 @@
 
 **Why Use It:**
 - **RFC 2045**: Standards-compliant quoted-printable encoding
-- **Email**: Essential for MIME email encoding
+- **Email**: Quoted-printable encoding for MIME email
 - **Maintained**: Actively maintained version with bug fixes
 - **API Documentation**: Good API docs available
 
@@ -55,13 +55,12 @@
 **Why Use It:**
 - **Base64**: Standard Base64 encoding/decoding
 - **URI Support**: Handles URI-safe Base64
-- **Fast**: Efficient implementation
 - **Portable**: Works across implementations
 - **BSD License**: Permissive licensing
 
 **Best For:** Base64 encoding/decoding.
 
-**Note:** Essential for binary-to-text encoding.
+**Note:** Binary-to-text encoding.
 
 **ocicl recipes:** [cl-base64](https://github.com/ocicl/cl-base64/blob/main/README.org)
 
@@ -80,8 +79,8 @@
 - **Multiple Encodings**: Supports base64, base32, base32hex, base16, base85 (Adobe PDF/PostScript), and ascii85 (git)
 - **RFC 4648 Compliance**: Implements encodings as specified in RFC 4648 standard
 - **Fast Implementation**: Designed for performance with documented, well-tested implementations
-- **Email/HTTP Support**: Essential for email attachments, HTTP data encoding, and XML binary data embedding
-- **Comprehensive Testing**: Includes extensive test suite with test vectors for each encoding format
+- **Email/HTTP Support**: Supports email attachments, HTTP data encoding, and XML binary data embedding
+- **Testing**: Includes test suite with test vectors for each encoding format
 
 **Best For:** Email protocol implementation (MIME encoding), HTTP binary data transfer, XML/JSON binary data embedding, encoding binary patches for version control, and any application requiring binary-to-text conversion.
 
@@ -131,7 +130,7 @@
 
 **Best For:** Cryptocurrency applications, Bitcoin address handling, encoding identifiers that humans will manually type or read.
 
-**Note:** MIT license. Carbon copy of Gavin Andresen's Python implementation. Simple API with encode/decode functions. Tests use proven correct reference data.
+**Note:** MIT license. Carbon copy of Gavin Andresen's Python implementation. Simple API with encode/decode functions. Tests use reference data.
 
 **ocicl recipes:** [cl-base58](https://github.com/ocicl/cl-base58/blob/main/README.org)
 
@@ -148,7 +147,7 @@
 
 **Why Use It:**
 - **Performance**: Optimized for speed
-- **Streaming**: Gray streams support for efficient large data handling
+- **Streaming**: Gray streams support for large data handling
 - **Flexible**: Multiple encoding/decoding options
 - **URL-Safe**: Support for URL-safe base64 variants
 - **Line Breaking**: Configurable line breaking for MIME compatibility
@@ -175,7 +174,7 @@
 - **Standard Compliance**: Implements standard Base64 encoding
 - **Simple API**: Straightforward encoding/decoding functions
 - **LLGPL License**: Lisp Lesser General Public License
-- **Mature Library**: Part of the S-* family of libraries
+- **S-Series Library**: Part of the S-* family of libraries
 
 **Best For:** Applications requiring Base64 encoding/decoding for data transmission, storage, or API communication.
 

@@ -61,11 +61,10 @@
 - **Multiple Statements**: Support for complex queries
 - **Readable**: More Lisp-like than raw SQL strings
 - **Integration**: Works well with cl-dbi
-- **Well-Tested**: Comprehensive test suite
 
 **Best For:** Programmatic SQL generation, query builders, type-safe SQL.
 
-**Note:** Popular SQL DSL for Common Lisp database applications.
+**Note:** SQL DSL for Common Lisp database applications.
 
 **ocicl recipes:** [sxql](https://github.com/ocicl/sxql/blob/master/README.org)
 
@@ -90,7 +89,7 @@
 
 **Best For:** Database-heavy applications, ORM alternatives, projects needing SQL control with dynamic query building.
 
-**Note:** MIT license. Inspired by Java's MyBatis. Depends on CL-DBI. CI workflow badges available. Includes comprehensive examples and tests.
+**Note:** MIT license. Inspired by Java's MyBatis. Depends on CL-DBI. CI workflow badges available. Includes examples and tests.
 
 **ocicl recipes:** [cl-batis](https://github.com/ocicl/cl-batis/blob/master/README.org)
 

@@ -100,11 +100,11 @@
 
 **Why Use It:**
 - **KDL Support**: Parse and generate KDL configuration files
-- **Esrap Parser**: Uses Esrap for robust parsing
+- **Esrap Parser**: Uses Esrap for parsing
 - **Bidirectional**: Both reading and writing KDL documents
-- **Modern Format**: Alternative to JSON/YAML for configuration
+- **KDL Format**: Document language usable for configuration, alternative to JSON/YAML
 
-**Best For:** Configuration files, KDL document processing, modern config formats.
+**Best For:** Configuration files, KDL document processing.
 
 **Note:** MIT-0 license.
 

@@ -11,14 +11,12 @@
 **Purpose:** Lispy and extensible loop facility.
 
 **Why Use It:**
-- **Lispy Syntax**: More Lispy than LOOP
 - **Extensible**: Easy to add new clauses
-- **Powerful**: At least as powerful as LOOP
 - **Better Errors**: Better error messages than LOOP
 - **Code Walker**: Can analyze iteration code
 - **Maintained Fork**: Active maintenance on common-lisp.net
 
-**Best For:** Iteration when you want something more Lispy than LOOP.
+**Best For:** Iteration in Lisp syntax, as an alternative to LOOP.
 
 **Note:** Version 1.6.0. Preferred by many over LOOP.
 
@@ -110,7 +108,7 @@
 
 **Why Use It:**
 - **Python Compatibility**: Familiar API for Python developers
-- **Coroutine-Based**: Built on cl-coroutine for efficient iteration
+- **Coroutine-Based**: Built on cl-coroutine
 - **Rich Operators**: imap, ifilter, ichain, izip, igroupby, and more
 - **ITERATE Integration**: Driver for ITERATE macro
 
@@ -133,7 +131,7 @@
 
 **Why Use It:**
 - **Pythonic Syntax**: Familiar list comprehension syntax for Lisp
-- **Iterate Integration**: Compiles to efficient Iterate loops rather than LOOP
+- **Iterate Integration**: Compiles to Iterate loops rather than LOOP
 - **Multiple Comprehensions**: list-of, count-of, sum-of, product-of, any-of, all-of, dict-of
 - **Destructuring Support**: Can destructure in generators
 - **Parallel Generators**: Support for parallel iteration
@@ -159,7 +157,7 @@
 - **Four Styles**: IN (seq), ON (tails), ACROSS (indexable), OF (iterator)
 - **Generic**: Works with seq, indexable, associative, and iterator protocols
 - **Cleanup**: Ensures iterator-finish! is called
-- **Seamless Integration**: Works with existing iterate code
+- **Iterate Integration**: Works with existing iterate code
 
 **Best For:** Advanced iteration, generic collection processing, functional programming with iterate.
 
@@ -297,15 +295,14 @@
 **Purpose:** Ergonomic, extensible, efficient loop library for Common Lisp.
 
 **Why Use It:**
-- **Ergonomic Syntax**: Clean and intuitive iteration syntax
+- **Ergonomic Syntax**: Iteration syntax with fewer parentheses
 - **Extensible**: Easy to add custom iteration patterns
-- **Efficient**: Compiles to performant code
-- **Modern Design**: Contemporary approach to iteration
-- **Alternative to LOOP**: Modern replacement for CL:LOOP
+- **Efficient**: Operations are non-consing when possible
+- **Alternative to LOOP**: Replacement for CL:LOOP
 
-**Best For:** Projects wanting a modern, ergonomic iteration facility with good extensibility.
+**Best For:** Projects wanting an ergonomic, extensible iteration facility.
 
-**Note:** Hosted on SourceHut, actively maintained.
+**Note:** Hosted on SourceHut.
 
 **ocicl recipes:** [charje.loop](https://github.com/ocicl/charje.loop/blob/master/README.org)
 
@@ -350,7 +347,7 @@
 - **SLIME Friendly**: Uses regular macros and dummy top-level macros so SLIME completion works
 - **Atomic Stepping**: Supports atomic initialization and stepping of iteration variables
 
-**Best For:** Programmers who want an extensible iteration construct simpler than LOOP or iterate.
+**Best For:** Programmers who want an extensible iteration construct similar in spirit to iterate, with implementation simplicity as a goal.
 
 **Upstream:** [Project source](https://github.com/alessiostalla/doplus)
 

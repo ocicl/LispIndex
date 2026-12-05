@@ -14,7 +14,7 @@
 - **Audio Playback**: Play music, sound effects, and audio files (MP3, OGG, WAV via cl-mixed extensions)
 - **Real-Time Effects**: Apply filters (lowpass, highpass, biquad), reverb, distortion, and effect chains
 - **Mixer Architecture**: Multiple mixers for organizing audio (music, SFX, voice) with independent volume control
-- **Horizontal Mixing**: Seamless transitions between music sets and environment-based audio
+- **Horizontal Mixing**: Transitions between music sets and environment-based audio
 - **Voice Management**: Control playback, looping, volume, and effects on individual voices
 - **Cross-Platform Drains**: Support for PulseAudio, CoreAudio, WASAPI, AAUDIO, OSS backends
 
@@ -39,7 +39,7 @@
 - **Cross-Platform Audio**: Unified audio output API across different platforms
 - **Multiple Backends**: Supports various audio output systems
 - **Thread-Safe**: Designed with Bordeaux-threads for concurrent audio
-- **Error Handling**: Comprehensive condition system for audio errors
+- **Error Handling**: Condition system for audio errors
 - **Toolkit Integration**: Built-in helper functions for common audio tasks
 
 **Best For:** Applications requiring cross-platform audio output without platform-specific code.

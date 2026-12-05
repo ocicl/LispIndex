@@ -14,7 +14,7 @@
 - **JWS Support**: JSON Web Signature implementation
 - **JWT Support**: JSON Web Token handling
 - **Security**: Cryptographic signing and encryption
-- **Package Inferred**: Modern package-inferred-system design
+- **Package Inferred**: Package-inferred-system design
 
 **Best For:** Authentication, token-based security, API security, JSON Web Tokens.
 

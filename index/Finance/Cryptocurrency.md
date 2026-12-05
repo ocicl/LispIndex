@@ -15,7 +15,7 @@
 - **Seed Generation**: Convert mnemonics to binary seeds
 - **Validation**: Verify mnemonic validity
 - **Passphrase Support**: Optional passphrase for seed generation
-- **Cryptocurrency**: Essential for cryptocurrency wallet development
+- **Cryptocurrency**: Used for cryptocurrency wallet development
 - **Variable Length**: Support for different entropy sizes
 
 **Best For:** Cryptocurrency and blockchain applications requiring BIP-39 mnemonics.

@@ -20,7 +20,7 @@
 
 **Best For:** GIS applications, navigation, geospatial calculations.
 
-**Note:** More accurate than simpler great circle calculations.
+**Note:** Geodesic calculations rather than simpler great circle calculations.
 
 **ocicl recipes:** [geodesic](https://github.com/ocicl/geodesic/blob/master/README.org)
 
@@ -61,7 +61,7 @@
 
 **Why Use It:**
 - **Geographic Distance**: Calculate distances between coordinates
-- **Great Circles**: Accurate Earth surface distance calculations
+- **Great Circles**: Earth surface distance calculations
 - **Simple API**: Easy distance computation from lat/long
 
 **Best For:** Mapping applications, geographic calculations, location-based services.
@@ -130,7 +130,7 @@
 - **Area Representation**: Encode geographic areas as codes
 - **Code Validation**: Validate Open Location Codes
 - **Reader Syntax**: Custom reader syntax for codes
-- **Comprehensive Tests**: CSV-based test suite from reference implementation
+- **Tests**: CSV-based test suite from reference implementation
 - **Standards Compliant**: Follows Open Location Code specification
 
 **Best For:** Building location-based applications using Plus Codes for addressing and geographic referencing.
@@ -152,7 +152,7 @@
 - **Coordinate Conversion**: Lat/Lon to UTM/UPS and back
 - **Geographic Systems**: Universal Transverse Mercator support
 - **Polar Coordinates**: Universal Polar Stereographic support
-- **Mapping Applications**: Essential for GIS and mapping
+- **Mapping Applications**: Used for GIS and mapping
 - **No Dependencies**: Pure Common Lisp implementation
 - **GPL-3 License**: Free software licensing
 

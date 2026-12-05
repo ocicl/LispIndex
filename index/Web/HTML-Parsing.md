@@ -39,7 +39,7 @@
 - **Encoding Detection**: Supports encoding detection from streams
 - **Strict Mode**: Optional strict parsing mode
 
-**Best For:** Parsing modern HTML5 documents correctly and robustly.
+**Best For:** Parsing HTML5 documents.
 
 **Note:** Works best with SBCL or ECL.
 
@@ -131,14 +131,14 @@
 
 **Why Use It:**
 - **Lenient**: Parses even malformed HTML
-- **Fast**: Optimized for speed
+- **Speed**: Optimized for speed
 - **By Shinmera**: Quality Shirakumo library
 - **DOM-like**: Tree structure for parsed documents
 - **Serialization**: Can serialize back to HTML/XML
 
 **Best For:** Parsing real-world HTML (not just well-formed XML).
 
-**Note:** Repository moved to Codeberg. Better than strict parsers for web scraping.
+**Note:** Repository moved to Codeberg. Lenient parser suited to web scraping.
 
 **ocicl recipes:** [plump](https://github.com/ocicl/plump/blob/master/README.org)
 
@@ -161,12 +161,11 @@
 - **Browser-grade**: Originally from Closure web browser
 - **Integration**: Works with Closure XML
 - **MIT License**: Permissive licensing
-- **Well-tested**: Battle-tested in browser environment
-- **Robust**: Handles real-world HTML
+- **Real-World HTML**: Handles real-world HTML
 
 **Best For:** Parsing HTML from web pages, web scraping.
 
-**Note:** More lenient than strict XML parsers for HTML content.
+**Note:** Parser for HTML content.
 
 **ocicl recipes:** [closure-html](https://github.com/ocicl/closure-html/blob/master/README.org)
 
@@ -253,12 +252,12 @@
 **Why Use It:**
 - **HTML Cleanup**: Fix malformed HTML automatically
 - **Validation**: Check HTML for errors
-- **HTML Tidy**: Leverage battle-tested HTML Tidy library
+- **HTML Tidy**: Uses the HTML Tidy library
 - **CFFI**: Foreign function interface to libtidy
 
 **Best For:** HTML processing, web scraping, HTML validation, markup cleanup.
 
-**Note:** MIT License. Wraps the standard HTML Tidy library for HTML cleaning.
+**Note:** MIT License. Wraps the HTML Tidy library for HTML cleaning.
 
 **ocicl recipes:** [cl-tidy](https://github.com/ocicl/cl-tidy/blob/master/README.org)
 
@@ -276,7 +275,7 @@
 **Why Use It:**
 - **S-Expression DOM**: Convert between Plump DOM trees and S-expressions
 - **Bidirectional**: Parse SEXPs to DOM and serialize DOM back to SEXPs
-- **Plump Integration**: Works seamlessly with the Plump HTML/XML parser
+- **Plump Integration**: Works with the Plump HTML/XML parser
 - **Simple API**: Straightforward conversion functions
 - **Programmatic Manipulation**: Easier to work with HTML/XML using Lisp data structures
 - **Zlib License**: Permissive licensing

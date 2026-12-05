@@ -11,14 +11,14 @@
 **Purpose:** Lisp binding to Pango for internationalized text layout and rendering.
 
 **Why Use It:**
-- **Text Rendering**: Comprehensive support for internationalized text layout
+- **Text Rendering**: Support for internationalized text layout
 - **GTK Integration**: Automatically loaded by cl-cffi-gtk3 and cl-cffi-gtk4
 - **Standalone Usage**: Can be used independently from GTK libraries
-- **Modern Architecture**: Separated from monolithic cl-cffi-gtk for modularity
+- **Separate Library**: Separated from cl-cffi-gtk for modularity
 
 **Best For:** Internationalized text rendering, complex text layout, applications requiring BiDi text support, font management, and integration with GTK 3 or GTK 4 applications.
 
-**Note:** Formerly part of cl-cffi-gtk library, now independent. Supports both GTK 3 (cl-cffi-gtk3) and GTK 4 (cl-cffi-gtk4) applications. Essential for text-heavy GUI applications.
+**Note:** Formerly part of cl-cffi-gtk library, now independent. Supports both GTK 3 (cl-cffi-gtk3) and GTK 4 (cl-cffi-gtk4) applications.
 
 **ocicl recipes:** [cl-cffi-pango](https://github.com/ocicl/cl-cffi-pango/blob/master/README.org)
 

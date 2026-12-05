@@ -37,7 +37,7 @@
 - **Type Inference**: Automatic type inference
 - **CL Integration**: Directly integrates into Common Lisp
 - **Efficient**: Compiles to efficient CL code
-- **Pattern Matching**: Comprehensive pattern matching
+- **Pattern Matching**: Pattern matching
 - **Parametric Polymorphism**: Full polymorphism support
 
 **Best For:** Projects wanting static typing and functional programming within Common Lisp.
@@ -55,7 +55,7 @@
 
 **System Name:** `cl21`
 
-**Purpose:** Experimental redesign of Common Lisp for the 21st century with modern conveniences.
+**Purpose:** Experimental redesign of Common Lisp for the 21st century.
 
 **Why Use It:**
 - **Hash Table Literals**: `#H()` syntax and simplified getf/setf interface for hash tables
@@ -65,7 +65,7 @@
 - **Process Execution**: Built-in subprocess management with `run-process` and backtick syntax
 - **Lazy Sequences**: Full lazy evaluation support with lazy-sequence, take, and drop-while
 
-**Best For:** Experimental projects, developers wanting more modern Lisp syntax, and applications benefiting from lazy evaluation or simpler hash table syntax.
+**Best For:** Experimental projects, developers wanting alternative Lisp syntax, and applications benefiting from lazy evaluation or simpler hash table syntax.
 
 **Note:** Public Domain license. Highly experimental - API will change. Requires special ASDF configuration. Maintains backwards compatibility with standard CL. Works on SBCL, CCL, CLISP, and Allegro CL.
 

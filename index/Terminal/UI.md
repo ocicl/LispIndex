@@ -107,7 +107,7 @@
 - **Cross-platform**: Linux and Windows support (Linux better tested)
 - **Complete Abstraction**: No need to use cl-charms directly
 - **Well-documented**: Examples for all features
-- **Modern TUIs**: Like ncmpcpp, Dungeon Crawl
+- **TUIs**: Like ncmpcpp, Dungeon Crawl
 
 **Best For:** Terminal applications, roguelikes, CLI tools, system utilities, dashboards.
 
@@ -151,11 +151,10 @@
 
 **System Name:** `cl-tqdm`
 
-**Purpose:** Simple And Fast Progress Bar Library for Common Lisp.
+**Purpose:** Simple progress bar library for Common Lisp.
 
 **Why Use It:**
 - **Progress Tracking**: Visual progress bars for long-running operations
-- **Fast**: Minimal overhead for progress display
 - **Simple API**: Easy to integrate into existing code
 - **Python-Inspired**: Familiar interface for Python tqdm users
 
@@ -179,7 +178,7 @@
 **Why Use It:**
 - **Terminal Emulator**: Web-based terminal interface for CLOG
 - **Interactive Shell**: Command-line interface in browser
-- **CLOG Integration**: Seamless integration with CLOG applications
+- **CLOG Integration**: Integrates with CLOG applications
 - **Tool Support**: Enhanced functionality through tools subsystem
 
 **Best For:** Web applications requiring terminal or command-line interfaces.
@@ -246,7 +245,7 @@
 - **Terminal Detection**: Detect dumb vs real terminals
 - **Simple API**: Single predicate function
 - **Quit Function**: Graceful program termination
-- **Lightweight**: Minimal dependencies
+- **Dependencies**: Minimal dependencies
 - **MIT License**: Permissive license
 
 **Best For:** CLI applications that need to adjust behavior based on terminal capabilities or provide appropriate quit mechanisms.
@@ -262,7 +261,7 @@
 
 **System Name:** `tuition`
 
-**Purpose:** Modern TUI framework based on The Elm Architecture (TEA) / Bubble Tea pattern.
+**Purpose:** TUI framework based on The Elm Architecture (TEA) / Bubble Tea pattern.
 
 **Why Use It:**
 - **TEA Architecture**: Model-View-Update pattern with CLOS integration for clean, functional UI code
@@ -279,7 +278,7 @@
 - **Terminal Control**: Raw mode, alternate screen buffer, cursor management, and proper cleanup
 - **Restartable**: Recovery restarts for terminal setup failures
 
-**Best For:** Building modern, responsive terminal applications with clean architecture. Perfect for kubectl-style TUIs, file managers, system dashboards, interactive CLI tools, and any application requiring rich terminal UIs with clean separation of concerns.
+**Best For:** Building responsive terminal applications. Examples include kubectl-style TUIs, file managers, system dashboards, interactive CLI tools, and other terminal UIs with separation of concerns.
 
 **Note:** Inspired by Bubble Tea, Lip Gloss, and the Charmbracelet ecosystem. Uses bordeaux-threads and trivial-channels. MIT license. Created by Anthony Green.
 

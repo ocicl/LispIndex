@@ -36,7 +36,6 @@
 **Why Use It:**
 - **Tcl/Tk Integration**: Use Tcl/Tk for GUIs from Common Lisp
 - **Cross-Platform**: Tcl/Tk works across platforms
-- **Mature**: Tcl/Tk is a proven GUI toolkit
 - **Examples**: Includes working examples
 
 **Best For:** Projects needing Tcl/Tk GUI integration.

@@ -12,8 +12,8 @@
 
 **Why Use It:**
 - **BNF Grammar**: Generate strings from BNF grammars
-- **Comprehensive Lists**: Returns all possible values (not just one)
-- **Testing**: Ideal for comprehensive test case generation
+- **All Values**: Returns all possible values (not just one)
+- **Testing**: Generates test cases from BNF grammars
 - **Simple API**: Define grammars and generate examples
 - **Max Control**: Limit generation with `:max` parameter
 

@@ -13,9 +13,9 @@
 **Why Use It:**
 - **Full-Text Search**: Lucene-based indexing and search
 - **Indexing**: Create searchable indexes from text
-- **Query Support**: Powerful query language
+- **Query Support**: Query language
 - **Portable**: Tested on SBCL and CCL
-- **Based on Ferret/Lucene**: Proven search technology
+- **Based on Ferret/Lucene**: Port of Ferret/Lucene search technology
 
 **Best For:** Text search, document indexing, search applications.
 

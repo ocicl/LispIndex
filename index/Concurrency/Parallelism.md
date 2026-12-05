@@ -24,7 +24,7 @@
 
 **Best For:** Parallel programming and concurrent task execution.
 
-**Note:** Very comprehensive parallel programming library.
+**Note:** Parallel programming library.
 
 **ocicl recipes:** [lparallel](https://github.com/ocicl/lparallel/blob/master/README.org)
 
@@ -113,7 +113,7 @@
 
 **System Names:** `petalisp`, `petalisp.utilities`
 
-**Purpose:** Elegant High Performance Computing.
+**Purpose:** High performance computing via JIT-compiled array definitions.
 
 **Why Use It:**
 - **JIT Compilation**: Generates code for parallel computers by JIT-compiling array definitions

@@ -20,7 +20,7 @@
 
 **Best For:** Code annotations, exports, reducing repetitive patterns.
 
-**Note:** Popular for exporting symbols: `@export (defun foo () ...)`.
+**Note:** Provides `@export` for exporting symbols: `@export (defun foo () ...)`.
 
 **ocicl recipes:** [cl-annot](https://github.com/ocicl/cl-annot/blob/master/README.org)
 

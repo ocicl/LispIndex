@@ -106,7 +106,7 @@
 - **Flexbox CSS**: Generate flexbox CSS via Lass
 - **Type-Safe CSS**: Lisp-based CSS generation
 - **Lass Extension**: Extends Lass CSS library
-- **Modern Layout**: CSS flexbox support
+- **Flexbox Layout**: CSS flexbox support
 
 **Best For:** CSS generation, web development, responsive layouts.
 
@@ -170,7 +170,7 @@
 
 **Best For:** Web applications using Tailwind CSS, dynamic class generation, component libraries.
 
-**Note:** Essential for programmatically combining Tailwind classes without conflicts.
+**Note:** Merges Tailwind classes programmatically without conflicts.
 
 **ocicl recipes:** [tailwind-merge](https://github.com/ocicl/tailwind-merge/blob/master/README.org)
 

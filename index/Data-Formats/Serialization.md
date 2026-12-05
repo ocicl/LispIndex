@@ -11,7 +11,7 @@
 **Purpose:** Super fast serializer/deserializer for Common Lisp objects to compact binary format.
 
 **Why Use It:**
-- **Blazing Fast**: Lightning-fast serialization, especially on SBCL
+- **Fast**: Fast serialization, especially on SBCL
 - **Circular References**: Full support for circular object graphs
 - **Equality Preservation**: Maintains object equality across serialization
 - **Full CL Types**: Supports the complete Common Lisp type system
@@ -39,7 +39,7 @@
 
 **Why Use It:**
 - **BSON Support**: Encode and decode BSON documents
-- **MongoDB**: Essential for MongoDB integration
+- **MongoDB**: BSON support for MongoDB integration
 - **Reader Macros**: Optional reader macros for BSON syntax
 - **Document Support**: Full BSON document support
 - **Type Coverage**: Support for BSON types including ObjectID
@@ -80,13 +80,13 @@
 **Purpose:** MessagePack serialization format implementation.
 
 **Why Use It:**
-- **MessagePack**: Efficient binary serialization format
+- **MessagePack**: Binary serialization format
 - **Encoding/Decoding**: Full MessagePack support
 - **Extended Types**: Support for Lisp-specific extended types
-- **Compact**: More compact than JSON for binary data
+- **Compact**: Binary serialization format
 - **SBCL Floats**: Full floating point support on SBCL
 
-**Best For:** Efficient binary serialization, especially for data exchange with non-Lisp systems.
+**Best For:** Binary serialization, especially for data exchange with non-Lisp systems.
 
 **ocicl recipes:** [cl-messagepack](https://github.com/ocicl/cl-messagepack/blob/master/README.org)
 
@@ -138,7 +138,7 @@
 
 **Best For:** Working with BitTorrent files, bencode data exchange.
 
-**Note:** Essential for any BitTorrent-related applications.
+**Note:** For BitTorrent-related applications.
 
 **ocicl recipes:** [cl-bencode](https://github.com/ocicl/cl-bencode/blob/master/README.org)
 
@@ -258,12 +258,12 @@
 **Purpose:** Implementation of the MessagePack binary serialization format.
 
 **Why Use It:**
-- **Efficient Serialization**: Compact binary format for data interchange
+- **Binary Format**: Compact binary format for data interchange
 - **Cross-Platform**: Compatible with MessagePack implementations in other languages
 - **IEEE Floats Support**: Proper handling of floating-point numbers
 - **Character Encoding**: Babel integration for proper text encoding
 
-**Best For:** Efficient binary serialization and cross-language data exchange.
+**Best For:** Binary serialization and cross-language data exchange.
 
 **Note:** Licensed under MIT. Author: Dirk Esser.
 

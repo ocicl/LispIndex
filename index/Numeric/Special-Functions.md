@@ -11,7 +11,7 @@
 **Purpose:** CFFI wrapper for SciPy's version of Cephes special functions.
 
 **Why Use It:**
-- **Special Functions**: Comprehensive library of mathematical special functions
+- **Special Functions**: Mathematical special functions
 - **Statistical Functions**: Distribution functions (Beta, Chi-square, F, Gamma, etc.)
 - **Bessel Functions**: Complete set of Bessel functions and modified Bessel functions
 - **Elliptic Integrals**: Complete and incomplete elliptic integrals
@@ -38,7 +38,7 @@
 **Why Use It:**
 - **Error Functions**: erf, erfc and inverses
 - **Gamma Functions**: Gamma, log-gamma functions
-- **Factorials**: Efficient factorial computation
+- **Factorials**: Factorial computation
 - **Lanczos Approximation**: High-quality numeric approximations
 - **Lisp-Stat Integration**: Part of Lisp-Stat ecosystem
 - **Numerical Utilities**: Num-utils integration

@@ -13,7 +13,7 @@
 **Why Use It:**
 - **Signal processing**: Frequency domain analysis of signals
 - **Compression**: Foundation for JPEG and audio compression
-- **Fast computation**: Efficient DCT algorithms
+- **DCT Computation**: O(n^2) DCT implementation
 
 **Best For:** Audio/video processing, compression algorithms, and signal analysis applications.
 
@@ -56,13 +56,13 @@
 
 **Why Use It:**
 - **Multiple Transforms**: DWT, packet wavelet transform
-- **Lifting Scheme**: Efficient wavelet computation
+- **Lifting Scheme**: Wavelet computation via lifting scheme
 - **Frequency Domain**: Frequency analysis tools
 - **Signal Processing**: Image and signal analysis
 
 **Best For:** Image compression, signal analysis, feature extraction, data compression.
 
-**Note:** 2-clause BSD license. Version 0.1. Modern wavelet library.
+**Note:** 2-clause BSD license. Version 0.1. Wavelet library.
 
 **ocicl recipes:** [cl-wavelets](https://github.com/ocicl/cl-wavelets/blob/master/README.org)
 

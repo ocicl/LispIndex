@@ -63,7 +63,7 @@
 - **Cartridge Support**: ROM cartridge loading
 - **SDL2 Graphics**: Uses SDL2 for display and input
 - **Instruction Set**: Complete 6502 instruction implementation
-- **Educational**: Great for learning emulator development
+- **Educational**: Suited to learning emulator development
 
 **Best For:** Retro gaming enthusiasts, emulator developers, or educational projects exploring computer architecture and emulation techniques.
 

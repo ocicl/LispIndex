@@ -17,7 +17,6 @@
 - **MACs**: HMAC, CMAC, Poly1305, etc.
 - **Public Key**: RSA, DSA, Ed25519, Curve25519
 - **Gray Streams**: Stream wrappers for encryption/decryption
-- **Widely Used**: Standard CL cryptography library
 
 **Best For:** Cryptographic operations in Common Lisp.
 
@@ -42,7 +41,7 @@
 - **EAX Mode**: Implements EAX authenticated encryption mode per NIST specification for AES block cipher
 - **Integrity Protection**: Combines encryption with message authentication codes to detect tampering or corruption
 - **PKCS#7 Padding**: Automatic padding management for block cipher alignment
-- **Error Conditions**: Comprehensive error conditions for invalid headers, ciphers, block lengths, and authentication failures
+- **Error Conditions**: Error conditions for invalid headers, ciphers, block lengths, and authentication failures
 - **Ironclad Integration**: Built on Ironclad cryptography library for secure cipher implementations
 
 **Best For:** Secure data storage, encrypted communications, protecting API tokens or credentials, authentication of encrypted payloads, and applications requiring both secrecy and integrity guarantees.
@@ -89,7 +88,7 @@
 - **Multiple Encodings**: Base64, Base32 support for encoding/decoding
 - **Hashing Functions**: Convenient wrappers for common hash algorithms
 - **TOTP Support**: Time-based one-time password generation
-- **Ironclad Integration**: Built on robust Ironclad cryptography library
+- **Ironclad Integration**: Built on the Ironclad cryptography library
 
 **Best For:** Web authentication, password hashing, data encryption, API security, TOTP implementation.
 

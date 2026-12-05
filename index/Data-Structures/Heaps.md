@@ -12,12 +12,12 @@
 
 **Why Use It:**
 - **Logarithmic Operations**: O(log n) time for insertion, extremum access, and extraction
-- **Union Support**: Efficient heap merging with O(log n) complexity
+- **Union Support**: Heap merging with O(log n) complexity
 - **Flexible Ordering**: Supports custom comparison functions for min or max heaps
 - **Lazy Delete**: Supports decrease/increase key operations through hash table indirection
 - **Generic Elements**: Can store any comparable data type
 
-**Best For:** Priority queues, heap-based algorithms, mergeable heaps, scheduling systems requiring efficient min/max extraction.
+**Best For:** Priority queues, heap-based algorithms, mergeable heaps, scheduling systems requiring min/max extraction.
 
 **Note:** BSD License. Decrease-key operations use hash table indirection to maintain O(log n) complexity.
 
@@ -32,7 +32,7 @@
 
 **System Name:** `heap`
 
-**Purpose:** Binary heap implementation for priority queues and efficient min/max operations.
+**Purpose:** Binary heap implementation for priority queues and min/max operations.
 
 **Why Use It:**
 - **Priority Queue**: O(log n) insertion and O(log n) extraction of min/max elements
@@ -82,16 +82,15 @@
 **Purpose:** A portable, performant, and thread-safe binary heap / priority queue.
 
 **Why Use It:**
-- **Priority Queue**: Efficient priority queue implementation
+- **Priority Queue**: Priority queue implementation
 - **Binary Heap**: Classic binary heap data structure
 - **Thread-Safe**: Concurrent access support
-- **Performance**: Optimized for speed
 - **Portable**: Works on multiple implementations
 - **Bordeaux Threads**: Thread safety via bordeaux-threads (non-SBCL)
 - **MIT License**: Permissive license
 - **Simple API**: Easy to use priority queue
 
-**Best For:** Applications requiring priority queues, task scheduling, or any use case needing efficient min/max heap operations with thread safety.
+**Best For:** Applications requiring priority queues, task scheduling, or any use case needing min/max heap operations with thread safety.
 
 **ocicl recipes:** [pileup](https://github.com/ocicl/pileup/blob/master/README.org)
 

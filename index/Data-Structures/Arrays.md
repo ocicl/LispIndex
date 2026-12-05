@@ -34,7 +34,7 @@
 **Purpose:** Collection of functions and macros for manipulating Common Lisp arrays and data frames.
 
 **Why Use It:**
-- **Array Manipulation**: Comprehensive array operations beyond CL standard
+- **Array Manipulation**: Array operations beyond CL standard
 - **Data Frame Support**: Works with Lisp-Stat data frames
 - **Slicing**: Array slicing and indexing operations
 - **Transformation**: Reshape, transpose, and transform arrays
@@ -121,11 +121,10 @@
 
 **Why Use It:**
 - **Auto-Resizing**: Automatically grows as needed
-- **Optimized**: Specialized for fixnum storage
-- **Performance**: Fast operations on integer arrays
+- **Fixnum Storage**: Specialized for fixnum storage
 - **Simple API**: Easy-to-use dynamic array implementation
 
-**Best For:** Applications needing efficient dynamic integer arrays.
+**Best For:** Applications needing dynamic integer arrays.
 
 **Note:** Licensed under MIT. Author: Michael Fiano.
 
@@ -169,7 +168,7 @@
 - **Array Resizing**: Resize simple arrays
 - **Simple Arrays**: Maintain simple array property
 - **Alexandria**: Utility support
-- **Parachute Tests**: Comprehensive testing
+- **Parachute Tests**: Parachute test suite
 - **MIT License**: Permissive license
 
 **Best For:** Applications needing to resize arrays while ensuring they remain simple arrays for performance.
@@ -188,7 +187,7 @@
 **Purpose:** DSL for array and data-frame slicing and selection.
 
 **Why Use It:**
-- **Array Slicing**: Powerful array indexing and slicing operations
+- **Array Slicing**: Array indexing and slicing operations
 - **Data Frame Support**: Works with data frames for data science
 - **DSL**: Domain-specific language for selections
 - **Lisp-Stat Integration**: Part of the Lisp-Stat ecosystem
@@ -196,7 +195,7 @@
 - **Anaphoric Macros**: Convenient selection syntax
 - **MS-PL License**: Microsoft Public License
 
-**Best For:** Data analysis, scientific computing, or any application requiring sophisticated array slicing and data frame operations.
+**Best For:** Data analysis, scientific computing, or any application requiring array slicing and data frame operations.
 
 **ocicl recipes:** [select](https://github.com/ocicl/select/blob/master/README.org)
 

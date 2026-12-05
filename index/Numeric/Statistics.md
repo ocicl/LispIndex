@@ -16,7 +16,7 @@
 
 **Best For:** Mathematical and statistical computation when you need specific routines.
 
-**Note:** Unmaintained. Consider modern alternatives for new projects.
+**Note:** Unmaintained.
 
 **ocicl recipes:** [cl-mathstats](https://github.com/ocicl/cl-mathstats/blob/master/README.org)
 
@@ -108,7 +108,7 @@
 
 **Best For:** Statistical simulation, Monte Carlo methods, random testing, scientific computing.
 
-**Note:** MIT license. Version 0.9.0. Production-ready random variate generation.
+**Note:** MIT license. Version 0.9.0. Random variate generation.
 
 **ocicl recipes:** [cl-variates](https://github.com/ocicl/cl-variates/blob/master/README.org)
 
@@ -172,7 +172,6 @@
 
 **Why Use It:**
 - **Statistics**: Statistical analysis functions
-- **Classic Library**: Well-established statistical tools
 - **Research**: Used in computational research
 - **Simple**: Straightforward statistical operations
 
@@ -195,9 +194,9 @@
 
 **Why Use It:**
 - **Streaming Quantiles**: Compute quantiles without storing all data
-- **Memory Efficient**: Approximate quantiles with bounded memory
+- **Memory Bounded**: Approximate quantiles with bounded memory
 - **Algorithm**: Based on Cormode & Muthukrishnan ICDE'05 paper
-- **Statistics**: Essential for streaming analytics
+- **Statistics**: For streaming analytics
 - **Prometheus Support**: Used by prometheus.cl for summary metrics
 - **MIT License**: Permissive licensing
 
@@ -217,7 +216,7 @@
 **Purpose:** Consolidated system of statistical functions for Common Lisp.
 
 **Why Use It:**
-- **Statistical Functions**: Comprehensive statistical operations
+- **Statistical Functions**: Statistical operations
 - **Multiple Sources**: Consolidates statistics from multiple libraries
 - **Distributions**: Integration with distributions library
 - **Lisp-Stat Ecosystem**: Part of Lisp-Stat project
@@ -225,7 +224,7 @@
 - **Num-Utils**: Numerical utilities integration
 - **MS-PL License**: Microsoft Public License
 
-**Best For:** Data analysis, statistical computing, and scientific applications requiring a comprehensive statistics library.
+**Best For:** Data analysis, statistical computing, and scientific applications requiring a statistics library.
 
 **ocicl recipes:** [statistics](https://github.com/ocicl/statistics/blob/master/README.org)
 

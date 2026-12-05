@@ -20,7 +20,6 @@
 - **Error Handling**: Customizable error handling
 - **GET/POST**: Easy access to request parameters
 - **Multiprocessing**: Handles concurrent requests
-- **Widely Used**: Classic, battle-tested web server
 
 **Best For:** Production Common Lisp web applications.
 
@@ -40,15 +39,14 @@
 **Purpose:** Fast non-blocking HTTP server built on libev.
 
 **Why Use It:**
-- **Extremely Fast**: One of the fastest web servers in any language
+- **Speed Goal**: Aims to be the fastest web server written in any language
 - **Non-Blocking**: Built on libev event loop
 - **Clustering**: Multi-worker support
 - **SSL**: SSL/TLS support
 - **Lack Compatible**: Works with Lack middleware
-- **Production Ready**: Used in production despite BETA label
-- **Benchmarks**: Outperforms many other web servers
+- **Benchmarks**: Benchmark results included in the repository
 
-**Best For:** High-performance web applications requiring maximum speed.
+**Best For:** Web applications where HTTP server speed matters.
 
 **Note:** BETA quality but very stable. Requires debug nil in production.
 
@@ -148,7 +146,7 @@
 - **UTF-8 Support**: Uses trivial-utf-8
 - **Request Handling**: Basic HTTP request/response
 
-**Best For:** Learning how web servers work or simple applications needing a lightweight HTTP server.
+**Best For:** Learning how web servers work or simple applications needing a simple HTTP server.
 
 **ocicl recipes:** [myweb](https://github.com/ocicl/myweb/blob/master/README.org)
 
@@ -165,14 +163,14 @@
 
 **Why Use It:**
 - **Web Server**: Minimal HTTP server
-- **Hunchentoot Based**: Proven codebase
+- **Hunchentoot Based**: Stripped-down version of Hunchentoot
 - **SSL Support**: HTTPS via CL+SSL
 - **Cookies**: Cookie handling
 - **Threading**: Bordeaux-threads support
 - **RFC 2388**: Multipart form data
 - **BSD License**: Permissive license
 
-**Best For:** Projects needing a minimal, lightweight HTTP server without the full feature set of Hunchentoot.
+**Best For:** Projects needing a minimal HTTP server without the full feature set of Hunchentoot.
 
 **ocicl recipes:** [toot](https://github.com/ocicl/toot/blob/master/README.org)
 
@@ -190,14 +188,14 @@
 **Why Use It:**
 - **Async Web Server**: Event-driven HTTP server
 - **CL-Async**: Built on cl-async event loop
-- **High Performance**: Non-blocking I/O
+- **Non-Blocking I/O**: Asynchronous non-blocking I/O
 - **WebSocket Support**: Optional WebSocket capability
 - **Fast HTTP Parsing**: Uses fast-http parser
 - **Plugin System**: Extensible architecture
 - **SSL Support**: Optional SSL/TLS support
 - **MIT License**: Permissive licensing
 
-**Best For:** High-performance web applications, REST APIs, or real-time services requiring asynchronous request handling.
+**Best For:** Web applications, REST APIs, or real-time services requiring asynchronous request handling.
 
 **ocicl recipes:** [wookie](https://github.com/ocicl/wookie/blob/master/README.org)
 

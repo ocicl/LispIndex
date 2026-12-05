@@ -111,7 +111,7 @@
 
 **Best For:** CLI applications, terminal UIs, colored logging, text-based interfaces.
 
-**Note:** Essential for creating rich terminal user interfaces.
+**Note:** Provides ANSI escape sequences for terminal user interfaces.
 
 ---
 

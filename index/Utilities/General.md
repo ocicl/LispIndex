@@ -35,7 +35,7 @@
 - **IO Utilities**: Simplified file and stream operations
 - **JSON/YAML**: Easy JSON and YAML handling with reference paths
 - **Logging**: Simple logging facilities
-- **Testing**: Lightweight testing utilities
+- **Testing**: Testing utilities
 - **Colorizing**: Terminal output colorization
 - **Clone Utilities**: Object cloning helpers
 
@@ -52,15 +52,12 @@
 
 **System Name:** `alexandria`
 
-**Purpose:** Collection of portable Common Lisp utilities (the most widely-used utility library).
+**Purpose:** Collection of portable Common Lisp utilities.
 
 **Why Use It:**
-- **Industry Standard**: The de facto standard utility library for Common Lisp
-- **Conservative**: Stable, well-tested, conservative API
-- **Comprehensive**: Hash table, sequence, list, control flow, macro, and symbol utilities
+- **Utility Coverage**: Hash table, sequence, list, control flow, macro, and symbol utilities
 - **Portable**: Works across all major Common Lisp implementations
 - **Well Documented**: Extensive documentation and examples
-- **Community Standard**: Used by countless projects; knowing Alexandria is essential
 
 **Best For:** Every Common Lisp project. Alexandria should be your first dependency for general utilities.
 
@@ -80,8 +77,6 @@
 **Why Use It:**
 - **Alexandria Extension**: Builds on Alexandria with additional utilities
 - **Less Conservative**: Includes utilities that didn't make it into Alexandria
-- **Modern Features**: More contemporary Common Lisp idioms
-- **Well Maintained**: Active maintenance and development
 
 **Best For:** Projects wanting more utilities beyond Alexandria's conservative set.
 
@@ -107,7 +102,7 @@
 
 **Best For:** Maintaining legacy applications that depend on it, particularly UCW-based web applications.
 
-**Note:** For new projects, use more modern alternatives like Alexandria. Arnesi is primarily maintained for legacy support.
+**Note:** For new projects, use the replacement libraries suggested in the README. Arnesi is primarily maintained for legacy support.
 
 **ocicl recipes:** [arnesi](https://github.com/ocicl/arnesi/blob/master/README.org)
 
@@ -192,7 +187,7 @@
 - **No Conflicts**: Safe to use both together
 - **Wider Net**: Borrows from other Lisps and languages
 - **Good Citizen**: Uses existing libraries when possible
-- **Comprehensive**: Extensive utility collection
+- **Utility Collection**: Collection of utilities
 - **String Utilities**: Better string handling
 - **Sequence Utilities**: Advanced sequence operations
 - **Internal Definitions**: Local function definitions
@@ -200,7 +195,7 @@
 
 **Best For:** General-purpose utilities beyond Alexandria.
 
-**Note:** More extensive than Alexandria, very well-documented.
+**Note:** Documentation is a stated goal of the project.
 
 **ocicl recipes:** [serapeum](https://github.com/ocicl/serapeum/blob/master/README.org)
 
@@ -261,7 +256,7 @@
 
 **System Name:** `alexandria+`
 
-**Purpose:** Extensions and additions to the popular Alexandria utility library.
+**Purpose:** Extensions and additions to the Alexandria utility library.
 
 **Why Use It:**
 - **Additional Utilities**: More general-purpose utilities building on Alexandria's foundation
@@ -312,7 +307,7 @@
 - **Arrow Macros and Extensions**: Threading macros, pattern matching, type declarations, and functional utilities
 - **Three Deployment Forms**: Available as binary, REPL, or library/core image for different use cases
 
-**Best For:** Newcomers to Common Lisp, scripting tasks, rapid prototyping, and developers wanting modern conveniences without manual library setup.
+**Best For:** Newcomers to Common Lisp, scripting tasks, rapid prototyping, and developers wanting built-in conveniences without manual library setup.
 
 **Note:** MIT license. Active development (API may change). Includes 50+ libraries for web, data, strings, and more. Built on SBCL.
 
@@ -378,7 +373,7 @@
 **Why Use It:**
 - **Organized Packages**: Groups CL standard symbols into hierarchical packages (LIB.* and STD.*)
 - **Easier Discovery**: Find functions via tab completion through categorized structure
-- **Symbol Search**: Powerful find-syms function for searching symbols by name and description
+- **Symbol Search**: find-syms function for searching symbols by name and description
 - **Class-Based Organization**: Access methods specialised to classes via dedicated packages
 - **Lazy Loading**: Third-party systems loaded on demand
 - **IDE Integration**: Works with SLIME/SLY completion
@@ -517,7 +512,7 @@
 **Purpose:** Collection of metabang.com's Common Lisp utilities.
 
 **Why Use It:**
-- **Comprehensive Utilities**: Date/time, file operations, sequences, strings
+- **Utilities**: Date/time, file operations, sequences, strings
 - **Macros**: Useful macro definitions
 - **Search Functions**: Enhanced searching capabilities
 - **Platform Abstraction**: Generic interface for implementation-specific features
@@ -569,7 +564,7 @@
 - **Type Utilities**: Type-specifier-p, type-expand across implementations
 - **Symbol Queries**: Check if symbols are global or special
 - **Multi-Implementation**: SBCL, CCL, ECL, CLISP, Allegro, CMUCL, ABCL, LispWorks
-- **Lightweight**: Small, focused utility library
+- **Small Utility Library**: Small, focused utility library
 
 **Best For:** Portable introspection, development tools, autodoc generation.
 
@@ -663,7 +658,6 @@
 - **System Building**: Tools for constructing intrinsic and extrinsic systems
 - **Package Management**: Utilities for managing package locks
 - **Clean Interfaces**: Organized interface definition support
-- **Modern Design**: Contemporary approach to system organization
 
 **Best For:** Building complex systems with clean architectural boundaries.
 
@@ -684,10 +678,10 @@
 
 **Why Use It:**
 - **Utility Functions**: Collection of broadly useful utilities
-- **Optimized Code**: Support for high-performance compilation settings
+- **Optimization Settings**: ASDF component type for compiling a source file with maximum optimization
 - **Type Utilities**: Enhanced type handling and checking
 - **Sequence Operations**: Extended sequence manipulation functions
-- **Octet Handling**: Efficient byte array operations
+- **Octet Handling**: Byte array operations
 
 **Best For:** General-purpose utilities and performance-critical code.
 
@@ -733,12 +727,12 @@
 - **Extended Utilities**: Common utilities used across hu.dwim projects
 - **MOP Integration**: Uses closer-mop for metaobject protocol features
 - **Anaphoric Macros**: Includes anaphora for anaphoric constructs
-- **Iteration**: Uses iterate for sophisticated looping
+- **Iteration**: Uses iterate for looping
 - **Binding**: Uses metabang-bind for destructuring
 - **Foundation Layer**: Base layer for other hu.dwim libraries
 - **Alexandria**: Includes alexandria utilities
 
-**Best For:** Projects using the hu.dwim ecosystem or needing a comprehensive utility library with MOP and iteration support.
+**Best For:** Projects using the hu.dwim ecosystem or needing a utility library with MOP and iteration support.
 
 ---
 
@@ -800,7 +794,7 @@
 **Purpose:** Various utilities, this is the most basic system that only introduce a small number of external dependencies.
 
 **Why Use It:**
-- **Comprehensive Utilities**: Large collection of utility functions
+- **Utilities**: Large collection of utility functions
 - **Threading**: Thread utilities via bordeaux-threads
 - **Error Handling**: Advanced error handling with backtraces
 - **Hash Tables**: Enhanced hash table utilities
@@ -810,7 +804,7 @@
 - **Patterns**: Pattern matching support
 - **Multiple Subsystems**: Specialized subsystems for authorization, FSM, XML, i18n, SOAP, command-line, etc.
 
-**Best For:** Large projects needing a comprehensive utility library with many optional extension systems.
+**Best For:** Large projects needing a utility library with many optional extension systems.
 
 **ocicl recipes:** [hu.dwim.util](https://github.com/ocicl/hu.dwim.util/blob/master/README.org)
 
@@ -854,7 +848,7 @@
 - **Customizable**: Define custom copy behavior
 - **ContextL Support**: Optional ContextL integration
 - **Deep Copy**: Recursive deep copying
-- **Shallow Copy**: Efficient shallow copying
+- **Shallow Copy**: Shallow copying
 - **Generic**: Works with CLOS objects
 
 **Best For:** Applications requiring object cloning, undo/redo systems, snapshotting, or managing complex object graphs.
@@ -875,7 +869,7 @@
 **Purpose:** A utility library.
 
 **Why Use It:**
-- **Comprehensive Utils**: Wide variety of utility functions
+- **Utilities**: Wide variety of utility functions
 - **Serapeum**: Built on Serapeum utilities
 - **Type Utilities**: Type checking and manipulation
 - **Sequence Ops**: Enhanced sequence operations
@@ -884,7 +878,7 @@
 - **Filesystem**: File and directory utilities
 - **Math**: Mathematical utilities
 
-**Best For:** Projects wanting a comprehensive utility library, or developers familiar with the mfiano ecosystem.
+**Best For:** Projects wanting a utility library, or developers familiar with the mfiano ecosystem.
 
 **ocicl recipes:** [mfiano-utils](https://github.com/ocicl/mfiano-utils/blob/master/README.org)
 
@@ -905,7 +899,7 @@
 - **Standalone Packages**: Minimal dependencies, modular utilities
 - **Indentation Support**: Defines indentation for macros with trivial-indent
 - **Multiple Utilities**: Collection of independent useful tools
-- **Modern License**: Mozilla Public License 2.0
+- **License**: Mozilla Public License 2.0
 
 **Best For:** Adding convenient utility macros and functions to Common Lisp projects without heavy dependencies.
 
@@ -958,7 +952,7 @@
 - **Closer MOP**: CLOS MOP compatibility
 - **MIT License**: Permissive license
 
-**Best For:** Projects wanting a comprehensive collection of advanced Common Lisp utilities including iteration, binding, and CLOS extensions.
+**Best For:** Projects wanting a collection of Common Lisp utilities including iteration, binding, and CLOS extensions.
 
 **ocicl recipes:** [tfeb-lisp-hax](https://github.com/ocicl/tfeb-lisp-hax/blob/master/README.org)
 
@@ -1001,7 +995,7 @@
 **Purpose:** Radical utilities - a collection of basic utilities for syntactic extension and data structure handling.
 
 **Why Use It:**
-- **Comprehensive Utilities**: Collection of utilities developed over years of CL history
+- **Utilities**: Collection of utilities developed over years of CL history
 - **Modular Package System**: Hierarchy of packages that can be used on-demand
 - **Syntactic Extensions**: Tools for extending Common Lisp syntax
 - **Data Structure Handling**: Enhanced handling of lists, hash tables, arrays, sequences
@@ -1102,7 +1096,7 @@
 - **STR Function**: Convenient string concatenation
 - **BSD License**: Permissive licensing
 
-**Best For:** Projects wanting a lightweight utility library with essential string, file, and date functions.
+**Best For:** Projects wanting a minimalist utility library with string, file, and date functions.
 
 **ocicl recipes:** [wu-sugar](https://github.com/ocicl/wu-sugar/blob/master/README.org)
 

@@ -16,7 +16,7 @@
 - **Data Processing**: Replace hundreds of lines with single APL expressions
 - **Algorithmic Power**: APL's expressive power for numeric processing
 - **Lisp Integration**: Full integration with Common Lisp - access Lisp data, databases, files, etc.
-- **Modern APL**: Professional implementation with ongoing development
+- **APL Implementation**: Compiles a subset of APL into Common Lisp
 
 **Best For:** Numeric and array-heavy computation, data analysis, and developers who want APL's expressive power with Lisp's connectivity.
 
@@ -61,7 +61,7 @@
 - **Nested Functions**: Support for nested lambda expressions in function bodies
 - **Shortened Arguments**: Can group arguments (Afx.x equivalent to Af.Ax.x)
 - **Church Encodings**: Includes Church booleans, numerals, and arithmetic operations
-- **Educational Tool**: Great for learning lambda calculus concepts
+- **Educational Tool**: Define Lisp functions using lambda calculus concepts
 
 **Best For:** Computer science education, functional programming exploration, lambda calculus experimentation.
 

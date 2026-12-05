@@ -36,10 +36,8 @@
 
 **Why Use It:**
 - **HTTP Client**: Full-featured HTTP client
-- **Well-Established**: Standard HTTP client for CL
 - **Comprehensive**: Supports cookies, authentication, SSL, etc.
 - **Documentation**: Well-documented
-- **Widely Used**: One of the most common HTTP clients
 
 **Best For:** Making HTTP requests from Common Lisp.
 
@@ -88,9 +86,9 @@
 - **No OpenSSL on Windows**: Easier Windows support than Drakma
 - **Redirects**: Automatic redirect following
 - **Form-Data**: Auto-detects multipart when needed
-- **Modern**: Successor to Drakma
+- **Drakma Alternative**: Alternative HTTP client to Drakma
 
-**Best For:** Modern HTTP client needs with performance focus.
+**Best For:** HTTP client needs with a focus on performance.
 
 **Note:** BETA quality. Faster than Drakma.
 
@@ -109,8 +107,7 @@
 
 **Why Use It:**
 - **HTTP Requests**: Simple HTTP client operations
-- **Clean API**: Intuitive request/response interface
-- **Modern**: Support for modern HTTP features
+- **Request/Response API**: Request/response interface
 
 **Best For:** Web API clients, HTTP requests, REST API consumption.
 
@@ -130,7 +127,7 @@
 - **Form Handling**: Parse and submit web forms
 - **Link Extraction**: Extract and follow links
 - **DOM Traversal**: Navigate and query HTML DOM
-- **Drakma Backend**: Built on robust Drakma HTTP client
+- **Drakma Backend**: Built on Drakma HTTP client
 
 **Best For:** Web scraping, automated testing, form automation, content extraction.
 
@@ -198,7 +195,7 @@
 - **GET/POST**: Basic HTTP methods
 - **Usocket**: Socket-based
 - **Base64**: Authentication support
-- **Lightweight**: Minimal dependencies
+- **Dependencies**: Minimal dependencies
 - **MIT License**: Permissive license
 
 **Best For:** Simple applications needing basic HTTP client functionality without heavy dependencies.
@@ -223,7 +220,7 @@
 - **URI Handling**: PURI integration for URI parsing
 - **LLGPL License**: Permissive Lisp licensing
 
-**Best For:** Simple HTTP client operations when you need a lightweight solution without the complexity of larger HTTP libraries.
+**Best For:** Simple HTTP client operations when you need a basic solution without the complexity of larger HTTP libraries.
 
 **ocicl recipes:** [s-http-client](https://github.com/ocicl/s-http-client/blob/master/README.org)
 

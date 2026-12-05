@@ -38,7 +38,7 @@
 - **Clojure Concurrency**: future, promise, deref, deliver, atom operations
 - **Cross-Platform**: Works with bordeaux-threads on multiple implementations
 - **Compare-and-Swap**: Uses atomics package when available
-- **Well-Tested**: Comprehensive test suite across SBCL, CCL, ABCL
+- **Test Suite**: Test suite across SBCL, ABCL, CCL
 
 **Best For:** Concurrent programming, async operations, thread coordination.
 
@@ -60,7 +60,7 @@
 **Why Use It:**
 - **Thread Safety**: Automatic slot-level locking
 - **Metaclass**: MOP-based metaclass for concurrent access
-- **Reader/Writer Locks**: Efficient read/write lock support
+- **Reader/Writer Locks**: Read/write lock support
 - **Parallel Programming**: Simplify multithreaded code
 - **Automatic Locking**: Locks acquired automatically on slot access
 - **Bordeaux-Threads**: Cross-implementation threading

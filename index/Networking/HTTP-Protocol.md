@@ -11,17 +11,16 @@
 **Purpose:** Fast HTTP request/response protocol parser.
 
 **Why Use It:**
-- **Fast**: High-performance HTTP parsing
 - **Both Directions**: Parses requests and responses
 - **Keep-Alive**: Handles persistent streams
 - **Chunked Encoding**: Decodes chunked transfer encoding
 - **Low-Level APIs**: Zero-allocation parsing APIs
 - **Streaming**: Always streaming, no buffering option
-- **Structure Classes**: Fast structure-based design
+- **Structure Classes**: Structure-based design
 
 **Best For:** High-performance HTTP parsing for servers and clients.
 
-**Note:** Similar to http-parse but faster with some API differences.
+**Note:** Similar to http-parse with some API differences.
 
 **ocicl recipes:** [fast-http](https://github.com/ocicl/fast-http/blob/master/README.org)
 
@@ -45,7 +44,7 @@
 
 **Best For:** Parsing HTTP POST request bodies.
 
-**Note:** Essential for web servers and HTTP clients.
+**Note:** HTTP body parser for web servers and HTTP clients.
 
 **ocicl recipes:** [http-body](https://github.com/ocicl/http-body/blob/master/README.org)
 
@@ -64,12 +63,12 @@
 - **Chunked Encoding**: HTTP/1.1 chunked transfer encoding
 - **Portable**: Works across implementations
 - **Trivial Gray Streams**: Built on trivial-gray-streams
-- **Essential for HTTP**: Used by Hunchentoot and Drakma
+- **Used By**: Hunchentoot and Drakma
 - **By Edi Weitz**: Same author as Hunchentoot, CL-WHO
 
 **Best For:** HTTP chunked encoding/decoding.
 
-**Note:** Essential HTTP library component.
+**Note:** Component library used by HTTP clients and servers.
 
 **ocicl recipes:** [chunga](https://github.com/ocicl/chunga/blob/main/README.org)
 
@@ -107,7 +106,7 @@
 - **Multiplexing**: Multiple streams over single connection
 - **Performance**: Binary protocol with header compression
 
-**Best For:** Modern web servers/clients, high-performance HTTP, web APIs.
+**Best For:** HTTP/2 web servers/clients and web APIs.
 
 **Note:** HTTP/2 protocol (RFC 7540) implementation.
 
@@ -129,7 +128,7 @@
 - **Flow Control**: Proper HTTP/2 flow control and priority (RFC9218 settings)
 - **Handler System**: Define exact and pattern-based request handlers
 
-**Best For:** Modern HTTP clients/servers, high-performance web services, HTTP/2 APIs, multiplexed connections.
+**Best For:** HTTP clients/servers, web services, HTTP/2 APIs, multiplexed connections.
 
 **Note:** Tested on SBCL, occasionally ECL. Comprehensive tutorials available. MIT license.
 

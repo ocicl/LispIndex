@@ -36,7 +36,7 @@
 
 **Why Use It:**
 - **Line Editing**: Readline-like functionality
-- **Lightweight**: Minimal alternative to readline
+- **Minimal**: Minimal alternative to readline
 - **History**: Command history support
 - **Cross-Platform**: Works across platforms
 

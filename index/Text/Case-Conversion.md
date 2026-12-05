@@ -60,7 +60,7 @@
 - **Many Cases**: camelCase, PascalCase, snake_case, param-case, CONSTANT_CASE, etc.
 - **Unicode Support**: Uses cl-ppcre-unicode
 - **Simple Functions**: One function per case type
-- **Well-Tested**: Comprehensive test coverage with FiveAM
+- **Tests**: Test coverage with FiveAM
 - **MPL 2.0 License**: Mozilla Public License
 - **Clean API**: Straightforward case conversion
 

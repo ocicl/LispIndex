@@ -95,7 +95,7 @@
 
 **Best For:** Programmatic generation of diagrams, charts, badges, graphics.
 
-**Note:** Popular choice for server-side graphics generation.
+**Note:** Draws into PNG files with a PDF-like interface; usable for server-side graphics generation.
 
 **ocicl recipes:** [vecto](https://github.com/ocicl/vecto/blob/master/README.org)
 

@@ -12,7 +12,7 @@
 
 **Why Use It:**
 - **YAML Support**: Parse and emit YAML data
-- **Libyaml Backend**: Fast C library backend
+- **Libyaml Backend**: C library backend
 - **Simple API**: `parse`, `emit`, `emit-to-string` functions
 - **Multi-Document**: Support for multi-document YAML files
 

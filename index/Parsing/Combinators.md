@@ -13,15 +13,15 @@
 **Why Use It:**
 - **Combinator Style**: Compose parsers functionally
 - **Parsec-inspired**: Similar to Haskell's Parsec
-- **Lazy Evaluation**: Efficient parsing
+- **Lazy Evaluation**: Lazy evaluation in parsing
 - **Memoization**: Optional memoization for performance
 - **Token Parsers**: Built-in token parsing utilities
 - **BSD License**: Permissive licensing
-- **Elegant**: Functional approach to parsing
+- **Functional Parsing**: Functional approach to parsing
 
 **Best For:** Parsing with composable, reusable parser components.
 
-**Note:** Functional alternative to traditional parser generators.
+**Note:** Parser combinators library inspired by Parsec.
 
 **ocicl recipes:** [cl-parser-combinators](https://github.com/ocicl/cl-parser-combinators/blob/master/README.org)
 
@@ -114,7 +114,7 @@
 
 **Why Use It:**
 - **Combinator Approach**: Compose small parsers into larger ones
-- **Lazy Evaluation**: Efficient lazy stream processing
+- **Lazy Evaluation**: Lazy stream processing
 - **Memoization**: Optional memoization for performance
 - **Context Management**: Track parsing state and backtracking
 - **Token Parsers**: Pre-built parsers for common token types
@@ -134,15 +134,15 @@
 **Purpose:** Procedural vector parser.
 
 **Why Use It:**
-- **Vector Parsing**: Efficient parsing of byte vectors
+- **Vector Parsing**: Parsing of byte vectors
 - **Procedural Style**: Imperative parsing approach for clarity
 - **Fast**: Optimized for performance on vector data
 - **Low-Level**: Direct control over parsing operations
 - **Babel Integration**: Character encoding support
-- **Zero-Copy**: Efficient parsing without unnecessary copying
+- **Zero-Copy**: Parsing without unnecessary copying
 - **BSD License**: 2-Clause BSD license
 
-**Best For:** Network protocol parsers, binary file format readers, or any application requiring fast procedural parsing of byte vectors.
+**Best For:** Network protocol parsers, binary file format readers, or any application requiring procedural parsing of byte vectors.
 
 **ocicl recipes:** [proc-parse](https://github.com/ocicl/proc-parse/blob/master/README.org)
 

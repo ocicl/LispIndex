@@ -37,7 +37,7 @@
 - **Video Decoding**: Decode Theora video format
 - **OGG Container**: Support for OGG/Theora files
 - **CFFI Bindings**: Wraps theorafile C library
-- **Memory Regions**: Efficient memory management
+- **Memory Regions**: Memory region management
 
 **Best For:** Video playback, multimedia applications, game cutscenes, media players.
 

@@ -16,12 +16,11 @@
 - **SSL/TLS**: Can use cl+ssl for secure connections
 - **Attachments**: Send emails with file attachments
 - **Simple API**: `send-email` function with keyword arguments
-- **Well-Tested**: Stable and widely used
 - **Multiple Recipients**: Support for To, CC, BCC fields
 
 **Best For:** Sending email notifications, alerts, and reports from applications.
 
-**Note:** De facto standard SMTP client for Common Lisp.
+**Note:** SMTP client for Common Lisp.
 
 **ocicl recipes:** [cl-smtp](https://github.com/ocicl/cl-smtp/blob/master/README.org)
 
@@ -45,7 +44,7 @@
 
 **Best For:** Transactional emails, web applications, notification systems.
 
-**Note:** By Alexander Artemenko. Easier than SMTP for modern web apps.
+**Note:** By Alexander Artemenko. Sends email via the Mailgun API.
 
 **ocicl recipes:** [mailgun](https://github.com/ocicl/mailgun/blob/master/README.org)
 
@@ -61,7 +60,7 @@
 **Purpose:** Library for handling character encodings and conversions in SBCL.
 
 **Why Use It:**
-- **SBCL-Specific**: Optimized for SBCL implementation
+- **SBCL-Specific**: Targets SBCL implementation
 - **Encoding Support**: Handle various character encodings
 - **External Formats**: Work with flexi-streams external formats
 
@@ -83,7 +82,7 @@
 **Purpose:** Email and mail folder protocols for Common Lisp.
 
 **Why Use It:**
-- **Email**: Comprehensive email handling
+- **Email**: Email handling
 - **IMAP**: IMAP folder support
 - **POP3**: POP3 mail retrieval
 - **SMTP**: SMTP mail sending
@@ -93,7 +92,7 @@
 - **Base64/QP**: Base64 and Quoted-Printable encoding
 - **SSL Support**: Optional SSL/TLS via CL+SSL
 
-**Best For:** Email clients, mail processing systems, automated email handling, or applications requiring comprehensive email protocol support.
+**Best For:** Email clients, mail processing systems, automated email handling, or applications requiring email protocol support.
 
 **ocicl recipes:** [mel-base](https://github.com/ocicl/mel-base/blob/master/README.org)
 

@@ -61,11 +61,10 @@
 - **Loops and Conditionals**: Full control structures
 - **Filters**: Django-style filters
 - **Separation**: Clean separation of logic and presentation
-- **Well-Documented**: Comprehensive documentation
 
 **Best For:** Web applications needing a full-featured template engine.
 
-**Note:** Popular CL template engine.
+**Note:** CL template engine.
 
 **ocicl recipes:** [djula](https://github.com/ocicl/djula/blob/master/README.org)
 
@@ -91,7 +90,7 @@
 
 **Best For:** Template-based code generation when you want pure CL in templates.
 
-**Note:** Great for teams with non-Lisp designers.
+**Note:** Designed for teams with non-Lisp designers.
 
 **ocicl recipes:** [eco](https://github.com/ocicl/eco/blob/master/README.org)
 
@@ -113,11 +112,10 @@
 - **Intelligent Cache**: Auto-reload templates when changed
 - **Reusable**: Cache and reuse compiled templates
 - **Not Just HTML**: Works for any text format
-- **Well-Documented**: Comprehensive documentation
 
 **Best For:** Web applications using template-based HTML generation.
 
-**Note:** Very mature, widely-used template system.
+**Note:** Template system.
 
 **ocicl recipes:** [html-template](https://github.com/ocicl/html-template/blob/master/README.org)
 
@@ -143,7 +141,7 @@
 
 **Best For:** Logic-free templating, web views, email templates.
 
-**Note:** Popular choice for Mustache templating in Common Lisp.
+**Note:** Implementation of Mustache v1.1.2+λ for Common Lisp.
 
 **ocicl recipes:** [cl-mustache](https://github.com/ocicl/cl-mustache/blob/master/README.org)
 
@@ -253,7 +251,7 @@
 - **GNU M4 Compatibility**: Targets GNU M4 compatibility
 - **Pure Lisp**: No external dependencies on M4 binary
 - **Macro Processing**: Full macro expansion and text processing
-- **Template System**: Can be used as sophisticated template engine
+- **Template System**: Can be used as a template engine
 
 **Best For:** Build systems, code generation, template processing, autoconf alternatives.
 
@@ -275,8 +273,8 @@
 **Why Use It:**
 - **Template Engine**: Embed Lisp code in text templates
 - **Stream-based**: Built on trivial-gray-streams for flexibility
-- **Pattern Matching**: Uses Trivia for powerful matching capabilities
-- **Lightweight**: Simple and focused template system
+- **Pattern Matching**: Uses Trivia for matching
+- **Template System**: Simple, focused template system
 
 **Best For:** Code generation, text templating, web templates, document generation.
 

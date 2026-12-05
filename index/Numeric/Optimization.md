@@ -37,7 +37,7 @@
 - **Multiple Methods**: Various optimization algorithms
 - **Single/Multi Variable**: Optimize functions of one or many arguments
 - **Real-Valued**: Work with real-valued functions
-- **Documented**: Comprehensive online documentation
+- **Documented**: Online documentation
 - **Pure Lisp**: No external dependencies
 
 **Best For:** Numerical optimization, function minimization, scientific computing.
@@ -61,7 +61,7 @@
 - **LP Solver**: Solve linear programming optimization problems
 - **Mathematical Optimization**: Find optimal solutions to constrained problems
 - **Clean API**: Simple interface for defining and solving LP problems
-- **Well-Documented**: Comprehensive documentation and examples
+- **Documentation**: Documentation and examples
 
 **Best For:** Optimization problems, resource allocation, operations research, mathematical modeling.
 
@@ -85,7 +85,7 @@
 - **Greedy Heuristics**: Nearest neighbor and best insertion methods
 - **Tabu Search**: Advanced metaheuristic for solution improvement
 - **Visualization**: Generate route visualizations using Vecto
-- **Testing Suite**: Comprehensive test cases included
+- **Testing Suite**: Test cases included
 
 **Best For:** Logistics optimization, delivery routing, and operations research.
 

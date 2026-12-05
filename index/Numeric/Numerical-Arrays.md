@@ -65,7 +65,7 @@
 **Purpose:** Multi-dimensional array library with BLAS, CUBLAS, and CUDA support.
 
 **Why Use It:**
-- **BLAS Integration**: Efficient linear algebra via BLAS/CUBLAS
+- **BLAS Integration**: Linear algebra via BLAS/CUBLAS
 - **CUDA Support**: GPU acceleration for matrix operations
 - **Foreign Interface**: Efficient interfacing to C/CUDA code
 - **Convolution**: Neural network convolution operations

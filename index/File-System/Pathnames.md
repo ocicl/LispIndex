@@ -21,7 +21,7 @@
 
 **Best For:** Portable file and directory manipulation.
 
-**Note:** Essential for cross-platform filesystem operations.
+**Note:** Cross-platform filesystem operations.
 
 **ocicl recipes:** [cl-fad](https://github.com/ocicl/cl-fad/blob/main/README.org)
 
@@ -106,7 +106,7 @@
 - **Portable Paths**: Filesystem-location-independent code
 - **Path Utilities**: Simplify pathname handling
 - **Logical Alternative**: Alternative to CL logical pathnames
-- **Clean API**: Simpler than standard logical pathnames
+- **Illogical Hosts**: Pathnames relative to base directories via illogical hosts such as :HOME
 
 **Best For:** Portable file access, relative pathname handling, build systems.
 

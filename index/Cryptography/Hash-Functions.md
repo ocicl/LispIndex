@@ -64,7 +64,7 @@
 - **Low-Level API**: sha3-init, sha3-update, sha3-final for streaming
 - **Optimized**: Specialized for 64-bit, 32-bit, and efficient fixnum implementations
 
-**Best For:** Secure hashing, cryptographic applications, modern hash algorithm needs.
+**Best For:** Secure hashing, cryptographic applications, SHA-3 hash algorithm needs.
 
 **Note:** Portable across ANSI CL. 30-100 cycles/byte on i7 (SBCL 64/CMU 32-bit).
 

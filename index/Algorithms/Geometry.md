@@ -88,7 +88,6 @@
 - **Miniball**: Minimum bounding sphere computation
 - **Normalization**: Mesh normalization operations
 - **3D Graphics**: Foundation for 3D graphics operations
-- **Documentation**: Comprehensive documentation
 
 **Best For:** 3D graphics applications, mesh processing, computational geometry, or game development requiring mesh algorithms.
 
@@ -106,12 +105,12 @@
 **Purpose:** An implementation of the Quickhull convex hull construction algorithm.
 
 **Why Use It:**
-- **Convex Hull**: Efficient 3D convex hull computation
+- **Convex Hull**: 3D convex hull computation
 - **3D Math**: Integration with 3d-math library
-- **Fast Algorithm**: O(n log n) average case performance
-- **Documented**: Comprehensive documentation
+- **Algorithm**: O(n log n) average case performance
+- **Documented**: Includes documentation
 - **Game Development**: Useful for collision detection and physics
-- **Graphics**: Essential for computational geometry tasks
+- **Graphics**: For computational geometry tasks
 - **Zlib License**: Permissive licensing
 
 **Best For:** Game development, computational geometry, physics simulations, or 3D graphics applications requiring convex hull operations.

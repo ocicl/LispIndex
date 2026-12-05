@@ -8,17 +8,17 @@
 
 **System Name:** `cl-bloom`
 
-**Purpose:** Efficient Bloom filter implementation.
+**Purpose:** Bloom filter implementation.
 
 **Why Use It:**
-- **Space-Efficient**: Probabilistic set membership testing
+- **Set Membership**: Probabilistic set membership testing
 - **Configurable**: Set capacity and false-positive rate
 - **Static Allocation**: Optional static vector allocation
 - **Fast Hashing**: Efficient hashing implementation
 - **Automatic Sizing**: Calculates optimal size and hash count
 - **Resource Management**: Manual cleanup with `destroy-filter` or automatic with `with-filter`
 
-**Best For:** Applications needing space-efficient probabilistic set membership testing.
+**Best For:** Applications needing probabilistic set membership testing.
 
 **ocicl recipes:** [cl-bloom](https://github.com/ocicl/cl-bloom/blob/master/README.org)
 
@@ -31,7 +31,7 @@
 
 **System Name:** `cl-bloom-filter`
 
-**Purpose:** Space-efficient probabilistic data structure for fast membership testing with configurable false positive rates.
+**Purpose:** Space-efficient probabilistic data structure for membership testing with configurable false positive rates.
 
 **Why Use It:**
 - **Space Efficient**: Dramatically reduced memory footprint compared to storing actual elements

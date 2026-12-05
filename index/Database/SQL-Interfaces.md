@@ -16,12 +16,11 @@
 - **Prepared Statements**: Parameterized queries for safety
 - **Convenience Functions**: `fetch`, `fetch-all`, `do-sql`
 - **Connection Pooling**: Available via cl-dbi-connection-pool
-- **Modern Design**: Clean, well-documented API
 - **Active Development**: Maintained and updated
 
 **Best For:** Database access abstraction, portable database code.
 
-**Note:** De facto standard for database-agnostic access in CL.
+**Note:** Database-agnostic access in CL.
 
 **ocicl recipes:** [cl-dbi](https://github.com/ocicl/cl-dbi/blob/master/README.org)
 
@@ -45,8 +44,7 @@
 - **Connection Pooling**: Built-in connection pool support
 - **Transactions**: Full transaction support
 - **LLGPL License**: Lisp-friendly LGPL
-- **Mature**: Long history and stable API
-- **Comprehensive**: Feature-rich database access
+- **Database Access**: Database access library
 
 **Best For:** Full-featured ORM, legacy database systems, complex SQL needs.
 
@@ -66,7 +64,7 @@
 **Purpose:** Connection pooling for CL-DBI database connections.
 
 **Why Use It:**
-- **Performance**: Reuse database connections efficiently
+- **Connection Reuse**: Reuse database connections
 - **Resource management**: Control connection lifecycle automatically
 - **DBI compatibility**: Works with any CL-DBI driver
 
@@ -88,12 +86,12 @@
 **Purpose:** Fluid backend for CLSQL database interface with connection pooling.
 
 **Why Use It:**
-- **Connection Pooling**: Efficient database connection management
+- **Connection Pooling**: Database connection management
 - **CLSQL Backend**: Extends CLSQL with pooling capabilities
 - **Performance**: Reduces connection overhead in multi-threaded apps
 - **Error Handling**: Includes error-on-print-object-p option
 
-**Best For:** Web applications, multi-threaded database access, high-performance CLSQL apps.
+**Best For:** Web applications, multi-threaded database access, CLSQL apps.
 
 **Note:** Snapshot branch separate from main CLSQL. MIT License.
 

@@ -134,7 +134,7 @@
 
 **Best For:** Projects wanting consistent, extensible standard operations.
 
-**Note:** Makes CL feel more modern and consistent.
+**Note:** Provides generic functions for standard CL operations.
 
 **ocicl recipes:** [generic-cl](https://github.com/ocicl/generic-cl/blob/master/README.org)
 
@@ -301,7 +301,7 @@
 - **Abstract Classes**: Prevent instantiation of base classes
 - **Singleton Pattern**: Ensure only one instance exists
 - **Metaclass-Based**: Implemented via CLOS metaclasses
-- **Lightweight**: Minimal implementation with clear API
+- **Minimal**: Minimal implementation
 - **Build-Friendly**: Compatible with various build systems
 
 **Best For:** Design patterns, object-oriented architecture, global state management.
@@ -324,8 +324,8 @@
 **Why Use It:**
 - **Dynamic Variable Dispatch**: Specialize methods based on special variable values
 - **Context-Oriented Programming**: Implement context-aware behavior
-- **CLOS Integration**: Seamless integration with standard CLOS
-- **Lightweight**: Minimal overhead with closer-mop
+- **CLOS Integration**: Integrates with standard CLOS
+- **Minimal Dependencies**: Uses closer-mop
 
 **Best For:** Context-aware applications, behavior adaptation, configuration-dependent dispatch.
 
@@ -563,7 +563,7 @@
 - **Metaprogramming**: Advanced class organization techniques
 - **Hierarchical Naming**: Organize classes with structured names
 
-**Best For:** Projects needing sophisticated class naming schemes, multi-dimensional type systems, or advanced CLOS metaprogramming.
+**Best For:** Projects needing class naming schemes, multi-dimensional type systems, or CLOS metaprogramming.
 
 **ocicl recipes:** [list-named-class](https://github.com/ocicl/list-named-class/blob/master/README.org)
 

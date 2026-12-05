@@ -13,10 +13,9 @@
 **Why Use It:**
 - **OpenGL Access**: Complete OpenGL API bindings
 - **CFFI-based**: Uses CFFI for bindings
-- **Modern OpenGL**: Supports recent OpenGL versions
+- **OpenGL Bindings**: Common Lisp bindings to OpenGL
 - **Cross-platform**: Works on multiple platforms
 - **BSD License**: Permissive licensing
-- **Well-maintained**: Active development
 - **Documentation**: Good API coverage
 
 **Best For:** 3D graphics, game development, visualization.
@@ -47,7 +46,7 @@
 - **Multiple Layouts**: Separate, interleaved, block VBO layouts
 - **Named Programs**: Symbolic program and uniform names
 
-**Best For:** Modern OpenGL applications, shader management, VAO handling.
+**Best For:** OpenGL applications, shader management, VAO handling.
 
 **Note:** Originally from sdl2kit. Part of lispgames suite.
 

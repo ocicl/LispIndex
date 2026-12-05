@@ -35,15 +35,15 @@
 **Why Use It:**
 - **Modern API**: Clean, discoverable string functions
 - **Consistent**: `s` always last argument for piping
-- **Comprehensive**: trim, concat, join, split, case conversion, and more
+- **String Functions**: trim, concat, join, split, case conversion, and more
 - **Fixes Surprises**: `(str:downcase nil)` => `nil` (not `"nil"`)
 - **One Dependency**: Only depends on cl-ppcre
 - **Well Documented**: Extensive documentation and examples
 - **Ultralisp**: Available on Ultralisp
 
-**Best For:** Any project doing string manipulation - this is a modern, ergonomic alternative to built-in functions.
+**Best For:** Any project doing string manipulation.
 
-**Note:** Very popular library, highly recommended.
+**Note:** String manipulation library with functions such as trim, concat, join, split and case conversion.
 
 **ocicl recipes:** [cl-str](https://github.com/ocicl/cl-str/blob/main/README.org)
 
@@ -85,7 +85,7 @@
 - **Simple Syntax**: Python-style string interpolation with `{variable}` syntax
 - **Format Support**: Inline format directives for formatted interpolation
 - **Minimal**: Around 120 lines of code with no dependencies
-- **Lightweight**: Focused solely on string interpolation
+- **String Interpolation**: Focused solely on string interpolation
 
 **Best For:** Projects needing simple string interpolation without the full feature set of cl-interpol.
 
@@ -105,9 +105,9 @@
 **Purpose:** Operations on ASCII-only strings with performance optimizations.
 
 **Why Use It:**
-- **Performance**: Optimized for ASCII-only string operations
+- **ASCII Specialization**: Specialized for ASCII-only string operations
 - **Type Safety**: Ensures strings contain only ASCII characters
-- **String Utilities**: Case conversion, trimming, searching optimized for ASCII
+- **String Utilities**: Case conversion, trimming, searching for ASCII strings
 - **Low-Level Control**: Direct byte-level operations when working with ASCII
 
 **Best For:** Protocol implementation, network programming, ASCII text processing, performance-critical code.
@@ -121,7 +121,7 @@
 
 **System Name:** `big-string`
 
-**Purpose:** Efficient handling of large string concatenation and manipulation.
+**Purpose:** Handling of large string concatenation and manipulation.
 
 **Why Use It:**
 - **Linear Time Operations**: Guarantees linear time complexity for string operations
@@ -195,7 +195,7 @@
 - **Prefix Completion**: Find suffixes given a prefix
 - **Auto-completion**: Implement command-line or text completion
 - **Exact Matching**: Precise string completion algorithm
-- **Lightweight**: Simple, focused functionality
+- **Focused**: Simple, focused functionality
 - **No Dependencies**: Minimal footprint
 
 **Best For:** REPL completions, command-line interfaces, text editors, auto-suggest features.

@@ -16,7 +16,7 @@
 - **ARM Support**: Special handling for ARM architecture binaries
 - **Binary I/O**: Uses com.gigamonkeys.binary-data for structured binary reading/writing
 - **External Tools**: Integrates with external disassemblers via trivial-shell
-- **Pattern Matching**: Uses metabang-bind for elegant destructuring
+- **Pattern Matching**: Uses metabang-bind for destructuring
 
 **Best For:** Reverse engineering, binary analysis, program instrumentation, and security research involving ELF executables.
 

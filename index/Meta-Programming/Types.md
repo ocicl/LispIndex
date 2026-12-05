@@ -180,7 +180,7 @@
 
 **Why Use It:**
 - **Extensible Coercion**: Define custom coercion rules
-- **Type-based Dispatch**: Efficient type-based coercion selection
+- **Type-based Dispatch**: Type-based coercion selection
 - **Optimizing**: Support for compile-time optimization of coercions
 - **Integration**: Works with extensible-compound-types
 
@@ -232,7 +232,7 @@
 - **BDD-Based**: Reduced Ordered Binary Decision Diagram algorithms
 - **Type Analysis**: Advanced Common Lisp type system analysis
 
-**Best For:** Advanced type analysis, compiler optimizations, type-based code generation, or projects requiring sophisticated type system operations.
+**Best For:** Type analysis, compiler optimizations, type-based code generation, or projects requiring type system operations.
 
 **ocicl recipes:** [lisp-types](https://github.com/ocicl/lisp-types/blob/master/README.org)
 
@@ -258,7 +258,7 @@
 - **Type Coercion**: Automatic and manual type coercion
 - **SBCL Deftransform**: SBCL-specific optimizations
 
-**Best For:** Advanced Common Lisp projects requiring sophisticated type systems, static typing benefits, or high-performance polymorphic dispatch.
+**Best For:** Advanced Common Lisp projects requiring type systems, static typing benefits, or polymorphic dispatch.
 
 **ocicl recipes:** [peltadot](https://github.com/ocicl/peltadot/blob/master/README.org)
 
@@ -323,11 +323,11 @@
 - **Function Templates**: Define generic function templates
 - **Type Specialization**: Generate specialized versions for different types
 - **Compile-Time Expansion**: Templates expanded at compile time
-- **Performance**: Create optimized type-specific code
+- **Performance**: Create type-specific code
 - **Documentation Utils**: Integrated documentation support
 - **zlib License**: Permissive licensing
 
-**Best For:** High-performance libraries that need type-specialized code generation without runtime overhead.
+**Best For:** Libraries that need type-specialized code generation without runtime overhead.
 
 **ocicl recipes:** [type-templates](https://github.com/ocicl/type-templates/blob/master/README.org)
 

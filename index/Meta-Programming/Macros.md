@@ -121,8 +121,8 @@
 **Purpose:** Destructuring extension of `let*`.
 
 **Why Use It:**
-- **Destructuring**: Powerful destructuring in let bindings
-- **Clean Syntax**: More consistent than metabang-bind
+- **Destructuring**: Destructuring in let bindings
+- **Syntax**: Clean, consistent syntax and small implementation
 - **&ign**: Ignore values cleanly
 - **Placeholder Macros**: Editor hints and syntax highlighting
 - **Easy Extension**: Very easy to extend
@@ -144,7 +144,7 @@
 
 **System Name:** `metabang-bind`
 
-**Purpose:** Powerful destructuring bind macro (bind is let and more).
+**Purpose:** Destructuring bind macro (bind is let and more).
 
 **Why Use It:**
 - **Destructuring**: Advanced destructuring beyond let
@@ -154,7 +154,7 @@
 
 **Best For:** Complex destructuring patterns.
 
-**Note:** Unmaintained but still widely used. See let-plus for maintained alternative.
+**Note:** Unmaintained. See let-plus for maintained alternative.
 
 **ocicl recipes:** [metabang-bind](https://github.com/ocicl/metabang-bind/blob/master/README.org)
 
@@ -198,7 +198,6 @@
 - **Collecting Macros**: Easy value aggregation
 - **arnesi Origin**: Extracted from arnesi for lighter dependency
 - **Aggregators**: Functions/objects that combine many values
-- **Performance**: Optimized collection operations
 - **API Evolution**: Diverged from arnesi for improvements
 - **Common Patterns**: Reducing and collecting idioms
 
@@ -347,7 +346,7 @@
 
 **Best For:** Resource management, custom WITH-* macros, cleanup patterns, file handling.
 
-**Note:** Comprehensive replacement for individual WITH-* macros.
+**Note:** Single macro that can stand in for individual WITH-* macros.
 
 **ocicl recipes:** [Clith](https://github.com/ocicl/Clith/blob/master/README.org)
 
@@ -480,9 +479,9 @@
 **Why Use It:**
 - **Advanced Macros**: Techniques from "Let Over Lambda" book by Doug Hoyte
 - **Closure Patterns**: Advanced closure and macro patterns
-- **Code from Book**: Production-ready code from the book
+- **Code from Book**: Production version of macros from the book
 - **Reader Macros**: Named readtables support for custom syntax
-- **Defmacro Utilities**: Powerful macro-writing tools
+- **Defmacro Utilities**: Macro-writing tools
 
 **Best For:** Advanced macro programming, closure techniques, metaprogramming.
 
@@ -547,8 +546,6 @@
 **Why Use It:**
 - **Unified DEF**: Single DEF macro replaces various def* forms
 - **Extensible**: Custom definition types can be added
-- **Cleaner Syntax**: More elegant than multiple def* macros
-- **Simple**: Lightweight implementation
 
 **Best For:** Projects preferring a unified definition macro over separate def* forms.
 
@@ -636,7 +633,7 @@
 
 **System Name:** `letrec`
 
-**Purpose:** A simple alternative to Scheme's LETREC.
+**Purpose:** A simple macro imitating Scheme's LETREC.
 
 **Why Use It:**
 - **Recursive Bindings**: Scheme-like letrec for CL
@@ -662,7 +659,7 @@
 **Purpose:** Combine LET and MULTIPLE-VALUE-BIND with less verbosity.
 
 **Why Use It:**
-- **Concise Syntax**: Less verbose than nested bindings
+- **Binding Syntax**: Alternative syntax for nested bindings
 - **Multiple Values**: Handle multiple values elegantly
 - **LETV and LETV***: Both parallel and sequential versions
 - **Less Indentation**: Cleaner code structure
@@ -711,10 +708,10 @@
 - **Macro Scope**: Bindings spanning entire macro expansion
 - **Metaprogramming**: Advanced macro programming techniques
 - **Expansion Control**: Control variable scope during macroexpansion
-- **Code Generation**: Sophisticated code generation patterns
+- **Code Generation**: Code generation patterns
 - **Alexandria**: Built on Alexandria utilities
 
-**Best For:** Advanced macro systems, code generation frameworks, or projects requiring sophisticated control over macroexpansion environments.
+**Best For:** Macro systems, code generation frameworks, or projects requiring control over macroexpansion environments.
 
 **ocicl recipes:** [macrodynamics](https://github.com/ocicl/macrodynamics/blob/master/README.org)
 

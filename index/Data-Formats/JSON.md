@@ -20,7 +20,7 @@
 
 **Best For:** Applications needing JSON encoding/decoding with flexibility for customization.
 
-**Note:** One of the most widely-used JSON libraries for CL.
+**Note:** JSON encoding and decoding library for Common Lisp.
 
 **ocicl recipes:** [cl-json](https://github.com/ocicl/cl-json/blob/main/README.org)
 
@@ -121,7 +121,7 @@
 **Purpose:** Fast JSON encoder and decoder.
 
 **Why Use It:**
-- **Extremely Fast**: Faster than jsown
+- **Speed**: Faster than jsown
 - **Multiple Formats**: Plist, alist, jsown, hash-table
 - **Octets Output**: Can return octets instead of strings
 - **Compiled Encoders**: Compile-time encoder optimization
@@ -130,7 +130,7 @@
 
 **Best For:** High-performance JSON encoding/decoding.
 
-**Note:** One of the fastest CL JSON libraries.
+**Note:** Faster than jsown, according to its README.
 
 **ocicl recipes:** [jonathan](https://github.com/ocicl/jonathan/blob/master/README.org)
 
@@ -150,11 +150,10 @@
 - **No Object Model**: Doesn't impose object model on your application
 - **Streaming**: Streaming JSON encoding
 - **Well-Documented**: Good documentation
-- **Widely Used**: Popular JSON library
 
 **Best For:** JSON encoding/decoding when you don't need Jonathan's speed.
 
-**Note:** Alternative to Jonathan, focuses on simplicity.
+**Note:** Encodes and decodes JSON without imposing an object model on the application.
 
 **ocicl recipes:** [yason](https://github.com/ocicl/yason/blob/master/README.org)
 
@@ -167,21 +166,20 @@
 
 **System Name:** `jsown`
 
-**Purpose:** High-performance JSON parser for Common Lisp.
+**Purpose:** JSON parser for Common Lisp.
 
 **Why Use It:**
-- **Performance**: Very fast JSON parsing
 - **Selective Parsing**: Parse only specific keys you need
 - **Compile-time Optimization**: Compiler macros for keyword selection
 - **Modifiable**: Edit parsed JSON structures
 - **Convenience Macros**: `new-js`, `extend-js` for building objects
 - **Accessors**: `val` function with setf support
-- **Lightweight**: Minimal dependencies
+- **Minimal Dependencies**: Few dependencies
 - **MIT License**: Permissive licensing
 
-**Best For:** High-performance JSON parsing, especially when selecting specific keys.
+**Best For:** JSON parsing, especially when selecting specific keys.
 
-**Note:** Excellent choice when you need maximum JSON parsing speed.
+**Note:** Supports selecting specific keys when parsing JSON.
 
 **ocicl recipes:** [jsown](https://github.com/ocicl/jsown/blob/master/README.org)
 
@@ -203,8 +201,8 @@
 - **Custom Serialization**: Specialize for custom types
 - **Type Coercion**: Flexible type mapping
 - **CLOS Support**: Serialize standard-object instances
-- **Well-Tested**: Comprehensive test suite
-- **Modern Design**: Clean, well-documented API
+- **Test Suite**: Includes a test suite
+- **Documented API**: API documented in the README
 
 **Best For:** Applications requiring strict JSON compliance and safety.
 
@@ -272,7 +270,7 @@
 **Purpose:** Metaclass for bridging CLOS and JSON objects.
 
 **Why Use It:**
-- **CLOS-JSON Bridge**: Seamlessly convert between CLOS objects and JSON representations
+- **CLOS-JSON Bridge**: Convert between CLOS objects and JSON representations
 - **Declarative Mapping**: Define JSON keys and types directly in slot options
 - **Type Control**: Enforce types like :string, :number, :bool, :hash-table, :vector, :list
 - **Null Semantics**: JSON null maps to unbound slots, NIL maps to boolean false
@@ -393,8 +391,7 @@
 **Why Use It:**
 - **Simple JSON**: Straightforward JSON parsing and generation
 - **No Dependencies**: Pure Lisp implementation
-- **Lightweight**: Single-file implementation
-- **Fast**: Efficient parsing for common use cases
+- **Single File**: Single-file implementation
 
 **Best For:** Basic JSON parsing and generation without complex dependencies.
 
@@ -411,13 +408,12 @@
 
 **System Name:** `json-lib`
 
-**Purpose:** A simple and relatively fast JSON parser and encoder.
+**Purpose:** A simple JSON parser and encoder.
 
 **Why Use It:**
-- **Fast Parsing**: Optimized JSON processing
 - **Encoding/Decoding**: Bi-directional JSON support
 - **Simple API**: Easy to use interface
-- **Comprehensive**: File and stream support via cl-fad
+- **File and Streams**: File and stream support via cl-fad
 
 **Best For:** JSON API development, data serialization, configuration files.
 
@@ -437,14 +433,14 @@
 **Purpose:** JSON reading and writing for Common Lisp.
 
 **Why Use It:**
-- **JSON Support**: Fast JSON parsing and generation
+- **JSON Support**: JSON parsing and generation
 - **Configurable**: Flexible configuration options
 - **CLOS Integration**: Closer-MOP for object serialization
-- **Streaming**: Efficient stream-based reading and writing
+- **Streaming**: Stream-based reading and writing
 - **Standards Compliant**: Comprehensive JSON test suite included
 - **MIT License**: Permissive licensing
 
-**Best For:** Applications requiring fast, configurable JSON parsing and generation with good standards compliance.
+**Best For:** Applications requiring configurable JSON parsing and generation with good standards compliance.
 
 **ocicl recipes:** [shasht](https://github.com/ocicl/shasht/blob/master/README.org)
 
@@ -480,7 +476,7 @@
 
 **System Name:** `cl-jsonpath`
 
-**Purpose:** A lightweight JSONPath library for Common Lisp with RFC 9535 compliance.
+**Purpose:** A JSONPath library for Common Lisp with RFC 9535 compliance.
 
 **Upstream:** [Project source](https://git.sr.ht/~hajovonta/cl-jsonpath)
 

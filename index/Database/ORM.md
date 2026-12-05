@@ -128,7 +128,7 @@
 
 **Why Use It:**
 - **Password Hashing**: Secure password storage with Ironclad
-- **Mito Integration**: Seamless integration with Mito models
+- **Mito Integration**: Integration with Mito models
 - **Simple API**: Easy-to-use authentication helpers
 - **Encoding Support**: Babel for character encoding
 
@@ -206,7 +206,7 @@
 
 **Best For:** Database applications, web backends, data persistence.
 
-**Note:** Licensed under BSD 3-Clause. Author: Eitaro Fukamachi. Modern ORM for CL.
+**Note:** Licensed under BSD 3-Clause. Author: Eitaro Fukamachi. ORM for CL.
 
 **ocicl recipes:** [integral](https://github.com/ocicl/integral/blob/master/README.org)
 

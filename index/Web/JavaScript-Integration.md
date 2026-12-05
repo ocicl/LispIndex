@@ -35,7 +35,7 @@
 
 **Why Use It:**
 - **Source Map Generation**: Create source maps for transpiled JavaScript code
-- **Base64 VLQ Encoding**: Implements efficient Base64 VLQ encoding for mappings
+- **Base64 VLQ Encoding**: Implements Base64 VLQ encoding for mappings
 - **JSON Output**: Generates standard source map JSON format
 - **Debugging Support**: Enables debugging of generated JavaScript in browser dev tools
 
@@ -57,10 +57,10 @@
 **Purpose:** Simple AJAX support for Hunchentoot web server.
 
 **Why Use It:**
-- **Hunchentoot Integration**: Seamless AJAX handling for Hunchentoot applications
+- **Hunchentoot Integration**: AJAX handling for Hunchentoot applications
 - **Minimal Setup**: Simple API for AJAX endpoints
 - **Client-Server Communication**: Easy asynchronous communication between browser and server
-- **Lightweight**: Single-file implementation with no heavy dependencies
+- **Single File**: Single-file implementation
 
 **Best For:** Hunchentoot AJAX applications, dynamic web pages, client-server communication.
 
@@ -84,7 +84,7 @@
 - **Transcription Aid**: Eases translating ES6 examples into Parenscript, and documents existing Parenscript features that cover the same ground
 - **ES5 Output**: Like Parenscript, outputs ES5 compatible code
 
-**Best For:** Best for Parenscript users porting modern ES6 JavaScript examples.
+**Best For:** Parenscript users porting ES6 JavaScript examples.
 
 **Upstream:** [Project source](https://github.com/BnMcGn/paren6)
 

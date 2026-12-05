@@ -61,7 +61,7 @@
 
 **Why Use It:**
 - **Object Diffs**: Track changes between CLOS object states
-- **Compact Storage**: Efficient representation using minimal space
+- **Compact Storage**: Compact representation
 - **Recursive**: Handle infinite layers of nested objects
 - **Apply/Create**: Both diff creation and application
 - **Customizable Test**: Configurable equality test function

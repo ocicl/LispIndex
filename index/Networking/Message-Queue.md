@@ -16,7 +16,7 @@
 - **Tube-Based Organization**: Supports organizing jobs into named tubes for flexible routing and prioritization
 - **Priority and Timing Control**: Configure job priority, delay before availability, and time-to-run limits
 - **Worker-Friendly API**: Simple reserve/delete workflow with timeout support and deadline management
-- **Production Ready**: Properly handles error conditions as Lisp conditions, enables parallel worker processes
+- **Error Handling**: Handles error conditions as Lisp conditions, enables parallel worker processes
 
 **Best For:** Building distributed task queues, background job processing systems, web application job queuing, worker pool implementations, and asynchronous message passing between components.
 
@@ -83,7 +83,7 @@
 - **HTTP Queue**: Simple HTTP-based message queuing
 - **Easy API**: Make-queue, enqueue, dequeue operations
 - **Status Monitoring**: Check queue status
-- **Lightweight**: Minimal dependencies
+- **HTTPSQS Client**: Client library for accessing HTTPSQS message queue
 
 **Best For:** Message queuing, job queues, async task processing.
 
@@ -107,7 +107,7 @@
 - **Producer/Consumer**: Full Kafka producer and consumer support
 - **Garbage Collection**: Automatic resource management
 - **Error Handling**: Out-of-band error processing
-- **Modern Features**: Supports idempotent producers and consumer groups
+- **Kafka Features**: Supports idempotent producers and consumer groups
 
 **Best For:** Event streaming, message queues, distributed systems, real-time data pipelines.
 
@@ -152,7 +152,7 @@
 **Why Use It:**
 - **ZeroMQ Integration**: CFFI bindings to ZeroMQ messaging library
 - **Messaging Patterns**: Support for pub/sub, req/rep, push/pull patterns
-- **High Performance**: Leverage ZeroMQ's efficient messaging
+- **ZeroMQ**: Bindings to ZeroMQ messaging
 - **Multiple APIs**: Both C-style and Lisp-friendly APIs provided
 
 **Best For:** Distributed systems, message queues, inter-process communication, microservices.
@@ -175,7 +175,7 @@
 **Purpose:** ZeroMQ 3.2+ bindings.
 
 **Why Use It:**
-- **ZeroMQ**: High-performance asynchronous messaging library bindings
+- **ZeroMQ**: Asynchronous messaging library bindings
 - **Multiple Patterns**: Support for pub-sub, req-rep, push-pull, and more
 - **CFFI-based**: Direct bindings to ZeroMQ C library
 - **Thread-Safe**: Works with bordeaux-threads
@@ -183,7 +183,7 @@
 - **Compatible**: ZeroMQ 3.2 and later versions
 - **Unlicense**: Public domain dedication
 
-**Best For:** Distributed systems, microservices, message queues, or any application requiring high-performance asynchronous messaging.
+**Best For:** Distributed systems, microservices, message queues, or any application requiring asynchronous messaging.
 
 **ocicl recipes:** [pzmq](https://github.com/ocicl/pzmq/blob/master/README.org)
 

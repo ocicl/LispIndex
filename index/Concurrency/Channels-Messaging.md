@@ -16,13 +16,13 @@
 - **Go-like**: Similar to Go's goroutines and channels
 - **Select**: Multi-way concurrent control (select statement)
 - **Buffered/Unbuffered**: Both channel types supported
-- **Thread Pools**: Efficient thread management
+- **Thread Pools**: Thread management
 - **Portable**: Works across CL implementations
 - **Structured Concurrency**: Clear communication patterns
 
 **Best For:** Concurrent programming with message passing instead of shared state.
 
-**Note:** Alternative to lparallel for CSP-style concurrency.
+**Note:** CSP-style concurrency.
 
 **ocicl recipes:** [chanl](https://github.com/ocicl/chanl/blob/master/README.org)
 
@@ -43,7 +43,7 @@
 - **occam-inspired**: Based on occam programming language
 - **Blocking Operations**: Synchronous channel operations
 - **Well-documented**: HTML and text documentation
-- **Proven Design**: Based on work by Roger Peppe and Russ Cox
+- **Design Origins**: Based on work by Roger Peppe and Russ Cox
 
 **Best For:** CSP concurrency, thread communication, message passing patterns.
 

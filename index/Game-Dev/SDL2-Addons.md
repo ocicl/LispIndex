@@ -12,7 +12,7 @@
 
 **Why Use It:**
 - **Image Loading**: Load PNG, JPG, TIF images
-- **SDL Integration**: Works seamlessly with cl-sdl2
+- **SDL Integration**: Works with cl-sdl2
 - **Auto-Generation**: Uses cl-autowrap for bindings
 - **Simple API**: Easy `load-image` function
 

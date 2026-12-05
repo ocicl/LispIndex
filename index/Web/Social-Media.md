@@ -92,7 +92,7 @@
 - **Drakma**: HTTP requests
 - **API v2 & v6**: Multiple API versions
 - **Zlib License**: Very permissive
-- **Well Documented**: Comprehensive documentation
+- **Documentation**: Documentation included
 
 **Best For:** Applications needing to interact with Mastodon social network, post content, or build Mastodon bots.
 

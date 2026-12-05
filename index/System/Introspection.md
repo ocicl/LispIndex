@@ -126,7 +126,7 @@
 **Why Use It:**
 - **Battery Status**: Query battery level
 - **System Information**: Power status
-- **Package-Inferred**: Modern ASDF
+- **Package-Inferred**: ASDF package-inferred-system
 - **Cross-Platform**: Multi-OS support
 - **BSD License**: Permissive license
 

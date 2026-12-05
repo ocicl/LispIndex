@@ -12,7 +12,7 @@
 
 **Why Use It:**
 - **Cross-Platform**: Single codebase runs on desktop and web browsers
-- **Cairo Graphics**: Full Cairo API for sophisticated 2D graphics
+- **Cairo Graphics**: Cairo API for 2D graphics
 - **SDL2 Audio**: Play sounds and music with easy API
 - **Easy Distribution**: Generate AppImage, DMG, Windows installers, and WASM
 - **Font Support**: Custom fonts without installation
@@ -59,17 +59,17 @@
 
 **System Name:** `cl-cffi-cairo`
 
-**Purpose:** Modern CFFI-based Lisp binding to Cairo 2D graphics library with comprehensive test suite.
+**Purpose:** CFFI-based Lisp binding to Cairo 2D graphics library with a test suite.
 
 **Why Use It:**
-- **Modern Bindings**: Clean CFFI implementation replacing older interfaces
+- **CFFI Bindings**: CFFI implementation replacing older interfaces
 - **Multiple Backends**: X Window (Xlib/XCB), Quartz, Win32, image buffers, PostScript, PDF, SVG
 - **Hardware Acceleration**: Leverages X Render Extension for performance
 - **Complete API**: Vector graphics, Bézier curves, transformations, compositing, antialiased text
-- **Well Tested**: Comprehensive test suite with 1126+ checks (cairo-test package)
+- **Test Suite**: Test suite with 1126+ checks (cairo-test package)
 - **GTK Integration**: Loaded by cl-cffi-gtk3 and cl-cffi-gtk4 libraries
 
-**Best For:** Modern Common Lisp graphics applications, PDF/SVG generation, cross-platform 2D graphics, integration with GTK3/GTK4 applications, and projects requiring tested, maintained Cairo bindings.
+**Best For:** Common Lisp graphics applications, PDF/SVG generation, cross-platform 2D graphics, integration with GTK3/GTK4 applications, and projects requiring Cairo bindings.
 
 **Note:** MIT licensed. Runs on SBCL and CCL (Ubuntu, Windows). Examples available via cairo-example system. API documentation included in cl-cffi-gtk4 docs at crategus.com. Requires Cairo 1.18.4+.
 

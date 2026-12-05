@@ -13,8 +13,7 @@
 **Why Use It:**
 - **Game Development**: Cross-platform game development library
 - **Graphics/Audio**: Window management, graphics, audio, input
-- **Widely Used**: Standard library for CL game development
-- **Active Maintenance**: Well-maintained with many contributors
+- **Active Maintenance**: Maintained, with many contributors
 - **Cross-Platform**: Linux, macOS, Windows support
 
 **Best For:** 2D/3D game development and multimedia applications.
@@ -109,7 +108,7 @@
 
 **Why Use It:**
 - **SDL Bindings**: CFFI-based SDL 1.2 bindings for portability
-- **Graphics**: Comprehensive 2D graphics primitives
+- **Graphics**: 2D graphics primitives
 - **Events**: Keyboard, mouse, and joystick input handling
 - **Surfaces**: Image loading and surface manipulation
 - **Fonts**: Multiple font rendering systems (bitmap, TTF, GFX)

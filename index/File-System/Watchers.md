@@ -109,7 +109,7 @@
 - **File Monitoring**: Watch files and directories for modifications, creation, deletion
 - **Event-Based**: Receive notifications when filesystem events occur
 - **Non-Blocking**: Support for both blocking and non-blocking operations
-- **CFFI-Based**: Uses CFFI for efficient C interface
+- **CFFI-Based**: Uses CFFI for C interface
 
 **Best For:** File monitoring applications, hot-reloading systems, file synchronization tools.
 

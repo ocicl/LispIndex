@@ -81,7 +81,7 @@
 **Purpose:** Macro that generates specialized decision trees to dispatch on string equality.
 
 **Why Use It:**
-- **Optimized Dispatch**: Efficient string-based dispatch
+- **String Dispatch**: Dispatches on string equality
 - **Decision Trees**: Generates optimal decision trees
 - **Performance**: Faster than naive string comparison chains
 - **Compile-Time**: Optimization happens at compile time

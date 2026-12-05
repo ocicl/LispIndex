@@ -37,7 +37,7 @@
 **Why Use It:**
 - **Lossless Audio**: Read and write FLAC format for high-quality audio processing
 - **Metadata Access**: Extract and manipulate FLAC metadata and tags
-- **Streaming**: Encode/decode audio streams efficiently
+- **Streaming**: Encode/decode audio streams
 
 **Best For:** Audio processing, music applications, format conversion, audio tools.
 
@@ -57,7 +57,7 @@
 **Purpose:** Bindings to libmpg123 for cross-platform MPG1/2/3 decoding.
 
 **Why Use It:**
-- **Fast MP3 Decoding**: High-performance MPEG audio decoding via libmpg123
+- **MP3 Decoding**: MPEG audio decoding via libmpg123
 - **Cross-Platform**: Works on multiple operating systems
 - **ID3 Metadata**: Read and parse ID3 tag information
 - **Format Support**: Decode MP1, MP2, and MP3 audio formats
@@ -81,7 +81,7 @@
 **Purpose:** Implementation of the Quite OK Audio (QOA) format for audio encoding and decoding.
 
 **Why Use It:**
-- **Fast Audio Codec**: Simple and efficient audio compression
+- **Audio Codec**: QOA audio compression format
 - **Read/Write Support**: Both decode and encode QOA files
 - **Buffer Operations**: Piecemeal decoding with decode-to-buffer
 - **WAV Conversion**: Direct WAV to QOA conversion utility
@@ -108,7 +108,7 @@
 
 **Why Use It:**
 - **Simple Decoder**: Easy OGG/Vorbis file decoding
-- **stb_vorbis**: Uses proven single-file C library
+- **stb_vorbis**: Uses the single-file stb_vorbis C library
 - **Memory Safe**: Automatic resource management
 - **Stream Support**: Decode from memory or files
 
@@ -157,7 +157,7 @@
 - **Simple API**: Easy-to-use wrapper around libopusfile
 - **Low-Level Access**: CFFI bindings for direct library access
 - **Memory Management**: Automatic resource cleanup with trivial-garbage
-- **Static Vectors**: Efficient audio buffer handling
+- **Static Vectors**: Uses static vectors for audio buffers
 
 **Best For:** Audio applications requiring OGG/Opus format decoding.
 

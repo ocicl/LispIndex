@@ -12,14 +12,14 @@
 
 **Why Use It:**
 - **Portable Threading**: Works across all major CL implementations
-- **Essential Primitives**: Threads, mutexes, semaphores, condition variables
+- **Primitives**: Threads, mutexes, semaphores, condition variables
 - **Atomic Operations**: Some atomic operation support
-- **Standard Library**: De facto standard for threading in CL
-- **Well-Documented**: Comprehensive manual and documentation
+- **Threading API**: Portable thread, lock and condition variable API
+- **Documentation**: Manual and documentation
 
-**Best For:** Every project requiring threading - this is the standard threading library for Common Lisp.
+**Best For:** Projects requiring portable threading.
 
-**Note:** One of the most fundamental portable libraries in the CL ecosystem.
+**Note:** Portable threading library for Common Lisp.
 
 **ocicl recipes:** [bordeaux-threads](https://github.com/ocicl/bordeaux-threads/blob/main/README.org)
 
@@ -40,7 +40,7 @@
 - **Real-Time Systems**: Ensure critical threads run on dedicated cores
 - **Benchmarking**: Isolate workloads to specific CPUs for consistent measurements
 
-**Best For:** High-performance computing, real-time systems, performance optimization, parallel processing.
+**Best For:** Real-time systems, performance optimization, parallel processing.
 
 **Note:** Platform-specific. Part of more-cffi utilities. Unix/Linux focused.
 
@@ -62,7 +62,7 @@
 - **Error Handling**: Graceful thread failure handling
 - **Garbage Collection**: Uses trivial-garbage for cleanup
 
-**Best For:** Long-running applications needing robust background thread management with automatic recovery from failures.
+**Best For:** Long-running applications needing background thread management with automatic recovery from failures.
 
 **ocicl recipes:** [moira](https://github.com/ocicl/moira/blob/master/README.org)
 

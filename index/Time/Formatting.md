@@ -20,7 +20,7 @@
 
 **Best For:** Date formatting, timestamps, HTTP headers, log formatting, API responses.
 
-**Note:** Comprehensive strftime implementation compatible with C strftime.
+**Note:** strftime implementation compatible with C strftime.
 
 **ocicl recipes:** [cl-strftime](https://github.com/ocicl/cl-strftime/blob/master/README.org)
 
@@ -61,7 +61,7 @@
 - **Time String Conversion**: Convert universal time to/from string representations
 - **Simple API**: Just two main functions (R-UT and W-UT)
 - **Universal Time**: Works with Common Lisp's universal time format
-- **Lightweight**: Minimal dependencies and simple implementation
+- **Simple API**: READ-TIME-STRING and WRITE-TIME-STRING functions
 
 **Best For:** Applications that need to read or write universal time values as strings for logging, serialization, or display.
 

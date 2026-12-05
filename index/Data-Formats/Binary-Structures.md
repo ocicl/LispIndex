@@ -8,7 +8,7 @@
 
 **System Name:** `binary-io`
 
-**Purpose:** Binary file parsing (drop-in replacement for monkeylib-binary-data).
+**Purpose:** Binary file parsing.
 
 **Why Use It:**
 - **Practical Binary Files**: Based on Peter Seibel's book chapter
@@ -91,11 +91,11 @@
 - **Endianness**: Little and big endian support
 - **IEEE Floats**: single-float and double-float support
 - **Setfable**: All reader functions are setfable
-- **Compiler Optimizations**: Efficient generated code
+- **Compiler Optimizations**: Generated code optimized by the compiler
 
 **Best For:** Network protocols, file formats, binary data processing.
 
-**Note:** Centralizes binary I/O facilities. Comprehensive and efficient.
+**Note:** Centralizes binary I/O facilities.
 
 **ocicl recipes:** [nibbles](https://github.com/ocicl/nibbles/blob/master/README.org)
 
@@ -112,7 +112,7 @@
 
 **Why Use It:**
 - **Declarative Mapping**: Define mapping between Lisp objects and binary representations in single nested declaration statements
-- **Comprehensive Types**: Supports signed/unsigned integers, enums, bitfields, strings, floats, arrays, and compound records
+- **Types**: Supports signed/unsigned integers, enums, bitfields, strings, floats, arrays, and compound records
 - **Endianness Control**: Configurable big-endian or little-endian byte ordering via *endian* special variable
 - **Class/Struct Mapping**: Maps binary records to DEFCLASS classes or DEFSTRUCT structs with slot-level binary type specifications
 - **IEEE-754 Support**: Native support for 32/64-bit IEEE-754 floats including NaN and infinities
@@ -273,17 +273,17 @@
 
 **System Name:** `swap-bytes`
 
-**Purpose:** Optimized byte-swapping primitives for endianness conversion.
+**Purpose:** Byte-swapping primitives for endianness conversion.
 
 **Why Use It:**
 - **Endianness**: Convert between byte orders
 - **Optimized**: Implementation-specific optimizations (SBCL, CCL)
 - **Network Byte Order**: Network order conversions
-- **Binary Data**: Essential for binary protocol handling
+- **Binary Data**: Byte swapping for binary protocol handling
 - **Portable**: Fallback for unsupported implementations
 - **MIT License**: Permissive licensing
 
-**Best For:** Network protocols, binary file formats, or any application requiring efficient byte-order conversions.
+**Best For:** Network protocols, binary file formats, or any application requiring byte-order conversions.
 
 **ocicl recipes:** [swap-bytes](https://github.com/ocicl/swap-bytes/blob/master/README.org)
 

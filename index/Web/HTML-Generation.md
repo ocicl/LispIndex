@@ -12,14 +12,13 @@
 
 **Why Use It:**
 - **S-expression HTML**: Write HTML with Lisp syntax
-- **Compile-Time**: Efficient compile-time generation
+- **Compile-Time**: Compile-time HTML generation
 - **Readable**: Clean, readable HTML output
-- **Widely Used**: Classic HTML generation library
 - **No Dependencies**: Standalone library
 
 **Best For:** Generating HTML with Lisp syntax.
 
-**Note:** Classic library, predates many modern template systems.
+**Note:** HTML generation library.
 
 **ocicl recipes:** [cl-who](https://github.com/ocicl/cl-who/blob/master/README.org)
 
@@ -32,7 +31,7 @@
 
 **System Name:** `spinneret`
 
-**Purpose:** Modern HTML5 generation library.
+**Purpose:** HTML5 generation library.
 
 **Why Use It:**
 - **HTML5**: Targets HTML5 specifically
@@ -42,9 +41,9 @@
 - **Parenscript Support**: Same semantics in Lisp and Parenscript
 - **Validation**: Optional HTML validation
 - **Markdown**: Can interpret markdown
-- **Modern**: Better than CL-WHO for modern HTML
+- **HTML5**: Targets HTML5
 
-**Best For:** Modern HTML5 generation with clean output.
+**Best For:** HTML5 generation.
 
 **Note:** Aggressive interpretation of HTML syntax.
 
@@ -59,10 +58,10 @@
 
 **System Name:** `flute`
 
-**Purpose:** Beautiful, easily composable HTML5 generation library.
+**Purpose:** Composable HTML5 generation library.
 
 **Why Use It:**
-- **Simple Syntax**: Minimalistic, intuitive API
+- **Simple Syntax**: Simplistic API for builtin and customized elements
 - **Composable**: Define reusable components (React-like)
 - **Pretty Print**: Debug-friendly HTML output in REPL
 - **Modern**: HTML5 focused
@@ -72,7 +71,7 @@
 
 **Best For:** Web development, HTML generation, server-side rendering.
 
-**Note:** Modern alternative to CL-WHO with composable components.
+**Note:** Alternative to CL-WHO with composable components.
 
 **ocicl recipes:** [flute](https://github.com/ocicl/flute/blob/master/README.org)
 
@@ -93,7 +92,7 @@
 - **Reader Macro**: Integrates via reader macro system
 - **Lisp Escaping**: `,()` and `,@()` to embed Lisp expressions
 - **Custom Tags**: deftag for reusable HTML components
-- **Production Ready**: Used on Screenshotbot and other sites
+- **Usage**: Used on Screenshotbot and other sites
 
 **Best For:** Web development, template generation, HTML-heavy applications.
 
@@ -120,7 +119,7 @@
 
 **Best For:** Web development, HTML generation, templating.
 
-**Note:** Simple and lightweight HTML generation.
+**Note:** HTML generation.
 
 **ocicl recipes:** [cl-durian](https://github.com/ocicl/cl-durian/blob/master/README.org)
 
@@ -156,7 +155,7 @@
 
 **System Name:** `cl-markup`
 
-**Purpose:** Modern markup generation library for Common Lisp.
+**Purpose:** Markup generation library for Common Lisp.
 
 **Why Use It:**
 - **Fast Code Generation**: Compiles to efficient write-string sequences
@@ -213,12 +212,12 @@
 - **No innerHTML**: Avoids deprecated innerHTML API
 - **Event Listeners**: Attach event handlers directly during element definition (like React/JSX)
 - **Closures Preserved**: State and callbacks work naturally without string conversion
-- **Modern Approach**: Uses createElement and appendChild for proper DOM manipulation
+- **DOM Approach**: Uses createElement and appendChild for DOM manipulation
 - **Function Composition**: Elements returned from functions are automatically integrated
 
 **Best For:** ParenScript web apps, client-side DOM generation, React-like component patterns without frameworks.
 
-**Note:** Replacement for WHO-PS-HTML. MIT license.
+**Note:** Alternative to WHO-PS-HTML. MIT license.
 
 **ocicl recipes:** [horse-html](https://github.com/ocicl/horse-html/blob/master/README.org)
 
@@ -239,7 +238,7 @@
 - **Props and Children**: Consistent API for attributes and nested content
 - **Macro Transformation**: hsx macro transforms S-expressions to create-element calls
 - **Function Components**: Components are just functions returning HTML structures
-- **Modern Approach**: Follows React patterns for server-side rendering
+- **React Patterns**: Follows React patterns for server-side rendering
 
 **Best For:** Server-side React-style rendering, component-based HTML, JSX patterns in Common Lisp.
 
@@ -286,7 +285,7 @@
 - **Type-Safe**: Compile-time template validation
 - **Embeddable**: Mix HTML templates in Lisp code
 
-**Best For:** Web templating, HTML generation, modern web apps.
+**Best For:** Web templating, HTML generation, web apps.
 
 **Note:** By Eitaro Fukamachi. BSD 2-Clause license.
 
@@ -304,12 +303,12 @@
 **Purpose:** Fast HTML generation library using macros.
 
 **Why Use It:**
-- **Macro-Based**: Each tag expands to optimized code
+- **Macro-Based**: Each tag is a macro
 - **Fast**: Compile-time generation for performance
 - **DSL for Attributes**: Clean syntax for element attributes
 - **Cacheable**: Generated code can be cached
 
-**Best For:** High-performance web apps, server-side rendering, HTML generation.
+**Best For:** Web apps, server-side rendering, HTML generation.
 
 **Note:** By Max Rottenkolber. GNU AGPL license.
 

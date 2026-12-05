@@ -22,7 +22,7 @@
 
 **Best For:** Library documentation, literate programming, interactive development.
 
-**Note:** PAX = "Programmable API eXplorer". Very comprehensive documentation system.
+**Note:** PAX = "Programmable API eXplorer". Documentation system.
 
 **ocicl recipes:** [mgl-pax](https://github.com/ocicl/mgl-pax/blob/master/README.org)
 
@@ -65,7 +65,7 @@
 **Why Use It:**
 - **Literate Programming**: Donald Knuth-style code documentation
 - **Named Readtables**: Custom reader syntax for literate blocks
-- **Package-Inferred**: Modern ASDF package-inferred-system
+- **Package-Inferred**: ASDF package-inferred-system
 - **Documentation Focus**: Write documentation first, extract code
 
 **Best For:** Academic papers with code, tutorial creation, documentation-heavy projects, teaching.

@@ -15,7 +15,7 @@
 - **Context Sensitive**: Use dynamic context to enrich log data
 - **Logstash Integration**: Native support for node-logstash
 - **SLIME Integration**: Objects printed as inspectable presentations in REPL
-- **Robust Error Handling**: Errors in logging don't cause application errors
+- **Error Handling**: Errors in logging don't cause application errors
 - **Multiple Outputs**: Log to local files, streams, or remote services
 
 **Best For:** Applications requiring structured logging, especially those integrating with log aggregation services like Logstash.
@@ -86,12 +86,11 @@
 - **Format-like**: Same syntax as `format` for messages
 - **Simple Configuration**: Global and per-package log levels
 - **No Dependencies**: Minimal external requirements
-- **Fast**: Low overhead logging
 - **Color Output**: Optional colored terminal output
 
 **Best For:** Simple logging needs, applications where log4cl is too heavy.
 
-**Note:** Good alternative to log4cl for minimalist logging.
+**Note:** Minimalist logging library.
 
 **ocicl recipes:** [vom](https://github.com/ocicl/vom/blob/main/README.org)
 
@@ -206,7 +205,7 @@
 - **Flexible Logging**: Configurable logging categories and levels
 - **Multiple Outputs**: Log to files, streams, or custom destinations
 - **Simple API**: Easy-to-use logging interface
-- **Lightweight**: Minimal overhead and dependencies
+- **Logging**: Logging library for Common Lisp
 
 **Best For:** Adding logging capabilities to applications and libraries.
 
@@ -301,12 +300,11 @@
 **Purpose:** Common Lisp logging library.
 
 **Why Use It:**
-- **Logging**: Comprehensive logging framework
+- **Logging**: Logging framework
 - **Categories**: Organize logs by category
 - **Senders**: Multiple output destinations (console, file, network)
 - **Filtering**: Flexible log filtering by category and level
 - **Configuration**: Runtime logging configuration
-- **Performance**: Minimal overhead when logging disabled
 - **Formatting**: Customizable log message formatting
 
 **Best For:** Application logging, debugging, production monitoring, or any project requiring flexible logging capabilities.
@@ -330,9 +328,9 @@
 - **UTF-8**: UTF-8 support via trivial-utf-8
 - **LispWorks Support**: Special support for LispWorks
 - **File Output**: Log to files with proper encoding
-- **Minimal Dependencies**: Lightweight with few dependencies
+- **Minimal Dependencies**: Few dependencies
 
-**Best For:** Simple logging needs, lightweight applications, or projects wanting minimal logging overhead.
+**Best For:** Simple logging needs, or projects wanting minimal logging overhead.
 
 **ocicl recipes:** [logv](https://github.com/ocicl/logv/blob/master/README.org)
 
@@ -348,7 +346,7 @@
 **Purpose:** A logging framework using the piping library.
 
 **Why Use It:**
-- **Logging Framework**: Comprehensive logging system
+- **Logging Framework**: Logging system
 - **Piping Architecture**: Uses piping for message flow
 - **Multiple Outputs**: Log to multiple destinations
 - **Thread-Safe**: Bordeaux-threads integration
@@ -356,7 +354,7 @@
 - **Muffling Support**: Control log verbosity
 - **zlib License**: Permissive licensing
 
-**Best For:** Applications requiring sophisticated logging with flexible output routing and thread safety.
+**Best For:** Applications requiring logging with flexible output routing and thread safety.
 
 **ocicl recipes:** [verbose](https://github.com/ocicl/verbose/blob/master/README.org)
 

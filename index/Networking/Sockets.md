@@ -12,13 +12,13 @@
 
 **Why Use It:**
 - **Async I/O**: Non-blocking I/O operations
-- **Sockets**: Comprehensive socket support
+- **Sockets**: Socket support
 - **Event Loop**: Event-driven programming
 - **LibFixPOSIX**: Uses libfixposix for POSIX compatibility
 - **Pathnames**: Better pathname handling
 - **DNS**: DNS resolution support
 
-**Best For:** High-performance network applications requiring async I/O.
+**Best For:** Network applications requiring async I/O.
 
 **Note:** Requires libfixposix C library.
 
@@ -42,7 +42,7 @@
 - **Portable Sockets**: Unified API across implementations
 - **TCP and UDP**: Both TCP and UDP support
 - **ASDF-Enabled**: Easy installation via ASDF
-- **Standard Choice**: De facto standard for portable sockets
+- **Portable Sockets**: Portable socket API
 - **Well-Documented**: Clear API documentation
 
 **Best For:** Portable socket programming across CL implementations.
@@ -71,7 +71,7 @@
 - **Multicast**: IPv4 UDP multicast support
 - **Unix Domain**: Unix domain sockets (POSIX platforms)
 - **SocketCAN**: Linux CAN bus support
-- **Minimal Overhead**: Blocking I/O, no async complexity
+- **Blocking I/O**: Blocking I/O only, no async support
 - **Hardware Info**: List network adapters and interfaces
 
 **Best For:** Applications needing precise socket control, embedded systems, CAN bus.

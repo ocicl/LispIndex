@@ -15,7 +15,6 @@
 - **Multiple Functions**: `split-sequence`, `split-sequence-if`, `split-sequence-if-not`
 - **Flexible**: Many keyword arguments (count, from-end, test, etc.)
 - **Remove Empty**: Option to remove empty subsequences
-- **Widely Used**: Essential utility in many projects
 
 **Best For:** Splitting strings and sequences on delimiters.
 
@@ -32,10 +31,10 @@
 
 **System Name:** `flexichain`
 
-**Purpose:** Flexible chain data structure with efficient insert/delete.
+**Purpose:** Flexible chain data structure with insert/delete.
 
 **Why Use It:**
-- **Efficient Edits**: Fast insert/delete operations
+- **Insert/Delete**: Insert and delete operations on a flexible chain
 - **Gap Buffer**: Similar to Emacs gap buffer
 - **LGPL License**: Open source
 - **Documented**: Documentation system included
@@ -63,14 +62,14 @@
 - **Hybrid Design**: Mix of lists, streams, and iterators
 - **Lazy Evaluation**: Compute elements on demand
 - **Enumerators**: Cons-cell based iteration
-- **No Memoization**: More efficient than lazy streams
+- **No Memoization**: Enumerators recompute elements instead of memoizing like lazy streams
 - **Sequence Comprehension**: F#/C#-style syntax
 - **Iterate Support**: Integration with iterate library
 - **Declarative**: Define sequences like lists
 
 **Best For:** Lazy sequences, infinite sequences, functional programming.
 
-**Note:** Allocates many short-lived objects but modern GCs handle it well.
+**Note:** Allocates many short-lived objects on the heap.
 
 **ocicl recipes:** [generic-sequences](https://github.com/ocicl/generic-sequences/blob/master/README.org)
 
@@ -135,7 +134,7 @@
 - **Memory Optimization**: Reduce allocation overhead
 - **Sequence Operations**: Work with subseqs efficiently
 - **SBCL Optimization**: Special SBCL support
-- **Transparent**: Drop-in replacement for subseq
+- **Subseq Interface**: Subseq-like operations
 - **BSD 2-Clause License**: Permissive licensing
 
 **Best For:** Performance-critical code working with large sequences where subseq copying is a bottleneck.

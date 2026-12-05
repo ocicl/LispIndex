@@ -59,7 +59,7 @@
 - **Simple API**: One function to get MIME type from filename
 - **Extension Mapping**: Maps file extensions to proper MIME types
 - **Default Handling**: Configurable default return value for unknown extensions
-- **Lightweight**: No dependencies, focused single-purpose tool
+- **Single Purpose**: Single function returning the mime-type for a string's extension
 
 **Best For:** Web servers, file upload handlers, content-type detection in HTTP applications.
 

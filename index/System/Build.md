@@ -11,10 +11,10 @@
 **Purpose:** Base ASDF system class for package-inferred systems with enhanced features.
 
 **Why Use It:**
-- **Package-Inferred Systems**: Enhanced alternative to `asdf:package-inferred-system`
+- **Package-Inferred Systems**: Class for use instead of `asdf:package-inferred-system`
 - **40Ants Ecosystem**: Standardized system definition for 40Ants projects
 - **Consistent Structure**: Provides conventions and utilities for organizing Common Lisp projects
-- **ASDF Integration**: Seamlessly integrates with ASDF's system definition mechanism
+- **ASDF Integration**: Integrates with ASDF's system definition mechanism
 
 **Best For:** Projects following the 40Ants project structure conventions, especially when using other 40Ants libraries.
 
@@ -51,14 +51,12 @@
 
 **System Name:** `asdf` (Another System Definition Facility)
 
-**Purpose:** The de facto standard build system for Common Lisp.
+**Purpose:** Build system for Common Lisp.
 
 **Why Use It:**
 - **Build System**: Define systems, components, and dependencies
-- **Universal**: Supported by all modern Common Lisp implementations
-- **Package Inferred Systems**: Modern package-inferred-system for file-per-package style
+- **Package Inferred Systems**: Package-inferred-system for file-per-package style
 - **Extensible**: ASDF operations can be extended for custom build steps
-- **Essential**: Every Common Lisp project uses ASDF
 
 **Best For:** Every Common Lisp project. ASDF is the foundation of the Common Lisp ecosystem.
 
@@ -189,7 +187,7 @@
 
 **System Name:** `overlord`
 
-**Purpose:** Modern build system with parallel builds, persistent dependencies, and dynamic dependencies.
+**Purpose:** Build system with parallel builds, persistent dependencies, and dynamic dependencies.
 
 **Why Use It:**
 - **Parallel Builds**: Execute tasks concurrently
@@ -265,7 +263,7 @@
 
 **Why Use It:**
 - **Dependency Analysis**: Performs fine-grained analysis at both file and form granularity to detect actual compile-time dependencies
-- **Parallel Compilation**: Outputs optimized system definitions that enable parallel compilation by accurately tracking dependencies
+- **Parallel Compilation**: Outputs system definitions that enable parallel compilation by accurately tracking dependencies
 - **Cycle Resolution**: Automatically resolves circular dependencies by splitting files into minimal pieces while preserving code organization
 - **Instrumented Loading**: Uses custom macroexpand-hook and modified readtable to detect provisions and uses of functions, macros, and variables
 - **Manual Annotations**: Supports manual dependency hints via signal-provider and signal-user for cases heuristics cannot detect
@@ -508,7 +506,7 @@
 - **Parallel Builds**: Uses bordeaux-threads for parallel execution
 - **Command Line**: Unix-options for command-line parsing
 
-**Best For:** Projects requiring a sophisticated build system with dependency tracking, shell integration, and parallel build capabilities.
+**Best For:** Projects requiring a build system with dependency tracking, shell integration, and parallel build capabilities.
 
 ---
 
@@ -648,7 +646,7 @@
 
 **Why Use It:**
 - **Wildcard Support**: Use * and ** in package inference
-- **ASDF 3.3+**: Requires modern ASDF
+- **ASDF 3.3+**: Requires ASDF 3.3 or later
 - **Simplified Dependencies**: Easier dependency specification
 - **Package Inference**: Enhanced package-inferred-system
 - **Less Boilerplate**: Reduce repetitive system definitions

@@ -60,14 +60,13 @@
 **Why Use It:**
 - **Functional**: All updates return new collections (immutable)
 - **Set-Theoretic**: Collections nest arbitrarily (sets in sets, etc.)
-- **Performance**: Efficient immutable data structures
-- **Rich API**: Comprehensive collection operations
-- **Well-Maintained**: Active development
+- **Immutable Data Structures**: Immutable data structures
+- **Collection Operations**: Collection operations over immutable data structures
 - **Tutorial**: Good documentation and tutorial
 
 **Best For:** Functional programming with immutable data structures.
 
-**Note:** Essential for functional programming in CL.
+**Note:** Functional collections for programming in CL.
 
 **ocicl recipes:** [fset](https://github.com/ocicl/fset/blob/master/README.org)
 
@@ -186,10 +185,10 @@
 
 **Why Use It:**
 - **Persistent**: Immutable by default
-- **Thread-Safe**: Optimized for concurrent access
-- **Transients**: Fast mutable building for performance
+- **Thread-Safe**: Immutable structure designed for thread safety
+- **Transients**: Mutable building of sets, significantly faster
 - **Functional**: Pure functional data structure
-- **Clojure-Inspired**: Proven design from Clojure
+- **Clojure-Based**: Based on Clojure's implementation
 - **Performance**: Competitive with Clojure's implementation
 - **Simple API**: make-hashtrie, add, remove, value, map, reduce
 
@@ -212,7 +211,7 @@
 
 **Why Use It:**
 - **Persistent Maps**: Immutable hash maps with structure sharing
-- **Efficient**: Fast lookup and update operations
+- **Lookup and Update**: Hash array-mapped trie lookup and update operations
 - **Functional**: Ideal for functional programming patterns
 
 **Best For:** Functional programming, immutable data structures, concurrent applications.
@@ -241,7 +240,7 @@
 
 **Best For:** Tree manipulation, functional programming, AST traversal, data structure navigation.
 
-**Note:** MIT License. Implements classic zipper data structure for efficient tree operations.
+**Note:** MIT License. Implements classic zipper data structure for tree operations.
 
 **ocicl recipes:** [cl-zipper](https://github.com/ocicl/cl-zipper/blob/master/README.org)
 
@@ -261,7 +260,7 @@
 - **Pure Data Structures**: Functional data structures
 - **Stateful Variants**: Mutable alternatives
 - **Transformations**: Data structure transformations
-- **Package Inferred**: Modern system design
+- **Package Inferred**: Package-inferred system design
 
 **Best For:** Functional programming, data structure abstraction, advanced Lisp patterns.
 
@@ -307,7 +306,7 @@
 **Why Use It:**
 - **Functional Data Structures**: MODF support for FSet collections
 - **Immutable Updates**: Modify FSet structures with MODF syntax
-- **Integration**: Seamless MODF and FSet integration
+- **Integration**: MODF and FSet integration
 
 **Best For:** Projects using both MODF and FSet that need convenient modification syntax for functional data structures.
 
@@ -322,7 +321,7 @@
 
 **System Name:** `champ-lite`
 
-**Purpose:** A lightweight implementation of CHAMP (Compressed Hash-Array Mapped Prefix-tree).
+**Purpose:** An implementation of CHAMP (Compressed Hash-Array Mapped Prefix-tree).
 
 **Upstream:** [Project source](https://gitlab.common-lisp.net/sburson/champ-lite)
 

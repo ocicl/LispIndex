@@ -63,7 +63,7 @@
 - **LDAP Integration**: Connect Lichat server to LDAP directories for authentication
 - **User Management**: Manage Lichat user profiles via LDAP
 - **Enterprise Ready**: Integrate with existing LDAP infrastructure
-- **Lichat Ecosystem**: Works seamlessly with Lichat protocol and serverlib
+- **Lichat Ecosystem**: Works with Lichat protocol and serverlib
 
 **Best For:** Enterprise chat servers, LDAP-based authentication, centralized user management.
 
@@ -132,7 +132,7 @@
 - **TCP Server**: Complete TCP-based Lichat chat server
 - **Multi-threaded**: Handles multiple concurrent connections
 - **Protocol Compliant**: Full Lichat protocol server implementation
-- **Production Ready**: Built on usocket and bordeaux-threads
+- **Built On**: usocket and bordeaux-threads
 
 **Best For:** Chat server deployment, TCP-based messaging servers, Lichat hosting.
 
@@ -235,16 +235,15 @@
 **Purpose:** Modern Common Lisp IRC library with IRCv3, SASL, TLS, DCC support.
 
 **Why Use It:**
-- **IRCv3 Support**: Modern IRC protocol features including capability negotiation
+- **IRCv3 Support**: IRC protocol features including capability negotiation
 - **SASL Authentication**: Secure authentication mechanisms
 - **TLS/SSL**: Encrypted connections via cl+ssl
 - **DCC Support**: Direct Client-to-Client protocol for file transfers
-- **Full-featured**: Comprehensive IRC client implementation
-- **Modern Design**: Clean API for contemporary IRC usage
+- **Full-featured**: IRC client implementation
 
 **Best For:** Building modern IRC bots, clients, or chat systems requiring IRCv3 features and secure connections.
 
-**Note:** Actively maintained with support for latest IRC standards.
+**Note:** Supports IRCv3, SASL, TLS and DCC.
 
 **ocicl recipes:** [clatter-irc](https://github.com/ocicl/clatter-irc/blob/master/README.org)
 

@@ -60,7 +60,7 @@
 **Why Use It:**
 - **Fuzzy Matching**: Find matches even with typos or incomplete input
 - **Scoring**: Score matches by relevance and quality
-- **Emacs Compatible**: Port of proven Emacs fuzzy matching library
+- **Emacs Compatible**: Port of an Emacs fuzzy matching library
 
 **Best For:** Autocomplete systems, search functionality, IDE features.
 
@@ -84,12 +84,12 @@
 - **Performance**: Can outperform standard search by up to 18x
 - **Suffix Trees**: Ukkonen's and naive suffix tree construction
 - **Pattern Matching**: Single and multiple pattern search
-- **Prefix/Suffix**: Trie data structures for efficient lookups
-- **Benchmarked**: Proven performance improvements
+- **Prefix/Suffix**: Trie data structures for lookups
+- **Benchmarked**: Benchmarks against standard search published on the project wiki
 
 **Best For:** Text search, pattern matching, substring search, text analysis, bioinformatics.
 
-**Note:** Well-tested across multiple CL implementations.
+**Note:** Routinely tested on several CL implementations.
 
 **ocicl recipes:** [cl-string-match](https://github.com/ocicl/cl-string-match/blob/master/README.org)
 
@@ -106,7 +106,6 @@
 
 **Why Use It:**
 - **Multiple Metrics**: Levenshtein, Damerau-Levenshtein, Hamming, Jaro, etc.
-- **Optimized**: Efficient implementations
 - **String Similarity**: Measure similarity between strings
 - **Fuzzy Matching**: Find similar strings
 

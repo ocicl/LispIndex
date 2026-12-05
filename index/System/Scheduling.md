@@ -58,7 +58,7 @@
 **Purpose:** Cron-like scheduling library for Common Lisp.
 
 **Why Use It:**
-- **Cron Replacement**: More expressive than traditional cron managers
+- **Cron Replacement**: Cron-style task scheduling
 - **Lisp Expressiveness**: Leverage full Lisp capabilities for scheduling
 - **Time Specifications**: Rich time-spec DSL for complex scheduling patterns
 - **Threaded Execution**: Built-in dispatcher and scheduler components

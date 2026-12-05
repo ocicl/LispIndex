@@ -13,8 +13,8 @@
 **Why Use It:**
 - **Retained Mode UI**: High-level UI component system
 - **Backend Agnostic**: Abstract UI definition separate from rendering
-- **Layout System**: Powerful constraint-based layout engine
-- **Event Handling**: Comprehensive input and event handling
+- **Layout System**: Constraint-based layout engine
+- **Event Handling**: Input and event handling
 - **Game UI**: Designed for game development but usable elsewhere
 
 **Best For:** Game development UI and applications requiring custom UI toolkits with flexible rendering backends.
@@ -35,7 +35,7 @@
 **Purpose:** Common Lisp bindings to webview for creating GUI windows with web content.
 
 **Why Use It:**
-- **Lightweight GUI**: Create GUI applications using HTML/CSS/JavaScript
+- **GUI**: Create GUI applications using HTML/CSS/JavaScript
 - **Native Webview**: Uses platform's native webview (WebKit on macOS/Linux, Edge on Windows)
 - **Simple API**: Minimal interface for creating and managing webview windows
 - **Cross-Platform**: Works across major desktop platforms
@@ -56,7 +56,7 @@
 
 **System Name:** `cl-cffi-gtk`
 
-**Purpose:** Comprehensive CFFI-based Lisp binding to GTK+ 3 for creating graphical user interfaces.
+**Purpose:** CFFI-based Lisp binding to GTK+ 3 for creating graphical user interfaces.
 
 **Why Use It:**
 - **Complete GTK+ 3 Binding**: Fairly complete binding based on cl-gtk2 by Kalyanov Dmitry
@@ -65,7 +65,7 @@
 - **LGPL/LLGPL Licensed**: Clarified LGPL terms for Lisp programs
 - **Multiple Implementations**: Tested on SBCL, CCL, and CLISP on Linux
 
-**Best For:** Cross-platform GUI applications on Linux, desktop application development, porting GTK+ applications to Lisp, and projects requiring mature GTK+ 3 bindings.
+**Best For:** Cross-platform GUI applications on Linux, desktop application development, porting GTK+ applications to Lisp, and projects requiring GTK+ 3 bindings.
 
 **Note:** Requires GTK+ 3.4+ and GLIB 2.32+. Online docs at crategus.com/books/cl-cffi-gtk/. Tutorial at crategus.com/books/cl-gtk/gtk-tutorial.html. Windows 7 support has window movement freeze bug. Check GitHub wiki for development news.
 
@@ -83,11 +83,11 @@
 **Purpose:** CFFI-based Common Lisp bindings to GTK+ 3 for creating graphical user interfaces.
 
 **Why Use It:**
-- **Comprehensive**: Full GTK 3 API coverage including widgets, containers, dialogs, and theming
-- **Well-integrated**: Works seamlessly with cl-cffi-glib, cl-cffi-cairo, and cl-cffi-pango
+- **API Coverage**: GTK 3 API coverage including widgets, containers, dialogs, and theming
+- **Integration**: Works with cl-cffi-glib, cl-cffi-cairo, and cl-cffi-pango
 - **Documented**: Extensive API documentation available at crategus.com/books/cl-cffi-gtk3
 
-**Best For:** Building cross-platform desktop applications with modern GTK 3 UI components, forms, menus, and custom widgets.
+**Best For:** Building cross-platform desktop applications with GTK 3 UI components, forms, menus, and custom widgets.
 
 **Note:** MIT license. Developed on SBCL/Ubuntu, runs on Windows. Separated from cl-cffi-gtk for independent GTK 3 support.
 
@@ -105,7 +105,7 @@
 **Purpose:** Common Lisp bindings for GTK 4 GUI toolkit.
 
 **Why Use It:**
-- **Modern GTK**: Use latest GTK 4 features
+- **GTK 4**: Use GTK 4 features
 - **Native GUIs**: Create native-looking applications
 - **Cross-Platform**: Works on Linux, Windows, macOS
 
@@ -128,13 +128,13 @@
 
 **Why Use It:**
 - **Immediate Mode GUI**: Minimal IM GUI toolkit for game development
-- **Allegro Integration**: Works seamlessly with cl-liballegro
+- **Allegro Integration**: Works with cl-liballegro
 - **Auto-Build**: Automatically builds native library on load
 - **Declarative Interface**: High-level declarative API via defwindow macro
 - **Cross-Platform**: Tested on Windows, macOS, Linux, FreeBSD
 - **Multiple Lisps**: Works on SBCL, CCL, ECL, ACL, LispWorks
 
-**Best For:** Game development, interactive applications requiring lightweight GUI with Allegro graphics.
+**Best For:** Game development, interactive applications requiring GUI with Allegro graphics.
 
 **ocicl recipes:** [cl-liballegro-nuklear](https://github.com/ocicl/cl-liballegro-nuklear/blob/master/README.org)
 
@@ -175,7 +175,7 @@
 
 **Why Use It:**
 - **Tcl/Tk GUI**: Access Tcl/Tk windowing toolkit
-- **Minimal Bridge**: Lightweight interface
+- **Minimal Bridge**: Minimal interface
 - **CFFI/FFI**: Foreign function interface support
 - **Cross-platform**: Tk's portability
 
@@ -198,11 +198,11 @@
 
 **Why Use It:**
 - **Cross-Platform GUI**: Native-looking GUIs on Windows, macOS, Linux
-- **Lightweight**: Simple, lightweight UI toolkit
+- **Simple**: Simple UI toolkit
 - **Native Controls**: Uses native OS controls for authentic look
 - **CFFI Bindings**: Direct access to libui C library
 
-**Best For:** Simple cross-platform GUIs, native-looking interfaces, lightweight UI needs.
+**Best For:** Simple cross-platform GUIs, native-looking interfaces.
 
 **Note:** Bindings to libui C library.
 
@@ -217,7 +217,7 @@
 
 **Why Use It:**
 - **Cross-Platform GUI**: Works on Windows, macOS, Linux
-- **Mature Toolkit**: Tk is stable and well-documented
+- **Tk Toolkit**: Common Lisp interface to Tk
 - **Simple API**: Easy to create basic GUIs
 - **Widget Library**: Complete set of standard GUI widgets
 
@@ -260,10 +260,10 @@
 - **CLIM Implementation**: Complete implementation of CLIM 2 specification
 - **Cross-Platform GUI**: Build portable graphical applications
 - **Rich Widgets**: Extensive set of UI components and gadgets
-- **Presentation System**: Powerful command and presentation framework
+- **Presentation System**: Command and presentation framework
 - **Multiple Backends**: Support for various graphics backends
 
-**Best For:** Building sophisticated cross-platform GUI applications in Common Lisp.
+**Best For:** Building cross-platform GUI applications in Common Lisp.
 
 **Note:** Licensed under LGPL. Large collaborative project with many contributors.
 
@@ -418,8 +418,7 @@
 **Why Use It:**
 - **Enhanced Rendering**: Improved graphics rendering
 - **Visual Quality**: Better visual output
-- **Performance**: Optimized rendering pipeline
-- **Modern Graphics**: Advanced rendering features
+- **Graphics**: Advanced rendering features
 
 **Best For:** Graphics-intensive applications, visual quality, rendering performance.
 
@@ -439,13 +438,13 @@
 - **Cross-Platform**: Works on Windows, macOS, Linux
 - **Rich Widgets**: Buttons, menus, canvas, text, treeview, etc.
 - **Unicode Support**: Full Unicode text handling
-- **Event Handling**: Comprehensive event system
+- **Event Handling**: Event system
 - **Image Support**: JPEG and other image formats
 - **Plotting**: TkLib plotting widgets
 - **Calendar Widgets**: Additional TkLib widgets
 - **Thread-Safe**: Uses bordeaux-threads
 
-**Best For:** Cross-platform GUI applications needing a mature, feature-rich toolkit with native look and feel.
+**Best For:** Cross-platform GUI applications needing a feature-rich toolkit with native look and feel.
 
 **ocicl recipes:** [nodgui](https://github.com/ocicl/nodgui/blob/master/README.org)
 

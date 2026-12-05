@@ -34,7 +34,7 @@
 
 **Why Use It:**
 - **Sanitization**: Guaranteed safe HTML output with configurable sanitizing options
-- **Efficient Filtering**: Skip entries by count or GUID mask to handle huge feeds
+- **Entry Filtering**: Skip entries by count or GUID mask to handle huge feeds
 - **Error Recovery**: FXML/Plump-based parsing recovers from common XML errors
 
 **Best For:** RSS readers, feed aggregation, content syndication, news applications.

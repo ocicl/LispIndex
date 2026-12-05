@@ -11,7 +11,7 @@
 **Purpose:** Web-based GUI framework using websockets for local or remote UIs.
 
 **Why Use It:**
-- **Modern GUIs**: Create graphical interfaces using web technology
+- **Web-based GUIs**: Create graphical interfaces using web technology
 - **Cross-Platform**: Works locally or remotely
 - **CLOG Builder**: Full-featured IDE for CL and web development
 - **GUI Builder**: Visual GUI builder included
@@ -20,7 +20,7 @@
 - **Active Development**: Regularly updated and extended
 - **Pure Lisp**: 100% portable Common Lisp
 
-**Best For:** Building modern cross-platform GUI applications without traditional GUI frameworks.
+**Best For:** Building cross-platform GUI applications without traditional GUI frameworks.
 
 **Note:** Version 2.3 released. Used in commercial products.
 
@@ -109,7 +109,7 @@
 
 **Why Use It:**
 - **Code Editor**: Integrate Ace code editor into CLOG web applications
-- **CLOG Integration**: Seamless integration with Common Lisp Omnificent GUI
+- **CLOG Integration**: Integrates with Common Lisp Omnificent GUI
 - **Web-Based**: Browser-based code editing capabilities
 - **Tool Support**: Additional tools subsystem for enhanced functionality
 

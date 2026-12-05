@@ -11,7 +11,7 @@
 **Purpose:** Graph data structures and algorithms library.
 
 **Why Use It:**
-- **Graph Structures**: Comprehensive graph implementations
+- **Graph Structures**: Graph implementations
 - **Algorithms**: Collection of graph algorithms
 - **API**: Clean, well-designed API
 - **Multiple Packages**: Separate packages for structures and algorithms
@@ -108,7 +108,6 @@
 - **Graph Data Structure**: Flexible graph representation
 - **Algorithms**: Standard graph algorithms included
 - **Graphviz Integration**: Optional visualization support
-- **Well-Established**: Mature library for graph operations
 
 **Best For:** Graph algorithms, network analysis, data structures.
 

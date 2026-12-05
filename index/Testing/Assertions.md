@@ -34,9 +34,9 @@
 **Why Use It:**
 - **Composable**: Combine matchers for complex assertions
 - **Readable**: Natural assertion syntax
-- **Great Errors**: Descriptive failure messages
+- **Failure Messages**: Descriptive failure messages
 - **Custom Matchers**: Easy to extend
-- **FiveAM Integration**: Seamless integration with FiveAM
+- **FiveAM Integration**: Integrates with FiveAM
 - **Examples**: `has-item`, `starts-with`, `equal-to`
 
 **Best For:** FiveAM tests requiring complex, readable assertions.

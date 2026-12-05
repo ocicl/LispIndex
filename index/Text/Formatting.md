@@ -13,14 +13,14 @@
 **Why Use It:**
 - **S-expression DSL**: No format control strings
 - **Extensible**: Add custom formatting operations
-- **Readable**: More Lispy than FORMAT
+- **Readable**: Lispy s-expression syntax instead of FORMAT directives
 - **Multiple Destinations**: NIL, T, streams
 - **Operations**: `:aesthetic`, `:join`, etc.
 - **MIT License**: Liberal licensing
 
 **Best For:** Text formatting, template generation, string building.
 
-**Note:** Modern alternative to FORMAT with s-expression syntax.
+**Note:** Alternative to FORMAT with s-expression syntax.
 
 **ocicl recipes:** [fmt](https://github.com/ocicl/fmt/blob/master/README.org)
 
@@ -42,7 +42,7 @@
 - **Format Tables**: Like readtables for FORMAT
 - **Semantic Control**: Specify directive semantics
 - **Translates to FORMAT**: Uses standard FORMAT underneath
-- **Well-Documented**: Comprehensive online documentation
+- **Documentation**: Online documentation
 - **Extensible DSL**: Customize FORMAT language
 
 **Best For:** Domain-specific formatting, FORMAT extensions.
@@ -91,7 +91,7 @@
 **Why Use It:**
 - **Graceful Degradation**: Handles edge cases without errors
 - **Simplicity First**: Straightforward API for common wrapping needs
-- **Split-sequence Only**: Minimal dependencies make it lightweight
+- **Split-sequence Only**: Depends only on split-sequence
 - **Line Width Control**: Configurable width for wrapped text
 - **Natural Breaks**: Wraps at word boundaries when possible
 
@@ -209,7 +209,7 @@
 - **Syntax Highlighting**: Flexible code syntax highlighting
 - **Multiple Languages**: Extensible to multiple programming languages
 - **HTML Output**: Generate highlighted HTML via Spinneret or CL-WHO
-- **Grammar-Based**: YACC-based parser for sophisticated highlighting
+- **Grammar-Based**: YACC-based parser for highlighting
 - **Customizable**: Define custom syntax rules
 - **Style System**: Lisp-specific styling included
 - **Pattern Matching**: CL-PPCRE for pattern-based highlighting

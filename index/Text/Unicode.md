@@ -87,7 +87,7 @@
 
 **Best For:** Unicode text processing, internationalization, character analysis.
 
-**Note:** BSD license by Edi Weitz. Comprehensive Unicode utilities.
+**Note:** BSD license by Edi Weitz. Unicode utilities.
 
 **ocicl recipes:** [cl-unicode](https://github.com/ocicl/cl-unicode/blob/main/README.org)
 
@@ -107,7 +107,7 @@
 - **Text Layout**: Proper text wrapping and breaking
 - **Unicode Standard**: Follows UAX #14 specification
 - **Internationalization**: Correct line breaking for all languages
-- **Documentation**: Comprehensive documentation support
+- **Documentation**: Documentation support
 - **zlib License**: Permissive licensing
 
 **Best For:** Text rendering systems, terminal emulators, or any application requiring proper Unicode line breaking.

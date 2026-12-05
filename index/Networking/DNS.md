@@ -61,7 +61,7 @@
 - **Unicode Handling**: Convert Unicode to ASCII-compatible encoding
 - **Bidirectional**: Encode and decode operations
 - **No Dependencies**: Zero external dependencies
-- **DNS Tools**: Essential for working with international domain names
+- **DNS Tools**: For working with international domain names
 - **Zlib License**: Permissive licensing
 
 **Best For:** DNS applications, internationalized domain name handling, or web applications supporting non-ASCII domain names.

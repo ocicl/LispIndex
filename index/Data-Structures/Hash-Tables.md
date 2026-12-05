@@ -38,7 +38,7 @@
 - **Convenient Syntax**: `with-slots`-style syntax for hash tables
 - **Multiple Access**: Access multiple hash table values at once
 - **Key Transformation**: Optional key transformation functions
-- **Readable**: More readable than nested gethash calls
+- **Destructuring**: Bind hash table values to variables, similar to with-slots
 - **Simple**: Focused, single-purpose utility
 
 **Best For:** Code frequently accessing multiple hash table values.
@@ -60,7 +60,7 @@
 - **Nested Access**: `hash-get` for accessing nested hash values
 - **List/Array Support**: Access elements in nested lists and arrays
 - **Builder Syntax**: Easy hash table construction
-- **JSON-Friendly**: Great for working with JSON data
+- **JSON-Friendly**: For working with JSON data
 - **Readable**: Avoid inside-out nested gethash calls
 
 **Best For:** Working with nested data structures, especially JSON APIs.
@@ -135,7 +135,7 @@
 - **Enhanced Iteration**: Convenient looping constructs over hash table keys and values
 - **Binding Forms**: Destructuring-bind-like syntax for hash table access
 - **Set Operations**: Union, intersection, difference operations on hash tables
-- **Lightweight**: Minimal focused extensions without bloat
+- **Focused Extensions**: Minimal focused extensions
 - **Portable**: Tested on SBCL, CCL, CLISP, ECL, Allegro, CMUCL, ABCL
 
 **Best For:** Hash table manipulation, functional hash table operations, convenient iteration patterns.
@@ -158,7 +158,7 @@
 **Why Use It:**
 - **Hash Table Utilities**: Helper functions for common hash table operations
 - **Functional Interface**: Functional programming style operations
-- **Lightweight**: Minimal dependencies
+- **Minimal Dependencies**: Minimal dependencies
 
 **Best For:** Projects using hash tables extensively, functional programming.
 

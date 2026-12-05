@@ -14,12 +14,10 @@
 - **MOP Compatibility**: Rectifies missing/incorrect MOP features
 - **Broad Support**: Works on ACL, ABCL, CLisp, CCL, ECL, LispWorks, SBCL
 - **Standard Interface**: Unified MOP interface across implementations
-- **Essential for Libraries**: Many libraries depend on this
-- **Well-Maintained**: Long-standing, actively maintained
 
 **Best For:** Any code using the CLOS Metaobject Protocol portably.
 
-**Note:** One of the most fundamental portability libraries in CL.
+**Note:** Compatibility layer for the CLOS Metaobject Protocol.
 
 **ocicl recipes:** [closer-mop](https://github.com/ocicl/closer-mop/blob/main/README.org)
 

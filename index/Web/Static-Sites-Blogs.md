@@ -43,7 +43,7 @@
 - **Custom Routing**: Uses custom handler to add routes while preserving Hunchentoot's define-easy-handler compatibility
 - **REPL-Driven Workflow**: Designed for Sly/SLIME remote connection enabling live blog post compilation
 - **Immediate Deployment**: Compile new entries directly into running server or create deployable images with all posts
-- **Hunchentoot Integration**: Built on proven web server with full access to Hunchentoot features
+- **Hunchentoot Integration**: Built on Hunchentoot with full access to Hunchentoot features
 
 **Best For:** Personal blogs with live development workflow, programmable blog systems, blogs requiring custom extension mechanisms, and developers comfortable with REPL-driven development.
 

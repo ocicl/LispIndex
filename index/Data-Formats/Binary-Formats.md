@@ -13,7 +13,7 @@
 **Why Use It:**
 - **ASN.1 Support**: Encode and decode ASN.1 data structures
 - **Base64 Integration**: Works with Base64-encoded ASN.1 data
-- **Cryptography**: Essential for working with X.509 certificates, keys, and crypto data
+- **Cryptography**: Supports working with X.509 certificates, keys, and crypto data
 - **Binary Protocols**: Parse and generate ASN.1-based protocols
 
 **Best For:** Cryptographic applications, X.509 certificate handling, and protocols using ASN.1 encoding.
@@ -38,7 +38,7 @@
 
 **Best For:** Data migration from legacy systems, reading old database exports, and archive access.
 
-**Note:** WTFPL license. By Xach. Lightweight reader-only implementation.
+**Note:** WTFPL license. By Xach. Reader-only implementation.
 
 **ocicl recipes:** [cl-db3](https://github.com/ocicl/cl-db3/blob/master/README.org)
 
@@ -82,7 +82,7 @@
 - **Fast Parsing**: Efficient reader for LibSVM sparse data format
 - **Machine Learning**: Standard format for SVM training data
 - **Streaming Support**: Process large datasets with streaming interface
-- **Sparse Data**: Handles sparse feature vectors efficiently
+- **Sparse Data**: Handles sparse feature vectors
 - **Multiple Lisps**: Works on SBCL, CCL, Allegro CL, ABCL
 
 **Best For:** Machine learning applications, SVM training, reading sparse matrix data.

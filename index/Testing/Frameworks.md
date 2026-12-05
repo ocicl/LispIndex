@@ -11,15 +11,15 @@
 **Purpose:** A minimal testing framework for Common Lisp.
 
 **Why Use It:**
-- **Simplicity**: Extremely lightweight (~60 lines of code) with no dependencies and a simple API consisting of just `test`, `is`, `signals`, `run`, and `*tests*`
+- **Simplicity**: Small (~60 lines of code) with no dependencies and a simple API consisting of just `test`, `is`, `signals`, `run`, and `*tests*`
 - **Multi-threaded Testing**: Designed specifically for large multi-threaded test suites where complex frameworks cause problems
 - **Debugging Support**: Test failures always result in a breakpoint with backtrace, making it easy to debug rare or hard-to-reproduce bugs
 - **Randomized Testing**: Tests are shuffled on each run to expose bugs hidden by unintentional dependencies between tests
-- **Performance**: Negligible overhead that won't hide timing bugs or race conditions; compiles ~8x faster than some alternatives
+- **Performance**: Negligible overhead that won't hide timing bugs or race conditions
 - **Thread-Safe**: Checks can occur inside threads
 - **Reproducibility**: Failed runs store their random state and reuse it on subsequent runs until a successful run occurs
 
-**Best For:** Projects requiring simple, fast, reliable testing especially when dealing with concurrency or hard-to-reproduce bugs.
+**Best For:** Projects requiring simple testing especially when dealing with concurrency or hard-to-reproduce bugs.
 
 **ocicl recipes:** [1am](https://github.com/ocicl/1am/blob/master/README.org)
 
@@ -39,7 +39,7 @@
 - **Implementation Testing**: Test intrinsic and extrinsic implementations of ANSI CL
 - **Expected Failures**: Track known failures and regressions
 - **Extrinsic Testing**: Test libraries that implement parts of ANSI CL
-- **Comprehensive**: Uses the extensive GCL ANSI test suite
+- **GCL ANSI Tests**: Uses the GCL ANSI test suite
 
 **Best For:** Common Lisp implementation testing and libraries implementing ANSI CL features.
 
@@ -62,11 +62,10 @@
 - **Stefil Fork**: Maintained fork of abandoned Stefil
 - **Package Definition**: `define-test-package` for easy setup
 - **Good Errors**: Clear failure messages
-- **Active**: Well-maintained and updated
 
 **Best For:** Test-driven development with interactive debugging.
 
-**Note:** Good alternative to FiveAM for interactive testing.
+**Note:** Alternative to FiveAM for interactive testing.
 
 **ocicl recipes:** [fiasco](https://github.com/ocicl/fiasco/blob/master/README.org)
 
@@ -82,16 +81,14 @@
 **Purpose:** Common Lisp testing framework.
 
 **Why Use It:**
-- **Well-Established**: One of the most popular CL test frameworks
 - **Simple**: Easy to learn and use
 - **Test Suites**: Organize tests in suites
 - **Fixtures**: Test fixture support
-- **Comprehensive**: Full-featured testing
-- **Widely Used**: Many libraries use it
+- **Test Framework**: Full-featured testing
 
 **Best For:** General-purpose unit testing in Common Lisp.
 
-**Note:** Very popular, standard choice for CL testing.
+**Note:** CL testing framework.
 
 **ocicl recipes:** [fiveam](https://github.com/ocicl/fiveam/blob/master/README.org)
 
@@ -135,7 +132,7 @@
 **Purpose:** Unit testing framework, successor to Prove.
 
 **Why Use It:**
-- **Prove Successor**: Modern replacement for Prove
+- **Prove Successor**: Intended successor to Prove
 - **Package-Inferred System**: Supports ASDF package-inferred-system
 - **Fewer Dependencies**: Only Trivial-Gray-Streams and UIOP
 - **Detailed Failures**: Better failure reporting than Prove
@@ -143,9 +140,9 @@
 - **Hooks**: Setup/teardown and before/after hooks
 - **Binary Available**: Install via Roswell
 
-**Best For:** Modern unit testing with hooks and thread support.
+**Best For:** Unit testing with hooks and thread support.
 
-**Note:** BETA quality. Actively maintained successor to Prove.
+**Note:** BETA quality. Successor to Prove.
 
 **ocicl recipes:** [rove](https://github.com/ocicl/rove/blob/master/README.org)
 
@@ -158,14 +155,14 @@
 
 **System Name:** `lisp-unit2`
 
-**Purpose:** Modern unit testing framework, major refactor of lisp-unit.
+**Purpose:** Unit testing framework, major refactor of lisp-unit.
 
 **Why Use It:**
-- **Modern Testing**: Improved workflow over lisp-unit 1
+- **Testing Workflow**: Improved workflow over lisp-unit 1
 - **Recompilation**: Tests recompiled before each run
 - **Source Location**: Go-to-definition on test names
-- **Contexts/Fixtures**: Powerful context system for setup/teardown
-- **Signals**: Comprehensive signaling for test lifecycle
+- **Contexts/Fixtures**: Context system for setup/teardown
+- **Signals**: Signaling for test lifecycle
 - **TAP Output**: Jenkins-compatible TAP format
 - **ASDF Integration**: Works well with asdf:test-system
 - **Debugging**: with-failure-debugging for interactive debugging
@@ -259,15 +256,14 @@
 
 **System Name:** `clite`
 
-**Purpose:** Lightweight testing framework for Common Lisp.
+**Purpose:** Testing framework for Common Lisp.
 
 **Why Use It:**
-- **Minimal**: Simple and lightweight design
-- **Fast Setup**: Quick to get started with testing
+- **Minimal**: Simple design
 - **No Dependencies**: Minimal external requirements
 - **ISC Licensed**: Permissive open source license
 
-**Best For:** Small projects, quick testing needs, lightweight test suites.
+**Best For:** Small projects, simple testing needs, small test suites.
 
 **Note:** ISC licensed. Version 1.0.0.
 
@@ -292,7 +288,7 @@
 
 **Best For:** Interactive testing, extensible test frameworks, clean error reporting.
 
-**Note:** Modern test framework emphasizing simplicity and extensibility.
+**Note:** Test framework for Common Lisp.
 
 **ocicl recipes:** [cl-kaputt](https://github.com/ocicl/cl-kaputt/blob/master/README.org)
 
@@ -311,7 +307,7 @@
 - **Simple API**: Not based on mainstream frameworks, easier to learn
 - **GitLab CI Integration**: Designed to work well with CI/CD pipelines
 - **Minimal Dependencies**: Only depends on cl-who
-- **Lightweight**: Straightforward testing without complexity
+- **Testing**: Test framework for Common Lisp
 - **HTML Reports**: Generate HTML test reports
 
 **Best For:** Testing applications, CI/CD pipelines, projects needing simple testing.
@@ -360,7 +356,7 @@
 - **Flexible Reporting**: Default and TAP output formats
 - **Interactive**: Debug failed tests interactively
 
-**Best For:** Modern unit testing, CI/CD integration, test organization.
+**Best For:** Unit testing, CI/CD integration, test organization.
 
 **Note:** MIT license. Version 0.5.2. Preferred over original CLUnit.
 
@@ -404,7 +400,7 @@
 - **Unit Testing**: Simple and effective unit testing framework
 - **TAP Support**: Test Anything Protocol support for CI integration
 - **Floating-point**: Special support for floating-point comparisons
-- **Lightweight**: Minimal dependencies, easy to use
+- **Dependencies**: Minimal dependencies, easy to use
 
 **Best For:** Unit testing, test-driven development, quality assurance, regression testing.
 
@@ -495,7 +491,7 @@
 **Purpose:** A Simple Test Framework In Lisp.
 
 **Why Use It:**
-- **Simple Testing**: Lightweight test framework
+- **Testing**: Test framework
 - **Fixtures**: Built-in fixture support
 - **Assertions**: Rich set of assertion macros
 - **Suite Organization**: Hierarchical test organization
@@ -569,7 +565,7 @@
 **Why Use It:**
 - **Unit Testing**: Simple test definition and execution
 - **Macro Utilities**: Uses com.gigamonkeys.macro-utilities
-- **Lightweight**: Minimal dependencies
+- **Minimal Dependencies**: Minimal dependencies
 - **Self-Testing**: Includes its own test suite
 
 **Best For:** Projects preferring Peter Seibel's straightforward testing approach over more complex test frameworks.
@@ -614,10 +610,10 @@
 - **Classic Testing Framework**: One of the original Common Lisp testing frameworks from MIT
 - **Regression Testing**: Specifically designed for regression test suites
 - **Simple Framework**: Straightforward approach to test definition and execution
-- **Stable API**: Mature, well-tested codebase from 1990
+- **Origin**: Codebase from 1990
 - **MIT License**: Permissive licensing
 
-**Best For:** Projects that need a traditional, simple regression testing framework with a stable, proven API.
+**Best For:** Projects that need a traditional, simple regression testing framework.
 
 **ocicl recipes:** [rt](https://github.com/ocicl/rt/blob/master/README.org)
 
@@ -634,7 +630,7 @@
 
 **Why Use It:**
 - **Testing Framework**: Simple unit testing system
-- **Lightweight**: Minimal implementation
+- **Implementation**: Minimal implementation
 - **Test Definition**: Easy test definition and execution
 - **Portable**: Works across implementations
 
@@ -660,7 +656,7 @@
 - **Hooks**: Supports hooks, including in the root suite, with timeouts
 - **Async Tests**: Has support for testing asynchronous code
 
-**Best For:** Writing and running Common Lisp tests with a lightweight runner.
+**Best For:** Writing and running Common Lisp tests.
 
 **Upstream:** [Project source](https://github.com/noloop/cacau)
 
@@ -813,7 +809,7 @@
 - **No Dependencies**: Has no dependencies
 - **Portability**: Author believes it works in all implementations but only tested SBCL
 
-**Best For:** Lightweight test suites without external dependencies.
+**Best For:** Test suites without external dependencies.
 
 **Upstream:** [Project source](https://github.com/noloop/simplet/archive/refs/tags/v1.2.0.tar.gz)
 

@@ -119,7 +119,7 @@
 
 **Best For:** Mathematical code, scientific computing, formula-heavy code, porting math algorithms.
 
-**Note:** Uses #I reader macro. Stewardship by Rigetti Computing. Includes comprehensive examples and tests.
+**Note:** Uses #I reader macro. Stewardship by Rigetti Computing. Includes examples and tests.
 
 **ocicl recipes:** [cmu-infix](https://github.com/ocicl/cmu-infix/blob/master/README.org)
 

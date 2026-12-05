@@ -59,7 +59,7 @@
 - **Sortable IDs**: 20-byte IDs sortable by creation time
 - **Timestamp-Based**: Includes 32-bit timestamp + 128-bit randomness
 - **Short**: 27 character base62 encoding
-- **UUID Alternative**: More compact than UUIDs
+- **UUID Alternative**: Sortable by creation second via 32-bit timestamp
 
 **Best For:** Distributed systems, unique ID generation, sortable identifiers.
 
@@ -106,7 +106,7 @@
 - **ID Recycling**: Reuse freed IDs safely
 - **Generational**: Detect use of stale IDs
 - **Thread Safe**: Safe for concurrent use
-- **Efficient**: Fast allocation and freeing
+- **Allocation**: Allocation and freeing of identifiers
 - **Entity Systems**: Perfect for game entities/ECS
 
 **Best For:** Game development, entity systems, resource management, ID allocation.
@@ -146,7 +146,7 @@
 
 **System Name:** `random-uuid`
 
-**Purpose:** Provides an efficient implementation of RFC-4122 UUID version 4.
+**Purpose:** Provides an implementation of RFC-4122 UUID version 4.
 
 **Upstream:** [Project source](https://github.com/mfiano/random-uuid)
 

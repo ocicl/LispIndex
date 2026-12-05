@@ -21,7 +21,7 @@
 
 **Best For:** Interactive CLI programs, custom REPLs, shell-like interfaces.
 
-**Note:** Meta-H displays help. Alternative to rlwrap for Lisp programs.
+**Note:** Meta-H displays help. Line editing for Lisp programs.
 
 **ocicl recipes:** [linedit](https://github.com/ocicl/linedit/blob/master/README.org)
 
@@ -57,7 +57,7 @@
 
 **System Name:** `sly`
 
-**Purpose:** Sylvester the Cat's Common Lisp IDE for Emacs - modern fork of SLIME with enhanced features.
+**Purpose:** Sylvester the Cat's Common Lisp IDE for Emacs - fork of SLIME with enhanced features.
 
 **Why Use It:**
 - **Stickers**: Live code annotations that record values as code traverses them
@@ -69,7 +69,7 @@
 - **Named-Readtables**: Support for macrostep.el integration
 - **Annotation-Based Stepper**: Portable stepper in functional prototype stage
 
-**Best For:** Emacs-based Lisp development, interactive debugging, modern IDE experience.
+**Best For:** Emacs-based Lisp development, interactive debugging, IDE-like features.
 
 **Note:** Fork of SLIME tracking its bugfixes. Temporarily disables SLIME when activated.
 
@@ -116,7 +116,7 @@
 **Why Use It:**
 - **IDE Integration**: Core functionality for connecting Common Lisp to IDEs
 - **Source Path Parsing**: Parse and track source code locations
-- **Source File Caching**: Cache source files for efficient access
+- **Source File Caching**: Cache source files
 - **Multi-Implementation**: Support for CMUCL, SCL, SBCL, CCL, CLISP
 
 **Best For:** IDE tool development, SLIME/Swank integration, development environment customization.
@@ -215,7 +215,7 @@
 - **Extensible**: Contrib system for additional features
 - **Public Domain**: Maximum freedom
 
-**Best For:** Essential for any Common Lisp developer using Emacs with SLIME for interactive development.
+**Best For:** Common Lisp developers using Emacs with SLIME for interactive development.
 
 **ocicl recipes:** [slime](https://github.com/ocicl/slime/blob/master/README.org)
 

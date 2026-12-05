@@ -58,7 +58,7 @@
 **Why Use It:**
 - **Multiple formats**: ISO8601, RFC3339, RFC822/2822/5322, W3CDTF, asctime, RFC850/1036
 - **Fraction support**: Returns both universal-time and fractional seconds
-- **Robust parsing**: Handles various date-time string representations
+- **Date-Time Parsing**: Handles various date-time string representations
 
 **Best For:** Parsing timestamps from APIs, log files, HTTP headers, and user input.
 
@@ -80,7 +80,7 @@
 **Why Use It:**
 - **Date Handling**: Date and time operations
 - **Time Parsing**: Parse time strings
-- **Simple Interface**: Lightweight date library
+- **Simple Interface**: Small date library
 - **No Dependencies**: Minimal implementation
 
 **Best For:** Applications needing basic date parsing without heavyweight time libraries.

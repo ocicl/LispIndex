@@ -14,7 +14,6 @@
 - **Stack Traces**: Capture and manipulate stack traces
 - **Pretty Printing**: Format stack traces nicely
 - **Portable**: Works across implementations
-- **Debugging**: Essential debugging tool
 
 **Best For:** Error handling and debugging.
 
@@ -36,7 +35,7 @@
 **Why Use It:**
 - **Portable Backtraces**: Unified API across implementations
 - **Simple**: Easy-to-use interface
-- **Debugging**: Essential for error reporting
+- **Debugging**: Portable backtraces for error reporting
 
 **Best For:** Portable backtrace capture and printing.
 
@@ -271,7 +270,7 @@
 - **Thread-Safe**: Locking support for concurrent debugging
 - **Timestamping**: Automatic timestamps on debug output
 - **Expression Evaluation**: Shows both the expression and its value
-- **Minimal Overhead**: Lightweight debugging tool
+- **Debugging Tool**: Debugging tool
 - **Easy Toggle**: Simple to enable/disable debug output
 - **Apache 2.0 License**: Permissive open source license
 
