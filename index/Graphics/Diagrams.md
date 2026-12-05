@@ -95,6 +95,13 @@
 
 **Purpose:** An s-expression representation of GraphViz DOT Language.
 
+**Why Use It:**
+- **S-Expression DOT**: S-expression presentation of the GraphViz DOT language
+- **Full DOT Compatibility**: Aims for full compatibility with original DOT syntax
+- **Two Functions**: `format-graph` and `render-graph` are the exported functions
+
+**Best For:** Generating GraphViz graphs from Lisp data instead of writing DOT text.
+
 **Upstream:** [Project source](https://github.com/jingtaozf/s-graphviz)
 
 **ocicl recipes:** [s-graphviz](https://github.com/ocicl/s-graphviz/blob/master/README.org)

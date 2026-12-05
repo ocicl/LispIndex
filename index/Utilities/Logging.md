@@ -371,6 +371,16 @@
 
 **Purpose:** Sentry client for Common Lisp.
 
+**Why Use It:**
+- **Error Reporting**: `capture-exception` sends conditions to Sentry
+- **Error Handler Macro**: `with-sentry-error-handler` wraps code to report errors
+- **Hunchentoot Support**: `sentry-client.hunchentoot` system adds a Hunchentoot handler
+- **Async Client**: Optional async client sends HTTP requests in the background using simple-tasks
+
+**Best For:** Reporting Lisp application errors to Sentry.
+
+**Note:** README marks it as WIP.
+
 **Upstream:** [Project source](https://github.com/mmontone/cl-sentry-client)
 
 **ocicl recipes:** [cl-sentry-client](https://github.com/ocicl/cl-sentry-client/blob/master/README.org)
@@ -401,6 +411,15 @@
 
 **Purpose:** A logging library for Common Lisp.
 
+**Why Use It:**
+- **Template Logging**: Configure log templates with `create-template` and write entries by calling `write-log` with a template key
+- **Log Directory**: `logger-setup` sets the directory where logs are written
+- **Text File Operations**: Described as a logging and text file operations library
+
+**Best For:** Best for simple template-based file logging.
+
+**Note:** README usage section is marked as to be updated.
+
 **Upstream:** [Project source](https://github.com/walpurgisnatch/pero)
 
 **ocicl recipes:** [pero](https://github.com/ocicl/pero/blob/master/README.org)
@@ -415,6 +434,14 @@
 **System Name:** `vom-json`
 
 **Purpose:** A logger for vom in the style of lambda-log.
+
+**Why Use It:**
+- **JSON Logging**: Outputs vom log messages in JSON format
+- **Searchable Logs**: Makes log data more searchable in environments like AWS insights
+- **Scoped Use**: `with-json-logging` wraps a program body
+- **Global Use**: Can also be enabled globally
+
+**Best For:** Best for programs using vom that need structured JSON logs.
 
 **Upstream:** [Project source](https://github.com/fisxoj/vom-json)
 

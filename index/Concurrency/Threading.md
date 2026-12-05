@@ -148,6 +148,17 @@
 
 **Purpose:** Multithreading utilities for Common Lisp.
 
+**Why Use It:**
+- **Thread Pool**: Simple conventional thread pool
+- **Blocking Queue**: Queue with thread-blocking reads and writes
+- **Scheduler**: Schedules tasks at a given time or at intervals
+- **Sync Primitives**: Includes `latch`, `guarded-reference` and `spin-lock`
+- **Atomic Counter**: Thread-safe counter with atomic increment and decrement
+
+**Best For:** Multithreaded programs that need small concurrency building blocks in one library.
+
+**Note:** `atomic-counter` and `spin-lock` are efficient only on SBCL and CCL and fall back to blocking operations elsewhere.
+
 **Upstream:** [Project source](https://github.com/borodust/cl-muth)
 
 **ocicl recipes:** [cl-muth](https://github.com/ocicl/cl-muth/blob/master/README.org)
@@ -192,6 +203,13 @@
 **System Name:** `thread-pool`
 
 **Purpose:** A simple Common Lisp thread pool.
+
+**Why Use It:**
+- **Fixed Thread Count**: Asynchronous computation using only a fixed number of threads
+- **Avoids Thread Churn**: Motivated by thread creation being heavy and too many threads hurting performance
+- **Pool API**: Create with `make-thread-pool` and run with `start-pool`
+
+**Best For:** Running many small asynchronous tasks on a bounded number of threads.
 
 **Upstream:** [Project source](https://github.com/kiuma/thread-pool)
 

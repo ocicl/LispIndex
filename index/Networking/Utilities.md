@@ -154,6 +154,15 @@
 
 **Purpose:** A simple network server framework.
 
+**Why Use It:**
+- **Server Framework**: Handles listening for connections and handing them to workers
+- **Separate Work Management**: Work managers are independent of networking and can use any strategy
+- **Server Class**: `server` class takes `:address`, `:port`, `:handler`, and optional `:manager` and `:max-connections`
+
+**Best For:** Best for building network servers with pluggable work-management strategies.
+
+**Note:** Not an inetd-alike.
+
 **Upstream:** [Project source](https://github.com/mtstickney/weft)
 
 **ocicl recipes:** [weft](https://github.com/ocicl/weft/blob/master/README.org)
@@ -168,6 +177,14 @@
 **System Name:** `xcat`
 
 **Purpose:** XCAT is a system to avoid overloading a single server when large files are downloaded simultaneously by multiple clients.
+
+**Why Use It:**
+- **Mass Distribution**: Distributes large files to many machines on a LAN at once
+- **Drop-In Change**: Replace `tar xfzv file` with `xcat file | tar xfzv -`
+- **Cooperative Clients**: Clients broadcast a request on UDP port 19023 and an xcatd server connects back over TCP
+- **Avoids Saturation**: Aimed at many machines requesting the same image at the same time
+
+**Best For:** Best for imaging many machines at once without saturating network uplinks.
 
 **Upstream:** [Project source](https://github.com/jesseoff/xcat)
 

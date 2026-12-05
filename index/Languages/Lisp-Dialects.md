@@ -1,6 +1,6 @@
 # Languages: Lisp-Dialects
 
-6 libraries
+5 libraries
 
 ---
 
@@ -95,19 +95,6 @@
 **ocicl recipes:** [lila](https://github.com/ocicl/lila/blob/master/README.org)
 
 **ocicl registry names:** `lila`
-
----
-
-
-## Caramel
-
-**System Name:** `caramel`
-
-**Purpose:** An experimental lisp-syntax-like programming language compiler.
-
-**Upstream:** [Project source](https://github.com/pocket7878/Caramel)
-
-**ocicl recipes:** [Caramel](https://github.com/ocicl/Caramel/blob/main/README.org)
 
 ---
 

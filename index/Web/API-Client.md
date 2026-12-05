@@ -329,6 +329,15 @@
 
 **Purpose:** A client API for the Nintendo Splatoon SplatNet service.
 
+**Why Use It:**
+- **Splatnet Client**: Client library for the Splatoon 2 Splatnet API
+- **Statistics Access**: Exposes the player and battle information available in the official mobile app
+- **Query Functions**: Functions include `list-battles`, `battle` and `single-player`
+
+**Best For:** Retrieving Splatoon 2 battle and player statistics from Lisp.
+
+**Note:** Does not handle login; you must supply a valid `iksm_session` token.
+
 **Upstream:** [Project source](https://codeberg.org/shinmera/inkwell)
 
 **ocicl recipes:** [inkwell](https://github.com/ocicl/inkwell/blob/master/README.org)
@@ -796,6 +805,15 @@
 
 **Purpose:** Client library for the Oxford dictionary API.
 
+**Why Use It:**
+- **Oxford API Client**: Client for the Oxford dictionary API with full access to the available REST endpoints
+- **Native Lisp Results**: Transforms all results into native Lisp instances, such as `lexical-entry` objects
+- **Inspectable Output**: `describe-tree` prints a result's nested structure, including etymologies, senses and grammatical features
+
+**Best For:** Best for Lisp programs that look up word definitions and etymologies through the Oxford dictionary API.
+
+**Note:** Requires an Oxford API app id and key, and is limited by your account's plan.
+
 **Upstream:** [Project source](https://codeberg.org/shinmera/oxenfurt)
 
 **ocicl recipes:** [oxenfurt](https://github.com/ocicl/oxenfurt/blob/master/README.org)
@@ -1005,6 +1023,15 @@
 
 **Purpose:** A Common Lisp wrapper around Last.fm 2.0 web service.
 
+**Why Use It:**
+- **Last.fm Wrapper**: Wraps the Last.fm 2.0 web service
+- **API Coverage**: README checklist marks implemented methods such as `artist.getInfo`, `album.search` and `artist.getTopAlbums`
+- **API Key**: Requests take a Last.fm API key
+
+**Best For:** Fetching artist, album and other music data from Last.fm.
+
+**Note:** Only part of the Last.fm API is implemented; the README marks the rest unchecked.
+
 **Upstream:** [Project source](https://github.com/nlamirault/cl-lastfm)
 
 **ocicl recipes:** [cl-lastfm](https://github.com/ocicl/cl-lastfm/blob/master/README.org)
@@ -1035,6 +1062,13 @@
 
 **Purpose:** Common Lisp HTTP api client to the voip.ms api.
 
+**Why Use It:**
+- **voip.ms Client**: HTTP API client for the voip.ms API
+- **SMS Retrieval**: `voipms:get-sms` fetches messages by contact and start date
+- **Auth Object**: `make-voipms-auth` holds the username and password
+
+**Best For:** Accessing a voip.ms account from Lisp.
+
 **Upstream:** [Project source](https://github.com/erjoalgo/cl-voipms)
 
 **ocicl recipes:** [cl-voipms](https://github.com/ocicl/cl-voipms/blob/master/README.org)
@@ -1050,6 +1084,15 @@
 
 **Purpose:** Last.fm API for Common Lisp.
 
+**Why Use It:**
+- **Last.fm API**: Interface for the last.fm API, including services that need authentication
+- **Song Generators**: Includes song generators for extra functionality
+- **Config File**: API key and shared secret are stored in a `.lastfmrc` config file
+
+**Best For:** Querying Last.fm data and services from Common Lisp.
+
+**Note:** Requires a last.fm API key and shared secret.
+
 **Upstream:** [Project source](https://github.com/mihaiolteanu/lastfm)
 
 **ocicl recipes:** [lastfm](https://github.com/ocicl/lastfm/blob/master/README.org)
@@ -1062,6 +1105,12 @@
 **System Names:** `lemmy-api`, `lemmy-api/base`
 
 **Purpose:** Bindings to the Lemmy API.
+
+**Why Use It:**
+- **Lemmy Bindings**: Object-oriented bindings to the Lemmy API
+- **OpenAPI Based**: Interfaces, endpoints, enums and types are defined according to the OpenAPI specification
+
+**Best For:** Programs that interact with Lemmy instances from Common Lisp.
 
 **Upstream:** [Project source](https://git.sr.ht/~yana/lemmy-api)
 
@@ -1078,6 +1127,16 @@
 
 **Purpose:** Common Lisp client for the OpenWeatherMap API.
 
+**Why Use It:**
+- **Multiple APIs**: Client library for several OpenWeatherMap APIs, with modules for current weather, forecast, geocoding and air pollution
+- **Simple Setup**: Configure the key with `configure-api-key`, then call functions like `fetch-current-weather`
+- **Hash-Table Results**: JSON responses are decoded to hash-tables with string keys via `com.inuoe.jzon`, read with `ht-get`
+- **Separate Test Suites**: Unit tests are separate from live-API integration tests, with per-API OpenAPI specs kept in the project
+
+**Best For:** Best for Common Lisp programs that need weather, forecast or geocoding data from OpenWeatherMap.
+
+**Note:** Under active development with large portions AI-assisted; requires an OpenWeatherMap API key.
+
 **Upstream:** [Project source](https://github.com/DarrenN/openweathermap)
 
 **ocicl recipes:** [openweathermap](https://github.com/ocicl/openweathermap/blob/main/README.org)
@@ -1090,6 +1149,16 @@
 **System Name:** `pantry`
 
 **Purpose:** Common Lisp client for the Pantry JSON storage service.
+
+**Why Use It:**
+- **Pantry Client**: Client for the Pantry JSON storage service, which stores data in objects called baskets
+- **Basket Operations**: Provides `create-basket`, `get-basket`, `update-basket` and `delete-basket`
+- **Merging Updates**: `update-basket` merges new data with the existing basket contents
+- **Automatic JSON**: Common Lisp data structures are converted to JSON, and non-object payloads are wrapped as `{"value": ...}`
+
+**Best For:** Best for Lisp programs that keep small JSON settings or state in the Pantry cloud service.
+
+**Note:** Requires dexador and com.inuoe.jzon.
 
 **Upstream:** [Project source](https://github.com/dotemacs/pantry)
 
@@ -1134,6 +1203,16 @@
 
 **Purpose:** Common Lisp bindings for the TheyWorkForYou API.
 
+**Why Use It:**
+- **API Bindings**: Wraps the TheyWorkForYou API for UK political data
+- **Function Per Command**: Each API command has an exported function, e.g. `getMP` becomes `get-mp`
+- **Response Decoding**: JS responses can be parsed into Lisp structures with CL-JSON
+- **Output Formats**: `*output-format*` selects js, xml, php or rabx
+
+**Best For:** Best for querying UK parliamentary data from Lisp.
+
+**Note:** The author says it has rough edges and an API key is required.
+
 **Upstream:** [Project source](https://github.com/jamtho/twfy)
 
 **ocicl recipes:** [twfy](https://github.com/ocicl/twfy/blob/master/README.org)
@@ -1148,6 +1227,14 @@
 **System Name:** `webapi`
 
 **Purpose:** CLOS-based wrapper builder for Web APIs.
+
+**Why Use It:**
+- **Request Classes**: Define each API request as a CLOS class with the `webapi:request-class` metaclass
+- **Generic Hooks**: Specialize `request-path`, `query-parameters` and `parse` per request
+- **Base URI**: A base class sets the API base URI through default initargs
+- **Send Function**: `webapi:send` sends a request instance
+
+**Best For:** Best for building CLOS-style client wrappers around web APIs such as GitHub's.
 
 **Upstream:** [Project source](https://github.com/fukamachi/webapi)
 

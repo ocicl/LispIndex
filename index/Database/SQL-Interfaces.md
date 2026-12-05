@@ -110,6 +110,15 @@
 
 **Purpose:** A Common Lisp library that provides a multi-threaded DB connection pool.
 
+**Why Use It:**
+- **Connection Pool**: Provides a multi-threaded database connection pool
+- **Hidden Connections**: Once initialized, SQL commands run without handling connections directly
+- **Select Helper**: `select` takes table, columns, where clause, `:order-by` and `:limit`
+
+**Best For:** Best for multi-threaded applications that run SQL through a shared pool of connections.
+
+**Note:** The README says it needs bordeaux-threads features not yet in Quicklisp, so a manual clone is required.
+
 **Upstream:** [Project source](https://gitlab.com/ediethelm/trivial-pooled-database)
 
 **ocicl recipes:** [trivial-pooled-database](https://github.com/ocicl/trivial-pooled-database/blob/master/README.org)

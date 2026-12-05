@@ -59,6 +59,13 @@
 
 **Purpose:** Lisp wrapper to the libcerf library for complex error functions.
 
+**Why Use It:**
+- **libcerf Wrapper**: Front-end to libcerf for complex error functions
+- **Two Layers**: `cl-cerf-cffi` is the CFFI layer and `cl-cerf` is the Lisp wrapper
+- **Real or Complex**: Generic functions accept real or complex arguments, as in `erf` and `faddeeva-w`
+
+**Best For:** Numerical code needing the complex error function family.
+
 **Upstream:** [Project source](https://github.com/ghollisjr/cl-cerf)
 
 **ocicl recipes:** [cl-cerf](https://github.com/ocicl/cl-cerf/blob/master/README.org)

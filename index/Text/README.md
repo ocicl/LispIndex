@@ -1,6 +1,6 @@
 # Text Libraries
 
-This category contains 16 subcategories with 130 total libraries.
+This category contains 16 subcategories with 131 total libraries.
 
 ## Subcategories
 
@@ -18,5 +18,5 @@ This category contains 16 subcategories with 130 total libraries.
 - [Regex](Regex.md) (11 libraries)
 - [Spell-Checking](Spell-Checking.md) (3 libraries)
 - [Strings](Strings.md) (15 libraries)
-- [Templating](Templating.md) (17 libraries)
+- [Templating](Templating.md) (18 libraries)
 - [Unicode](Unicode.md) (7 libraries)

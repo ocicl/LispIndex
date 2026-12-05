@@ -147,6 +147,16 @@
 
 **Purpose:** Common Lisp bindings to cmark-gfm, GitHub's Markdown parser. Renders Markdown to HTML, an HTML tree or plain text, and parses it to an AST.
 
+**Why Use It:**
+- **cmark-gfm Binding**: Binds cmark-gfm, GitHub's Markdown parser, for SBCL, CCL and ECL
+- **Output Forms**: Renders to HTML, an HTML tree or plain text
+- **AST**: Parses Markdown into an AST you can read and walk
+- **Safe by Default**: Raw HTML becomes a comment, dangerous URLs are blanked, and size limits guard against crash-inducing documents
+
+**Best For:** Rendering or parsing GitHub Flavored Markdown in Lisp.
+
+**Note:** Needs exactly cmark-gfm 0.29.0.gfm.13.
+
 **Upstream:** [Project source](https://github.com/Kiyomi-Computation-Systems/cl-commonmark-gfm/archive/refs/tags/v0.1.0.tar.gz)
 
 **ocicl recipes:** [cl-commonmark-gfm](https://github.com/ocicl/cl-commonmark-gfm/blob/main/README.org)

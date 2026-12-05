@@ -796,6 +796,14 @@
 
 **Purpose:** Macro, that actually inject several forms into surrounding macros, not just PROGN.
 
+**Why Use It:**
+- **Multi-Form Splicing**: Lets a macro inject several forms, not just one, into the surrounding macro's body
+- **Definition Macro**: `define-maybe-splicing-macro` defines such macros, which use `sprogn`
+- **Sampling Expansion**: `&sample` in the lambda list supplies a characteristic expansion used to detect splicing macros
+- **DEFMACRO! Integration**: Usable from `defmacro!` in the DEFMACRO-ENHANCE system
+
+**Best For:** Writing macros whose expansion should merge into the enclosing macro's argument list.
+
 **Upstream:** [Project source](https://github.com/mabragor/cl-splicing-macro)
 
 **ocicl recipes:** [cl-splicing-macro](https://github.com/ocicl/cl-splicing-macro/blob/master/README.org)
@@ -823,6 +831,14 @@
 **System Name:** `x.let-star`
 
 **Purpose:** Extendible and minimalistic binding and destructuring.
+
+**Why Use It:**
+- **Combined Binding**: Combines `let*`, `destructuring-bind`, `multiple-value-bind`, `with-slots` and `with-accessors`
+- **Slot Projection**: `:slotval` and `:accessorval` bind slot or accessor values to locals to avoid repeated lookup
+- **Nested Destructuring**: Lists, arrays and multiple values can contain nested binders and `_` for don't-care
+- **Array and Complex**: Destructures arrays and complex numbers
+
+**Best For:** Best for code that wants one binding form for let*, destructuring and slot access.
 
 **Upstream:** [Project source](https://github.com/ks/x.let-star)
 

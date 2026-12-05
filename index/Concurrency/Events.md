@@ -107,6 +107,14 @@
 
 **Purpose:** An event bus in Common Lisp.
 
+**Why Use It:**
+- **Event Bus**: An event bus created with `make-eventbus`
+- **Once Listeners**: `once` adds a listener removed after its first emission
+- **Repeating Listeners**: `on` adds a listener that can fire multiple times
+- **Listener Arguments**: Arguments can be passed to listeners with both `once` and `on`
+
+**Best For:** Decoupling parts of a program through named events.
+
 **Upstream:** [Project source](https://github.com/noloop/eventbus)
 
 **ocicl recipes:** [eventbus](https://github.com/ocicl/eventbus/blob/master/README.org)
@@ -119,6 +127,16 @@
 **System Name:** `rt-events`
 
 **Purpose:** A Common Lisp Real-Time (like) event library for multi-threaded applications.
+
+**Why Use It:**
+- **Event Notification**: Simple event notification utility for multi-threaded applications
+- **RTOS-Style Interface**: Provides an event interface similar to VxWorks, RTEMS and other real-time operating systems
+- **Minimal Dependency**: Depends only on Bordeaux Threads
+- **Enumerated Events**: Generates the maximum number of events possible, enumerated by `+event-1+` onward
+
+**Best For:** Multi-threaded programs that want RTOS-like event signalling between threads.
+
+**Note:** Uses a mutex and condition variable, so it cannot be used in an interrupt context.
 
 **Upstream:** [Project source](https://github.com/npatrick04/rt-events)
 

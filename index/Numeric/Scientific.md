@@ -131,6 +131,14 @@
 
 **Purpose:** The high-performance and featureful Quil simulator.
 
+**Why Use It:**
+- **Quil Simulator**: Flexible simulator for Quil, implementing the Quantum Abstract Machine
+- **Hardware Modelling**: Models characteristics of a true quantum computer without needing access to one
+- **Library And App**: `qvm` is the library; `qvm-app` provides the binary and server interface
+- **Runs Compiled Programs**: Evaluates Quil programs parsed and compiled by quilc
+
+**Best For:** Simulating Quil quantum programs classically.
+
 **Upstream:** [Project source](https://github.com/quil-lang/qvm)
 
 **ocicl recipes:** [qvm](https://github.com/ocicl/qvm/blob/master/README.org)
@@ -143,6 +151,16 @@
 **System Name:** `unit-formulas`
 
 **Purpose:** Common Lisp library for unit conversions and unit verified formulas.
+
+**Why Use It:**
+- **Unit Conversion**: Converts between units described as s-expressions
+- **Consistency Checking**: Formulas get automated unit consistency checking
+- **Unit Data**: Ships many predefined units in `unit-data.lisp`
+- **Composable Units**: Units can be built with `*`, `/`, `expt`, `sqrt` and `formula`
+
+**Best For:** Best for calculations where unit consistency and conversion should be checked automatically.
+
+**Note:** The author says it is not yet well tested, and it is GPLv2.
 
 **Upstream:** [Project source](https://github.com/Ramarren/unit-formula)
 

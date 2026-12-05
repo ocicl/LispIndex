@@ -82,6 +82,13 @@
 
 **Purpose:** A navigation widget for the Reblocks web framework.
 
+**Why Use It:**
+- **URL Switching**: Container widget that switches between child widgets when the user changes the URL
+- **Path-Based Display**: Defines which widgets are shown depending on the URL path
+- **Defroutes Macro**: The main entry point is the `defroutes` macro, which defines a subclass of the navigation widget
+
+**Best For:** Reblocks apps that show different widgets for different URL paths.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-navigation-widget)
 
 **ocicl recipes:** [reblocks-navigation-widget](https://github.com/ocicl/reblocks-navigation-widget/blob/master/README.org)
@@ -96,6 +103,12 @@
 **System Name:** `reblocks-typeahead`
 
 **Purpose:** A typeahead/autocomplete widget for the Reblocks web framework.
+
+**Why Use It:**
+- **Typeahead Widget**: Reblocks widget implementing typeahead search
+- **Inheritable Widget**: Inherit from `reblocks-typeahead:typeahead-widget` and provide at least two methods
+
+**Best For:** Adding typeahead search inputs to Reblocks pages.
 
 **Upstream:** [Project source](https://github.com/40ants/reblocks-typeahead)
 
@@ -112,6 +125,13 @@
 
 **Purpose:** A set of UI widgets and utilities for the Reblocks web framework.
 
+**Why Use It:**
+- **Foundation Styling**: Brings Zurb Foundation styling to a Weblocks application
+- **Automatic Assets**: Inheriting from `reblocks-ui/core:ui-widget` makes Reblocks fetch Foundation styles and JS automatically
+- **UI Widgets**: Provides a set of UI widgets for the Reblocks web framework
+
+**Best For:** Reblocks apps that want Zurb Foundation styled widgets.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-ui)
 
 **ocicl recipes:** [reblocks-ui](https://github.com/ocicl/reblocks-ui/blob/master/README.org)
@@ -127,6 +147,12 @@
 
 **Purpose:** A new version of UI widgets for the Reblocks web framework.
 
+**Why Use It:**
+- **Component Pack**: Pack of UI components for the Reblocks web framework
+- **Theme-Aware**: Widgets know nothing about markup and are rendered by the current theme via `reblocks-ui2/widget:render`
+
+**Best For:** Reblocks apps that want reusable widgets whose markup comes from swappable themes.
+
 **Upstream:** [Project source](https://github.com/40ants/reblocks-ui2)
 
 **ocicl recipes:** [reblocks-ui2](https://github.com/ocicl/reblocks-ui2/blob/master/README.org)
@@ -141,6 +167,12 @@
 **System Name:** `weblocks-tree-widget`
 
 **Purpose:** A tree widget for Weblocks applications.
+
+**Why Use It:**
+- **Tree Widget**: Tree widget for Weblocks built on the gridedit widget
+- **Data Method**: Override `tree-data` to supply the tree's data
+
+**Best For:** Best for displaying hierarchical data in a Weblocks application.
 
 **Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-tree-widget)
 

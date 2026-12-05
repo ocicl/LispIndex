@@ -32,6 +32,13 @@
 
 **Purpose:** Computes options Greeks using the Black–Scholes model.
 
+**Why Use It:**
+- **Option Greeks**: Computes Greeks of options using the Black-Scholes model
+- **Compute Function**: `compute-greeks` returns delta, gamma, vega, theta and rho as a plist
+- **Readable Output**: `print-greeks` prints the plist to stdout
+
+**Best For:** Best for calculating option Greeks from quoted market data.
+
 **Upstream:** [Project source](https://github.com/nathanvy/wallstreetflets)
 
 **ocicl recipes:** [wallstreetflets](https://github.com/ocicl/wallstreetflets/blob/master/README.org)

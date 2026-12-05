@@ -401,6 +401,16 @@
 
 **Purpose:** An extension of the Adopt CLI options parser library that adds support for nested subcommands.
 
+**Why Use It:**
+- **Nested Subcommands**: Extends Adopt to support arbitrarily nested subcommands
+- **Folders and Terminals**: Folders contain other folders and terminals; terminals have a function called on dispatch
+- **Per-level Options**: Both folders and terminals can have options of their own
+- **Folder Hooks**: A folder may have a function run before further argument processing, e.g. to bind dynamic variables
+
+**Best For:** Command line programs built with Adopt that need git-style subcommands.
+
+**Note:** Not all Adopt features are supported yet, such as man pages for subcommands.
+
 **Upstream:** [Project source](https://gitlab.com/daewok/adopt-subcommands)
 
 **ocicl recipes:** [adopt-subcommands](https://github.com/ocicl/adopt-subcommands/blob/master/README.org)
@@ -442,6 +452,14 @@
 
 **Purpose:** A minimalist command-line parser for Common Lisp.
 
+**Why Use It:**
+- **Declarative Options**: Command-line options are defined with a simple declarative syntax
+- **Generated Help**: The same specification is used to parse arguments and generate `--help`
+- **Zero Dependencies**: No dependencies, even for the test suite
+- **Wide Testing**: Tested on SBCL, CCL, ECL, ABCL, CLISP and Clasp
+
+**Best For:** Programs that want a minimalist, portable command-line parser built from a declarative option spec.
+
 **Upstream:** [Project source](https://github.com/aadcg/cleopter)
 
 **ocicl recipes:** [cleopter](https://github.com/ocicl/cleopter/blob/master/README.org)
@@ -456,6 +474,13 @@
 **System Name:** `defmain`
 
 **Purpose:** A helper to simplify command line arguments usage in Common Lisp.
+
+**Why Use It:**
+- **Clon Wrapper**: A wrapper around net.didierverna.clon that makes command line parsing easier
+- **Simple Cases**: Aims to cover about 80% of cases where Clon is too complicated
+- **defmain Macro**: Command line programs are declared with the `defmain` macro
+
+**Best For:** Writing small command-line programs without learning all of Clon.
 
 **Upstream:** [Project source](https://github.com/40ants/defmain)
 
@@ -483,6 +508,15 @@
 
 **Purpose:** Unix-style command line options parser.
 
+**Why Use It:**
+- **Define Once**: Command line options are defined once and used for parsing and help text
+- **Free Help**: `--help` output is generated from the definitions
+- **No Dependencies**: Depends on nothing else
+- **Restart Control**: Parser behavior is controlled through Common Lisp restarts
+- **Portable**: Works across implementations
+
+**Best For:** Best for command-line programs that want a minimal argparse-style option parser.
+
 **Upstream:** [Project source](https://github.com/libre-man/unix-opts)
 
 **ocicl recipes:** [unix-opts](https://github.com/ocicl/unix-opts/blob/main/README.org)
@@ -497,6 +531,16 @@
 **System Name:** `utility-arguments`
 
 **Purpose:** Common Lisp utility to handle command-line arguments.
+
+**Why Use It:**
+- **POSIX and GNU Syntax**: Follows POSIX and GNU argument conventions
+- **Usage Selection**: Automatically selects a suitable usage for operands and options
+- **Flexible Parsing**: Tolerates spaces in option specifications and options after operands
+- **Lambda Lists**: Operands and options bound by a usage are described with lambda lists
+
+**Best For:** Best for command-line programs with several distinct usages that follow POSIX or GNU conventions.
+
+**Note:** It does not auto-generate documentation for operands, options or usages.
 
 **Upstream:** [Project source](https://gitlab.com/fau/utility-arguments)
 

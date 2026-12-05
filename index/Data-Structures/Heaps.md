@@ -121,6 +121,13 @@
 
 **Purpose:** A heap data structure for Common Lisp.
 
+**Why Use It:**
+- **Heap**: `heap` class and `make-heap` constructor
+- **Custom Ordering**: `make-heap` takes a predicate that decides which value pops first
+- **Finger Class**: Provides a `finger` class
+
+**Best For:** Best for priority-queue style heaps ordered by a predicate.
+
 **Upstream:** [Project source](https://gitlab.com/Aksej/yah)
 
 **ocicl recipes:** [yah](https://github.com/ocicl/yah/blob/master/README.org)

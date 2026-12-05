@@ -104,6 +104,16 @@
 
 **Purpose:** Monomyth is a distributed data processing system built using Common Lisp and based heavily on Broadway.
 
+**Why Use It:**
+- **Distributed Processing**: Distributed data processing system based heavily on Broadway, with workers controlled by a single master server
+- **Orchestration Protocol**: Handles system orchestration itself through the Monomyth Orchestration Protocol (MMOP)
+- **User-Defined Nodes**: Workers run concurrent, user-defined nodes that process data moving between persisted data streams
+- **Map/Reduce Example**: Includes basic and map/reduce examples runnable with qlot and roswell
+
+**Best For:** Best for experimenting with distributed, queue-based data processing pipelines in Common Lisp.
+
+**Note:** Basic architecture only; lacks most of the functionality planned for a 1.0 release.
+
 **Upstream:** [Project source](https://gitlab.com/smaller-infinity/monomyth)
 
 **ocicl recipes:** [monomyth](https://github.com/ocicl/monomyth/blob/master/README.org)
@@ -116,6 +126,14 @@
 **System Name:** `swank-crew`
 
 **Purpose:** Common Lisp distributed computation framework implemented using Swank Client.
+
+**Why Use It:**
+- **Distributed Computation**: Framework that evaluates Lisp expressions on remote hosts through Swank Client
+- **Worker Pools**: Farm work from a master machine out to a gang of workers via `connect-workers`
+- **Interactive Debugging**: Worker exceptions pop up a Slime stack trace window on the master
+- **Tested Implementations**: Tested with CLISP, CCL, ECL and SBCL
+
+**Best For:** Developing distributed applications interactively with Emacs and Slime.
 
 **Upstream:** [Project source](https://github.com/brown/swank-crew)
 

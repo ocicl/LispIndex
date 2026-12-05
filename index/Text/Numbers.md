@@ -102,6 +102,14 @@
 
 **Purpose:** A portable and extensible floating point base conversion and string library.
 
+**Why Use It:**
+- **Base Conversion**: Implements algorithms for changing the base (radix) of floating point numbers
+- **Number I/O**: Provides parsing, reading and writing of numbers in various formats via the QUAVIVER/STREAM package
+- **Style Selection**: Functions take a `:STYLE` keyword to select the overall number format, such as `:BLUB` or `:C89`
+- **Binary Encoding**: Includes utilities for encoding floating point numbers into formats like binary32
+
+**Best For:** Code that needs control over how floating point numbers are converted, printed and parsed.
+
 **Upstream:** [Project source](https://github.com/s-expressionists/Quaviver)
 
 **ocicl recipes:** [quaviver](https://github.com/ocicl/quaviver/blob/master/README.org)
@@ -116,6 +124,14 @@
 **System Name:** `read-number`
 
 **Purpose:** Reading numbers from an input stream without using the Lisp reader.
+
+**Why Use It:**
+- **Reader-Free Parsing**: Reads numbers from an input stream without using the Lisp reader
+- **Integers And Floats**: `read-integer` and `read-float` read integers and floating-point numbers
+- **Read-Like Arguments**: Optional stream, `eof-error-p`, `eof-value` and `recursivep` arguments behave similar to `read`
+- **Configurable Syntax**: Keywords control sign conventions, group separators, radix, decimal point and exponent markers
+
+**Best For:** Parsing numbers from streams with controllable syntax, without invoking the Lisp reader.
 
 **Upstream:** [Project source](https://github.com/ralph-schleicher/read-number)
 

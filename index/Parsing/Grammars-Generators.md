@@ -265,6 +265,13 @@
 
 **Purpose:** Libtree-sitter bindings for Common Lisp.
 
+**Why Use It:**
+- **High-Level API**: `treesitter` package (nickname `ts`) is garbage collected with finalizers and aims to be lispier
+- **Low-Level Bindings**: `treesitter/bindings` is a thin wrapper prefixed with `ts-*`
+- **Parsing and Queries**: Load a grammar, parse strings and run queries for matching nodes
+
+**Best For:** Parsing source code with tree-sitter grammars from Lisp.
+
 **Upstream:** [Project source](https://github.com/garlic0x1/cl-treesitter)
 
 **ocicl recipes:** [cl-treesitter](https://github.com/ocicl/cl-treesitter/blob/master/README.org)
@@ -280,6 +287,13 @@
 
 **Purpose:** FU Compiler-Compiler - Parser generator for Common Lisp.
 
+**Why Use It:**
+- **Grammar Compiler**: Converts LALR(1) or LR(1) context-free grammars into Common Lisp parsers with actions
+- **Generator And Parser**: The generator produces parsing tables and the parser uses them
+- **Generator Optional**: If the grammar is fixed, the generator is needed only for compilation and need not be distributed
+
+**Best For:** Building LALR(1) or LR(1) parsers in Common Lisp from a grammar.
+
 **Upstream:** [Project source](https://github.com/monoid/fucc)
 
 **ocicl recipes:** [fucc](https://github.com/ocicl/fucc/blob/master/README.org)
@@ -293,6 +307,17 @@
 
 **Purpose:** Common Lisp bindings for tree-sitter.
 
+**Why Use It:**
+- **tree-sitter Bindings**: Common Lisp bindings for the tree-sitter incremental parsing library
+- **Full FFI**: Full FFI bindings to the tree-sitter C API
+- **CLOS Wrappers**: Wrapper classes with automatic memory management
+- **Queries**: Query support with capture extraction
+- **Dynamic Grammars**: Loads grammars from shared libraries, including Nix-style paths
+
+**Best For:** Parsing source code with tree-sitter grammars from Common Lisp.
+
+**Note:** Requires SBCL (others untested) and the native libtree-sitter library.
+
 **Upstream:** [Project source](https://github.com/lem-project/tree-sitter-cl)
 
 **ocicl recipes:** [tree-sitter-cl](https://github.com/ocicl/tree-sitter-cl/blob/main/README.org)
@@ -305,6 +330,15 @@
 **System Name:** `uclp`
 
 **Purpose:** UCLP is an implementation of Parsing Expression Grammars in Lisp.
+
+**Why Use It:**
+- **PEG Parsing**: Experimental implementation of parsing expression grammars
+- **Native Patterns**: Patterns are plain Lisp data structures, easy to compose in code
+- **Readable Grammars**: Grammars use named rules with `choice`, `sequence` and `range`
+
+**Best For:** Best for recognizing and transforming text with composable PEG patterns instead of regular expressions.
+
+**Note:** Not a packrat parser, so linear time is not guaranteed.
 
 **Upstream:** [Project source](https://github.com/ravi-delia/uclp)
 

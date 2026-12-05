@@ -33,6 +33,15 @@
 
 **Purpose:** Universal test output production and consumption facility.
 
+**Why Use It:**
+- **Test Output Interface**: Common interface for unit testing output
+- **Formats**: Supports TAP versions 12 and 13 and xUnit style output
+- **Framework Integration**: Test frameworks can integrate with it
+
+**Best For:** Test framework authors who want to produce TAP or xUnit output.
+
+**Note:** TAP consumption is only planned; licensed GPLv3+.
+
 **Upstream:** [Project source](https://github.com/outergod/testbild)
 
 **ocicl recipes:** [testbild](https://github.com/ocicl/testbild/blob/master/README.org)

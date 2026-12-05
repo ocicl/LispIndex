@@ -197,6 +197,16 @@
 
 **Purpose:** Easy interface to connect with multiple LLM providers.
 
+**Why Use It:**
+- **Single Interface**: One `complete` and `embedding` call works across providers
+- **Many Providers**: Anthropic, OpenAI, Gemini, Ollama, OpenRouter, Groq and any OpenAI-compatible API
+- **Tool Calling**: Define tools once and they work across provider formats
+- **Error Conditions**: Uses conditions with intent annotations so agents have recovery options
+
+**Best For:** Common Lisp programs that need to call multiple LLM providers through one API.
+
+**Note:** README states it was designed by its author and implemented by Claude.
+
 **Upstream:** [Project source](https://github.com/quasi/cl-llm-provider)
 
 **ocicl recipes:** [cl-llm-provider](https://github.com/ocicl/cl-llm-provider/blob/master/README.org)
@@ -211,6 +221,15 @@
 **System Name:** `cl-mcp`
 
 **Purpose:** Model Context Protocol server for Common Lisp.
+
+**Why Use It:**
+- **MCP Server**: JSON-RPC 2.0 over stdio, TCP and HTTP
+- **REPL Evaluation**: Evaluate forms and inspect results with structured error context
+- **Sandboxed Files**: File operations limited to the project root and ASDF source directories
+- **Structure-Aware Editing**: Replace, insert and patch top-level forms using Eclector CST parsing
+- **Code Intelligence**: Symbol lookup, callers and CLOS class and method introspection
+
+**Best For:** Letting AI agents work with a running Common Lisp environment.
 
 **Upstream:** [Project source](https://github.com/cl-ai-project/cl-mcp)
 

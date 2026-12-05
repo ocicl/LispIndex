@@ -201,6 +201,14 @@
 
 **Purpose:** Server-Sent Events library with Hunchentoot and Clack backends.
 
+**Why Use It:**
+- **SSE Streaming**: Thread-safe Server-Sent Events streaming with a clean generator lifecycle
+- **Keep-Alive**: Proxy-safe keep-alive with automatic client-disconnect detection
+- **Compression**: Streaming compression with built-in zstd and optional brotli
+- **Backends**: Hunchentoot and Clack backends, optional Woo dispatch, and an optional connection registry for broadcast and unicast
+
+**Best For:** Adding Server-Sent Events to a Lisp web server, independent of any higher-level framework.
+
 **Upstream:** [Project source](https://codeberg.org/fsm/lc-sse)
 
 **ocicl recipes:** [lc-sse](https://github.com/ocicl/lc-sse/blob/main/README.org)
@@ -215,6 +223,12 @@
 **System Name:** `reblocks-file-server`
 
 **Purpose:** A file server widget for the Reblocks web framework.
+
+**Why Use It:**
+- **Static Files**: Reblocks extension for creating routes that serve static files from disk
+- **Route Integration**: Add the result of a library call to your application's routes
+
+**Best For:** Serving files from a directory within a Reblocks application.
 
 **Upstream:** [Project source](https://github.com/40ants/reblocks-file-server)
 
@@ -245,6 +259,14 @@
 **System Name:** `rock`
 
 **Purpose:** Asset manager and compiler for Common Lisp web apps.
+
+**Why Use It:**
+- **Asset Manager**: Downloads specific versions of common libraries such as jQuery, Bootstrap and FontAwesome
+- **Multiple Versions**: Keep several versions of the same library, for example to migrate an application piece by piece
+- **Asset Bundling**: Compiles JS and CSS from libraries and your own files into single files
+- **Multiple Bundles**: Produce many bundles per application
+
+**Best For:** Common Lisp web apps that need to manage and bundle JavaScript and CSS assets.
 
 **Upstream:** [Project source](https://github.com/eudoxia0/rock)
 

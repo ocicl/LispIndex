@@ -81,6 +81,14 @@
 
 **Purpose:** DRef is a library for definition introspection, a bit like sb-introspect, but portable.
 
+**Why Use It:**
+- **First-Class Definitions**: Introduces `DREF` objects for definitions that lack first-class objects, such as variables
+- **Locatives**: Locative types cover variables, macros, functions, methods, types, conditions, packages and readtables
+- **Listing Definitions**: Includes operations for listing the definitions of a name
+- **Extensible**: Can be extended with new locative types and backends
+
+**Best For:** Tools such as documentation systems that need to refer to Lisp definitions as objects.
+
 **Upstream:** [Project source](https://github.com/melisgl/dref)
 
 **ocicl recipes:** [dref](https://github.com/ocicl/dref/blob/main/README.org)
@@ -93,6 +101,15 @@
 **System Name:** `sandalphon.lambda-list`
 
 **Purpose:** CL Lambda list parsing and usage.
+
+**Why Use It:**
+- **Lambda List Parsing**: Parses a lambda list and a grammar into an object of class `LAMBDA-LIST`
+- **Binding Generation**: The other basic component generates bindings
+- **General Handling**: Handles the different types of lambda lists, unlike ALEXANDRIA:PARSE-ORDINARY-LAMBDA-LIST
+
+**Best For:** Existing code that already depends on it for manipulating lambda lists.
+
+**Note:** No longer updated; consider Alexandria's parse-ordinary-lambda-list, Ecclesia or CST instead.
 
 **Upstream:** [Project source](https://github.com/Bike/sandalphon.lambda-list)
 
@@ -108,6 +125,14 @@
 **System Name:** `telos`
 
 **Purpose:** Intent introspection for Common Lisp — make the WHY queryable.
+
+**Why Use It:**
+- **Queryable Intent**: Captures the purpose, goals and failure modes of code and lets you query them at runtime
+- **Feature Declarations**: `deffeature` records a purpose and goals for a feature
+- **Condition Integration**: `define-condition/i` ties conditions to features and the goals each failure violates
+- **Agent Context**: Gives LLM agents the intent behind code rather than leaving them to infer it
+
+**Best For:** Codebases where the reasons behind behavior should live in the code and be queried by people or agents.
 
 **Upstream:** [Project source](https://github.com/quasi/telos)
 

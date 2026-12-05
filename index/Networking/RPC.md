@@ -184,6 +184,16 @@
 
 **Purpose:** Pure Common Lisp gRPC with Protocol Buffers serialization and HTTP/2 transport.
 
+**Why Use It:**
+- **Pure Lisp gRPC**: Client and server gRPC stack written in portable Common Lisp
+- **Protocol Buffers**: Proto3 encoding and a .proto parser that generates CLOS classes
+- **HTTP/2**: Own HTTP/2 implementation with HPACK, multiplexing and flow control
+- **Streaming**: Unary, server, client and bidirectional streaming
+- **Server Features**: Interceptors, health checking, reflection, retry policies and load balancing
+- **Conformance**: Reports a 100% pass rate on supported features in the ConnectRPC conformance suite
+
+**Best For:** Lisp services and clients that need to speak gRPC without foreign libraries.
+
 **Upstream:** [Project source](https://github.com/atgreen/ag-gRPC)
 
 **ocicl recipes:** [ag-gRPC](https://github.com/ocicl/ag-gRPC/blob/master/README.org)
@@ -198,6 +208,14 @@
 **System Names:** `rpcq-tests`, `rpcq`
 
 **Purpose:** RPC framework and message specification for Rigetti Quantum Cloud Services.
+
+**Why Use It:**
+- **Async RPC**: Asynchronous RPC client-server framework and message specification for Rigetti QCS
+- **ZeroMQ Transport**: Uses ZeroMQ sockets with MessagePack serialization
+
+**Best For:** Communicating with Rigetti Quantum Cloud Services components such as quilc.
+
+**Note:** Not intended to be a full-featured replacement for gRPC or Apache Thrift.
 
 **Upstream:** [Project source](https://github.com/rigetti/rpcq)
 

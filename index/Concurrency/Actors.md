@@ -103,6 +103,13 @@
 
 **Purpose:** A framework for emulating an actor-based distributed system on a family of emulated devices.
 
+**Why Use It:**
+- **Emulation Testbed**: Designs and emulates distributed electronics and instruments the emulation to infer performance
+- **Layered**: Layers cover time-triggered simulation, physical and logical networks, an actor DSL and standard distributed patterns
+- **Subclassable**: Default instances give detail-free emulation and can be subclassed for domain-specific behavior
+
+**Best For:** Prototyping and measuring actor-based distributed algorithms on emulated devices.
+
 **Upstream:** [Project source](https://github.com/dtqec/aether)
 
 **ocicl recipes:** [aether](https://github.com/ocicl/aether/blob/master/README.org)

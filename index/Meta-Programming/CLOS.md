@@ -719,6 +719,16 @@
 
 **Purpose:** An abstract class for serializable CLOS objects.
 
+**Why Use It:**
+- **FASL Serialization**: Abstract class for serializing CLOS objects in a FASL file
+- **Small Interface**: Exposes the `serializable-object` class, `save` generic function and `load-instance` function
+- **Reference Correctness**: Combines `make-load-form` and the file compiler so cyclic references and displaced arrays are stored and loaded correctly
+- **Compression**: `:compression t` compresses the fasl file
+
+**Best For:** Saving and restoring CLOS object graphs, including cyclic structures.
+
+**Note:** FASL format is implementation- and version-dependent; the focus is simplicity and conformance rather than speed.
+
 **Upstream:** [Project source](https://github.com/guicho271828/serializable-object)
 
 **ocicl recipes:** [serializable-object](https://github.com/ocicl/serializable-object/blob/master/README.org)
@@ -733,6 +743,14 @@
 **System Name:** `structy-defclass`
 
 **Purpose:** Make classes like structs.
+
+**Why Use It:**
+- **Struct-Like Classes**: `deftclass` defines a class with slot names as simply as `defstruct`
+- **Generated Functions**: Expands to readers, a `make-NAME` constructor and a `NAME-p` predicate
+- **Struct Options**: Supports `:include`, `:conc` and `:constructor` options and slot defaults and types
+- **Easy Refactoring**: Makes it easier to refactor into structs later
+
+**Best For:** Defining CLOS classes with the brevity of `defstruct`.
 
 **Upstream:** [Project source](https://github.com/cbaggers/structy-defclass)
 

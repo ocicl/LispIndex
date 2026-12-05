@@ -56,6 +56,14 @@
 
 **Purpose:** Common Lisp bindings and wrapper for the POSIX shared memory API.
 
+**Why Use It:**
+- **POSIX Shared Memory**: Bindings and wrapper for the POSIX shared memory API
+- **Two Layers**: `posix-shm/ffi` offers slim bindings, while `posix-shm` is a lispy wrapper with utilities and macros
+- **Object Management**: Open, close, create, resize, change ownership and permissions of, and memory map shared memory objects
+- **Scoped Macros**: `with-open-shm`, `with-mmap` and similar macros provide dynamic-extent access
+
+**Best For:** Best for sharing memory regions between processes on POSIX systems from Common Lisp.
+
 **Upstream:** [Project source](https://git.sr.ht/~shunter/posix-shm)
 
 **ocicl recipes:** [posix-shm](https://github.com/ocicl/posix-shm/blob/master/README.org)

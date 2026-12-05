@@ -57,6 +57,14 @@
 
 **Purpose:** Environment protocol for Common Lisp compilers.
 
+**Why Use It:**
+- **Environment Protocol**: CLOS-based protocol for compilers to query and update environments
+- **Native Inspection**: The `trucler-native` interface lets library authors inspect native environments
+- **Introspection Scope**: Supports variables, functions, tags, blocks and optimization policies
+- **Macro-time Use**: Macros can call `describe-variable` on their `&environment` to check local definitions
+
+**Best For:** Compiler authors and macro writers who need to inspect or define Lisp environments.
+
 **Upstream:** [Project source](https://github.com/s-expressionists/Trucler)
 
 **ocicl recipes:** [Trucler](https://github.com/ocicl/Trucler/blob/master/README.org)

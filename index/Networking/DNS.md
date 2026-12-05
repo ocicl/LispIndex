@@ -79,6 +79,17 @@
 
 **Purpose:** Zero-configuration networking (mDNS / DNS-SD, RFC 6762 / RFC 6763) for Common Lisp.
 
+**Why Use It:**
+- **mDNS and DNS-SD**: Implements RFC 6762 and RFC 6763 service advertisement and discovery on the local link
+- **Pure Lisp**: Written in Common Lisp, using `sb-bsd-sockets` and `sb-alien` for the multicast transport
+- **Browse Services**: `browse-once` takes a snapshot and `browse-services` gives live async callbacks as services come and go
+- **Responder**: Includes a responder that answers queries, probes with conflict-rename, announces and sends goodbyes
+- **Dual Stack**: Per-interface IPv4 and IPv6 multicast transport
+
+**Best For:** Programs that need to advertise or discover zeroconf services on a local network from SBCL.
+
+**Note:** SBCL only.
+
 **Upstream:** [Project source](https://github.com/lispnik/0conf)
 
 **ocicl recipes:** [0conf](https://github.com/ocicl/0conf/blob/main/README.org)
@@ -93,6 +104,18 @@
 **System Name:** `cl-dns-proxy`
 
 **Purpose:** A bounded caching DNS proxy with UDP and TCP listeners.
+
+**Why Use It:**
+- **Caching Proxy**: Small caching DNS proxy for SBCL serving UDP and TCP on the same port
+- **Local Answers**: Caller-provided authoritative answers, with everything else forwarded
+- **Bounded Cache**: Thread-safe positive and negative response caches with transaction-ID replacement and TTL aging
+- **Conditional Forwarding**: Longest-suffix forwarding rules
+- **Failure Containment**: Bounded retry across upstreams and SERVFAIL conversion keep the listener available
+- **Metrics**: Process-local Prometheus text metrics
+
+**Best For:** Applications that embed a resolver for local names, split DNS or controlled forwarding.
+
+**Note:** Targets SBCL.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-dns-proxy)
 

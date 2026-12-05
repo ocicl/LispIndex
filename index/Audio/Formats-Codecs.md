@@ -176,6 +176,13 @@
 
 **Purpose:** WAV audio file writer for Common Lisp.
 
+**Why Use It:**
+- **WAV Output**: Generates .wav audio files
+- **Sample Formats**: Supports 8, 16 and 24 bit samples, any sample rate and any number of channels
+- **No Buffering**: Does not buffer samples in memory
+
+**Best For:** Writing WAV files from generated audio samples.
+
 **Upstream:** [Project source](https://github.com/Frechmatz/cl-wave-file-writer)
 
 **ocicl recipes:** [cl-wave-file-writer](https://github.com/ocicl/cl-wave-file-writer/blob/master/README.org)

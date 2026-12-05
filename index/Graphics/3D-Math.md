@@ -309,6 +309,14 @@
 
 **Purpose:** Camera utilities for CEPL.
 
+**Why Use It:**
+- **Camera Type**: Provides a camera type
+- **CEPL Integration**: Works with CEPL's `space` type and other features
+
+**Best For:** Adding a camera to CEPL programs.
+
+**Note:** README is brief and only covers these two points.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.camera)
 
 **ocicl recipes:** [cepl.camera](https://github.com/ocicl/cepl.camera/blob/master/README.org)
@@ -321,6 +329,14 @@
 **System Name:** `cepl.spaces`
 
 **Purpose:** Coordinate space utilities for CEPL.
+
+**Why Use It:**
+- **Space Graph**: Defines a graph of vector spaces
+- **Transform Queries**: Gets the matrix4 for the transform between any two spaces
+- **Shader Support**: Provides gpu-functions and macros for using spaces in shaders
+- **Compile-time Checks**: Analysis ensures vectors from conflicting spaces are not added or multiplied together
+
+**Best For:** CEPL programs that keep track of several coordinate spaces in shaders.
 
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.spaces)
 
@@ -335,6 +351,14 @@
 
 **Purpose:** Math routines for realtime graphics in Common Lisp.
 
+**Why Use It:**
+- **Vectors**: 2, 3 and 4 component vectors with arithmetic, dot and cross products, normalize, lerp, bezier and spline
+- **Matrices**: 3x3 and 4x4 matrices with multiplication, transpose, determinant and inverse
+- **Consing Choices**: Both consing and non-consing APIs, with an optional generic API
+- **Graphics Focus**: Selection of math routines most commonly needed for realtime graphics
+
+**Best For:** Realtime graphics and game code in Lisp that needs vector and matrix math.
+
 **Upstream:** [Project source](https://github.com/cbaggers/rtg-math)
 
 **ocicl recipes:** [rtg-math](https://github.com/ocicl/rtg-math/blob/master/README.org)
@@ -347,6 +371,14 @@
 **System Name:** `vectors`
 
 **Purpose:** Simple list vector utilities.
+
+**Why Use It:**
+- **Constructors**: `vector-of` creates typed vectors and `slice` makes a subvector sharing entries
+- **Destructuring**: `vector-bind` binds vector elements to variables
+- **Mapping**: `mapvec`, `mapv` and `mapvs` map functions over vectors
+- **Vector Math**: Provides addition, subtraction and other math on vectors, with in-place variants like `incv`
+
+**Best For:** Best for small vector utilities and arithmetic in the `vec` package.
 
 **Upstream:** [Project source](https://gitlab.com/porky11/vectors)
 

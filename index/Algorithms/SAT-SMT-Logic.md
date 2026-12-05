@@ -155,6 +155,15 @@
 
 **Purpose:** Common Lisp bindings for the Z3 SMT solver's C API.
 
+**Why Use It:**
+- **Z3 Interface**: Lets Common Lisp code use the Z3 SMT solver from inside the Lisp image
+- **Rich Constraints**: Z3 can solve constraints over numbers, strings, bitvectors, uninterpreted functions and more
+- **Optimization**: Supports optimization problems as well as satisfiability
+
+**Best For:** Lisp programs that need to pose constraint or optimization problems to the Z3 SMT solver.
+
+**Note:** Requires Z3 4.8.15 or newer installed on the system, plus a C compiler.
+
 **Upstream:** [Project source](https://github.com/mister-walter/cl-z3)
 
 **ocicl recipes:** [cl-z3](https://github.com/ocicl/cl-z3/blob/master/README.org)

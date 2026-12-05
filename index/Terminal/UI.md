@@ -320,6 +320,14 @@
 
 **Purpose:** Build a terminal application in no time from an existing library.
 
+**Why Use It:**
+- **Readline REPL**: Builds a REPL around readline, handling the loop, command reading, help and completion
+- **Executable Or Library**: Use it as a ready-to-use executable or as a library
+- **Existing Functions**: Turn functions you already have into commands at the readline prompt
+- **Init File**: Define functions and variables with completion candidates in `~/.replic.lisp`
+
+**Best For:** Command-line applications that want a REPL with completion and help built from existing functions.
+
 **Upstream:** [Project source](https://github.com/vindarel/replic)
 
 **ocicl recipes:** [replic](https://github.com/ocicl/replic/blob/master/README.org)
@@ -334,6 +342,17 @@
 **System Name:** `uncursed`
 
 **Purpose:** A blessed fixed greased +3 terminal library.
+
+**Why Use It:**
+- **Terminal UIs**: Cross-platform library for writing terminal interfaces with minimal dependencies
+- **Buffered Drawing**: Higher-level buffered drawing abstraction plus low-level utilities
+- **Stateless Color**: Buffer drawing avoids leaky color pairs while optimizing output sequences
+- **Input Timeouts**: Supports input timeouts and thread-safe wakeups to integrate with other event sources
+- **Wide Characters**: Tries to handle wide Unicode characters when drawing
+
+**Best For:** Best for terminal applications that want curses-like features without ncurses.
+
+**Note:** Width calculation is per character, so some combining rules and ambiguous-width characters are missed.
 
 **Upstream:** [Project source](https://github.com/Plisp/uncursed)
 

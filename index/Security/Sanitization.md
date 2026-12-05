@@ -10,6 +10,14 @@
 
 **Purpose:** Whitelist-based Common Lisp HTML sanitizer.
 
+**Why Use It:**
+- **Whitelist Sanitizing**: Removes all HTML not in a list of acceptable elements and attributes
+- **Port of Sanitize**: Common Lisp port of the Ruby Sanitize library
+
+**Best For:** Cleaning HTML strings from untrusted sources against an allowlist.
+
+**Note:** Requires cl-libxml2.
+
 **Upstream:** [Project source](https://github.com/archimag/cl-sanitize)
 
 **ocicl recipes:** [cl-sanitize](https://github.com/ocicl/cl-sanitize/blob/master/README.org)

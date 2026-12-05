@@ -57,6 +57,15 @@
 
 **Purpose:** Semantic grep for Common Lisp codebases.
 
+**Why Use It:**
+- **Form Context**: Returns the complete top-level form (function, macro, class, etc.) containing each match
+- **Package Aware**: Identifies which package each match belongs to by tracking `in-package` declarations
+- **Gitignore Support**: Automatically excludes files and directories listed in .gitignore
+- **JSON Output**: Machine-readable output for AI agents, IDEs and other tools
+- **Regex Search**: Pattern matching uses `cl-ppcre` over `.lisp`, `.asd` and `.ros` files
+
+**Best For:** Searching Common Lisp codebases when you need whole-form and package context rather than single matching lines.
+
 **Upstream:** [Project source](https://github.com/masatoi/clgrep)
 
 **ocicl recipes:** [clgrep](https://github.com/ocicl/clgrep/blob/master/README.org)
@@ -71,6 +80,16 @@
 **System Name:** `pro-lisp-critic`
 
 **Purpose:** Source analysis for Common Lisp programming style.
+
+**Why Use It:**
+- **Static Analysis**: Lisp code critiquing package designed for professional use, based on Lisp Critic
+- **Extra Rules**: Adds new rules for professional Lisp projects
+- **Recorded Deviations**: Ability to record deviations from rules
+- **File Critiques**: `critique-file` returns critiques and `print-critique-responses` prints a readable report
+
+**Best For:** Best for reviewing Lisp source files against coding rules in a professional setting.
+
+**Note:** Critiquing a whole ASDF system and a rule suggester are planned but not yet implemented.
 
 **Upstream:** [Project source](https://github.com/gpcz/pro-lisp-critic)
 
@@ -112,6 +131,16 @@
 
 **Purpose:** A linter for Common Lisp source code using SBCL.
 
+**Why Use It:**
+- **Linter**: Linter for Common Lisp source code using SBCL
+- **Project-Wide**: Running `sblint` loads all ASD files and lints all their CL source files
+- **Targeted Runs**: Accepts directories or files as arguments
+- **Reviewdog Output**: Output can be piped to reviewdog for code review comments
+
+**Best For:** Linting Common Lisp projects from the command line or in review workflows.
+
+**Note:** Requires SBCL.
+
 **Upstream:** [Project source](https://github.com/cxxxr/sblint)
 
 **ocicl recipes:** [sblint](https://github.com/ocicl/sblint/blob/master/README.org)
@@ -127,6 +156,13 @@
 
 **Purpose:** Programmatic modification and evaluation of software.
 
+**Why Use It:**
+- **Software Modification**: Enables programmatic modification and evaluation of software
+- **Common Interface**: One interface abstracts over source code ASTs (primarily via tree-sitter), compiled assembler and binary software objects
+- **Built-In Techniques**: Transformation, analysis and evaluation techniques are implemented on top of the interface
+
+**Best For:** Research and tooling that automates software engineering tasks by transforming and evaluating programs.
+
 **Upstream:** [Project source](https://github.com/GrammaTech/sel)
 
 **ocicl recipes:** [sel](https://github.com/ocicl/sel/blob/master/README.org)
@@ -141,6 +177,13 @@
 **System Name:** `skiptrace`
 
 **Purpose:** Audits Common Lisp reader conditionals and ASDF `:if-feature` expressions, reporting impossible chains and typo-like feature names without loading or reading the audited system.
+
+**Why Use It:**
+- **Reader Conditional Audit**: Audits `#+`, `#-` and ASDF `:if-feature` guards without loading the code
+- **Feature Profiles**: Evaluates guards against captured `*features*` profiles
+- **Dead Branches**: Reports branches that are impossible or suspicious for target implementations
+
+**Best For:** Finding code that your target Lisp implementations never read.
 
 **Upstream:** [Project source](https://github.com/Michael-A-Kuykendall/skiptrace)
 

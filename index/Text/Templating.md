@@ -1,6 +1,6 @@
 # Text: Templating
 
-17 libraries
+18 libraries
 
 ---
 
@@ -312,6 +312,27 @@
 ---
 
 
+## Caramel
+
+**System Name:** `caramel`
+
+**Purpose:** Enlive-like CSS selector-based template system for Common Lisp.
+
+**Why Use It:**
+- **CSS Selectors**: `select` finds nodes in a DOM by CSS selector
+- **HTML Resources**: `html-resource` builds a DOM from an HTML file
+- **Translators**: Functions such as `set-attr`, `add-class`, `content`, `wrap` and `unwrap` transform nodes
+- **Cascading**: `do->` chains several transformations onto one node
+
+**Best For:** Developers who want Enlive-style HTML templating by selecting and transforming DOM nodes.
+
+**Upstream:** [Project source](https://github.com/pocket7878/Caramel)
+
+**ocicl recipes:** [Caramel](https://github.com/ocicl/Caramel/blob/main/README.org)
+
+---
+
+
 ## cl-json-template
 
 **System Name:** `json-template`
@@ -331,6 +352,14 @@
 
 **Purpose:** A common lisp library that implements the tal template language (a significant branch of arnesi/ucw tal).
 
+**Why Use It:**
+- **TAL Templates**: Implements the TAL template language for Common Lisp, branched from the arnesi / ucw version
+- **Designer Friendly**: Aims to make XML/HTML templates simple for designers and non-lispers to work on
+- **Single Environment**: Templates run in the Common Lisp environment, using runtime binding via progv
+- **Better Errors**: Aims for easier debugging and more helpful error messages than the original TAL
+
+**Best For:** Teams where designers edit HTML or XML templates used by Lisp code.
+
 **Upstream:** [Project source](https://github.com/AccelerationNet/talcl)
 
 **ocicl recipes:** [talcl](https://github.com/ocicl/talcl/blob/master/README.org)
@@ -346,6 +375,17 @@
 
 **Purpose:** The completeness of Djula meets the usability of Eco.
 
+**Why Use It:**
+- **Template System**: Template system that compiles templates to Lisp code, forked from ECO
+- **Two Tag Types**: Only control and output tags
+- **Inheritance**: Supports template inheritance
+- **Dot Syntax**: Dot syntax for accessing template data
+- **Filters**: Convenient syntax for applying filters
+
+**Best For:** Writing templates in full Lisp with inheritance and filters.
+
+**Note:** Configurable syntax delimiters are planned but not done.
+
 **Upstream:** [Project source](https://github.com/mmontone/ten)
 
 **ocicl recipes:** [ten](https://github.com/ocicl/ten/blob/master/README.org)
@@ -360,6 +400,13 @@
 **System Name:** `zenekindarl`
 
 **Purpose:** A fast template engine for Common Lisp.
+
+**Why Use It:**
+- **Template Engine**: Template engine with syntax such as `{{var name}}`
+- **Compiled Templates**: `compile-template-string` returns a renderer function
+- **Design Goals**: Described as expected to be fast, flexible, extensible, low memory, async and concurrent
+
+**Best For:** Best for rendering text and HTML from templates in Common Lisp.
 
 **Upstream:** [Project source](https://github.com/KeenS/zenekindarl)
 

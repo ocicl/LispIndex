@@ -32,6 +32,13 @@
 
 **Purpose:** Zsort is a collection of portable sorting algorithms in Common Lisp.
 
+**Why Use It:**
+- **Sorting Options**: Portable alternatives to `sort` and `stable-sort`, whose algorithms vary by implementation
+- **Comparison Sorts**: Insertion sort, quicksort, randomized quicksort, merge sort and heapsort
+- **Counting Sort**: One non-comparison algorithm, `counting-sort`
+
+**Best For:** Best for when you want a specific sorting algorithm with identical behavior across implementations.
+
 **Upstream:** [Project source](https://github.com/jorgetavares/zsort)
 
 **ocicl recipes:** [zsort](https://github.com/ocicl/zsort/blob/master/README.org)

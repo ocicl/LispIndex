@@ -225,6 +225,16 @@
 
 **Purpose:** C2FFI based wrapper for CBLAS.
 
+**Why Use It:**
+- **CBLAS Bindings**: Wrapper for CBLAS generated with c2ffi and cl-autowrap
+- **Layout Parameter**: Matrix functions take a LAYOUT argument allowing row-major or column-major matrices
+- **No WORK Arguments**: Avoids the WORK parameters of several high-level FORTRAN BLAS functions
+- **Array Friendly**: Pointer arguments map naturally to displaced arrays used by numcl and dense-numericals
+
+**Best For:** Calling BLAS routines from Lisp for numeric code, especially with numcl.
+
+**Note:** OpenBLAS is the recommended installation.
+
 **Upstream:** [Project source](https://github.com/digikar99/cl-cblas)
 
 **ocicl recipes:** [cl-cblas](https://github.com/ocicl/cl-cblas/blob/master/README.org)
@@ -237,6 +247,15 @@
 **System Name:** `simple-matrix`
 
 **Purpose:** Common Lisp library with basic functions for matrices.
+
+**Why Use It:**
+- **Basic Matrix Functions**: Implements some functions to work with matrices
+- **Number Elements**: Matrices are 2D arrays of `number`, so integers, rationals, floats and complexes can mix
+- **Single File**: Code is in one file and can be loaded directly
+
+**Best For:** A few simple, generic matrix computations.
+
+**Note:** README says it is not for fast work on many big matrices.
 
 **Upstream:** [Project source](https://codeberg.org/glv/cl-simple-matrix)
 

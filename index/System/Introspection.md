@@ -145,6 +145,16 @@
 
 **Purpose:** A moldable Common Lisp object inspector based on CLOG.
 
+**Why Use It:**
+- **Moldable Inspector**: A moldable Common Lisp object inspector where custom views can be defined
+- **Browser Based**: Built on CLOG, so the inspector is shown in a web browser
+- **Built-in Views**: The companion html-inspector-views system provides views for lists, vectors, hash tables, pathnames, systems, packages and more
+- **Built-in Tutorial**: Run `(clog-moldable-inspector:tutorial)` to explore it
+
+**Best For:** Developers who want to inspect Lisp objects in a browser with custom views for their own data types.
+
+**Note:** In active development; backwards compatibility is not promised.
+
 **Upstream:** [Project source](https://codeberg.org/khinsen/clog-moldable-inspector)
 
 **ocicl recipes:** [clog-moldable-inspector](https://github.com/ocicl/clog-moldable-inspector/blob/master/README.org)
@@ -157,6 +167,14 @@
 **System Name:** `trivial-inspect`
 
 **Purpose:** A portable Common Lisp toolkit for building inspectors.
+
+**Why Use It:**
+- **Inspector Toolkit**: Portable utilities for building inspectors like `inspect` and `describe`
+- **Fields**: `fields` returns index, name, value and optional setter for each property of an object
+- **Description**: `description` is the other main entry point
+- **Implementation Info**: Aims to include implementation-specific information
+
+**Best For:** Building custom object inspectors.
 
 **Upstream:** [Project source](https://github.com/aartaka/trivial-inspect)
 
@@ -172,6 +190,13 @@
 **System Name:** `trivial-inspector-hook`
 
 **Purpose:** A simple compatibility library for the *inspector-hook* of CDR-6.
+
+**Why Use It:**
+- **CDR-6 Hook**: Compatibility library for `*inspector-hook*` of CDR-6
+- **Aliases**: Package nicknames `tih` and `inspector-hook`
+- **Implementations**: Covers ABCL, ACL, CCL, CLASP, ECL, Mezzano and SBCL
+
+**Best For:** Installing an inspector hook portably across implementations.
 
 **Upstream:** [Project source](https://github.com/yitzchak/trivial-inspector-hook)
 

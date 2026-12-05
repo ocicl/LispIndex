@@ -245,6 +245,16 @@
 
 **Purpose:** Cl-brotli is a library with Common Lisp bindings for the brotli compression library, providing Gray-stream-based compression and decompression.
 
+**Why Use It:**
+- **Brotli Bindings**: Common Lisp bindings for the brotli compression library
+- **Gray Streams**: Compression and decompression through Gray streams
+- **cl-zstd Style**: File structure, class design and API naming follow cl-zstd
+- **SSE Backend**: Used as the brotli backend in datastar-cl
+
+**Best For:** Brotli-compressing or decompressing streams from Lisp, particularly for readers familiar with cl-zstd.
+
+**Note:** Functional but not thoroughly tested.
+
 **Upstream:** [Project source](https://codeberg.org/fsm/cl-brotli)
 
 **ocicl recipes:** [cl-brotli](https://github.com/ocicl/cl-brotli/blob/main/README.org)
@@ -282,6 +292,16 @@
 
 **Purpose:** A pure Common Lisp decompression library.
 
+**Why Use It:**
+- **Many Formats**: Supports Deflate, zlib, gzip, bzip2, LZMA, LZMA2 and XZ
+- **Defensive**: Edge cases are detected and malformed data is rejected early; no FFI is used anywhere
+- **No Overreads**: Reading a well-formed member from a byte stream reads no bytes past the end of the compressed data
+- **Hard To Misuse**: Single-member and multi-member data have separate functions, and integrity checks run automatically
+
+**Best For:** Safely decompressing untrusted data in pure Common Lisp.
+
+**Note:** Decompression only; a compressor is highly unlikely.
+
 **Upstream:** [Project source](https://github.com/se-mz/decompress)
 
 **ocicl recipes:** [decompress](https://github.com/ocicl/decompress/blob/master/README.org)
@@ -296,6 +316,13 @@
 **System Name:** `hu.dwim.zlib`
 
 **Purpose:** Zlib compression bindings for Common Lisp.
+
+**Why Use It:**
+- **Complete FFI**: CFFI/C2FFI definitions generated from the C headers for zlib
+- **Deflate And Gzip**: zlib's gzip format can be used for compressing HTTP responses
+- **Raw Interface**: The raw FFI is almost complete, apart from some `va_list` parts, with no overlay API
+
+**Best For:** Calling zlib directly for deflate or gzip compression from Lisp.
 
 **Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.zlib)
 
@@ -326,6 +353,13 @@
 **System Name:** `snappy`
 
 **Purpose:** Common Lisp implementation of Google's Snappy data compression library.
+
+**Why Use It:**
+- **Snappy Compression**: Common Lisp implementation of Google's Snappy compression library
+- **Octet Vectors**: Compresses and uncompresses vectors of `(unsigned-byte 8)` between given index and limit
+- **Size Queries**: `maximum-compressed-length` and `uncompressed-length` report buffer sizes
+
+**Best For:** Compressing and decompressing octet vectors in the Snappy format from Lisp.
 
 **Upstream:** [Project source](https://github.com/brown/snappy)
 

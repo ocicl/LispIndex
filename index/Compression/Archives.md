@@ -176,6 +176,16 @@
 
 **Purpose:** CFFI bindings and a command-line interface for inspecting, creating, and extracting archives with libarchive.
 
+**Why Use It:**
+- **Many Archive Formats**: Reads, writes and extracts tar, zip, 7z, cpio, iso9660, ar and xar, and reads rar and cab
+- **Filters**: Supports gzip, bzip2, xz, lzma, zstd, lz4, lzip, compress, uuencode and base64 filters
+- **Two Layers**: `libarchive/ffi` wraps every function in the archive headers, and `libarchive` adds readers, writers and entries
+- **Flexible Sources**: Readers and writers work on files, octet vectors and any binary Lisp stream
+
+**Best For:** Reading, creating and extracting archives of many formats from Lisp.
+
+**Note:** Requires the libarchive shared library installed.
+
 **Upstream:** [Project source](https://github.com/lispnik/libarchive)
 
 **ocicl recipes:** [libarchive](https://github.com/ocicl/libarchive/blob/main/README.org)

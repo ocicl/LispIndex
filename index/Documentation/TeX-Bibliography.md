@@ -61,6 +61,12 @@
 
 **Purpose:** TEXP is a domain specific language for producing TeX documents with Common Lisp.
 
+**Why Use It:**
+- **TeX DSL**: Domain specific language for producing TeX documents from Common Lisp
+- **Documentation**: Manual and API documentation are available
+
+**Best For:** Generating TeX documents from Lisp code.
+
 **Upstream:** [Project source](https://github.com/eugeneia/texp)
 
 **ocicl recipes:** [texp](https://github.com/ocicl/texp/blob/master/README.org)

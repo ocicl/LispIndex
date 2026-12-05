@@ -400,6 +400,13 @@
 
 **Purpose:** GrammaTech Common Lisp utilities.
 
+**Why Use It:**
+- **CL Replacement**: Package meant to be `use`d in place of `CL`
+- **Many Libraries**: Re-exports Alexandria, Serapeum, closer-mop, Trivia, Iterate, FSet, split-sequence and cl-ppcre
+- **Reader Macros**: Includes named-readtables and curry-compose-reader-macros if the readtable is used
+
+**Best For:** Projects that want a common set of utility libraries behind one package.
+
 **Upstream:** [Project source](https://github.com/grammatech/cl-utils)
 
 **ocicl recipes:** [cl-utils](https://github.com/ocicl/cl-utils/blob/master/README.org)
@@ -1110,6 +1117,16 @@
 
 **Purpose:** This is ITA/Google's library containing utilities for working with Common Lisp.
 
+**Why Use It:**
+- **Macro Utilities**: Includes a set of utilities for writing macros
+- **Collectors**: `with-collectors` and `with-collected-values` for gathering results
+- **Assertions**: `check`, `dcheck`, `expect` and `assert*`
+- **defun***: A DEFUN-like macro with an easy interface and type declarations
+- **Data Utilities**: Modules for types, symbols, numbers, strings, vectors and lists
+- **Threads**: Utilities dealing with threads and concurrency
+
+**Best For:** Projects wanting a general-purpose utility collection from ITA/Google.
+
 **Upstream:** [Project source](https://github.com/qitab/ace.core)
 
 **ocicl recipes:** [ace.core](https://github.com/ocicl/ace.core/blob/master/README.org)
@@ -1138,6 +1155,16 @@
 
 **Purpose:** Common Lisp utilities collection.
 
+**Why Use It:**
+- **Class Attributes**: Attach attributes (annotations or decorators) to CLOS classes and slots via `:attributes`
+- **Querying**: `attribute` looks up an attribute on a class or slot and is SETFable
+- **Inheritance**: Attributes in subclasses can override those in superclasses
+- **Alist Syntax**: Stored in hash tables internally but written as alists in `defclass` forms
+
+**Best For:** CLOS code that needs per-class or per-slot metadata such as pretty names or validators.
+
+**Note:** Attribute values in defclass are not evaluated; call `finalize-inheritance` before querying if in doubt.
+
 **Upstream:** [Project source](https://github.com/alessiostalla/clutter)
 
 **ocicl recipes:** [clutter](https://github.com/ocicl/clutter/blob/master/README.org)
@@ -1163,6 +1190,15 @@
 **System Name:** `ftw`
 
 **Purpose:** The For The Win (FTW) library is a collection of Common Lisp utilities and functions that I've found useful in my projects.
+
+**Why Use It:**
+- **Thin Win32 Layer**: A very thin interface to the APIs for writing native Windows GUIs
+- **Lisp-Style Names**: Win32 functions have Lisp equivalents, mostly with CamelCase converted to kebab-case
+- **Extra Utilities**: Provides extra functions, macros and Win32 constants in `ftw.lisp`
+
+**Best For:** Developers familiar with Win32 C programming who want to write native Windows GUIs in Lisp.
+
+**Note:** Windows only; resource IDs normally linked by the resource compiler are not supported.
 
 **Upstream:** [Project source](https://github.com/fjames86/ftw)
 
@@ -1191,6 +1227,13 @@
 **System Name:** `phoe-toolbox`
 
 **Purpose:** Personal utility library.
+
+**Why Use It:**
+- **Personal Utilities**: Collection of Lisp utilities gathered over time, with all exported functions expected to be documented
+- **Bag Data Structure**: `phoe-toolbox/bag` offers random-in, random-out storage with O(1) random retrieval and count
+- **Bag Operations**: `make-bag`, `bag-insert`, `bag-remove`, `bag-count` and `bag-compress`
+
+**Best For:** Best for projects that want phoe's utility collection or the bag structure, such as `petri`.
 
 **Upstream:** [Project source](https://github.com/phoe/phoe-toolbox)
 
@@ -1222,6 +1265,16 @@
 
 **Purpose:** A Common Lisp toolkit.
 
+**Why Use It:**
+- **Broad Toolkit**: Provides systems for HTTP, JSON, HTML, PostgreSQL, SQLite, OpenSSL, logging, URIs and more
+- **No Dependencies**: Needs only ASDF
+- **Server Foundation**: Developed as the base for server software and related tools
+- **Implementations**: Runs on SBCL or CCL
+
+**Best For:** Best for building server software on one self-contained toolkit.
+
+**Note:** Under development with no stability guarantees, and the author says not to use it in production.
+
 **Upstream:** [Project source](https://github.com/galdor/tungsten)
 
 **ocicl recipes:** [tungsten](https://github.com/ocicl/tungsten/blob/master/README.org)
@@ -1234,6 +1287,14 @@
 **System Name:** `utility`
 
 **Purpose:** Yet another personal utility library.
+
+**Why Use It:**
+- **Hash Iteration**: `dohash` iterates over the contents of a hash table
+- **Interval Iteration**: `dobox` iterates over all coordinates bounded by interval forms
+- **Macro-Time Eval**: `etouq` expands into the macro-time evaluation of its body
+- **Small Helpers**: Includes `keywordify` and `floatify`
+
+**Best For:** Best for borrowing the author's personal collection of general-purpose macros and functions.
 
 **Upstream:** [Project source](https://github.com/terminal625/utility)
 

@@ -245,6 +245,15 @@
 
 **Purpose:** Portability library for accessing method combination objects.
 
+**Why Use It:**
+- **Runtime Introspection**: Inspects method combination objects at runtime through a portable interface
+- **Small API**: Exports `method-combination-name` and `method-combination-arglist`
+- **Multiple Implementations**: Supports SBCL, ECL, CCL, CLISP, ABCL and Clasp
+
+**Best For:** Best for code that needs to query method combination objects portably across Lisp implementations.
+
+**Note:** CCL support requires a specific commit referenced in the README.
+
 **Upstream:** [Project source](https://github.com/phoe/trivial-method-combinations)
 
 **ocicl recipes:** [trivial-method-combinations](https://github.com/ocicl/trivial-method-combinations/blob/master/README.org)
@@ -260,6 +269,15 @@
 
 **Purpose:** Trivial portability for raw *nix IO in Common Lisp.
 
+**Why Use It:**
+- **Raw Terminal Input**: `with-raw-io` runs its body with the terminal in non-canonical mode
+- **Restores Settings**: Previous termios settings are restored afterwards
+- **Small API**: Exports `with-raw-io`, `read-char` and `read-line`
+
+**Best For:** Best for reading single keypresses from a POSIX terminal.
+
+**Note:** Tested on SBCL, CCL, CMUCL and CLISP, on Linux only.
+
 **Upstream:** [Project source](https://github.com/kingcons/trivial-raw-io)
 
 **ocicl recipes:** [trivial-raw-io](https://github.com/ocicl/trivial-raw-io/blob/master/README.org)
@@ -274,6 +292,16 @@
 **System Name:** `trivial-toplevel-prompt`
 
 **Purpose:** Portability library to customize CL implementations' REPL prompt.
+
+**Why Use It:**
+- **Custom Prompt**: `set-toplevel-prompt` sets the implementation REPL prompt
+- **Format or Function**: Accepts a format control string or a function that prints the prompt
+- **Status Display**: Can show inspect, debug and stepping status, command number, package and thread
+- **Supported Lisps**: Tested on SBCL, CCL, ECL, ABCL, CLISP and Allegro CL
+
+**Best For:** Best for customizing the REPL prompt portably across Lisp implementations.
+
+**Note:** CMUCL support is untested and incomplete.
 
 **Upstream:** [Project source](https://github.com/aartaka/trivial-toplevel-prompt)
 

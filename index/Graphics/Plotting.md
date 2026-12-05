@@ -153,6 +153,14 @@
 
 **Purpose:** A CFFI based interface to the PLplot scientific plotting library.
 
+**Why Use It:**
+- **PLplot Interface**: CFFI-based interface to the PLplot scientific plotting library
+- **Plot Objects**: Source files for axis, bar-graph, contour-plot and other plot objects
+- **GUI Examples**: Examples combine it with cl-cffi-gtk and CommonQt
+- **Updated Examples**: Lisp examples updated to match PLplot v5.11 examples
+
+**Best For:** Scientific plotting from Lisp using PLplot.
+
 **Upstream:** [Project source](https://github.com/HazenBabcock/cl-plplot)
 
 **ocicl recipes:** [cl-plplot](https://github.com/ocicl/cl-plplot/blob/master/README.org)
@@ -166,6 +174,16 @@
 
 **Purpose:** A Common Lisp interface to Vega-Lite for data visualization.
 
+**Why Use It:**
+- **Vega-Lite Interface**: Common Lisp interface for plotting with Vega-Lite
+- **Browser Rendering**: Uses the browser with hunchensocket to obtain svg and png files
+- **Three API Levels**: Low-level plot specification, mid-level CLOS classes and higher-level plotting
+- **Early Checks**: Uses Lisp types and assertions to check specifications before the JSON reaches the browser
+
+**Best For:** Experimenting with grammar-of-graphics plots from Lisp.
+
+**Note:** README describes it as work in progress and experimental.
+
 **Upstream:** [Project source](https://github.com/digikar99/cl-vega-lite)
 
 **ocicl recipes:** [cl-vega-lite](https://github.com/ocicl/cl-vega-lite/blob/main/README.org)
@@ -178,6 +196,14 @@
 **System Name:** `plot`
 
 **Purpose:** A vega-lite DSL for Common Lisp.
+
+**Why Use It:**
+- **REPL Plotting**: Text-based plotting that works in the REPL
+- **Vega Output**: JavaScript visualizations rendered through Vega and Vega-Lite, built with `make-plot`
+- **Data-Frame Integration**: Integrates with `data-frame`, and can also be used independently
+- **Authoring Packages**: Public `geom` and `gg` packages provide high-level fragments merged into a plot specification
+
+**Best For:** Best for visualizing data from Common Lisp, especially alongside the Lisp-Stat data-frame.
 
 **Upstream:** [Project source](https://github.com/Lisp-Stat/plot)
 

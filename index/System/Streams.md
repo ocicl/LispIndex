@@ -404,6 +404,15 @@
 
 **Purpose:** A Common Lisp output stream that masks secret strings.
 
+**Why Use It:**
+- **Secret Masking**: Wraps another stream, such as `*standard-output*`, and replaces secrets with a series of `*`
+- **Concealed Secrets**: Secrets are given as values concealed with `secret-values:conceal-value`
+- **Ordered Processing**: Secrets are processed in order, so sort them longest first when one is a substring of another
+
+**Best For:** Best for keeping passwords and other secrets out of logs and console output.
+
+**Note:** Only masks secrets written in full as part of a string or sequence, not secrets written in fragments.
+
 **Upstream:** [Project source](https://github.com/atgreen/privacy-output-stream)
 
 **ocicl recipes:** [privacy-output-stream](https://github.com/ocicl/privacy-output-stream/blob/master/README.org)
@@ -433,6 +442,15 @@
 **System Name:** `sb-vector-io`
 
 **Purpose:** Writing and reading raw vector data in SBCL.
+
+**Why Use It:**
+- **Raw Vector I/O**: Writes and reads raw vector data in SBCL
+- **Vector Types**: Works with simple and non-simple vectors whose element type has a normal platform representation
+- **Floats**: Floating points use the IEEE format
+
+**Best For:** Saving and loading raw numeric vectors in SBCL.
+
+**Note:** Requires SBCL; endianness is unspecified, and the package nickname VECTOR-IO is deprecated.
 
 **Upstream:** [Project source](https://github.com/nikodemus/sb-vector-io)
 
@@ -479,6 +497,12 @@
 
 **Purpose:** A Common Lisp library for octet input and output streams analogous to string streams.
 
+**Why Use It:**
+- **Octet Stream Analogues**: Provides octet counterparts to `make-string-input-stream` and `make-string-output-stream`
+- **Light Footprint**: Avoids pulling in libraries like ironclad or flexi-streams just for in-memory octet streams
+
+**Best For:** Best for code that wants in-memory octet streams without a larger dependency.
+
 **Upstream:** [Project source](https://github.com/sharplispers/trivial-octet-streams)
 
 **ocicl recipes:** [trivial-octet-streams](https://github.com/ocicl/trivial-octet-streams/blob/master/README.org)
@@ -493,6 +517,12 @@
 **System Name:** `utf8-input-stream`
 
 **Purpose:** A UTF-8 string input stream over a binary stream for Common Lisp.
+
+**Why Use It:**
+- **UTF-8 Over Binary**: Provides a UTF-8 string input stream on top of a binary stream
+- **Compressed Input**: Example reads lines from a zstd-decompressing stream via `make-utf8-input-stream`
+
+**Best For:** Best for reading text lines from binary streams such as decompressed files.
 
 **Upstream:** [Project source](https://github.com/veer66/utf8-input-stream)
 

@@ -104,6 +104,12 @@
 
 **Purpose:** Read binary triangle data from STL files.
 
+**Why Use It:**
+- **Binary STL Reader**: Reads triangle data from binary STL files
+- **Area Computation**: Example computes the total triangle area of a model with `stl:stl-area`
+
+**Best For:** Loading triangle data from binary STL 3D model files.
+
 **Upstream:** [Project source](https://github.com/jl2/stl)
 
 **ocicl recipes:** [stl](https://github.com/ocicl/stl/blob/master/README.org)

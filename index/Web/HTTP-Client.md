@@ -261,6 +261,16 @@
 
 **Purpose:** Comprehensive libcurl bindings for Common Lisp.
 
+**Why Use It:**
+- **Comprehensive Binding**: Covers all 308 libcurl options and 78 info values, plus multi, share, URL parser, MIME, header API and websockets
+- **Built-in HTTP Client**: Includes an HTTP client built on the binding
+- **No C Toolchain**: Nothing is groveled or compiled, so no C compiler is needed to build it
+- **Side-by-Side Docs**: Documentation shows each libcurl C call beside the equivalent Lisp
+
+**Best For:** Programs that want direct libcurl access or an HTTP client backed by libcurl.
+
+**Note:** Requires libcurl 7.83 or newer.
+
 **Upstream:** [Project source](https://github.com/lispnik/curlcl)
 
 **ocicl recipes:** [curlcl](https://github.com/ocicl/curlcl/blob/main/README.org)

@@ -186,6 +186,14 @@
 
 **Purpose:** Ningle-actions is a ningle extension for hypermedia-driven apps that keeps page URLs and partial-update URLs in separate namespaces.
 
+**Why Use It:**
+- **Server Actions**: `defaction` defines a partial-update endpoint for ningle and a function of the same name returning its URL
+- **No Hand-Written URLs**: Views call the function instead of writing action URLs, so references are checked by the compiler and editor
+- **Separate Namespace**: Action URLs live under their own `/actions/` namespace, apart from page routes
+- **Hypermedia Friendly**: Designed for partial HTML updates with libraries such as htmx, with no client library dependency
+
+**Best For:** Best for ningle applications that use htmx-style partial HTML updates.
+
 **Upstream:** [Project source](https://github.com/skyizwhite/ningle-actions)
 
 **ocicl recipes:** [ningle-actions](https://github.com/ocicl/ningle-actions/blob/main/README.org)
@@ -201,6 +209,15 @@
 
 **Purpose:** URL router for Clack applications.
 
+**Why Use It:**
+- **Prefix Tree Router**: Prefix tree based URL router for Clack applications
+- **Path Parameters**: Routes like `/user/:user-id/profile` bind parameters available in the Clack environment
+- **Route Metadata**: Associate a struct or class instance with a route, exposed under `RAVEN.METADATA`
+
+**Best For:** Clack applications that need URL routing with path parameters.
+
+**Note:** Depends on fast-generic-functions, which needs a patch to compile on recent SBCL.
+
 **Upstream:** [Project source](https://github.com/lisplizards/raven)
 
 **ocicl recipes:** [raven](https://github.com/ocicl/raven/blob/master/README.org)
@@ -213,6 +230,13 @@
 **System Name:** `simple-routes`
 
 **Purpose:** A simple Common Lisp RESTful routing facility on top of Hunchentoot.
+
+**Why Use It:**
+- **Centralized Routing**: Simple centralized RESTful routing on top of Hunchentoot
+- **Takes Priority**: When used, it takes priority over the default Hunchentoot routing system
+- **Route List**: Searches `*routeslist*` for a handler matching each incoming URL
+
+**Best For:** Hunchentoot RESTful APIs that need structured routing without a heavier framework.
 
 **Upstream:** [Project source](https://gitlab.com/vancan1ty/simple-routes)
 
@@ -228,6 +252,13 @@
 **System Name:** `tiny-routes`
 
 **Purpose:** A tiny routing library for Common Lisp targeting Clack.
+
+**Why Use It:**
+- **Clack Routing**: Bare-bones routing library targeting Clack
+- **Composable Handlers**: Helpers and macros for composable request handlers and middleware
+- **Dynamic Parameters**: CL-PPCRE matches and binds dynamic URL parameters
+
+**Best For:** Building small Clack applications from composable request handlers.
 
 **Upstream:** [Project source](https://github.com/jeko2000/tiny-routes)
 

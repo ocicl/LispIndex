@@ -235,6 +235,14 @@
 
 **Purpose:** A simple wrapper around CFFI to enable contiguously allocated arrays of structures in Common Lisp.
 
+**Why Use It:**
+- **Contiguous Structs**: Wraps CFFI to allow contiguously allocated arrays of structures
+- **Primitive Definition**: `define-unboxable-primitive` defines a type with typed slots, a constructor and accessors
+
+**Best For:** Best for experimenting with arrays of foreign-style structures in Lisp.
+
+**Note:** Proof of concept; the README recommends cffi-object for something more production quality.
+
 **Upstream:** [Project source](https://github.com/digikar99/unboxables)
 
 **ocicl recipes:** [unboxables](https://github.com/ocicl/unboxables/blob/master/README.org)
@@ -249,6 +257,16 @@
 **System Name:** `xecto`
 
 **Purpose:** Vectors and operations on vectors in Common Lisp.
+
+**Why Use It:**
+- **Array Parallelism**: Library for regular array parallelism in Common Lisp
+- **Reshaping**: Arrays are a flat data vector plus shape, so slicing and transposition are nearly free
+- **Bulk Operations**: Provides map, reduce and scan
+- **Typed Arrays**: Arrays are typed, currently only double floats
+
+**Best For:** Experimenting with simple array-parallel computations expressed without hand-written loops.
+
+**Note:** The README is a design sketch and several features are marked as not yet implemented.
 
 **Upstream:** [Project source](https://github.com/pkhuong/Xecto)
 

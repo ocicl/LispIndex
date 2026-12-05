@@ -268,6 +268,18 @@
 
 **Purpose:** A Common Lisp web framework with routing and Clack middleware for managing database connections.
 
+**Why Use It:**
+- **Web Framework**: Lightweight web application framework written from scratch, not a micro framework
+- **Ningle Based**: Built on ningle
+- **Database Integration**: Includes database support
+- **Configuration**: Uses the separate Envy configuration system
+- **Routing Macro**: Defines routes with `@route`, such as `@route GET "/"`
+- **Project Skeleton**: `make-project` generates a project skeleton
+
+**Best For:** Building web applications with routing, templates and a database.
+
+**Note:** Its stated design rules are to be extensible, practical and not force anything.
+
 **Upstream:** [Project source](https://github.com/fukamachi/caveman)
 
 **ocicl registry names:** [`caveman2`](https://github.com/orgs/ocicl/packages/container/package/caveman2), [`caveman2-db`](https://github.com/orgs/ocicl/packages/container/package/caveman2-db)
@@ -280,6 +292,15 @@
 **System Names:** `datastar-cl`, `datastar-cl/brotli`, `datastar-cl/clack`, `datastar-cl/core`, `datastar-cl/hunchentoot`, `datastar-cl/profile`, `datastar-cl/registry`, `datastar-cl/snooze`, `datastar-cl/snooze-doc`, `datastar-cl/woo`, `glitch-demo`, `glitch-demo/clack`, `glitch-demo/hunchentoot`, `glitch-simple-demo`, `horizons-demo`, `rep-detect-demo`, `rep-detect-demo/clack`, `rep-detect-demo/hunchentoot`
 
 **Purpose:** A Common Lisp SDK for the Datastar hypermedia framework.
+
+**Why Use It:**
+- **Datastar SDK**: A Common Lisp implementation of the Datastar SDK following the Datastar Architecture Decision Record
+- **Two Layers**: `lc-sse` is a generic Server-Sent Events engine with streaming compression and backend adapters, and `datastar-cl` is built on it; both are usable independently
+- **Backend Choices**: Hunchentoot and Clack backends, with optional Snooze routing, connection registry and brotli subsystems
+
+**Best For:** Building hypermedia web applications in Common Lisp with Datastar and server-sent events.
+
+**Note:** The brotli subsystem and cl-brotli are not yet in Quicklisp.
 
 **Upstream:** [Project source](https://github.com/fsmunoz/datastar-cl)
 
@@ -295,6 +316,12 @@
 **System Name:** `lucerne`
 
 **Purpose:** A web framework for Common Lisp, built on Clack.
+
+**Why Use It:**
+- **Web Framework**: A web framework with `defapp`, `defview` and `@route` macros
+- **Route Parameters**: Routes can capture parameters, as in `/greet/:name`
+
+**Best For:** Building small web applications in Common Lisp with route-annotated views.
 
 **Upstream:** [Project source](https://github.com/eudoxia0/lucerne)
 
@@ -322,6 +349,13 @@
 
 **Purpose:** A Common Lisp web application environment.
 
+**Why Use It:**
+- **Web Environment**: Web application environment, more general and flexible than a typical web framework
+- **Module Ecosystem**: Modules and applications are distributed via a separate Quicklisp dist and loaded with `quickload`
+- **Tutorial**: A tutorial introduces the important concepts and walks through writing a web application
+
+**Best For:** Writing personal websites and deployable web applications in Common Lisp.
+
 **Upstream:** [Project source](https://codeberg.org/shirakumo/radiance)
 
 **ocicl recipes:** [radiance](https://github.com/ocicl/radiance/blob/master/README.org)
@@ -336,6 +370,16 @@
 **System Name:** `reblocks`
 
 **Purpose:** A fork of Weblocks Common Lisp web framework.
+
+**Why Use It:**
+- **Widget-Based Pages**: Application pages are built from widgets
+- **Server-Side Logic**: All business logic can be implemented in Common Lisp on the server side
+- **Smaller Core**: Fork of Weblocks refactored into a smaller core plus separate libraries for advanced features
+- **Interactive Docs**: Hyperlinked documentation with code snippets and embedded interactive demos
+
+**Best For:** Building web applications out of widgets with server-side Common Lisp.
+
+**Note:** The API is still under active development; see the ChangeLog.
 
 **Upstream:** [Project source](https://github.com/40ants/reblocks)
 
@@ -352,6 +396,16 @@
 
 **Purpose:** Utilities for implementing REST APIs.
 
+**Why Use It:**
+- **JSON REST APIs**: Spin up a JSON API over HTTP by providing a simple class
+- **Standards Following**: Closely follows RFC 7230, RFC 7231 and RFC 5789
+- **Hunchentoot Acceptor**: Defines a new acceptor for use with hunchentoot
+- **Custom Rendering**: Uses jonathan for JSON, and objects can define a method to handle their own rendering
+
+**Best For:** Exposing CLOS classes as JSON REST APIs on hunchentoot.
+
+**Note:** README says it is not yet available on Quicklisp.
+
 **Upstream:** [Project source](https://github.com/Ralt/restful)
 
 **ocicl recipes:** [restful](https://github.com/ocicl/restful/blob/master/README.org)
@@ -366,6 +420,14 @@
 **System Name:** `snooze`
 
 **Purpose:** Common Lisp RESTful web development.
+
+**Why Use It:**
+- **URL Router**: URL router designed around REST web services
+- **Routes Are Functions**: Routes are plain Lisp functions and HTTP conditions are Lisp conditions
+- **No Route Syntax**: No regular expressions or extra route-defining syntax to learn
+- **Backend Agnostic**: Can work with any web server
+
+**Best For:** Building RESTful web services where routes are defined as ordinary Common Lisp functions.
 
 **Upstream:** [Project source](https://github.com/joaotavora/snooze)
 
@@ -397,6 +459,16 @@
 
 **Purpose:** Common Lisp web framework.
 
+**Why Use It:**
+- **Web Framework**: Clack-based Common Lisp web framework
+- **Raven Router**: Built on the Raven URL router
+- **Project Generation**: Quickstart guide covers generating a new project
+- **Demo App**: vinland-todo-app shows an example built with Hotwire
+
+**Best For:** Best for building Clack web applications on the Raven router.
+
+**Note:** BETA with possible breaking changes, and not in Quicklisp.
+
 **Upstream:** [Project source](https://github.com/lisplizards/vinland)
 
 **ocicl recipes:** [vinland](https://github.com/ocicl/vinland/blob/master/README.org)
@@ -423,6 +495,15 @@
 
 **Purpose:** Example applications for Weblocks framework.
 
+**Why Use It:**
+- **Example Apps**: Example applications for Weblocks, moved out of the Weblocks repository
+- **Basic Demo**: Weblocks Demo has two editable related tables
+- **Database Variants**: CLSQL and Elephant demos use those as the database layer
+
+**Best For:** Best for learning Weblocks by reading and running sample applications.
+
+**Note:** The CLSQL demo needs MySQL credentials and the Elephant demo needs Berkeley DB.
+
 **Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-examples)
 
 **ocicl recipes:** [weblocks-examples](https://github.com/ocicl/weblocks-examples/blob/master/README.org)
@@ -448,6 +529,13 @@
 **System Name:** `weblocks-utils`
 
 **Purpose:** Collection of utilities that I use in my weblocks projects.
+
+**Why Use It:**
+- **Database Helpers**: Utilities for working with databases, inspired by Rails ActiveRecord methods
+- **Asset Download**: `require-assets` downloads and serves external files like JavaScript and stylesheets
+- **Generated Docs**: Documentation can be generated with atdoc
+
+**Best For:** Best for Weblocks developers who want ActiveRecord-style database helpers and automatic asset fetching.
 
 **Upstream:** [Project source](https://github.com/weblocks-framework/weblocks-utils)
 

@@ -58,6 +58,16 @@
 
 **Purpose:** An AsciiDoc parser for Common Lisp.
 
+**Why Use It:**
+- **AsciiDoc Parser**: Reads an AsciiDoc file into a document tree, then renders it to HTML5 in a separate step
+- **Inspectable Tree**: A program can read attributes, build a table of contents or check image paths before rendering
+- **Tree Walking**: `map-nodes`, `collect-nodes` and `find-node` visit block and inline nodes
+- **Spec Document**: SPEC.adoc lists supported and unsupported AsciiDoc features
+
+**Best For:** Programs that need to parse AsciiDoc and inspect or render the result as HTML.
+
+**Note:** Built and tested on SBCL and meant for documents you control; the project is new and interfaces may change.
+
 **Upstream:** [Project source](https://github.com/chrismecca/cl-adoc)
 
 **ocicl recipes:** [cl-adoc](https://github.com/ocicl/cl-adoc/blob/main/README.org)
@@ -88,6 +98,15 @@
 
 **Purpose:** Port of Python's pdfminer to Lisp.
 
+**Why Use It:**
+- **pdfminer Port**: Direct port of parts of the Python library pdfminer to Common Lisp
+- **Text Extraction**: `process-pdf` with the example `simple-pdf-device` dumps the PDF text to standard output
+- **Device Based**: Rendering goes through a device object that you supply
+
+**Best For:** Best for experimenting with extracting text from PDF files in Common Lisp.
+
+**Note:** The README says it is not quite useful yet.
+
 **Upstream:** [Project source](https://github.com/jasom/pdfparse)
 
 **ocicl recipes:** [pdfparse](https://github.com/ocicl/pdfparse/blob/master/README.org)
@@ -100,6 +119,15 @@
 **System Name:** `pdfreader`
 
 **Purpose:** Reading and rendering PDF files in Common Lisp.
+
+**Why Use It:**
+- **PDF Reading**: Reads and renders PDF files in Common Lisp, with the original goal of extracting text
+- **Octet Reader Macros**: Reader macros `#!` and `#"` produce octets and octet vectors for parsing PDF's binary format
+- **Octet Streams**: Octet file and vector streams provide a `peek-byte` style operation
+
+**Best For:** Best for early experimentation with text extraction from PDF files.
+
+**Note:** Very early days for the project.
 
 **Upstream:** [Project source](https://github.com/splittist/pdfreader)
 

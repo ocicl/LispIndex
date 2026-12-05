@@ -34,6 +34,16 @@
 
 **Purpose:** A Common Lisp library for reading and writing Excel (.xlsx) and LibreOffice (.ods) spreadsheets.
 
+**Why Use It:**
+- **XLSX and ODS**: Reads and writes Excel `.xlsx` and LibreOffice `.ods` files
+- **Unified API**: `read-file` and `write-file` handle both formats
+- **Format Detection**: Inspects internal ZIP markers instead of file extensions
+- **Rich Text**: Parses cells with mixed formatting such as bold, italic and colors
+- **Large Files**: Supports eager (DOM) and lazy streaming reading
+- **Successor**: Extends cl-xlsx, which was read-only, with writing support
+
+**Best For:** Reading and writing spreadsheets in Common Lisp.
+
 **Upstream:** [Project source](https://github.com/gwangjinkim/cl-excel)
 
 **ocicl recipes:** [cl-excel](https://github.com/ocicl/cl-excel/blob/main/README.org)

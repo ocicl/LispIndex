@@ -125,6 +125,14 @@
 
 **Purpose:** Reckless-utf8 is about the only way to encode/decode UTF-8 (strictly according to RFC-3629) without memory allocation (or calling into babel's internals).
 
+**Why Use It:**
+- **No Allocation**: Encodes and decodes UTF-8 without memory allocation, filling buffers you already hold
+- **In-Place Validation**: Validation of octets is done in place with no new heap storage
+- **Named Conditions**: Bound errors and ill-formed sequences are signalled by their own named conditions
+- **RFC 3629 Conformance**: Written because the author found no alternative conforming to RFC 3629 without fresh-string decoding
+
+**Best For:** Code that decodes UTF-8 repeatedly and wants to avoid garbage collector pressure.
+
 **Upstream:** [Project source](https://github.com/hckiang/reckless-utf8)
 
 **ocicl recipes:** [reckless-utf8](https://github.com/ocicl/reckless-utf8/blob/main/README.org)

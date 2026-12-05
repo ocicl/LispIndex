@@ -84,6 +84,14 @@
 
 **Purpose:** Parses and matches browser extension URL match patterns.
 
+**Why Use It:**
+- **Match Patterns**: Parses browser extension match patterns such as `*://*/*`
+- **URL Matching**: `match` checks a URL against a parsed pattern
+- **Error Reporting**: Signals `malformed-pattern` with an explanation
+- **Web Engine Interop**: README suggests lightweight URL matching or interop with engines like WebKit
+
+**Best For:** Matching URLs against WebExtensions-style patterns.
+
 **Upstream:** [Project source](https://codeberg.org/aartaka/cl-match-patterns)
 
 **ocicl recipes:** [cl-match-patterns](https://github.com/ocicl/cl-match-patterns/blob/master/README.org)
@@ -114,6 +122,16 @@
 
 **Purpose:** RFC 3986 percent-encoding library.
 
+**Why Use It:**
+- **RFC 3986 Encoding**: Handles percent-encoding as defined in RFC 3986 and its varieties
+- **Custom Test**: `encode` takes a `test` function that decides which octets need encoding, defaulting to `unreservedp`
+- **Form Encoding**: The `www-form` option supports application/x-www-form-urlencoded style
+- **Encoding Option**: Takes an `encoding` keyword for the character encoding
+
+**Best For:** Best for encoding and decoding URL components in Common Lisp.
+
+**Note:** Requires Anaphora and Babel.
+
 **Upstream:** [Project source](https://github.com/llibra/percent-encoding)
 
 **ocicl recipes:** [percent-encoding](https://github.com/ocicl/percent-encoding/blob/master/README.org)
@@ -128,6 +146,15 @@
 **System Name:** `purl`
 
 **Purpose:** Provides a parser and defines a type for URLs as specified in RFC1738.
+
+**Why Use It:**
+- **URL Parser**: Parser for URLs as specified in RFC1738
+- **URL Type**: Defines a type for URLs
+- **Documented API**: Has separate API documentation
+
+**Best For:** Best for parsing RFC1738 URLs into structured objects.
+
+**Note:** Depends on maxpc and percent-encoding.
 
 **Upstream:** [Project source](https://github.com/eugeneia/purl)
 

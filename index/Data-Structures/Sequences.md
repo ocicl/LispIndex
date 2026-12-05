@@ -168,6 +168,13 @@
 
 **Purpose:** FOLD-LEFT and FOLD-RIGHT for Common Lisp.
 
+**Why Use It:**
+- **Left And Right Folds**: Provides `fold-left` and `fold-right`
+- **Multiple Sequences**: `fold-left` accepts several sequences, which may be lists, strings or vectors of differing types
+- **Dotted Lists**: Dotted lists signal a continuable error unless `*truncate-fold*` is true
+
+**Best For:** Folding functions over one or more sequences in the style of Scheme-like fold.
+
 **Upstream:** [Project source](https://github.com/jrm-code-project/fold)
 
 **ocicl recipes:** [fold](https://github.com/ocicl/fold/blob/master/README.org)
@@ -182,6 +189,15 @@
 **System Name:** `picl`
 
 **Purpose:** A port of Python's itertools with lazy sequence operations where applicable.
+
+**Why Use It:**
+- **Itertools Port**: Very nearly complete port of Python's `itertools` to Common Lisp
+- **Lazy Where Applicable**: Provides laziness where Python's itertools do
+- **No cl-cont**: Does not rely on `cl-cont`, which the README says can interfere with the condition system in cl-itertools and snakes
+
+**Best For:** Best for Lisp programmers who want Python itertools-style iteration helpers.
+
+**Note:** Do not `:use` the package, as it may export new symbols in the future.
 
 **Upstream:** [Project source](https://github.com/anlsh/picl)
 

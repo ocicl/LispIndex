@@ -192,6 +192,15 @@
 
 **Purpose:** Encodes and decodes Morse code.
 
+**Why Use It:**
+- **Two-Way Translation**: Translates text to Morse code and back, ignoring case
+- **Slash Separators**: Letters end with `/`, a space is `/` and a full stop is `//`
+- **Error Restart**: Signals an error on unknown characters and provides a restart to continue with the next one
+
+**Best For:** Simple text to Morse code conversion.
+
+**Note:** Version 0.1.0 supports only letters, spaces and a full stop.
+
 **Upstream:** [Project source](https://github.com/em7/cl-morse)
 
 **ocicl recipes:** [cl-morse](https://github.com/ocicl/cl-morse/blob/master/README.org)
@@ -206,6 +215,14 @@
 **System Name:** `trivial-yenc`
 
 **Purpose:** Common lisp tools for decoding yenc messages.
+
+**Why Use It:**
+- **yEnc Decoding**: Decodes yEnc-encoded files and message parts
+- **Single Entry Point**: `decode-part` takes a binary input stream and an output directory
+- **Header Parsing**: Skips message headers and parses `=ybegin` and `=ypart` lines
+- **Multipart Support**: Decodes multipart binaries such as the bundled joystick.jpg example
+
+**Best For:** Best for decoding yEnc binaries, such as articles fetched from Usenet.
 
 **Upstream:** [Project source](https://github.com/stacksmith/trivial-yenc)
 

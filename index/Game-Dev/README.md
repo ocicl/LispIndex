@@ -5,8 +5,8 @@ This category contains 8 subcategories with 47 total libraries.
 ## Subcategories
 
 - [ECS](ECS.md) (2 libraries)
-- [Examples](Examples.md) (7 libraries)
-- [Frameworks](Frameworks.md) (14 libraries)
+- [Examples](Examples.md) (6 libraries)
+- [Frameworks](Frameworks.md) (15 libraries)
 - [Input](Input.md) (2 libraries)
 - [Physics](Physics.md) (7 libraries)
 - [Platform-Integration](Platform-Integration.md) (3 libraries)

@@ -257,6 +257,14 @@
 
 **Purpose:** A terminal tool for exploring disk usage.
 
+**Why Use It:**
+- **Disk Usage Chart**: Clones Filelight's way of representing disk usage
+- **SWF Output**: Example writes output to an `.swf` file with `torta:torta`
+
+**Best For:** Visualizing disk usage of a directory.
+
+**Note:** Needs the freeserif.fo file in the right directory when source and binaries are kept separate.
+
 **Upstream:** [Project source](https://github.com/sgarciac/torta)
 
 **ocicl recipes:** [torta](https://github.com/ocicl/torta/blob/master/README.org)

@@ -46,6 +46,15 @@
 
 **Purpose:** Racer is a knowledge representation system that implements a highly optimized tableau calculus for the description logic SRIQ(D).
 
+**Why Use It:**
+- **Description Logic**: Knowledge representation system implementing a tableau calculus for the description logic SRIQ(D)
+- **Server Mode**: Can run as a server with `(racer:racer-toplevel)` on ACL, CCL or LW, and is also usable directly from Lisp
+- **Documentation**: Ships a User's Guide and Reference Manual in the `doc` directory
+
+**Best For:** Knowledge representation and description logic reasoning from Common Lisp.
+
+**Note:** The server toplevel is not available on SBCL.
+
 **Upstream:** [Project source](https://github.com/ha-mo-we/Racer)
 
 **ocicl recipes:** [Racer](https://github.com/ocicl/Racer/blob/master/README.org)
@@ -58,6 +67,14 @@
 **System Names:** `snark-dpll`, `snark-infix-reader`, `snark-auxiliary-packages`, `snark-implementation`, `snark-loads`, `snark-pkg`
 
 **Purpose:** SNARK - SRI's New Automated Reasoning Kit.
+
+**Why Use It:**
+- **Theorem Prover**: Automated theorem prover aimed at AI and software engineering applications
+- **Inference Rules**: Principal rules are resolution and paramodulation
+- **Special Features**: Supports special unification algorithms, sorts, answer construction for program synthesis and procedural attachment
+- **Extensible**: Can be extended with Lisp code and specialized with strategic controls
+
+**Best For:** Applications needing automated reasoning over large sets of assertions.
 
 **Upstream:** [Project source](https://github.com/nilqed/SNARK)
 

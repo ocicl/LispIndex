@@ -249,6 +249,13 @@
 
 **Purpose:** A tiny library for reading and writing RFC 4180 CSV data.
 
+**Why Use It:**
+- **RFC 4180 CSV**: Reads and writes CSV data per RFC 4180
+- **Tiny**: About 200 lines of code
+- **No Dependencies**: Has no dependencies
+
+**Best For:** Simple CSV reading and writing without extra dependencies.
+
 **Upstream:** [Project source](https://github.com/sjl/conserve)
 
 **ocicl recipes:** [conserve](https://github.com/ocicl/conserve/blob/main/README.org)
@@ -287,6 +294,16 @@
 **System Name:** `vellum-csv`
 
 **Purpose:** CSV integration for Vellum tables.
+
+**Why Use It:**
+- **CSV Import**: `vellum:copy-from :csv` reads tables from CSV files, with header and column options
+- **CSV Export**: `vellum:copy-to :csv` writes tables to CSV
+- **Command Input**: Supports `cl-ds.fs:command` input, handy for compressed CSV files
+- **Large Files**: `csv-range` can aggregate files too large for memory, using reservoir sampling or sketches from CL-DS
+
+**Best For:** Best for moving CSV data in and out of Vellum tables.
+
+**Note:** Only numbers and strings are converted by default; other types need `from-string` and `to-string` methods.
 
 **Upstream:** [Project source](https://github.com/sirherrbatka/vellum-csv)
 

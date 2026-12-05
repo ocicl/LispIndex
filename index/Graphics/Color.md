@@ -153,6 +153,13 @@
 
 **Purpose:** Base16 themes for Lem editor/IDE.
 
+**Why Use It:**
+- **Base16 Themes**: Provides base16 color themes for the Lem editor
+- **Easy Switching**: Load with `(load-theme "espresso")` or interactively with `M-x load-theme`
+- **Regenerable**: `src/themes.lisp` can be regenerated with `regenerate-themes`
+
+**Best For:** Lem users who want base16 color schemes.
+
 **Upstream:** [Project source](https://github.com/lukpank/lem-base16-themes)
 
 **ocicl recipes:** [lem-base16-themes](https://github.com/ocicl/lem-base16-themes/blob/master/README.org)
@@ -168,6 +175,14 @@
 
 **Purpose:** A color data type for Common Lisp.
 
+**Why Use It:**
+- **Color Data Type**: Color type for Common Lisp covering generic RGB, HSV, HSL, CMY and CMYK
+- **Standard Spaces**: Also implements CIE RGB, XYZ, xyY, L*u*v*, L*a*b*, L*C*h, sRGB and Adobe RGB
+- **CLOS Conversion**: Color space conversion is resolved by CLOS, e.g. via `change-class`
+- **Reading And Writing**: Colors can be read and written in formats such as HTML and CSS3
+
+**Best For:** Programs that need to represent and convert colors between color spaces.
+
 **Upstream:** [Project source](https://github.com/ralph-schleicher/rs-colors)
 
 **ocicl recipes:** [rs-colors](https://github.com/ocicl/rs-colors/blob/master/README.org)
@@ -182,6 +197,15 @@
 **System Name:** `simple-rgb`
 
 **Purpose:** A Common Lisp library for manipulating colors in RGB format.
+
+**Why Use It:**
+- **Basic Color Manipulation**: Small set of operations such as lightening and complements for building color palettes
+- **No Dependencies**: Depends on no other libraries; LIFT is needed only for unit tests
+- **HSV Checking**: `hsv` signals `hsv-type-error` when a value falls outside 0.0 through 1.0
+
+**Best For:** Generating GUI or web palettes, such as for SVG generation.
+
+**Note:** README recommends Dufy for serious color manipulation needs.
 
 **Upstream:** [Project source](https://github.com/wmannis/simple-rgb)
 

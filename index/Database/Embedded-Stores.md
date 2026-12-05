@@ -61,6 +61,14 @@
 
 **Purpose:** A minimal versioned log structured relational DB in Common Lisp.
 
+**Why Use It:**
+- **Embedded Database**: Minimal versioned, log-structured relational database in Common Lisp
+- **Table Macros**: `let-tables` and `with-db` define tables and open a database directory
+- **Record Operations**: `new-record`, `store-record`, `find-record` and `delete-record` manage rows
+- **Contexts**: `do-context` groups record changes
+
+**Best For:** Best for small Lisp applications that want a minimal versioned relational store.
+
 **Upstream:** [Project source](https://github.com/codr7/whirlog)
 
 **ocicl recipes:** [whirlog](https://github.com/ocicl/whirlog/blob/master/README.org)

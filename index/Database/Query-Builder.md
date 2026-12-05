@@ -156,6 +156,12 @@
 
 **Purpose:** Build and compose SXQL queries dynamically.
 
+**Why Use It:**
+- **Dynamic Queries**: Build and compose SXQL queries dynamically with functions instead of macros
+- **Modify Queries**: Modify already existing queries, for example with `order-by=`
+
+**Best For:** Building SXQL queries at runtime where the clauses depend on conditions.
+
 **Upstream:** [Project source](https://github.com/mmontone/sxql-composer)
 
 **ocicl recipes:** [sxql-composer](https://github.com/ocicl/sxql-composer/blob/master/README.org)

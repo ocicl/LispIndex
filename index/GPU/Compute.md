@@ -105,6 +105,14 @@
 
 **Purpose:** Common Lisp bindings for clSPARSE.
 
+**Why Use It:**
+- **clSPARSE Bindings**: Common Lisp bindings for clSPARSE
+- **Tests**: Test suite runs with rove
+
+**Best For:** Calling clSPARSE sparse linear algebra routines from Lisp.
+
+**Note:** Requires clSPARSE 0.10.2.0; verified on Ubuntu 18.04 with SBCL 1.4.14.
+
 **Upstream:** [Project source](https://github.com/gos-k/cl-clsparse)
 
 **ocicl recipes:** [cl-clsparse](https://github.com/ocicl/cl-clsparse/blob/master/README.org)
@@ -118,6 +126,15 @@
 
 **Purpose:** OpenCL binding for Common Lisp.
 
+**Why Use It:**
+- **OpenCL Binding**: Basic CFFI binding to OpenCL with grovelling
+- **Error Handling**: Provides proper error handling and integration with the Lisp GC
+- **Tested Platforms**: Tested with several ICD implementations such as POCL and Mesa
+
+**Best For:** Calling OpenCL from Common Lisp through a minimal binding.
+
+**Note:** Needs an OpenCL ICD loader and a platform ICD installed.
+
 **Upstream:** [Project source](https://github.com/guicho271828/eazy-opencl)
 
 **ocicl recipes:** [eazy-opencl](https://github.com/ocicl/eazy-opencl/blob/master/README.org)
@@ -130,6 +147,15 @@
 **System Name:** `nineveh`
 
 **Purpose:** A library of common GPU functions.
+
+**Why Use It:**
+- **GPU Function Library**: Library of common GPU functions and GL helper functions, intended as a standard library for GPU programming
+- **GPU Functions**: Covers math beyond the GLSL spec, hashing, noise, color-space conversion, curves, tonemapping, graphing and normal generation
+- **CPU Helpers**: Provides primitive mesh generation, cube-map and HDR texture loading, and cube fbo helpers
+
+**Best For:** Best for Lisp graphics programmers writing GPU code who want ready-made shader functions.
+
+**Note:** Marked WIP; `master` is not the stable branch, use `release-quicklisp` for stable code.
 
 **Upstream:** [Project source](https://github.com/cbaggers/nineveh)
 

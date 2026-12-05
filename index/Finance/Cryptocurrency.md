@@ -103,6 +103,16 @@
 
 **Purpose:** Bitcoin protocol library for Common Lisp.
 
+**Why Use It:**
+- **Bitcoin Protocol**: Implements components of the Bitcoin protocol in Common Lisp
+- **Serialization**: Serialization utilities can read block data from peers and from the local database on disk
+- **Crypto**: EC operations use FFI bindings to secp256k1 and hashes come from `ironclad`
+- **Subsystems**: `bp.net` covers peer-to-peer networking and `bp.rpc` connects to an RPC node
+
+**Best For:** Reading and experimenting with Bitcoin data and protocol messages from Lisp.
+
+**Note:** Its consensus rules are not fully compliant with Bitcoin Core, so do not rely on it to validate mainnet transactions.
+
 **Upstream:** [Project source](https://github.com/rodentrabies/bp)
 
 **ocicl recipes:** [bp](https://github.com/ocicl/bp/blob/master/README.org)

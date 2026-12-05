@@ -118,6 +118,16 @@
 
 **Purpose:** The LispWorks Objective-C and Cocoa interface, reimplemented for SBCL on macOS.
 
+**Why Use It:**
+- **LispWorks Compatible**: Superset of the LispWorks Objective-C interface, using the same names and lambda lists in packages `OBJC` and `COCOA`
+- **Native Apps**: Builds macOS apps with SBCL or ECL and iOS apps with ECL
+- **Define Classes In Lisp**: `define-objc-class` and `define-objc-method` define Objective-C classes and methods from Lisp
+- **Live Development**: Connect to an iOS app via SLIME/SLY and redefine code at runtime
+
+**Best For:** Best for writing macOS and iOS applications in Common Lisp, or porting LispWorks Objective-C code.
+
+**Note:** iOS support needs a fork of ECL, and GCD use on macOS needs a safepoint build of SBCL.
+
 **Upstream:** [Project source](https://github.com/lispnik/objc)
 
 **ocicl recipes:** [objc](https://github.com/ocicl/objc/blob/main/README.org)

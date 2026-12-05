@@ -33,6 +33,16 @@
 
 **Purpose:** A restricted, data-only YAML parser for untrusted configuration in Common Lisp.
 
+**Why Use It:**
+- **Restricted Parser**: Parses data-only YAML into hash tables, vectors, strings, numbers, booleans and `null`
+- **Rejects Risky Syntax**: Rejects anchors, aliases, tags, merge keys, directives and executable object construction
+- **Error Reporting**: Reports duplicate keys with source line numbers
+- **Nesting Limit**: Fixed nesting limit for hostile input
+
+**Best For:** Reading untrusted configuration that needs only JSON-shaped YAML with comments and block scalars.
+
+**Note:** Deliberately not a complete YAML implementation.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-safe-yaml)
 
 **ocicl recipes:** [cl-safe-yaml](https://github.com/ocicl/cl-safe-yaml/blob/main/README.org)
@@ -47,6 +57,16 @@
 **System Name:** `cl-yaclyaml`
 
 **Purpose:** Yet Another Common Lisp YaML processor.
+
+**Why Use It:**
+- **YAML 1.2 Loader**: Loads YAML and tries to adhere to the YAML 1.2 specification
+- **Schema Choice**: Optional `SCHEMA` parameter accepts `:FAILSAFE`, `:JSON` or `:CORE` (default) to control tag resolution
+- **Config Loading**: `YAML-LOAD-FILE` takes a size limit and can error, warn or return NIL when exceeded
+- **Single Document**: `yaml-simple-load` returns the data directly when the stream holds one document
+
+**Best For:** Reading YAML documents and config files into Lisp data; it is a loader only, with no dumper.
+
+**Note:** Loader only; there is no YAML dumper.
 
 **Upstream:** [Project source](https://github.com/mabragor/cl-yaclyaml)
 
@@ -75,6 +95,17 @@
 **System Names:** `yamson`, `yamson.base`, `yamson.json`, `yamson.yaml`
 
 **Purpose:** A fast and complete YAML 1.2 parser for Common Lisp.
+
+**Why Use It:**
+- **YAML Parsing**: Aims to comply with YAML 1.2 for parsing only, with a few incompatibilities
+- **JSON Mode**: Supports fast JSON parsing in a subset mode
+- **Speed**: README reports about 50MB/s for YAML and over 100MB/s for JSON on SBCL
+- **Low Memory**: Optimized to reduce byte consing and GC pressure
+- **Implementations**: Tested on SBCL, CCL, ECL, Clasp and CLISP
+
+**Best For:** Best for fast YAML or JSON parsing, including in real-time applications.
+
+**Note:** Parsing only; there is no serialization.
 
 **Upstream:** [Project source](https://github.com/bohonghuang/yamson)
 

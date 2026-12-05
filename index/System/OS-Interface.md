@@ -300,6 +300,16 @@
 
 **Purpose:** A library for translating Windows API error codes.
 
+**Why Use It:**
+- **Error Mapping**: Translates over 2,300 Windows system error codes into names, hex values and descriptions
+- **Condition System**: Provides a `win32-error` condition
+- **Extensible**: Structured so new error code definitions are easy to add
+- **Companion Library**: Companion to cl-win32-types
+
+**Best For:** Making Windows API error codes returned through CFFI readable.
+
+**Note:** README says it is not yet in a Quicklisp distribution.
+
 **Upstream:** [Project source](https://github.com/ItsMeForLua/cl-win32-errors)
 
 **ocicl recipes:** [cl-win32-errors](https://github.com/ocicl/cl-win32-errors/blob/master/README.org)
@@ -314,6 +324,14 @@
 **System Name:** `clsd`
 
 **Purpose:** Libsystemd bindings for Common Lisp.
+
+**Why Use It:**
+- **Raw Bindings**: CFFI bindings for `sd-daemon.h`, `sd-device.h`, `sd-event.h`, `sd-journal.h` and `sd-login.h` in `CLSD/RAW`
+- **High-Level API**: Fine-grained high-level bindings for sd-device, sd-journal and sd-login in package `CLSD`
+- **Device Macros**: `with-device` and `with-enumerated-devices` manage device references and enumeration
+- **Login Queries**: Functions like `get-seats`, `get-sessions` and `uid-get-sessions` query systemd-logind
+
+**Best For:** Lisp programs on systemd systems that need to query devices, login sessions or the journal.
 
 **Upstream:** [Project source](https://github.com/calsys456/clsd)
 
@@ -340,6 +358,16 @@
 **System Name:** `freebsd-sysctl`
 
 **Purpose:** FreeBSD's sysctl interface to common lisp.
+
+**Why Use It:**
+- **Sysctl Wrapper**: Wraps the FreeBSD `sysctl` system call to get and set variables
+- **Format Detection**: Automatically detects value formats, including temperatures and strings
+- **Node Listing**: `list-sysctls` lists sysctl nodes and `sysctl-type` queries a variable's type
+- **MIB Access**: Variables can be accessed by name or by MIB
+
+**Best For:** FreeBSD Lisp programs such as StumpWM mode-line monitors that read system values like CPU temperature.
+
+**Note:** FreeBSD only.
 
 **Upstream:** [Project source](https://github.com/shamazmazum/freebsd-sysctl)
 
@@ -368,6 +396,14 @@
 **System Name:** `trivial-signal`
 
 **Purpose:** UNIX signal handling library for Common Lisp.
+
+**Why Use It:**
+- **Signal Handlers**: Set UNIX signal handlers with `(setf (signal-handler :term) fn)`
+- **Flexible Names**: Signals can be given as keywords like `:term`, `:sigterm`, or by number
+- **Nested Handling**: Supports nested signal handling and multiple threads
+- **Many Signals**: Uses CFFI-grovel to obtain signal numbers, including realtime ones like SIGRTMIN
+
+**Best For:** Best for Common Lisp programs that need to handle UNIX signals such as SIGTERM.
 
 **Upstream:** [Project source](https://github.com/guicho271828/trivial-signal)
 

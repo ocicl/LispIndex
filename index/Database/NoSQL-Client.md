@@ -265,6 +265,15 @@
 
 **Purpose:** Common Lisp client for the FluidDB/Fluidinfo database.
 
+**Why Use It:**
+- **Fluidinfo Client**: Accesses the Fluidinfo FluidDB service from Common Lisp
+- **Dependencies**: Builds on Drakma, cl-json, flexi-streams, bordeaux-threads and split-sequence
+- **Test Suite**: Includes the beginnings of tests written with Lift
+
+**Best For:** Developers experimenting with the Fluidinfo service from SBCL.
+
+**Note:** Work in progress, expect breaking changes, and only SBCL is supported.
+
 **Upstream:** [Project source](https://github.com/hdurer/cl-fluiddb)
 
 **ocicl recipes:** [cl-fluidinfo](https://github.com/ocicl/cl-fluidinfo/blob/master/README.org)
@@ -279,6 +288,16 @@
 **System Name:** `cl-mongo`
 
 **Purpose:** Lisp interface to mongo db.
+
+**Why Use It:**
+- **Document Operations**: Insert, update and delete documents
+- **Querying**: Indexing and searching using regexes
+- **Map-Reduce**: Supports JavaScript in the REPL for MongoDB map-reduce
+- **Threaded Queries**: `do-query` uses multithreading to process batch results during a query
+
+**Best For:** Working with MongoDB documents from the Lisp REPL.
+
+**Note:** Not a full driver yet; GridFS is not implemented.
 
 **Upstream:** [Project source](https://github.com/fons/cl-mongo)
 

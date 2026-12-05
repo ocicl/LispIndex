@@ -51,6 +51,13 @@
 
 **Purpose:** A hierarchical task network planner with support for PDDL domains.
 
+**Why Use It:**
+- **HTN Planner**: Open source version of the SHOP3 Hierarchical Task Network AI planner
+- **PDDL Axioms**: Version 4.2 supports PDDL axioms via `:derived-predicates`
+- **PDDL Translation**: Translates PDDL domains into SHOP, with numeric fluents without initial values handled
+
+**Best For:** AI planning work with hierarchical task networks, including PDDL domains.
+
 **Upstream:** [Project source](https://github.com/shop-planner/shop3)
 
 **ocicl recipes:** [shop3](https://github.com/ocicl/shop3/blob/master/README.org)

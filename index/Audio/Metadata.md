@@ -152,6 +152,13 @@
 
 **Purpose:** Pure Lisp implementation of reading M4A/MP3 tags.
 
+**Why Use It:**
+- **Audio Tags**: Pure Lisp reader for audio tags and audio information
+- **Formats**: Reads MP3, MP4 and FLAC files
+- **Implementations**: Runs single-threaded under CCL, SBCL, CLISP and ABCL
+
+**Best For:** Reading metadata from MP3, MP4 and FLAC files without foreign libraries.
+
 **Upstream:** [Project source](https://github.com/mv2devnul/taglib)
 
 **ocicl recipes:** [taglib](https://github.com/ocicl/taglib/blob/master/README.org)

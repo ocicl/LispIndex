@@ -355,6 +355,13 @@
 
 **Purpose:** Reasoning about functions with restricted argument types.
 
+**Why Use It:**
+- **Narrowed Functions**: `restrict` creates functions narrowed to particular argument types
+- **Funcallable Instances**: Each restricted function is a `funcallable-standard-class` instance queryable for return types, name and arity
+- **Type Inference**: `infer-type` derives types for a wide range of standard Common Lisp functions
+
+**Best For:** Compilers and tools that need to reason about argument and return types of standard functions.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/restricted-functions)
 
 **ocicl recipes:** [restricted-functions](https://github.com/ocicl/restricted-functions/blob/master/README.org)
@@ -369,6 +376,13 @@
 **System Name:** `simplified-types`
 
 **Purpose:** Simplification of Common Lisp type specifiers.
+
+**Why Use It:**
+- **Type Simplification**: `simplify-type` takes a type specifier and optionally an environment and returns the simplified type
+- **Object Types**: `simplified-type-of` returns the simplified type of an object
+- **Small Hierarchy**: Simplified type hierarchy balances simplicity and expressiveness
+
+**Best For:** Tools that manipulate Common Lisp type specifiers and want a simpler form to reason about.
 
 **Upstream:** [Project source](https://github.com/marcoheisig/simplified-types)
 

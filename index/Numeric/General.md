@@ -215,6 +215,16 @@
 
 **Purpose:** Generic arithmetic operators for Common Lisp.
 
+**Why Use It:**
+- **CLOS-ified Operators**: Arithmetic and numeric functions such as `+`, `max`, `cos` and `sqrt` become generic functions
+- **Alternative Packages**: Provided as packages like `CL/GA` and `CL/GA-USER` that replace the standard ones
+- **Custom Types**: Define methods like `binary-+` to make `+` work on strings or other types
+- **Extensible Functions**: Methods on `abs` and similar functions can be defined for your own types
+
+**Best For:** Code that wants to overload standard arithmetic operators for user-defined types.
+
+**Note:** Operators with `&rest` arguments need nullary, unary and binary methods defined; depends on CONDUIT-PACKAGES.
+
 **Upstream:** [Project source](https://github.com/stylewarning/cl-generic-arithmetic)
 
 **ocicl recipes:** [cl-generic-arithmetic](https://github.com/ocicl/cl-generic-arithmetic/blob/master/README.org)
@@ -227,6 +237,15 @@
 **System Name:** `generic-arithmetic`
 
 **Purpose:** Generic arithmetic operations for Common Lisp.
+
+**Why Use It:**
+- **Generic Numerics**: Re-implements the standard numeric functions as CLOS generic functions
+- **Custom Number Types**: Lets you add types such as quaternions, dual numbers or intervals and use ordinary operators
+- **Shadowed Names**: Shadows the standard `cl` names so existing arithmetic syntax stays natural
+
+**Best For:** Defining new number-like types that work with `+`, `-`, `*` and `/`.
+
+**Note:** Not yet in Quicklisp.
 
 **Upstream:** [Project source](https://github.com/jrm-code-project/generic-arithmetic)
 
@@ -241,6 +260,14 @@
 
 **Purpose:** Numerical utilities for array operations, statistics, and other Lisp-Stat calculations.
 
+**Why Use It:**
+- **Float Comparison**: Includes `num=`, a comparison operator for floats
+- **Arithmetic Helpers**: Simple arithmetic functions like `sum` and `l2norm`, plus element-wise operations for arrays and vectors
+- **Numerical Methods**: Provides intervals, Chebyshev polynomials, quadratures and univariate root finding
+- **Statistics And Matrices**: Includes sample statistics and special matrices with shorthand input
+
+**Best For:** Best for statistical computing and numerical code that needs small numerical building blocks in one system.
+
 **Upstream:** [Project source](https://github.com/Lisp-Stat/numerical-utilities)
 
 **ocicl registry names:** [`num-utils`](https://github.com/orgs/ocicl/packages/container/package/num-utils)
@@ -253,6 +280,14 @@
 **System Name:** `physical-quantities`
 
 **Purpose:** A common lisp library that provides a numeric type with optional unit and/or uncertainty for computations with automatic error propagation.
+
+**Why Use It:**
+- **Values With Units**: Handles quantities made of a value, an uncertainty and a unit, with any `real` subtype as value
+- **Error Propagation**: Error propagation and unit checking are performed for all defined operations
+- **Custom Units**: User-defined units with abbreviations and prefixes are supported, and `define-si-units` provides SI units
+- **Read Macro**: `#q(1.00 +/- 0.01 kg)` creates quantities, with conversion such as `#q(e -> PJ)`
+
+**Best For:** Best for scientific calculations that need unit checking and uncertainty propagation.
 
 **Upstream:** [Project source](https://github.com/mrossini-ethz/physical-quantities)
 
@@ -268,6 +303,13 @@
 **System Name:** `ratmath`
 
 **Purpose:** Utilities for Rational Numbers in Common Lisp (rational approximations and interval arithmetic) Available in quicklisp (ql:quickload :ratmath).
+
+**Why Use It:**
+- **Rational Approximation**: `rat` finds the closest rational given a maximum numerator or denominator, extending `rationalize`
+- **Interval Bounds**: `infsup` finds the smallest bounded rational interval for a number
+- **Interval Arithmetic**: `with-interval-math` carries out further arithmetic on intervals instead of exact values
+
+**Best For:** Working with rational numbers, approximations and interval arithmetic.
 
 **Upstream:** [Project source](https://github.com/jesseoff/ratmath)
 

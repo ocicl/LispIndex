@@ -58,6 +58,15 @@
 
 **Purpose:** Extra options for slots using MOP.
 
+**Why Use It:**
+- **Custom Slot Options**: Build a metaclass that accepts extra options in slot definitions
+- **Inspectable Options**: Options can be easily inspected and custom inheritance can be set up
+- **MOP Based**: Implemented with the Metaobject Protocol through closer-mop
+- **Helper Functions**: Includes convenience functions for processing slot options
+- **Macro Building**: Lets you generate definitions from slots while controlling it in the class definition
+
+**Best For:** Authors who want to drive code generation from extra per-slot options declared in class definitions.
+
 **Upstream:** [Project source](https://github.com/some-mthfka/slot-extra-options)
 
 **ocicl recipes:** [slot-extra-options](https://github.com/ocicl/slot-extra-options/blob/master/README.org)
@@ -72,6 +81,15 @@
 **System Name:** `trainable-object`
 
 **Purpose:** Provides an metaclass and APIs for the trainable funcallable instances. (WIP).
+
+**Why Use It:**
+- **Abstract Class**: Abstract class and CLOS APIs for trainable funcallable instances
+- **Model Interface**: Generic functions `train`, `evaluate` and `predict`
+- **Interface Only**: Contains no actual implementations
+
+**Best For:** Library authors defining a common interface for machine learning models.
+
+**Note:** Almost blank; it provides only the interface.
 
 **Upstream:** [Project source](https://github.com/guicho271828/trainable-object)
 

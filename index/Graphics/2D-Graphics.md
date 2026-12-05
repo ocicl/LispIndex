@@ -126,6 +126,13 @@
 
 **Purpose:** SDL bindings for Common Lisp.
 
+**Why Use It:**
+- **Complete SDL2 Binding**: Uses CFFI/C2FFI to generate a complete binding for the SDL2 subsystems, where the README says alternatives are partial
+- **Vanilla CFFI**: Needs only plain CFFI when used, with no extra dependencies
+- **Checked-In Specs**: The c2ffi spec files are generated and checked in
+
+**Best For:** Using the full SDL2 API from Common Lisp.
+
 **Upstream:** [Project source](https://github.com/hu-dwim/hu.dwim.sdl)
 
 **ocicl recipes:** [hu.dwim.sdl](https://github.com/ocicl/hu.dwim.sdl/blob/master/README.org)
@@ -141,6 +148,15 @@
 
 **Purpose:** Utility kit for CL-SDL2.
 
+**Why Use It:**
+- **GLUT-Like Kit**: Utility kit for cl-sdl2 providing something similar to GLUT, geared at real applications and games
+- **Event Loop**: Provides a generalized event loop
+- **Multiple Windows**: Manages multiple windows by subclassing `WINDOW` or `GL-WINDOW`
+- **Render Loop**: Manages the rendering loop, including GL
+- **Binary Generation**: Integrates with binary generation for easy startup and exit
+
+**Best For:** cl-sdl2 applications and games that want window and event handling scaffolding.
+
 **Upstream:** [Project source](https://github.com/lispgames/sdl2kit)
 
 **ocicl recipes:** [sdl2kit](https://github.com/ocicl/sdl2kit/blob/master/README.org)
@@ -155,6 +171,15 @@
 **System Name:** `ulubis-sdl`
 
 **Purpose:** SDL2 backend for ulubis.
+
+**Why Use It:**
+- **Ulubis Backend**: Backend for the ulubis window compositor
+- **Runs On X**: Lets ulubis run on X via SDL
+- **Build Scripts**: Scripts in ulubis's `build` directory download it automatically
+
+**Best For:** Best for running the ulubis compositor as a window under X.
+
+**Note:** Requires cffi and cl-sdl2.
 
 **Upstream:** [Project source](https://github.com/malcolmstill/ulubis-sdl)
 

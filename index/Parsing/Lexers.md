@@ -102,6 +102,15 @@
 
 **Purpose:** A lexical analyzer generator similar to lex/flex, embedded as a DSL in Common Lisp.
 
+**Why Use It:**
+- **Lisp DSL**: Defines lexers inside your Lisp program with `define-string-lexer`, so no separate tool is needed
+- **Match Bounds**: `$<` and `$>` are bound to the start and end of each match
+- **Named Registers**: `(?<DIGIT>\d)` binds the matched text to `$DIGIT`
+- **Regex Aliases**: Aliases such as `:num` make lexical rules easier to read
+- **Parser Pairing**: Can be used with parsing libraries such as `cl-yacc`
+
+**Best For:** Writing lex or flex-style tokenizers directly in Lisp.
+
 **Upstream:** [Project source](https://github.com/rigetti/alexa)
 
 **ocicl recipes:** [alexa](https://github.com/ocicl/alexa/blob/master/README.org)

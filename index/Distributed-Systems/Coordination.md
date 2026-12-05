@@ -56,6 +56,16 @@
 
 **Purpose:** A transport-independent Raft state machine with write-ahead logging support.
 
+**Why Use It:**
+- **Raft Consensus**: Transport-independent implementation of the Raft algorithm
+- **Callbacks**: Applications supply callbacks for message delivery, state-machine application, snapshots, restoration, timeouts and durable state
+- **No Threads**: Creates no threads and chooses no transport; drive it with `raft-tick` and `raft-handle-message`
+- **Write-Ahead Log**: Optional `cl-raft/wal` provides a crash-safe log with checkpoints and corruption detection
+
+**Best For:** Building replicated state machines with your own networking and storage.
+
+**Note:** The `cl-raft/wal` system is for SBCL on Linux.
+
 **Upstream:** [Project source](https://github.com/atgreen/cl-raft)
 
 **ocicl recipes:** [cl-raft](https://github.com/ocicl/cl-raft/blob/main/README.org)

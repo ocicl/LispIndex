@@ -34,6 +34,13 @@
 
 **Purpose:** A fork of the Wilbur RDF toolkit with MCL and SBCL support.
 
+**Why Use It:**
+- **Wilbur Fork**: A maintenance fork of the Wilbur Semantic Web Toolkit for CLOS
+- **Runtime Compatibility**: Updates the February 2010 version to stay compatible with Lisp runtimes, listing MCL 5.2 and SBCL 1.0.36
+- **Quicklisp Install**: Loads with `(ql:quickload "wilbur")`
+
+**Best For:** Semantic web and RDF work in CLOS using the Wilbur toolkit.
+
 **Upstream:** [Project source](https://github.com/lisp/de.setf.wilbur)
 
 **ocicl recipes:** [de.setf.wilbur](https://github.com/ocicl/de.setf.wilbur/blob/master/README.org)

@@ -128,6 +128,15 @@
 
 **Purpose:** A simple finalizer for Common Lisp when using CFFI.
 
+**Why Use It:**
+- **Foreign Object Wrapper**: Wraps a CFFI foreign object together with the function that frees it
+- **Explicit Free**: Call `free` to delete the foreign object explicitly
+- **GC Finalization**: Frees the object automatically when the wrapper is garbage collected
+
+**Best For:** Managing the lifetime of CFFI foreign objects.
+
+**Note:** Depends on TRIVIAL-GARBAGE and CFFI.
+
 **Upstream:** [Project source](https://github.com/Balooga/Simple-Finalizer)
 
 **ocicl recipes:** [Simple-Finalizer](https://github.com/ocicl/Simple-Finalizer/blob/master/README.org)
@@ -142,6 +151,14 @@
 **System Name:** `trivial-mmap`
 
 **Purpose:** A library providing an easy-to-use API for working with memory-mapped files.
+
+**Why Use It:**
+- **Memory-Mapped Files**: Maps a file into memory with `mmap-file` and releases it with `munmap-file`
+- **Safe Cleanup**: `with-mmap-file` unmaps the file after use
+- **Read Helpers**: `mmap-read-byte` and `mmap-read-char` read from a mapped file
+- **Accessors**: Exposes pointer, size and offset of the mapped file object
+
+**Best For:** Best for Lisp programs that want a high-level API for working with memory-mapped files.
 
 **Upstream:** [Project source](https://github.com/zodmaner/trivial-mmap)
 

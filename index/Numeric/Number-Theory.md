@@ -81,6 +81,15 @@
 
 **Purpose:** Factoring numbers in Common Lisp.
 
+**Why Use It:**
+- **Factor Function**: `factor` returns a list of primes whose product is the input
+- **Algorithms**: Trial division, Pollard's Rho, Brent's cycle and a hypercubic polynomial quadratic sieve
+- **Direct Access**: Specific methods are in the `cl-factoring-algorithms` package
+
+**Best For:** Experimenting with integer factorization algorithms.
+
+**Note:** The README says time complexities are exponential.
+
 **Upstream:** [Project source](https://github.com/smithzvk/cl-factoring)
 
 **ocicl recipes:** [cl-factoring](https://github.com/ocicl/cl-factoring/blob/master/README.org)
@@ -94,6 +103,15 @@
 
 **Purpose:** Permutations and permutation groups in Common Lisp.
 
+**Why Use It:**
+- **Immutable Permutations**: The `perm` structure is read-only at the API boundary
+- **One-Based**: Permutations use numbers 1 to N, the mathematical convention
+- **Validated Creation**: `make-perm` checks the permutation is valid
+- **Conversions**: Convert with `list-to-perm`, `vector-to-perm` and their inverses
+- **Permutation Groups**: Operates on permutation groups as well as single permutations
+
+**Best For:** Computing with permutations and permutation groups.
+
 **Upstream:** [Project source](https://github.com/stylewarning/cl-permutation)
 
 **ocicl recipes:** [cl-permutation](https://github.com/ocicl/cl-permutation/blob/master/README.org)
@@ -106,6 +124,13 @@
 **System Name:** `primecount`
 
 **Purpose:** Prime counting of sublinear complexity in Common Lisp.
+
+**Why Use It:**
+- **Prime Counting**: `prime-count` counts primes up to a bound with O(x^(3/4)) time and O(x^(1/2)) space
+- **Extra Sums**: `prime-sum` sums primes, and it can count primes of the forms 4m+1 and 4m+3
+- **Benchmarks Provided**: README benchmarks show primes up to 10^12 counted in 7.61s on SBCL on the author's laptop
+
+**Best For:** Best for counting or summing primes up to very large bounds.
 
 **Upstream:** [Project source](https://github.com/AaronChen0/primecount)
 

@@ -669,6 +669,17 @@
 
 **Purpose:** ASDF extension that builds macOS .app bundles from SBCL images.
 
+**Why Use It:**
+- **App Bundles**: Builds a macOS `.app` bundle from an SBCL image
+- **ASDF Integration**: Declare a `:macos-app-system` with `:entry-point`, `:bundle-identifier`, `:bundle-name` and `:bundle-icon`
+- **Code Signing**: Accepts a `:code-signing-identity` in the system definition
+- **Image Reuse**: A later build reuses the previous image while it is newer than all sources and foreign libraries are unchanged
+- **Two Entry Points**: Build with `asdf:make` or `macos-app:make-app`, with `:force-image t` forcing a fresh dump
+
+**Best For:** Packaging SBCL applications as macOS app bundles through ASDF.
+
+**Note:** Builds from SBCL images only.
+
 **Upstream:** [Project source](https://github.com/lispnik/asdf-macos-app)
 
 **ocicl recipes:** [asdf-macos-app](https://github.com/ocicl/asdf-macos-app/blob/main/README.org)
@@ -684,6 +695,15 @@
 
 **Purpose:** A project maintenance helper utilities with ASDF.
 
+**Why Use It:**
+- **Document to String**: `convert-from-document-file` reads a plain text or Markdown file from your source tree into a string
+- **Long Description**: `update-long-description` fills a system's `long-description` from a document file
+- **Cache File**: The rendered description is cached in `long-description.cache`
+
+**Best For:** ASDF projects that want the system long description generated from the README.
+
+**Note:** Markdown is not supported on GNU CLISP.
+
 **Upstream:** [Project source](https://github.com/ichimal/asdf-project-helper)
 
 **ocicl recipes:** [asdf-project-helper](https://github.com/ocicl/asdf-project-helper/blob/master/README.org)
@@ -696,6 +716,12 @@
 **System Name:** `base-blobs`
 
 **Purpose:** ASDF system containing compiled foreign libraries for standard C++.
+
+**Why Use It:**
+- **Compiled Libraries**: ASDF system holding base compiled loadable libraries for all `*-blob` systems
+- **Platforms**: Includes `x86_64` and `i686` `stdc++` and other required libraries for GNU/Linux, macOS and Windows
+
+**Best For:** Systems in the `*-blob` family that need prebuilt C++ runtime libraries.
 
 **Upstream:** [Project source](https://github.com/borodust/base-blobs)
 
@@ -722,6 +748,14 @@
 **System Name:** `fiveam-asdf`
 
 **Purpose:** ASDF plug-in for defining test systems based on the FiveAM test library.
+
+**Why Use It:**
+- **Test System Class**: `FIVEAM-TESTER-SYSTEM` runs FiveAM tests as the system's `ASDF:TEST-OP`
+- **Failure Detection**: Raises an error if tests fail or an unexpected number of tests run
+- **CI Friendly**: Described as useful for continuous integration frameworks
+- **Package-Inferred**: `PACKAGE-INFERRED-FIVEAM-TESTER-SYSTEM` combines it with package-inferred systems
+
+**Best For:** Projects that want `asdf:test-op` to run FiveAM tests from a separate test subsystem.
 
 **Upstream:** [Project source](https://github.com/rpgoldman/fiveam-asdf)
 
@@ -763,6 +797,15 @@
 **System Name:** `slynk-asdf`
 
 **Purpose:** ASDF contrib for SLY.
+
+**Why Use It:**
+- **ASDF Support**: SLY contrib adding support for editing ASDF systems and loading them
+- **Trapped Errors**: Load and compile errors are recorded like other SLY compilation errors instead of dropping into the debugger
+- **Load Command**: Access system loading from the REPL via `, + load-system`
+- **Package-Inferred**: Ported from slime-asdf with support for `package-inferred-system`
+- **MELPA**: Available from MELPA
+
+**Best For:** SLY users who load ASDF systems from the REPL and want errors collected rather than interrupting with the debugger.
 
 **Upstream:** [Project source](https://github.com/mmgeorge/sly-asdf)
 

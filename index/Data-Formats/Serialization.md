@@ -1,6 +1,6 @@
 # Data-Formats: Serialization
 
-22 libraries
+21 libraries
 
 ---
 
@@ -295,6 +295,17 @@
 
 **Purpose:** Common Lisp protocol buffer implementation.
 
+**Why Use It:**
+- **Protocol Buffers**: Implementation of Google protocol buffers for Common Lisp
+- **Code Generation**: Generates Lisp code from `.proto` files through a `protoc` plug-in, including via ASDF
+- **Proto3 Features**: Supports proto3 optional fields, maps, enums and oneof
+- **Well-Known Types**: `pack-any` and `unpack-any` handle the `Any` type
+- **JSON Mapping**: The `cl-protobufs.json` package converts messages to and from JSON
+
+**Best For:** Common Lisp programs that need protobuf messages and services.
+
+**Note:** Needs `protoc` and Google's ABSL C++ library to build the Lisp plug-in; groups in `oneof` and `[deprecated=true]` are unsupported.
+
 **Upstream:** [Project source](https://github.com/qitab/cl-protobufs)
 
 **ocicl recipes:** [cl-protobufs](https://github.com/ocicl/cl-protobufs/blob/master/README.org)
@@ -307,6 +318,14 @@
 **System Name:** `cliif`
 
 **Purpose:** A schema-free data interchange format for Common Lisp with a canonical representation.
+
+**Why Use It:**
+- **Lisp Data Notation**: Described as a natural data notation for Common Lisp, as JSON is for JavaScript
+- **Typed Values**: Text profile uses `[head ...]` forms for uuid, decimal, instant, date, duration, bytes and more
+- **Rich Containers**: Supports objects, maps with explicit pairs, vectors, sets and lists
+- **Cross-Ecosystem**: Designed to be rich enough that other ecosystems can exchange the same values
+
+**Best For:** Exchanging typed Lisp data between systems in a readable text format.
 
 **Upstream:** [Project source](https://github.com/Xs-and-10s/cliif-common-lisp)
 
@@ -323,24 +342,17 @@
 
 **Purpose:** High performance serialization library for Common Lisp.
 
+**Why Use It:**
+- **Serialization**: High-performance serialization and deserialization for Common Lisp
+- **Untrusted Data**: Designed to be safe on possibly malicious data such as packets or files from the internet
+- **Portable Format**: Independent of the Lisp implementation, with choice of little or big endian and 32 or 64 bit formats
+- **Custom Types**: Adding support for user-defined types is usually straightforward
+
+**Best For:** Fast serialization of Lisp data, including data received from untrusted sources.
+
 **Upstream:** [Project source](https://github.com/cosmos72/hyperluminal-mem)
 
 **ocicl recipes:** [hyperluminal-mem](https://github.com/ocicl/hyperluminal-mem/blob/master/README.org)
-
----
-
-
-## packet
-
-**System Name:** `packet`
-
-**Purpose:** A simple Common Lisp binary serializer.
-
-**Upstream:** [Project source](https://github.com/fjames86/packet)
-
-**ocicl recipes:** [packet](https://github.com/ocicl/packet/blob/master/README.org)
-
-**ocicl registry names:** `packet`
 
 ---
 
@@ -350,6 +362,16 @@
 **System Name:** `pk-serialize`
 
 **Purpose:** Common Lisp Serialization.
+
+**Why Use It:**
+- **Object Serialization**: Stores and restores collections of Lisp objects, including instances, hash-tables, arrays and functions
+- **Readable Format**: All data is stored in a form readable by the normal Lisp reader
+- **Preserves Identity**: Non-list objects that were `eq` before the dump are `eq` after restore, and circular references are supported
+- **Instance Tracking**: An instance-tracking metaclass lets you dump all instances of a class by listing the class
+
+**Best For:** Best for persisting interconnected Lisp object graphs to disk without a database.
+
+**Note:** Not meant to replace databases for very large amounts of data.
 
 **Upstream:** [Project source](https://github.com/plkrueger/pk-serialize)
 
@@ -366,6 +388,14 @@
 
 **Purpose:** A fast binary storage format for Plump documents.
 
+**Why Use It:**
+- **Binary Format**: Implementation and specification of a binary file format to store Plump documents
+- **Store And Parse**: `output` stores a document and `input` parses it back
+- **Flexible Targets**: Accept namestrings, pathnames, vectors, or a fast-io buffer
+- **All Node Types**: The format handles all node types defined in Plump-DOM 1.2
+
+**Best For:** Best for saving parsed Plump documents to a binary file and loading them back.
+
 **Upstream:** [Project source](https://github.com/Shinmera/plump-bundle)
 
 **ocicl recipes:** [plump-bundle](https://github.com/ocicl/plump-bundle/blob/master/README.org)
@@ -380,6 +410,16 @@
 **System Name:** `protobuf`
 
 **Purpose:** Common Lisp implementation of Google's protocol buffers.
+
+**Why Use It:**
+- **Proto2 Implementation**: Common Lisp implementation of Google's protocol buffers version 2
+- **Compiler And Runtime**: Includes a compiler from `.proto` files to Lisp and the run-time support the generated code needs
+- **Conformance**: Passes all but a couple of the required proto2 tests in Google's conformance test suite
+- **Tested Implementations**: Tested with ABCL, CCL, CLISP, Lispworks and SBCL
+
+**Best For:** Best for Lisp programs that exchange proto2 protocol buffer messages.
+
+**Note:** Implemented as a plugin to Google's `protoc`, which must be installed first; JSON and text encodings are not implemented.
 
 **Upstream:** [Project source](https://github.com/brown/protobuf)
 
@@ -408,6 +448,14 @@
 **System Name:** `sanity-clause`
 
 **Purpose:** A data serialization/contract library for common lisp.
+
+**Why Use It:**
+- **Data Validation**: Data validation and contract library for configuration, API responses or datastore documents
+- **Schemas**: Define schemas as plists of keys and field instances such as `integer-field` and `string-field`
+- **Class-Based Schemas**: `validated-metaclass` offers a class-based interface
+- **Loadable Schemas**: Schemas can be written as sexps in a file and loaded with `load-schema`
+
+**Best For:** Validating external data against declared schemas.
 
 **Upstream:** [Project source](https://github.com/fisxoj/sanity-clause)
 

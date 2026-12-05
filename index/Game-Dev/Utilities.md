@@ -145,6 +145,15 @@
 
 **Purpose:** Common Lisp CFFI interface for libtcod, the roguelike library (fork for latest libtcod).
 
+**Why Use It:**
+- **libtcod Wrapper**: Interface between Common Lisp and libtcod, a roguelike development library
+- **Console and Input**: libtcod provides a true color console, input and other roguelike utilities
+- **Tutorial Port**: Works with the author's cl-tcod-tutorial port of the roguelike tutorial
+
+**Best For:** Writing roguelike games in Lisp on libtcod.
+
+**Note:** Fork tracking libtcod 1.6.2, expected to be merged upstream.
+
 **Upstream:** [Project source](https://github.com/podiki/cl-tcod)
 
 **ocicl recipes:** [cl-tcod](https://github.com/ocicl/cl-tcod/blob/master/README.org)
@@ -157,6 +166,16 @@
 **System Name:** `queen`
 
 **Purpose:** Chess utilities for Common Lisp.
+
+**Why Use It:**
+- **Board Representation**: Represents the board using the 0x88 method
+- **Move Generation**: Generates moves and passes perft tests
+- **Notation Support**: Parses and generates FEN, SAN and PGN
+- **Basic Engine**: Includes a basic, weak evaluation engine
+
+**Best For:** Building chess tools in Common Lisp, such as move generation and game notation handling.
+
+**Note:** Only tested on SBCL, though it contains no SBCL-specific code.
 
 **Upstream:** [Project source](https://github.com/mishoo/queen.lisp)
 

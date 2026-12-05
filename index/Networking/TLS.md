@@ -136,6 +136,15 @@
 
 **Purpose:** Common Lisp Windows SChannel API.
 
+**Why Use It:**
+- **Windows TLS**: CFFI bindings to the Windows SChannel API, providing TLS for Common Lisp on Windows
+- **No OpenSSL Binaries**: Uses the TLS implementation Microsoft ships with Windows rather than OpenSSL binaries users must keep updated
+- **Low-Level Wrappers**: Functions wrap the underlying SChannel APIs at a low level, plus some utility functions
+
+**Best For:** Windows Lisp programs that need TLS without installing and maintaining OpenSSL for CL+SSL.
+
+**Note:** Windows only.
+
 **Upstream:** [Project source](https://github.com/fjames86/schannel)
 
 **ocicl recipes:** [schannel](https://github.com/ocicl/schannel/blob/master/README.org)
@@ -150,6 +159,15 @@
 **System Name:** `tls-1.3`
 
 **Purpose:** A Common Lisp implementation of TLS1.3.
+
+**Why Use It:**
+- **Minimal TLS 1.3**: Minimal Common Lisp implementation of the TLS 1.3 specification
+- **Sane Defaults**: Uses sane defaults from the TLS 1.3 RFC
+- **Few Dependencies**: Does not require many external dependencies
+
+**Best For:** Projects wanting a compact TLS 1.3 implementation in Lisp.
+
+**Note:** Deliberately incomplete; scope is limited.
 
 **Upstream:** [Project source](https://github.com/mateuszb/tls1.3)
 

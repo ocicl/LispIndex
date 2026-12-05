@@ -148,6 +148,15 @@
 
 **Purpose:** String pathname utilities.
 
+**Why Use It:**
+- **Node.js-Style Paths**: Path utilities based on Node.js `path`, such as `normalize`, `join`, `resolve` and `relative`
+- **Path Parts**: Provides `dirname`, `basename`, `extname` and `parse` to split paths
+- **String Only**: Performs string transformations without consulting the file system
+
+**Best For:** Best for manipulating Unix-style path strings the way Node.js `path` does.
+
+**Note:** The Windows-compatible version is not yet implemented.
+
 **Upstream:** [Project source](https://github.com/wemeetagain/path-string)
 
 **ocicl recipes:** [path-string](https://github.com/ocicl/path-string/blob/master/README.org)
@@ -177,6 +186,15 @@
 **System Name:** `trivial-glob`
 
 **Purpose:** Shell-style glob pattern matching and filesystem globbing for Common Lisp.
+
+**Why Use It:**
+- **Shell Globs**: Shell-style glob matching and filesystem globbing
+- **Recursive Search**: Supports `**` recursion
+- **Brace Expansion**: Supports `{a,b}` expansion and character classes
+- **Exclusions**: `glob` takes an `:exclude` pattern
+- **Beyond UIOP**: Meant for richer patterns than the basic wildcards of UIOP
+
+**Best For:** Finding files with patterns like `**/*.lisp` including exclusions.
 
 **Upstream:** [Project source](https://github.com/fukamachi/trivial-glob)
 

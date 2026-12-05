@@ -99,6 +99,14 @@
 
 **Purpose:** Minifloats (minifloat < single-float) support for Common Lisp.
 
+**Why Use It:**
+- **Minifloat Conversion**: Converts between CL single floats and 8-, 6-, 4-, 3- and 2-bit float formats
+- **Experimental**: README describes it as an experiment
+
+**Best For:** Experimenting with sub-16-bit floating point formats.
+
+**Note:** Only conversion is supported and it requires float-features.
+
 **Upstream:** [Project source](https://codeberg.org/aartaka/cl-minifloats)
 
 **ocicl recipes:** [cl-minifloats](https://github.com/ocicl/cl-minifloats/blob/master/README.org)
@@ -113,6 +121,15 @@
 **System Name:** `cl-unum`
 
 **Purpose:** A Common Lisp implementation of universal numbers (unums).
+
+**Why Use It:**
+- **Unum Implementation**: Implements John Gustafson's universal numbers from The End of Error
+- **Bit-Level Printing**: `print-object` methods show a visual bit-level representation
+- **Scratchpad Transfer**: `gbound` and `ubound` convert between host and scratchpad numbers, with `with-scratchpad` measuring transfer
+
+**Best For:** Exploring unum arithmetic and its bit-level corner cases.
+
+**Note:** Only SBCL is supported.
 
 **Upstream:** [Project source](https://github.com/amb007/cl-unum)
 

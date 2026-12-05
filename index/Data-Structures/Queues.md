@@ -215,6 +215,14 @@
 
 **Purpose:** Thread-safe queue for Common Lisp.
 
+**Why Use It:**
+- **Thread-Safe FIFO**: Multiple readers and writers can use one queue at once from any number of threads
+- **Non-Blocking Sides**: Readers never block writers and writers never block readers
+- **Timeouts**: Timeouts limit how long a read blocks
+- **Completion Waiting**: Initiator can wait until processing finishes if readers and writers signal when done
+
+**Best For:** Best for passing work between threads through a shared FIFO queue.
+
 **Upstream:** [Project source](https://github.com/plkrueger/tsqueue)
 
 **ocicl recipes:** [tsqueue](https://github.com/ocicl/tsqueue/blob/master/README.org)

@@ -350,6 +350,12 @@
 
 **Purpose:** SRFI-101 For Common Lisp: pure, random access lists.
 
+**Why Use It:**
+- **SRFI-101 Port**: Implementation of purely functional random-access pairs and lists as described in SRFI-101
+- **Functional Lists**: Based on David Van Horn's design of purely functional random access lists
+
+**Best For:** Code that wants SRFI-101 style functional random-access lists in Common Lisp.
+
 **Upstream:** [Project source](https://github.com/VincentToups/random-access-lists)
 
 **ocicl recipes:** [random-access-lists](https://github.com/ocicl/random-access-lists/blob/master/README.org)
@@ -364,6 +370,15 @@
 **System Name:** `sycamore`
 
 **Purpose:** A fast, purely functional data structure library in Common Lisp.
+
+**Why Use It:**
+- **Functional Structures**: Purely functional data structures in Common Lisp
+- **HAMT**: Hash Array Mapped Tries needing hash and test functions rather than a total ordering
+- **Weight-Balanced Trees**: Purely functional WB-trees with simple-vector leaf nodes
+- **Sets And Maps**: Interfaces for tree sets and maps (dictionaries)
+- **Ropes**: Includes ropes
+
+**Best For:** Programs that need persistent sets, maps and ropes with purely functional updates.
 
 **Upstream:** [Project source](https://github.com/ndantam/sycamore)
 

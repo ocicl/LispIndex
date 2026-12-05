@@ -241,6 +241,13 @@
 
 **Purpose:** Common Lisp portmanteau library.
 
+**Why Use It:**
+- **Word Blending**: `portmanteau:portmanteau` blends two words, such as "mock" and "documentary" into "mocumentary"
+- **CLI Mode**: Run from the command line via Roswell
+- **Test Suite**: Includes `portmanteau-tests`
+
+**Best For:** Generating portmanteau words from two inputs.
+
 **Upstream:** [Project source](https://github.com/traut/cl-portmanteau)
 
 **ocicl recipes:** [cl-portmanteau](https://github.com/ocicl/cl-portmanteau/blob/master/README.org)
@@ -255,6 +262,16 @@
 **System Name:** `text-splitter`
 
 **Purpose:** A Common Lisp text splitting library.
+
+**Why Use It:**
+- **Document Splitting**: `split` breaks a document into a list of strings
+- **Structure Aware**: Uses document structure, such as `html-document`, when computing splits
+- **Size and Overlap**: Defaults to 5000 and 200 characters, adjustable with `:size` and `:overlap`
+- **File Loading**: `make-document-from-file` creates a document, for example from a PDF
+
+**Best For:** Chunking documents for LLM or embedding workflows.
+
+**Note:** Returns `nil` for unrecognized document types.
 
 **Upstream:** [Project source](https://github.com/atgreen/cl-text-splitter)
 
@@ -271,6 +288,14 @@
 
 **Purpose:** A toolbox Common Lisp about string modification.
 
+**Why Use It:**
+- **Coercion**: Generic function `coerce-string` converts strings, characters, symbols and numbers to strings, extensible for your own types
+- **Concatenation**: `string-++` concatenates objects, recursing into lists and vectors
+- **Prefix Matching**: `head-match-p` tests whether an item matches the head of a string and returns its length
+- **Short Nicknames**: Package nicknames are `PSU` and `PETIT.SU`
+
+**Best For:** Best for small string conversion and concatenation helpers.
+
 **Upstream:** [Project source](https://github.com/ichimal/petit.string-utils)
 
 **ocicl recipes:** [petit.string-utils](https://github.com/ocicl/petit.string-utils/blob/master/README.org)
@@ -286,6 +311,14 @@
 
 **Purpose:** A string parsing tool inspired by the REXX PARSE construct.
 
+**Why Use It:**
+- **Parsing DSL**: DSL to scan, tokenize, extract and transform semi-structured strings
+- **Variable Binding**: Binds the extracted results to variables in the body of `parse`
+- **REXX-Inspired**: Inspired by the REXX PARSE command
+- **Typed Captures**: Templates can convert pieces, such as `(float dollars)`
+
+**Best For:** Extracting fields from log lines and other semi-structured text.
+
 **Upstream:** [Project source](https://github.com/dtenny/rexxparse)
 
 **ocicl recipes:** [rexxparse](https://github.com/ocicl/rexxparse/blob/master/README.org)
@@ -300,6 +333,14 @@
 **System Name:** `trivial-left-pad`
 
 **Purpose:** Left-pads strings to a specified width.
+
+**Why Use It:**
+- **left-pad Port**: Common Lisp version of the node.js left-pad package
+- **Similar API**: Designed to have an API similar to node's while remaining idiomatic Lisp
+
+**Best For:** Padding strings on the left as in node's left-pad.
+
+**Note:** Not on Quicklisp; link into local-projects.
 
 **Upstream:** [Project source](https://gitlab.com/mbabich/trivial-left-pad)
 

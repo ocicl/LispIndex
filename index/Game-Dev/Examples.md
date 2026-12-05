@@ -1,6 +1,6 @@
 # Game-Dev: Examples
 
-7 libraries
+6 libraries
 
 ---
 
@@ -55,24 +55,19 @@
 
 **Purpose:** Asteroids game clone in Common Lisp.
 
+**Why Use It:**
+- **Arcade Clone**: Classic Asteroids game in Common Lisp using SDL
+- **Powerups**: Instead of saucers you ram powerups for super-missiles, shields or stopping time
+- **Built-in REPL**: Pressing ESC opens a REPL inside the game
+- **Quicklisp Start**: Run with `(ql:quickload "asteroids")` then `(asteroids:main)`
+
+**Best For:** Playing a small Lisp game or reading a worked SDL game example.
+
+**Note:** Requires native SDL libraries and SBCL or CCL.
+
 **Upstream:** [Project source](https://github.com/stacksmith/asteroids)
 
 **ocicl recipes:** [asteroids](https://github.com/ocicl/asteroids/blob/master/README.org)
-
----
-
-
-## cl-battlesnake
-
-**System Names:** `cl-battlesnake`, `cl-battlesnake/examples`
-
-**Purpose:** Runs Battlesnake game endpoints through Hunchentoot and provides game-related test utilities.
-
-**Upstream:** [Project source](https://github.com/ispringle/cl-battlesnake)
-
-**ocicl recipes:** [cl-battlesnake](https://github.com/ocicl/cl-battlesnake/blob/main/README.org)
-
-**ocicl registry names:** `cl-battlesnake`, `cl-battlesnake/examples`
 
 ---
 
@@ -82,6 +77,15 @@
 **System Name:** `cletris`
 
 **Purpose:** A Tetris game written in Common Lisp.
+
+**Why Use It:**
+- **Classic Tetris**: Implements the classic Tetris game in Common Lisp
+- **Keyboard Controls**: Move, rotate, drop, pause and view score with simple keys
+- **Roswell Build**: Builds a binary with `make binary` and launches via roswell
+
+**Best For:** Anyone wanting a small playable Tetris written in Common Lisp.
+
+**Note:** Requires SBCL, Quicklisp and SDL 1.2 libraries.
 
 **Upstream:** [Project source](https://github.com/nlamirault/cletris)
 
@@ -95,6 +99,15 @@
 **System Name:** `climon`
 
 **Purpose:** A Simon game written in Common Lisp.
+
+**Why Use It:**
+- **Simon Game**: Implements the classic Simon memory game in Common Lisp
+- **Mouse and Keys**: Click a color or press g, b, y or r to choose it
+- **Roswell Build**: Builds a binary with `make binary` and launches via roswell
+
+**Best For:** Anyone wanting a small playable Simon game in Common Lisp.
+
+**Note:** Requires SBCL, Quicklisp and SDL 1.2 libraries.
 
 **Upstream:** [Project source](https://github.com/nlamirault/climon)
 

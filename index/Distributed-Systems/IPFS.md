@@ -32,6 +32,16 @@
 
 **Purpose:** A Common Lisp based implementation of DASL (Data-Addressed Structures & Links), a subset of IPLD for IPFS.
 
+**Why Use It:**
+- **DASL**: Implements DASL, a subset of IPLD, the IPFS data model layer
+- **CID Tools**: Provides a CID generator and CID converter
+- **DRISL Codec**: Includes a DRISL (dCBOR42) encoder and decoder
+- **CBOR Base**: Based on the cbor.lisp encoder/decoder
+
+**Best For:** Working with content-addressed DASL and IPLD data from Lisp.
+
+**Note:** The README says it currently provides only CID tools and the DRISL codec.
+
 **Upstream:** [Project source](https://gitlab.chise.org/CHISE/cl-dasl)
 
 **ocicl recipes:** [cl-dasl](https://github.com/ocicl/cl-dasl/blob/main/README.org)

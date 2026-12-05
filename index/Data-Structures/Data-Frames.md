@@ -97,6 +97,13 @@
 
 **Purpose:** HTTP server for Lisp-Stat, serving plots, data frames, and DataTables views.
 
+**Why Use It:**
+- **Lisp-Stat Server**: HTTP server for the Lisp-Stat system, built on Hunchentoot
+- **Browser Layer**: A lightweight browser-facing layer over Lisp-Stat data frames and registered plots
+- **Endpoints**: Provides data, table and plot endpoints
+
+**Best For:** Serving Lisp-Stat data frames and plots to a browser.
+
 **Upstream:** [Project source](https://github.com/Lisp-Stat/ls-server)
 
 **ocicl recipes:** [ls-server](https://github.com/ocicl/ls-server/blob/main/README.org)
@@ -109,6 +116,15 @@
 **System Name:** `teddy`
 
 **Purpose:** A data framework for Common Lisp.
+
+**Why Use It:**
+- **Data Frames**: Common Lisp facilities for working with data frames
+- **Slicing And Joining**: Define data frames, slice them in different ways and join them
+- **Statistics**: Shows statistics about the data
+
+**Best For:** Experimenting with pandas-style tabular data in Lisp.
+
+**Note:** A proof of concept whose API will change.
 
 **Upstream:** [Project source](https://github.com/40ants/teddy)
 
@@ -125,6 +141,14 @@
 
 **Purpose:** Data Frames for Common Lisp.
 
+**Why Use It:**
+- **Data Frames**: Data frame library for Common Lisp
+- **Interactive Use**: Designed to be easy to learn and use, especially interactively
+- **Column Access**: Refer to columns by name instead of tracking column numbers in vectors of vectors
+- **Format Plugins**: Companion systems add binary, CSV, Postgres and CLIM table support
+
+**Best For:** Best for data processing and analysis in Lisp that would otherwise use vectors of vectors.
+
 **Upstream:** [Project source](https://github.com/sirherrbatka/vellum)
 
 **ocicl recipes:** [vellum](https://github.com/ocicl/vellum/blob/master/README.org)
@@ -139,6 +163,14 @@
 **System Name:** `vellum-clim`
 
 **Purpose:** McCLIM integration for Vellum tables.
+
+**Why Use It:**
+- **Table Viewer**: Simple table viewer built on McCLIM
+- **Easy Invocation**: Call `vellum:show` with `:clim` as the first argument
+
+**Best For:** Best for quickly viewing small Vellum tables in a CLIM window.
+
+**Note:** View only with no interactivity, and suitable only for small tables.
 
 **Upstream:** [Project source](https://github.com/sirherrbatka/vellum-clim)
 

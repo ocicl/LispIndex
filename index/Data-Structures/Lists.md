@@ -140,6 +140,16 @@
 
 **Purpose:** Unique cons cells for Common Lisp.
 
+**Why Use It:**
+- **Hash Consing**: Reuses existing cons cells instead of allocating new ones
+- **Fast Lookup**: Checking whether a ucons exists is one lookup of its car in the table of its cdr
+- **Immutable**: Immutability is enforced by the defstruct definition
+- **Safe Lists**: Lists of uconses are neither circular nor improper
+
+**Best For:** Best for applications where even one hash table access per cons is too expensive.
+
+**Note:** Uconses are not real conses and lack integration with the standard library.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/ucons)
 
 **ocicl recipes:** [ucons](https://github.com/ocicl/ucons/blob/master/README.org)

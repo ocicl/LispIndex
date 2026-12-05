@@ -423,6 +423,14 @@
 
 **Purpose:** An extensible and cross-compatible testing framework.
 
+**Why Use It:**
+- **Test Forms**: Provides `true`, `false`, `fail`, `is`, `isnt`, `is-values`, `isnt-values`, `of-type` and `finish` by default
+- **Test Dependencies**: `:depends-on` skips a test automatically if its dependency fails, avoiding cascade failures, and supports logical combinations
+- **Test Hierarchy**: Tests can be organised with `:parent` into hierarchies and simple suites
+- **Extensible**: Described as a simple-to-use and extensible testing framework
+
+**Best For:** Best for Common Lisp projects that want a testing framework with dependency-aware, hierarchical tests.
+
 **Upstream:** [Project source](https://codeberg.org/shinmera/parachute)
 
 **ocicl recipes:** [parachute](https://github.com/ocicl/parachute/blob/master/README.org)
@@ -645,6 +653,15 @@
 
 **Purpose:** Test Runner in Common Lisp.
 
+**Why Use It:**
+- **Test Runner**: Defines tests with `deftest` and runs them with `run`
+- **Return Value**: `run` returns `T` if no tests failed and `NIL` on failures or errors
+- **Reporters**: Several reporters, with `:min` as default
+- **Hooks**: Supports hooks, including in the root suite, with timeouts
+- **Async Tests**: Has support for testing asynchronous code
+
+**Best For:** Writing and running Common Lisp tests with a lightweight runner.
+
 **Upstream:** [Project source](https://github.com/noloop/cacau)
 
 **ocicl recipes:** [cacau](https://github.com/ocicl/cacau/blob/master/README.org)
@@ -657,6 +674,15 @@
 **System Name:** `cl-lustre-tests`
 
 **Purpose:** A simple Common Lisp testing framework that focuses on usability and great reporting.
+
+**Why Use It:**
+- **CLOS Protocol**: Based on a simple CLOS protocol that is easy to extend
+- **Reporting**: Focuses on usability and great reporting, including an HTML report
+- **Multiple Implementations**: CI-tested on SBCL, ABCL and ECL
+
+**Best For:** Testing Common Lisp code when you want readable reports.
+
+**Note:** CLISP is unsupported; the HTML report needs Java.
 
 **Upstream:** [Project source](https://github.com/renatoathaydes/cl-lustre-tests)
 
@@ -672,6 +698,15 @@
 **System Names:** `nst-mop-utils`, `mnst-relay`, `comp-set`, `masdfnst`, `nst`, `asdf-nst`
 
 **Purpose:** Unit testing for Common Lisp.
+
+**Why Use It:**
+- **Fixtures**: Supports test fixture data with stateful setup and cleanup
+- **Test Groups**: Groups tests together
+- **Runtime Interface**: Includes a runtime system for running and inspecting tests
+- **ASDF Integration**: Has a manual section on integration with ASDF
+- **Sampled Invariants**: Can test invariants against sampled data
+
+**Best For:** Unit testing Common Lisp code with fixtures and grouped tests.
 
 **Upstream:** [Project source](https://github.com/jphmrst/cl-nst)
 
@@ -701,6 +736,16 @@
 
 **Purpose:** PROtocol and TESTcase manager.
 
+**Why Use It:**
+- **Protocol Definitions**: `PROTEST/BASE` and `PROTEST/PROTOCOL` define and execute protocols, with protocol classes and condition types
+- **Test Cases**: `PROTEST/TEST-CASE` defines test cases
+- **Test Library Integration**: Integrates with Parachute through `PROTEST/PARACHUTE` and with 1AM through `PROTEST/1AM`
+- **FTYPE Forms**: `PROTEST/FTYPE` produces FTYPE forms from typed lambda lists
+
+**Best For:** Best for defining protocols and protocol-driven test cases in Common Lisp.
+
+**Note:** Web output modules are only planned, not yet implemented.
+
 **Upstream:** [Project source](https://github.com/phoe/protest)
 
 **ocicl recipes:** [protest](https://github.com/ocicl/protest/blob/master/README.org)
@@ -715,6 +760,14 @@
 **System Name:** `scrutiny`
 
 **Purpose:** Common Lisp Unit Testing.
+
+**Why Use It:**
+- **Slime-Friendly Testing**: Unit testing package designed to be Slime-friendly
+- **Lisp-Unit Heritage**: Based loosely on lisp-unit
+- **Assertions**: Provides `assert-true`, `assert-false` and `assert-error` for checking expressions and signalled conditions
+- **Test Definition**: `define-test` defines a test and a 0-ary function of the same name, run with `(run-tests)`
+
+**Best For:** Unit testing Lisp code from a Slime workflow.
 
 **Upstream:** [Project source](https://github.com/jimka2001/scrutiny)
 
@@ -731,6 +784,15 @@
 
 **Purpose:** A minimal yet feature-rich Common Lisp test framework.
 
+**Why Use It:**
+- **Minimal Framework**: Minimal yet feature-rich test framework, methodology-agnostic and non-opinionated
+- **Test Definition**: Define tests with `deftest` and assertions like `(should be = 1 (some-fn 2))`
+- **CI Output**: Pipe test output to upstream systems like CI, with xUnit available and TAP coming soon
+
+**Best For:** Projects wanting a flexible test framework that doesn't impose a testing methodology.
+
+**Note:** At early stages of development per the README.
+
 **Upstream:** [Project source](https://github.com/vseloved/should-test)
 
 **ocicl recipes:** [should-test](https://github.com/ocicl/should-test/blob/master/README.org)
@@ -746,6 +808,13 @@
 
 **Purpose:** Simple test runner in Common Lisp.
 
+**Why Use It:**
+- **Test Runner**: Simple test runner defining suites and tests with `suite` and `test`
+- **No Dependencies**: Has no dependencies
+- **Portability**: Author believes it works in all implementations but only tested SBCL
+
+**Best For:** Lightweight test suites without external dependencies.
+
 **Upstream:** [Project source](https://github.com/noloop/simplet/archive/refs/tags/v1.2.0.tar.gz)
 
 **ocicl recipes:** [simplet](https://github.com/ocicl/simplet/blob/master/README.org)
@@ -760,6 +829,17 @@
 **System Name:** `slite`
 
 **Purpose:** A SLIme-based TEst runner for FiveAM and Parachute Tests.
+
+**Why Use It:**
+- **Interactive Runner**: Runs Common Lisp tests from inside Emacs, supporting FiveAM and Parachute
+- **Failure Summary**: Shows a table of test results with failed tests listed first
+- **Jump To Tests**: Jump to test definitions and view failure details from the results table
+- **Rerun With Debugger**: Press `r` to re-run a test with the debugger
+- **SLIME and SLY**: Works with both SLIME and SLY
+
+**Best For:** Emacs users doing test-driven development with FiveAM or Parachute.
+
+**Note:** The README describes it as alpha quality, with APIs subject to change.
 
 **Upstream:** [Project source](https://github.com/tdrhq/slite)
 
@@ -791,6 +871,15 @@
 
 **Purpose:** A Common Lisp test framework in the Stefil family.
 
+**Why Use It:**
+- **Test Timing**: Times tests and warns when they exceed a set elapsed-time threshold
+- **Long-Running Tests**: Mark tests `long-running` and include or exclude them via `stefil+:*long-tests*`
+- **Suite Pre-Check**: `defsuite` accepts an optional `test-pre-check` function that decides whether to run the suite
+- **Retries**: `with-retries` macro retries tests with stochastic failures
+- **Batch Mode**: `run-batch` runs a suite non-interactively and returns true only if all tests pass
+
+**Best For:** Stefil users who need timing, long-test filtering and non-interactive batch runs.
+
 **Upstream:** [Project source](https://github.com/GrammaTech/stefil-)
 
 **ocicl recipes:** [stefil-](https://github.com/ocicl/stefil-/blob/master/README.org)
@@ -806,6 +895,17 @@
 
 **Purpose:** A minimal pure-Lisp Gherkin engine -- parses gherkin .feature files and runs each Scenario as an ordinary FiveAM test.
 
+**Why Use It:**
+- **Gherkin Engine**: Minimal pure-Lisp Gherkin engine parsing `.feature` files
+- **FiveAM Tests**: Turns each `Scenario` into an ordinary FiveAM test
+- **No External Tools**: No Ruby, wire protocol or subprocess involved
+- **Executable Spec**: The `.feature` file is both the readable spec and what actually runs
+- **Few Dependencies**: Depends only on fiveam and cl-ppcre
+
+**Best For:** Projects that want Gherkin feature files to run directly as FiveAM tests.
+
+**Note:** Not yet published to Quicklisp or Ultralisp.
+
 **Upstream:** [Project source](https://github.com/denzuko/sunny-side)
 
 **ocicl recipes:** [sunny-side](https://github.com/ocicl/sunny-side/blob/main/README.org)
@@ -820,6 +920,13 @@
 **System Name:** `tap-unit-test`
 
 **Purpose:** Test Anything Protocol reporting for Chris Riesbeck's excellent and very simple lisp-unit package.
+
+**Why Use It:**
+- **Simple Unit Tests**: Simple unit testing in Common Lisp
+- **TAP Output**: Reformats lisp-unit reporting for the Test Anything Protocol
+- **Based On lisp-unit**: Built on Chris Riesbeck's MIT-licensed lisp-unit package
+
+**Best For:** Lisp projects that want lisp-unit style tests reporting in TAP format.
 
 **Upstream:** [Project source](https://github.com/jhanley634/tap-unit-test)
 
@@ -850,6 +957,15 @@
 **System Name:** `try`
 
 **Purpose:** Try is an extensible test framework with equal support for interactive and non-interactive workflows.
+
+**Why Use It:**
+- **Tests As Functions**: Tests are functions that record their checks as events
+- **Single Check**: The extensible `is` macro is the one fundamental check
+- **Interactive and Batch**: Equal support for interactive and non-interactive workflows
+- **Rerun and Replay**: Events customize what to debug, print or rerun
+- **Emacs Integration**: Manual covers Emacs setup for working with tests
+
+**Best For:** Best for Common Lisp unit testing that stays close to normal evaluation and works well at the REPL.
 
 **Upstream:** [Project source](https://github.com/melisgl/try)
 

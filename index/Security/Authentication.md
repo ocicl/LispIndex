@@ -156,6 +156,13 @@
 
 **Purpose:** A role-based access control library for Common Lisp.
 
+**Why Use It:**
+- **Role-based Access**: Role-based access right control library
+- **Mito Roles**: Example stores user roles in a Mito DAO table
+- **Resource Rules**: Methods like `user-roles-for-resource` grant roles such as `:owner` for a specific resource
+
+**Best For:** Applications using Mito that need role-based permission checks.
+
 **Upstream:** [Project source](https://github.com/fukamachi/can)
 
 **ocicl recipes:** [can](https://github.com/ocicl/can/blob/master/README.org)
@@ -171,6 +178,16 @@
 
 **Purpose:** Common Lisp bindings for libpam (Pluggable Authentication Modules).
 
+**Why Use It:**
+- **Two Packages**: `PAM/RAW` gives thin CFFI wrappers and `PAM` a high-level interface
+- **MOP Handle Class**: PAM items such as user and service are CLOS slots on `pam:handle`
+- **Condition Errors**: Failures signal `pam:pam-error` with handle, function name, arguments and errno
+- **Cross-Platform**: Supports Linux-PAM and OpenPAM on macOS and BSD from one system
+
+**Best For:** Authenticating users against PAM from Lisp.
+
+**Note:** Depends on CFFI, closer-mop and split-sequence.
+
 **Upstream:** [Project source](https://github.com/calsys456/cl-pam)
 
 **ocicl recipes:** [cl-pam](https://github.com/ocicl/cl-pam/blob/main/README.org)
@@ -183,6 +200,17 @@
 **System Name:** `cl-password-store`
 
 **Purpose:** Password management for Common Lisp (web) applications.
+
+**Why Use It:**
+- **Hashed Storage**: Stores no cleartext, using a hash algorithm of your choice through ironclad
+- **SQL Backend**: Stores users in any database supported by clsql
+- **Reset Tokens**: One-time tokens for password reset, suitable for mailing
+- **Confirmed Signup**: User creation can use confirmation tokens
+- **Extensible Users**: Users can be strings or subclasses of `user-token-mixin`
+
+**Best For:** Web applications that need user and password management on an SQL database.
+
+**Note:** Tested on Allegro Common Lisp and SBCL; licensed under LLGPL.
 
 **Upstream:** [Project source](https://github.com/u-u-h/cl-password-store)
 
@@ -197,6 +225,13 @@
 
 **Purpose:** Implements SCRAM-SHA-1 authentication in Common Lisp.
 
+**Why Use It:**
+- **SCRAM-SHA-1**: Supports everything a client needs to do SCRAM login with SHA1
+- **Ironclad Crypto**: Uses ironclad for all cryptographic functions, with no DIY crypto
+- **MongoDB Motivation**: Written because cl-mongo lacked SCRAM-SHA1 authentication
+
+**Best For:** Clients needing SCRAM-SHA-1 authentication, such as MongoDB logins.
+
 **Upstream:** [Project source](https://github.com/mprelude/cl-scram)
 
 **ocicl recipes:** [cl-scram](https://github.com/ocicl/cl-scram/blob/master/README.org)
@@ -209,6 +244,14 @@
 **System Name:** `reblocks-auth`
 
 **Purpose:** An authentication framework for the Reblocks web framework.
+
+**Why Use It:**
+- **Authentication**: Adds authentication to a Reblocks application
+- **Identity Providers**: Users can log in through identity providers; right now only GitHub is supported
+- **Mito Storage**: Uses Mito to store users and their provider data
+- **User Records**: Each user has a unique nickname and an optional email
+
+**Best For:** Reblocks sites that want GitHub login with users stored in a database.
 
 **Upstream:** [Project source](https://github.com/40ants/reblocks-auth)
 

@@ -199,6 +199,13 @@
 
 **Purpose:** Shadchen is a common lisp pattern matching library.
 
+**Why Use It:**
+- **Pattern Matching**: Pattern matching library combining destructuring with type-checking
+- **Match Expression**: `MATCH` takes a value and clauses of a pattern followed by code run on success
+- **Emacs Lisp Port**: An Emacs Lisp port of the library exists
+
+**Best For:** Destructuring Lisp data with pattern matching.
+
 **Upstream:** [Project source](https://github.com/VincentToups/shadchen)
 
 **ocicl recipes:** [shadchen](https://github.com/ocicl/shadchen/blob/master/README.org)

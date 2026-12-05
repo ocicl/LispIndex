@@ -221,6 +221,12 @@
 
 **Purpose:** Glop backend for CEPL window management.
 
+**Why Use It:**
+- **CEPL Host**: Lets GLOP act as a host for CEPL
+- **Host Role**: Hosts create the GL context, interact with the window manager and handle input sources
+
+**Best For:** Running CEPL with GLOP for window and context creation.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.glop)
 
 **ocicl recipes:** [cepl.glop](https://github.com/ocicl/cepl.glop/blob/master/README.org)
@@ -262,6 +268,12 @@
 
 **Purpose:** X11 XKeyboard extension for common lisp x client (clx).
 
+**Why Use It:**
+- **XKB Extension**: Implements a small part of the XKeyboard extension for CLX, per the XKB protocol spec
+- **StumpWM Layouts**: Includes a script to store keyboard layout per window in StumpWM via `enable-per-window-layout`
+
+**Best For:** CLX and StumpWM users who need XKeyboard access, such as per-window keyboard layouts.
+
 **Upstream:** [Project source](https://github.com/filonenko-mikhail/clx-xkeyboard)
 
 **ocicl recipes:** [clx-xkeyboard](https://github.com/ocicl/clx-xkeyboard/blob/master/README.org)
@@ -277,6 +289,15 @@
 
 **Purpose:** DRM/GBM backend for Ulubis.
 
+**Why Use It:**
+- **Ulubis Backend**: Backend for the ulubis window compositor
+- **Runs Without X**: Lets ulubis run without an X server
+- **Build Scripts**: Scripts in ulubis's `build` directory download it automatically
+
+**Best For:** Best for running the ulubis compositor directly on DRM/GBM without X.
+
+**Note:** Requires cffi, osicat, cepl.drm-gbm and cl-libinput.
+
 **Upstream:** [Project source](https://github.com/malcolmstill/ulubis-drm-gbm)
 
 **ocicl recipes:** [ulubis-drm-gbm](https://github.com/ocicl/ulubis-drm-gbm/blob/master/README.org)
@@ -289,6 +310,16 @@
 **System Names:** `wayflan`, `wayflan-client`
 
 **Purpose:** From-scratch Wayland client implementation.
+
+**Why Use It:**
+- **Wayland Protocol**: Re-implementation of the Wayland protocol from scratch, not a libwayland binding
+- **Lispier Interface**: Avoids per-proxy manual memory allocation and toplevel-only C callbacks
+- **libwayland Compatibility**: Mimics libwayland behavior where the Wayland spec is silent
+- **Protocol XML**: Parses Wayland protocol XML documents and exchanges messages with other processes
+
+**Best For:** Best for writing Wayland clients in Common Lisp without libwayland.
+
+**Note:** It is neither a compositor nor a GUI toolkit.
 
 **Upstream:** [Project source](https://git.sr.ht/~shunter/wayflan)
 

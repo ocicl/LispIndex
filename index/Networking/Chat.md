@@ -259,6 +259,15 @@
 
 **Purpose:** A Common Lisp Instant Messaging Client.
 
+**Why Use It:**
+- **IM Client**: A Common Lisp instant messaging client
+- **McCLIM Interface**: Built on McCLIM and McCLIM-TrueType
+- **XMPP Backend**: Uses cl-xmpp for messaging; started with `(climc:start-climc)`
+
+**Best For:** Experimenting with an XMPP chat client built on McCLIM.
+
+**Note:** Not available via Quicklisp; manual installation required.
+
 **Upstream:** [Project source](https://github.com/nlamirault/climc)
 
 **ocicl recipes:** [climc](https://github.com/ocicl/climc/blob/master/README.org)
@@ -272,6 +281,15 @@
 
 **Purpose:** Common Lisp IRC bot with a modular framework.
 
+**Why Use It:**
+- **IRC Bot Framework**: A relatively large IRC bot framework with event handling, modules, command parsing and threading
+- **Ready To Run**: Included default modules make it usable as a bot straight away
+- **File Configuration**: Settings are stored in a configuration file such as `colleen.uc.lisp`
+
+**Best For:** Historical reference for IRC bots in Lisp; use Maiden for new work.
+
+**Note:** No longer maintained and superseded by Maiden.
+
 **Upstream:** [Project source](https://codeberg.org/Shinmera/colleen)
 
 **ocicl recipes:** [colleen](https://github.com/ocicl/colleen/blob/master/README.org)
@@ -284,6 +302,14 @@
 **System Name:** `lionchat`
 
 **Purpose:** Qt client for Lichat.
+
+**Why Use It:**
+- **Lichat Client**: A Qt GUI client for the Lichat protocol
+- **Chat Features**: Multiple connections, private conversations, user muting, autojoining, highlighting and tray support
+- **Customisable**: Customisable looks, desktop notifications and a REPL in the interface
+- **Standalone Build**: Can be built as a standalone binary with `asdf:operate :program-op`
+
+**Best For:** Chatting on Lichat servers from a Qt desktop client.
 
 **Upstream:** [Project source](https://codeberg.org/shirakumo/lionchat)
 

@@ -103,6 +103,13 @@
 
 **Purpose:** Common Lisp implementation of the SipHash family of cryptographically secure hash functions.
 
+**Why Use It:**
+- **SipHash Implementation**: Common Lisp implementation of SipHash, a cryptographically strong family of hash functions
+- **Variants**: Provides `hash-64-1-3`, `hash-64-2-4` and `hash-64-4-8`
+- **Octet Ranges**: Hashes positions `start` through `end` of an octet vector with keys `k0` and `k1`
+
+**Best For:** Hashing octet vectors with SipHash in Common Lisp.
+
 **Upstream:** [Project source](https://github.com/brown/sip-hash)
 
 **ocicl recipes:** [sip-hash](https://github.com/ocicl/sip-hash/blob/master/README.org)

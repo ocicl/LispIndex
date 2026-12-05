@@ -100,6 +100,14 @@
 
 **Purpose:** Determine the cost of things in Common Lisp.
 
+**Why Use It:**
+- **Benchmarking**: Macros and functions for measuring run time of Common Lisp code
+- **Execution Time**: `benchmark` returns the execution time of an expression in seconds as a double-float
+- **Lightweight Monitoring**: Also provides lightweight monitoring
+- **Predefined Benchmarks**: Measures the cost of certain actions on a given platform and implementation
+
+**Best For:** Measuring how long Lisp expressions take and what basic operations cost on your implementation.
+
 **Upstream:** [Project source](https://github.com/marcoheisig/the-cost-of-nothing)
 
 **ocicl recipes:** [the-cost-of-nothing](https://github.com/ocicl/the-cost-of-nothing/blob/master/README.org)
@@ -114,6 +122,17 @@
 **System Name:** `tracer`
 
 **Purpose:** Tracing profiler for Common Lisp.
+
+**Why Use It:**
+- **Tracing Profiler**: Records actual call sequences, optionally with input and output arguments
+- **Chrome Viewer**: Output suitable for Chrome's Tracing Viewer at chrome://tracing
+- **Drop-In**: No changes to the profiled project's code are needed
+- **With-Tracing**: `with-tracing` takes a list of functions or package names to trace and a body
+- **All Threads**: Collects traces from all running threads
+
+**Best For:** Profiling the call sequences of an SBCL program and viewing them in Chrome's trace viewer.
+
+**Note:** Works only on SBCL, was tested only on SBCL 1.5.0, and the interface is unstable.
 
 **Upstream:** [Project source](https://github.com/TeMPOraL/tracer)
 
@@ -144,6 +163,14 @@
 **System Name:** `trivial-time`
 
 **Purpose:** Portable timing and benchmarking for CL code.
+
+**Why Use It:**
+- **Portable Timing**: Gets timing stats for a piece of code portably
+- **with-time Macro**: Exposes stats through `with-time` so you can write your own `time`
+- **Benchmark Macro**: `benchmark` supports quick benchmarking of a code fragment
+- **Readable Output**: Prints `time` results in a format the author finds prettier than implementation listings
+
+**Best For:** Best for timing and benchmarking code consistently across Lisp implementations.
 
 **Upstream:** [Project source](https://github.com/aartaka/trivial-time)
 

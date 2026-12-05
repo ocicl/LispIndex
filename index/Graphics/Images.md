@@ -454,7 +454,14 @@
 
 **System Name:** `celosia`
 
-**Purpose:** Common Lisp compression and decompression for a graphics image format.
+**Purpose:** Decoders for compressed SNES graphics in Sailor Moon S, for ROM editing.
+
+**Why Use It:**
+- **SNES Graphics**: Decodes the compressed sprites and backgrounds found in the Sailor Moon S ROM
+- **ROM Modding Guide**: README walks through the tools and workflow for editing the ROM
+- **SBCL Decoders**: The graphics decoders were written in SBCL
+
+**Best For:** Fans modding the Sailor Moon S SNES ROM graphics.
 
 **Upstream:** [Project source](https://git.sr.ht/~jungy/celosia)
 
@@ -471,6 +478,12 @@
 
 **Purpose:** DevIL image loading integration for CEPL.
 
+**Why Use It:**
+- **DevIL Loading**: Helper functions to load images through DevIL
+- **CEPL Targets**: Loads straight into CEPL c-arrays or textures
+
+**Best For:** Loading image files into CEPL textures.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.devil)
 
 **ocicl recipes:** [cepl.devil](https://github.com/ocicl/cepl.devil/blob/master/README.org)
@@ -484,6 +497,13 @@
 
 **Purpose:** SDL2_image integration for CEPL.
 
+**Why Use It:**
+- **Image to c-array**: `load-image-to-c-array` takes a filename and returns a CEPL c-array
+- **Image to Texture**: `load-image-to-texture` takes a filename and returns a CEPL texture
+- **sdl2-image Formats**: Accepts image files supported by sdl2-image
+
+**Best For:** Loading image files into CEPL data through sdl2-image.
+
 **Upstream:** [Project source](https://github.com/cbaggers/cepl.sdl2-image)
 
 **ocicl recipes:** [cepl.sdl2-image](https://github.com/ocicl/cepl.sdl2-image/blob/master/README.org)
@@ -496,6 +516,13 @@
 **System Name:** `cl-devil`
 
 **Purpose:** Common Lisp bindings for DevIL.
+
+**Why Use It:**
+- **DevIL Bindings**: Direct bindings to the DevIL image library's C API
+- **Utility Wrappers**: Includes some utility functions that wrap the C API
+- **Quicklisp Install**: Installable through Quicklisp, with DevIL's dynamic libraries made visible to CFFI
+
+**Best For:** Loading and manipulating images through DevIL from Lisp.
 
 **Upstream:** [Project source](https://github.com/zkat/cl-devil)
 
@@ -523,6 +550,13 @@
 
 **Purpose:** Libpuzzle binding for Common Lisp.
 
+**Why Use It:**
+- **FFI Interface**: Provides the libpuzzle FFI interface
+- **Convenience Macro**: `with-context-cvecs` sets up and frees the context and vectors for you
+- **Distance Comparison**: `puzzle-vector-normalized-distance` compares two vectors filled from files
+
+**Best For:** Using libpuzzle from Common Lisp to compare files.
+
 **Upstream:** [Project source](https://github.com/pocket7878/cl-libpuzzle)
 
 **ocicl recipes:** [cl-libpuzzle](https://github.com/ocicl/cl-libpuzzle/blob/master/README.org)
@@ -549,6 +583,15 @@
 
 **Purpose:** Common Lisp bindings for the Tesseract OCR library.
 
+**Why Use It:**
+- **Tesseract Bindings**: CFFI bindings for the Tesseract OCR library
+- **Text Extraction**: `image-to-text` takes a pathname and optional language and returns a string
+- **hOCR Output**: `image-to-hocr` returns hOCR output
+
+**Best For:** Extracting text from images with Tesseract OCR.
+
+**Note:** Requires Tesseract 3.04; earlier versions such as 3.02 will not work.
+
 **Upstream:** [Project source](https://github.com/GOFAI/cl-tesseract)
 
 **ocicl recipes:** [cl-tesseract](https://github.com/ocicl/cl-tesseract/blob/master/README.org)
@@ -561,6 +604,12 @@
 **System Name:** `halftone`
 
 **Purpose:** A simple image viewer in Common Lisp.
+
+**Why Use It:**
+- **Image Viewer**: A simple image viewer application
+- **Qt Based**: Written in Common Lisp using the Qt framework
+
+**Best For:** Viewing images in a small Lisp Qt application.
 
 **Upstream:** [Project source](https://codeberg.org/Shinmera/halftone)
 
@@ -590,6 +639,14 @@
 
 **Purpose:** Perceptual image hashing for Common Lisp.
 
+**Why Use It:**
+- **Image Similarity**: Computes perceptual hashes for images as a measure of similarity
+- **Three Algorithms**: Supports aHash (fastest, poor quality), dHash (fast enough, fair quality) and pHash (most robust)
+- **Hamming Distance**: `hamming-distance` compares two hashes; a distance of about 5 or less means similar images
+- **Image Formats**: Supports formats handled by imago plus jpeg
+
+**Best For:** Best for detecting similar or near-duplicate images.
+
 **Upstream:** [Project source](https://github.com/shamazmazum/perceptual-hashes)
 
 **ocicl recipes:** [perceptual-hashes](https://github.com/ocicl/perceptual-hashes/blob/master/README.org)
@@ -604,6 +661,16 @@
 **System Name:** `png-read`
 
 **Purpose:** A PNG decoder for Common Lisp.
+
+**Why Use It:**
+- **PNG Decoder**: PNG decoder implementing all critical chunks and most ancillary chunks
+- **Simple Entry Points**: `read-png-file` and `read-png-datastream` return a `png-state` object with `image-data`, width, height, bit depth and colour type
+- **CRC Control**: `*crc-fail-behaviour*` selects `:error`, `:warn` or `:no-action` on checksum failure
+- **Indexed Images**: For indexed images, `index-data` holds palette indices and `image-data` the decoded colors
+
+**Best For:** Best for decoding PNG files into arrays in Common Lisp.
+
+**Note:** Interlaced files are read without progressive loading, and ancillary chunks are mostly untested.
 
 **Upstream:** [Project source](https://github.com/Ramarren/png-read)
 
@@ -620,6 +687,13 @@
 
 **Purpose:** Encodes and decodes the Quite OK Image format in Common Lisp.
 
+**Why Use It:**
+- **QOI Reader**: `decode` reads a QOI image from an octet stream, returning image, width, height, channels and colorspace
+- **QOI Writer**: `encode` writes an image array to a binary output stream
+- **Simple Image Array**: Images are 1D arrays of size width x height x channels, for RGB or RGBA
+
+**Best For:** Best for reading and writing Quite OK Image Format files.
+
 **Upstream:** [Project source](https://github.com/bpanthi977/qoi)
 
 **ocicl recipes:** [qoi](https://github.com/ocicl/qoi/blob/master/README.org)
@@ -634,6 +708,13 @@
 **System Name:** `skippy-renderer`
 
 **Purpose:** GIF renderer for SKIPPY.
+
+**Why Use It:**
+- **GIF Frame Rendering**: `render` turns GIF frames into full-size decompressed ARGB frames
+- **Partial Frames**: Solves the issue that each GIF frame may only update part of the image
+- **Conversion Use**: Frames can be encoded into a different file format
+
+**Best For:** Converting GIF animations into other formats using SKIPPY.
 
 **Upstream:** [Project source](https://github.com/phoe/skippy-renderer)
 
@@ -650,6 +731,13 @@
 
 **Purpose:** Targa Image Loading for Common Lisp.
 
+**Why Use It:**
+- **TGA Loader**: Truevision TGA image loader for Common Lisp
+- **Raw Pixel Data**: Extracts pixel data into an accessible format without converting for any OS
+- **Disk Or Stream**: `tga-load` reads from disk and `tga-read` from an octet input stream
+
+**Best For:** Loading TGA images to feed into OpenGL textures or conversion to other formats.
+
 **Upstream:** [Project source](https://github.com/massung/targa)
 
 **ocicl recipes:** [targa](https://github.com/ocicl/targa/blob/master/README.org)
@@ -664,6 +752,13 @@
 **System Name:** `tesseract-capi`
 
 **Purpose:** Low level Tesseract C API wrapper for versions 3.05.02, 4.1.1 and 5.0.0.
+
+**Why Use It:**
+- **Tesseract Wrapper**: SWIG-generated C API wrappers for Tesseract
+- **Versions**: Covers Tesseract 3.05.02, 4.1.1 and 5.0.0
+- **Image To Text**: `image-to-text` with `*tessdata-directory*` set to your tessdata path
+
+**Best For:** Running Tesseract OCR from Common Lisp through its C API.
 
 **Upstream:** [Project source](https://github.com/egao1980/tesseract-capi)
 

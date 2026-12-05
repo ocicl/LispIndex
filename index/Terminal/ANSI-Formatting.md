@@ -146,6 +146,17 @@
 
 **Purpose:** Pure-Lisp ANSI terminal control library.
 
+**Why Use It:**
+- **No ncurses**: Pure Lisp terminal control with no FFI dependency on ncurses or other C libraries
+- **ANSI Output**: 256 and 24-bit RGB colors, cursor control and screen management
+- **Raw Input**: Character-by-character raw terminal mode with cleanup
+- **Key Events**: Parses arrow keys, function keys, mouse events and UTF-8
+- **Widgets**: Base panel class and scrollable list for building TUIs
+
+**Best For:** Building terminal user interfaces in pure Lisp.
+
+**Note:** Full support is stated for SBCL, CCL and ECL on Linux.
+
 **Upstream:** [Project source](https://github.com/parenworks/charmed)
 
 **ocicl recipes:** [charmed](https://github.com/ocicl/charmed/blob/main/README.org)
@@ -158,6 +169,14 @@
 **System Name:** `format-ansi`
 
 **Purpose:** Basic functionality to format text with ANSI colors and styles for Common Lisp.
+
+**Why Use It:**
+- **ANSI Styling**: Formats text with ANSI colors and styles via `ansi:format-ansi`
+- **Format-Like API**: The API resembles `CL:FORMAT`, and each string is a control string that can take arguments
+- **Per-Segment Styles**: A list of arguments gives each segment its own style, with optional outer styles
+- **Easy Disabling**: `format-ansi:*enable*` switches colors and styles off, e.g. in the REPL
+
+**Best For:** Printing colored or bold terminal output with a FORMAT-like interface.
 
 **Upstream:** [Project source](https://github.com/renatoathaydes/format-ansi)
 

@@ -1,6 +1,6 @@
 # Game-Dev: Frameworks
 
-14 libraries
+15 libraries
 
 ---
 
@@ -154,11 +154,45 @@
 ---
 
 
+## cl-battlesnake
+
+**System Names:** `cl-battlesnake`, `cl-battlesnake/examples`
+
+**Purpose:** A Common Lisp framework for writing Battlesnake AIs, with move safety checks and pathfinding helpers.
+
+**Why Use It:**
+- **Battlesnake Framework**: Framework for writing Battlesnake AIs, distilled from the author's own snake code
+- **defsnake**: `defsnake` defines a snake with a name, color and `:move` handler, and `start-server` serves it
+- **Safety Checks**: `safe-moves` returns non-lethal moves and `safe-moves-avoiding-heads` also dodges bigger snakes
+- **Pathfinding**: `nearest-food`, `direction-toward`, `manhattan-distance` and `reachable-area` flood fill
+
+**Best For:** Writing Battlesnake bots in Common Lisp.
+
+**Upstream:** [Project source](https://github.com/ispringle/cl-battlesnake)
+
+**ocicl recipes:** [cl-battlesnake](https://github.com/ocicl/cl-battlesnake/blob/main/README.org)
+
+**ocicl registry names:** `cl-battlesnake`, `cl-battlesnake/examples`
+
+---
+
+
 ## cl-bodge
 
 **System Name:** `cl-bodge`
 
 **Purpose:** Feature-rich game framework for Common Lisp.
+
+**Why Use It:**
+- **Game Framework**: Experimental game engine written in Common Lisp
+- **Modular**: Modules cover foundations, host, resources, graphics, audio, physics, text, 2D GUI and distribution
+- **Graphics**: OpenGL-driven rendering with shared shader libraries, vertex array objects, GPU buffers and framebuffers
+- **Physics**: 2D and 3D rigid body physics with collision detection
+- **Distribution**: Utilities for dumping images, creating executables and packing assets and foreign dependencies
+
+**Best For:** Building games in Common Lisp on the bodge framework.
+
+**Note:** Described as experimental.
 
 **Upstream:** [Project source](https://github.com/borodust/cl-bodge)
 
@@ -172,6 +206,15 @@
 **System Name:** `claw-raylib`
 
 **Purpose:** Fully auto-generated Common Lisp bindings to Raylib and Raygui using claw and cffi-object.
+
+**Why Use It:**
+- **Generated Bindings**: Fully auto-generated bindings to Raylib, Raymath, Rlgl and Raygui using claw and cffi-object
+- **Prebuild Branch**: A `prebuild` branch lets you skip the first two build steps
+- **Build Control**: Ships no prebuilt binaries; you build the adapters against your installed Raylib, Raygui and a C compiler
+
+**Best For:** Lisp developers who want to use Raylib and Raygui through generated bindings.
+
+**Note:** Not in Quicklisp; cffi-object and cffi-ops must be cloned into local-projects, and binding generation uses Clozure CL.
 
 **Upstream:** [Project source](https://github.com/bohonghuang/claw-raylib)
 
@@ -241,6 +284,15 @@
 **System Name:** `trivial-gamekit`
 
 **Purpose:** Simple framework for making 2D games.
+
+**Why Use It:**
+- **Gamedev Entry**: Library for getting into gamedev with a very simple interface to graphics, audio and input
+- **OpenGL Modes**: Works in OpenGL 3.3 mode by default, with OpenGL 2.1 via `:bodge-gl2`
+- **Platforms**: 64-bit Windows, GNU/Linux or macOS
+
+**Best For:** Beginners making 2D-style games in Common Lisp.
+
+**Note:** Requires x86_64 SBCL or CCL.
 
 **Upstream:** [Project source](https://github.com/borodust/trivial-gamekit)
 
