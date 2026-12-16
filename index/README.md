@@ -28,14 +28,14 @@ Browse by category, then drill down to specific subcategories:
 - [Sorting](Algorithms/Sorting.md) - 2 libraries
 - [String-Matching](Algorithms/String-Matching.md) - 7 libraries
 
-### [Audio](Audio/README.md) (59 libraries)
+### [Audio](Audio/README.md) (60 libraries)
 
 - [Applications](Audio/Applications.md) - 8 libraries
 - [Bindings](Audio/Bindings.md) - 8 libraries
 - [Composition](Audio/Composition.md) - 5 libraries
 - [Formats-Codecs](Audio/Formats-Codecs.md) - 8 libraries
 - [MIDI-OSC](Audio/MIDI-OSC.md) - 4 libraries
-- [Metadata](Audio/Metadata.md) - 8 libraries
+- [Metadata](Audio/Metadata.md) - 9 libraries
 - [Notation](Audio/Notation.md) - 4 libraries
 - [Playback](Audio/Playback.md) - 5 libraries
 - [Processing](Audio/Processing.md) - 2 libraries

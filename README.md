@@ -1,7 +1,7 @@
 # LispIndex
 > A structured index of Common Lisp systems, packages, and code examples — organized for LLM-assisted discovery.
 
-This catalog contains 2716 libraries organized into 35 categories with focused subcategories.
+This catalog contains 2717 libraries organized into 35 categories with focused subcategories.
 
 Entries include package names from the [published ocicl system list](https://github.com/ocicl/request-system-additions-here/blob/main/all-ocicl-systems.txt).
 
@@ -31,14 +31,14 @@ Browse by category, then drill down to specific subcategories:
 - [Sorting](index/Algorithms/Sorting.md) - 2 libraries
 - [String-Matching](index/Algorithms/String-Matching.md) - 7 libraries
 
-### [Audio](index/Audio/README.md) (59 libraries)
+### [Audio](index/Audio/README.md) (60 libraries)
 
 - [Applications](index/Audio/Applications.md) - 8 libraries
 - [Bindings](index/Audio/Bindings.md) - 8 libraries
 - [Composition](index/Audio/Composition.md) - 5 libraries
 - [Formats-Codecs](index/Audio/Formats-Codecs.md) - 8 libraries
 - [MIDI-OSC](index/Audio/MIDI-OSC.md) - 4 libraries
-- [Metadata](index/Audio/Metadata.md) - 8 libraries
+- [Metadata](index/Audio/Metadata.md) - 9 libraries
 - [Notation](index/Audio/Notation.md) - 4 libraries
 - [Playback](index/Audio/Playback.md) - 5 libraries
 - [Processing](index/Audio/Processing.md) - 2 libraries

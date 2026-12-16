@@ -1,6 +1,6 @@
 # Audio: Metadata
 
-8 libraries
+9 libraries
 
 ---
 
@@ -179,5 +179,33 @@
 **ocicl recipes:** [taglib-bindings](https://github.com/ocicl/taglib-bindings/blob/main/README.org)
 
 **ocicl registry names:** `taglib-bindings`
+
+---
+
+
+## tagsmith
+
+**System Name:** `tagsmith`
+
+**Purpose:** Pure Common Lisp library for reading and writing audio metadata, artwork, and chapters.
+
+**Why Use It:**
+- **Pure Lisp**: No external runtime dependencies or foreign libraries
+- **Many Formats**: FLAC, Ogg, MPEG, ADTS AAC, TrueAudio, MP4, Matroska/WebM, CAF, WavPack, Monkey's Audio, Musepack, WAV/RF64/BW64, AIFF/AIFC, DSF, DFF, and ASF/WMA
+- **Tag Formats**: ID3v1, ID3v2.2-2.4, APEv2, Vorbis comments, iTunes `ilst`, RIFF INFO, ASF, and Matroska tags, merged per property with TagLib-style key names
+- **Writing**: Updates text tags and embedded artwork in place; a patch replaces or removes individual keys
+- **Audio Properties**: Codec, sample rate, channels, bit depth, duration, bit rate, and VBR details
+- **Flexible Input**: Reads from files, octet vectors, or binary streams
+- **Portable**: Tested on SBCL, Clozure CL, ABCL, and CLISP
+
+**Best For:** Music library tools and taggers that need to read or edit metadata across many audio formats without TagLib.
+
+**Note:** MIT licensed. Author: Innokentii Enikeev.
+
+**Upstream:** [Project source](https://github.com/enikesha/tagsmith)
+
+**ocicl recipes:** [tagsmith](https://github.com/ocicl/tagsmith/blob/main/README.org)
+
+**ocicl registry names:** `tagsmith`
 
 ---

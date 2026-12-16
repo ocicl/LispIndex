@@ -1,6 +1,6 @@
 # Audio Libraries
 
-This category contains 10 subcategories with 59 total libraries.
+This category contains 10 subcategories with 60 total libraries.
 
 ## Subcategories
 
@@ -9,7 +9,7 @@ This category contains 10 subcategories with 59 total libraries.
 - [Composition](Composition.md) (5 libraries)
 - [Formats-Codecs](Formats-Codecs.md) (8 libraries)
 - [MIDI-OSC](MIDI-OSC.md) (4 libraries)
-- [Metadata](Metadata.md) (8 libraries)
+- [Metadata](Metadata.md) (9 libraries)
 - [Notation](Notation.md) (4 libraries)
 - [Playback](Playback.md) (5 libraries)
 - [Processing](Processing.md) (2 libraries)

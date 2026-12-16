@@ -2324,6 +2324,7 @@ sycamore|Data-Structures|Functional
 synonyms|Meta-Programming|Symbols
 tagger|Text|NLP
 taglib|Audio|Metadata
+tagsmith|Audio|Metadata
 talcl|Text|Templating
 tap-unit-test|Testing|Frameworks
 targa|Graphics|Images
