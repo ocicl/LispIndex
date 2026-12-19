@@ -2043,6 +2043,7 @@ random|Algorithms|Random-Number-Generation
 rate-monotonic|System|Scheduling
 Ratify|Utilities|Validation
 ratmath|Numeric|General
+rcl|Foreign-Interface|Other-Languages
 re|Text|Regex
 read-number|Text|Numbers
 reader-interception|Meta-Programming|Reader-Macros

@@ -18475,6 +18475,32 @@ This document catalogs Common Lisp libraries and the packages that distribute th
 
 ---
 
+## rcl
+
+**System Name:** `rcl`
+
+**Purpose:** Common Lisp interface to R that embeds the R interpreter through CFFI.
+
+**Why Use It:**
+- **Embedded R**: Start and stop an R session in the Lisp image (`r-init`, `r-quit`)
+- **Call R From Lisp**: Call R functions and evaluate R code strings (`r`, `r-parse-eval`)
+- **Data Conversion**: Convert values, matrices and data frames between Lisp and R (`lisp-to-r`, `r-to-lisp`)
+- **Graphics Devices**: Draw R plots to PDF or X11 devices (`with-pdf`, `with-device`)
+- **Reader Syntax**: Optional read syntax for R calls (`enable-rcl-syntax`)
+- **Conda Support**: Finds `libR` under `$CONDA_PREFIX` when a conda environment is active
+
+**Best For:** Statistics and plotting with R packages from Lisp, data analysis that mixes Lisp and R.
+
+**Note:** MIT license, by Carlos Ungil. Needs R's shared library (`libR`) at load time: `/usr/lib/R` on Linux, the R framework on macOS, or `$CONDA_PREFIX/lib/R`.
+
+**Upstream:** [Project source](https://github.com/metarepl/rcl)
+
+**ocicl recipes:** [rcl](https://github.com/ocicl/rcl/blob/main/README.org)
+
+**ocicl registry names:** `rcl`
+
+---
+
 ## cl-def-properties
 
 **System Name:** `cl-def-properties`

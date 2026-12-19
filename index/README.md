@@ -172,14 +172,14 @@ Browse by category, then drill down to specific subcategories:
 - [Payments](Finance/Payments.md) - 8 libraries
 - [Trading](Finance/Trading.md) - 2 libraries
 
-### [Foreign-Interface](Foreign-Interface/README.md) (51 libraries)
+### [Foreign-Interface](Foreign-Interface/README.md) (52 libraries)
 
 - [Bindings](Foreign-Interface/Bindings.md) - 16 libraries
 - [CFFI](Foreign-Interface/CFFI.md) - 10 libraries
 - [Erlang](Foreign-Interface/Erlang.md) - 4 libraries
 - [Foreign-Memory](Foreign-Interface/Foreign-Memory.md) - 4 libraries
 - [GLib-GObject](Foreign-Interface/GLib-GObject.md) - 4 libraries
-- [Other-Languages](Foreign-Interface/Other-Languages.md) - 6 libraries
+- [Other-Languages](Foreign-Interface/Other-Languages.md) - 7 libraries
 - [Python](Foreign-Interface/Python.md) - 7 libraries
 
 ### [GPU](GPU/README.md) (7 libraries)

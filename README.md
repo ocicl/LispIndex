@@ -1,7 +1,7 @@
 # LispIndex
 > A structured index of Common Lisp systems, packages, and code examples — organized for LLM-assisted discovery.
 
-This catalog contains 2717 libraries organized into 35 categories with focused subcategories.
+This catalog contains 2718 libraries organized into 35 categories with focused subcategories.
 
 Entries include package names from the [published ocicl system list](https://github.com/ocicl/request-system-additions-here/blob/main/all-ocicl-systems.txt).
 
@@ -175,14 +175,14 @@ Browse by category, then drill down to specific subcategories:
 - [Payments](index/Finance/Payments.md) - 8 libraries
 - [Trading](index/Finance/Trading.md) - 2 libraries
 
-### [Foreign-Interface](index/Foreign-Interface/README.md) (51 libraries)
+### [Foreign-Interface](index/Foreign-Interface/README.md) (52 libraries)
 
 - [Bindings](index/Foreign-Interface/Bindings.md) - 16 libraries
 - [CFFI](index/Foreign-Interface/CFFI.md) - 10 libraries
 - [Erlang](index/Foreign-Interface/Erlang.md) - 4 libraries
 - [Foreign-Memory](index/Foreign-Interface/Foreign-Memory.md) - 4 libraries
 - [GLib-GObject](index/Foreign-Interface/GLib-GObject.md) - 4 libraries
-- [Other-Languages](index/Foreign-Interface/Other-Languages.md) - 6 libraries
+- [Other-Languages](index/Foreign-Interface/Other-Languages.md) - 7 libraries
 - [Python](index/Foreign-Interface/Python.md) - 7 libraries
 
 ### [GPU](index/GPU/README.md) (7 libraries)
